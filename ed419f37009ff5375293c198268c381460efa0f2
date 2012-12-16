@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "M4XFKTSY",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1014554
+      },
+      "writtenOn": "2012-12-16T18:45:49Z",
+      "side": 1,
+      "message": "assigned here",
+      "revId": "ed419f37009ff5375293c198268c381460efa0f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
