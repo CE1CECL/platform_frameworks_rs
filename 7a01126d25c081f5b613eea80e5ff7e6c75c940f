@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "832b3ac2_e61f176f",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/apitest.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2013-12-03T20:07:41Z",
+      "side": 1,
+      "message": "This is not valid test code.  In a debug context this will (or should) generate errors.  you are doing a 1D and 3D get on a 2D allocaiton.",
+      "revId": "7a01126d25c081f5b613eea80e5ff7e6c75c940f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
