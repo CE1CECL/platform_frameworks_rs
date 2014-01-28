@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d2f7c297_883906b8",
+        "filename": "scriptc/rs_dct.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-01-28T23:15:26Z",
+      "side": 1,
+      "message": "You should not manually include rs_types.rsh.",
+      "revId": "2486bf8c9d454edc2b786405634817572d21c224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f2fa0681_dd262c9a",
+        "filename": "scriptc/rs_dct.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-01-28T23:15:26Z",
+      "side": 1,
+      "message": "We can\u0027t add these functions retroactively. Any functions need to be guarded with \"#if RS_VERSION \u003e 19\".",
+      "revId": "2486bf8c9d454edc2b786405634817572d21c224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b2996e85_269e6e56",
+        "filename": "scriptc/rs_fadst.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-01-28T23:15:26Z",
+      "side": 1,
+      "message": "You should not manually include rs_types.rsh.",
+      "revId": "2486bf8c9d454edc2b786405634817572d21c224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b2996e85_46a37295",
+        "filename": "scriptc/rs_iadst.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-01-28T23:15:26Z",
+      "side": 1,
+      "message": "You should not manually include rs_types.rsh.",
+      "revId": "2486bf8c9d454edc2b786405634817572d21c224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d2f7c297_0845162f",
+        "filename": "scriptc/rs_idct.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-01-28T23:15:26Z",
+      "side": 1,
+      "message": "You should not manually include rs_types.rsh.",
+      "revId": "2486bf8c9d454edc2b786405634817572d21c224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b2996e85_66987667",
+        "filename": "scriptc/rs_walsh.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-01-28T23:15:26Z",
+      "side": 1,
+      "message": "You should not manually include rs_types.rsh.",
+      "revId": "2486bf8c9d454edc2b786405634817572d21c224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
