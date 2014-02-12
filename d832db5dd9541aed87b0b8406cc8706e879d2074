@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8fbfe18b_58e2a984",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-12T01:06:34Z",
+      "side": 1,
+      "message": "Are we putting $(info) or $(warn) on these kinds of lines?",
+      "revId": "d832db5dd9541aed87b0b8406cc8706e879d2074",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8fbfe18b_38f1f54d",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-12T01:06:34Z",
+      "side": 1,
+      "message": "Same question about notifying for missing build types.",
+      "revId": "d832db5dd9541aed87b0b8406cc8706e879d2074",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
