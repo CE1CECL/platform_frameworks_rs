@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6fa38db3_10b604e2",
+        "filename": "driver/runtime/rs_idct.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-02-13T12:28:53Z",
+      "side": 1,
+      "message": "The mac platform build fails here :\n\nIn file included from frameworks/rs/driver/runtime/rs_idct.c:3:\nIn file included from /usr/include/string.h:61:\nIn file included from /usr/include/_types.h:27:\nIn file included from /usr/include/sys/_types.h:33:\n/usr/include/machine/_types.h:34:10: fatal error: \u0027arm/_types.h\u0027 file not found\n#include \"arm/_types.h\"",
+      "revId": "197fc09254eace8d2625c23c192487e376b39d35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
