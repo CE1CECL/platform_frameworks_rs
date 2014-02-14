@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f02758d_a660c6e1",
+        "filename": "api/gen_runtime.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-14T22:28:00Z",
+      "side": 1,
+      "message": "as",
+      "range": {
+        "startLine": 45,
+        "startChar": 21,
+        "endLine": 45,
+        "endChar": 24
+      },
+      "revId": "c0e1bc96a3670cc358a6440b9e0ffc88800dbd70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cff8f9d4_c36bb6c4",
+        "filename": "api/gen_runtime.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-14T22:28:00Z",
+      "side": 1,
+      "message": "Substitute",
+      "range": {
+        "startLine": 214,
+        "startChar": 7,
+        "endLine": 214,
+        "endChar": 16
+      },
+      "revId": "c0e1bc96a3670cc358a6440b9e0ffc88800dbd70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cff8f9d4_8365bef1",
+        "filename": "api/gen_runtime.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-14T22:28:00Z",
+      "side": 1,
+      "message": "One day we should just be pulling this from a shared header. Slang does exactly the same thing. :)",
+      "revId": "c0e1bc96a3670cc358a6440b9e0ffc88800dbd70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "effbfdcb_e466bafe",
+        "filename": "api/gen_runtime.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 1050,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-02-14T22:28:00Z",
+      "side": 1,
+      "message": "arguments",
+      "range": {
+        "startLine": 1050,
+        "startChar": 83,
+        "endLine": 1050,
+        "endChar": 93
+      },
+      "revId": "c0e1bc96a3670cc358a6440b9e0ffc88800dbd70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
