@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f1c351e_9f071f36",
+        "filename": "cpp/ScriptIntrinsics.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-20T02:28:51Z",
+      "side": 1,
+      "message": "please drop all the ALOGVs",
+      "revId": "8b537242d9ee5ce9196ae9deaf88a417ce97e11d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0f193130_1e5e71d7",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1434,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-20T02:28:51Z",
+      "side": 1,
+      "message": "this should probably be named ScriptIntrinsicVP9InterPred",
+      "range": {
+        "startLine": 1434,
+        "startChar": 6,
+        "endLine": 1434,
+        "endChar": 30
+      },
+      "revId": "8b537242d9ee5ce9196ae9deaf88a417ce97e11d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
