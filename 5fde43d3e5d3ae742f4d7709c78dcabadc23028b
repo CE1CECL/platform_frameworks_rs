@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ef469d41_20a41232",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-02-22T01:30:15Z",
+      "side": 1,
+      "message": "There need to be a non-neon C path for this also.",
+      "range": {
+        "startLine": 44,
+        "startChar": 4,
+        "endLine": 49,
+        "endChar": 29
+      },
+      "revId": "5fde43d3e5d3ae742f4d7709c78dcabadc23028b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
