@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c3ac1c3_e574fea2",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-25T20:31:46Z",
+      "side": 1,
+      "message": "this needs to be at the end of the list and you should make a note of when it was added",
+      "revId": "e366973738b8c41b810e2a34ab766d3f1c166abe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cfb9535_39621899",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-25T20:31:46Z",
+      "side": 1,
+      "message": "backing",
+      "revId": "e366973738b8c41b810e2a34ab766d3f1c166abe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9c3ac1c3_a56ef6d0",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-25T20:31:46Z",
+      "side": 1,
+      "message": "contains the stride in bytes of the Allocation when non-NULL",
+      "revId": "e366973738b8c41b810e2a34ab766d3f1c166abe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cfb9535_d958d4e9",
+        "filename": "cpp/rsDispatch.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-25T20:31:46Z",
+      "side": 1,
+      "message": "this should be at the end of the list",
+      "revId": "e366973738b8c41b810e2a34ab766d3f1c166abe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1cf89137_1fbdfe96",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-25T20:31:46Z",
+      "side": 1,
+      "message": "I\u0027d rather this just be getPointer",
+      "revId": "e366973738b8c41b810e2a34ab766d3f1c166abe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9c3ac1c3_45b06a07",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-25T20:31:46Z",
+      "side": 1,
+      "message": "? dead code?",
+      "revId": "e366973738b8c41b810e2a34ab766d3f1c166abe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9c3ac1c3_c5a33ac1",
+        "filename": "rsDefines.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-02-25T20:31:46Z",
+      "side": 1,
+      "message": "I don\u0027t think this belongs in this patch, and I definitely don\u0027t think that name is what you want",
+      "revId": "e366973738b8c41b810e2a34ab766d3f1c166abe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
