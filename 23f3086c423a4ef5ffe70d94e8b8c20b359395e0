@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5cf6894a_f9a6f7d2",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 668,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-02-25T01:02:10Z",
+      "side": 1,
+      "message": "The other typo was \u003e should be \u003e\u003d",
+      "range": {
+        "startLine": 668,
+        "startChar": 11,
+        "endLine": 668,
+        "endChar": 12
+      },
+      "revId": "23f3086c423a4ef5ffe70d94e8b8c20b359395e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
