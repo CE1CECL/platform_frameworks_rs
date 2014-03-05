@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1c7df19f_341c89f8",
+        "filename": "cpu_ref/convolve/convolve.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1038885
+      },
+      "writtenOn": "2014-03-05T00:26:56Z",
+      "side": 1,
+      "message": "Need AOSP license here.",
+      "range": {
+        "startLine": 9,
+        "startChar": 1,
+        "endLine": 9,
+        "endChar": 3
+      },
+      "revId": "af9628a26f2767fbfac8e5fee7111b58695242ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc76f9c4_35b00307",
+        "filename": "cpu_ref/convolve/convolve8_avg_neon.s",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1038885
+      },
+      "writtenOn": "2014-03-05T00:26:56Z",
+      "side": 1,
+      "message": "wrong spacing.",
+      "range": {
+        "startLine": 20,
+        "startChar": 12,
+        "endLine": 20,
+        "endChar": 13
+      },
+      "revId": "af9628a26f2767fbfac8e5fee7111b58695242ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c7df19f_d40c35c8",
+        "filename": "cpu_ref/convolve/convolve_neon.c",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1038885
+      },
+      "writtenOn": "2014-03-05T00:26:56Z",
+      "side": 1,
+      "message": "missing AOSP license.",
+      "range": {
+        "startLine": 9,
+        "startChar": 1,
+        "endLine": 9,
+        "endChar": 3
+      },
+      "revId": "af9628a26f2767fbfac8e5fee7111b58695242ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc76f9c4_d5a0afb6",
+        "filename": "cpu_ref/convolve/vp9_common.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1038885
+      },
+      "writtenOn": "2014-03-05T00:26:56Z",
+      "side": 1,
+      "message": "missing AOSP license.",
+      "range": {
+        "startLine": 9,
+        "startChar": 1,
+        "endLine": 9,
+        "endChar": 3
+      },
+      "revId": "af9628a26f2767fbfac8e5fee7111b58695242ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc76f9c4_75119b38",
+        "filename": "cpu_ref/convolve/vp9_filter.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1038885
+      },
+      "writtenOn": "2014-03-05T00:26:56Z",
+      "side": 1,
+      "message": "missing AOSP license",
+      "range": {
+        "startLine": 9,
+        "startChar": 1,
+        "endLine": 9,
+        "endChar": 3
+      },
+      "revId": "af9628a26f2767fbfac8e5fee7111b58695242ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc76f9c4_9516b730",
+        "filename": "cpu_ref/rsCpuConvolve.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1038885
+      },
+      "writtenOn": "2014-03-05T00:26:56Z",
+      "side": 1,
+      "message": "missing AOSP license",
+      "range": {
+        "startLine": 1,
+        "startChar": 1,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "af9628a26f2767fbfac8e5fee7111b58695242ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7c66ed13_7309b7f8",
+        "filename": "cpu_ref/rsCpuIntrinsicInterPred.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1038885
+      },
+      "writtenOn": "2014-03-05T00:26:56Z",
+      "side": 1,
+      "message": "missing AOSP license",
+      "range": {
+        "startLine": 1,
+        "startChar": 8,
+        "endLine": 1,
+        "endChar": 45
+      },
+      "revId": "af9628a26f2767fbfac8e5fee7111b58695242ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
