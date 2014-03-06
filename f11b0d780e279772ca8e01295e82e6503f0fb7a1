@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fca73d88_2496b230",
+        "filename": "driver/runtime/arch/generic.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-03-06T00:14:17Z",
+      "side": 1,
+      "message": "this line should be updated as well",
+      "revId": "f11b0d780e279772ca8e01295e82e6503f0fb7a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc76f9c4_9952692d",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 592,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-03-06T00:14:17Z",
+      "side": 1,
+      "message": "this line should be updated",
+      "revId": "f11b0d780e279772ca8e01295e82e6503f0fb7a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
