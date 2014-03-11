@@ -16,6 +16,24 @@
       "revId": "64ce9ffe92da5c085dcaff4fb65c624c5f10490c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dce519f4_fef31d0d",
+        "filename": "cpu_ref/linkloader/utils/flush_cpu_cache.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1014443
+      },
+      "writtenOn": "2014-03-11T16:20:35Z",
+      "side": 1,
+      "message": "You\u0027re right 0 I didn\u0027t intend this to no-op. I did intend to remove the 0 before uploading the change (after a quick MIPS test) though.. that said, this is exactly the same thing that\u0027s in compiler-rt\u0027s __clear_cache so we can just get rid of it.",
+      "parentUuid": "9c2ba1c2_37731b6f",
+      "revId": "64ce9ffe92da5c085dcaff4fb65c624c5f10490c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
