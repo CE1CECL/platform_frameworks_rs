@@ -16,6 +16,24 @@
       "revId": "38b5a793ba9fe409fdfa7e17324134ac30f15a45",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "45586f41_d181b6a9",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-04-17T19:35:41Z",
+      "side": 1,
+      "message": "not sure, to be honest--it makes no sense to compile a 64-bit version of these, since it would never be used from a 64-bit RS context.",
+      "parentUuid": "45586f41_2ede73a0",
+      "revId": "38b5a793ba9fe409fdfa7e17324134ac30f15a45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
