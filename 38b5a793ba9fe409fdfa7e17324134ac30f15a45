@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45586f41_2ede73a0",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-04-17T18:43:05Z",
+      "side": 1,
+      "message": "Do these lines need to get deleted now too?",
+      "revId": "38b5a793ba9fe409fdfa7e17324134ac30f15a45",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
