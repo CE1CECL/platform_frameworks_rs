@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "85fd0775_2302b5d4",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-04-23T22:28:07Z",
+      "side": 1,
+      "message": "This may be turning off NEON code generation in general, so we will have to revisit once we get basic 64-bit up and running.",
+      "revId": "a9ed896fa50a67b3f069513095e7876ea5d6fd28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
