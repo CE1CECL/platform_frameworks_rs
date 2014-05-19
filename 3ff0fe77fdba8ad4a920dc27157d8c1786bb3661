@@ -16,6 +16,24 @@
       "revId": "3ff0fe77fdba8ad4a920dc27157d8c1786bb3661",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7f10a43e_c816ad1e",
+        "filename": "scriptc/rs_graphics.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-05-19T22:15:20Z",
+      "side": 1,
+      "message": "yes, once the makefile is updated.",
+      "parentUuid": "bf1dbc5e_88444731",
+      "revId": "3ff0fe77fdba8ad4a920dc27157d8c1786bb3661",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
