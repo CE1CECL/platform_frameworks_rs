@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf1dbc5e_88444731",
+        "filename": "scriptc/rs_graphics.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-05-19T22:12:19Z",
+      "side": 1,
+      "message": "Can we actually uncomment this?",
+      "revId": "3ff0fe77fdba8ad4a920dc27157d8c1786bb3661",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
