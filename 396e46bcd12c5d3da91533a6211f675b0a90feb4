@@ -16,6 +16,24 @@
       "revId": "396e46bcd12c5d3da91533a6211f675b0a90feb4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f440856_d2b0a2e2",
+        "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
+        "patchSetId": 1
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1036486
+      },
+      "writtenOn": "2014-05-20T17:03:07Z",
+      "side": 1,
+      "message": "Well, it can\u0027t actually get here unless there is a compiler bug.  It\u0027s inside a case label that only includes the relocations listed.  The assert to just to force a crash if it ever reaches this point.  It will never happen.",
+      "parentUuid": "9f1ab865_8858c333",
+      "revId": "396e46bcd12c5d3da91533a6211f675b0a90feb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
