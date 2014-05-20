@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f1ab865_8858c333",
+        "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
+        "patchSetId": 1
+      },
+      "lineNbr": 476,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-05-20T04:13:22Z",
+      "side": 1,
+      "message": "Since we have __android_log_print thanks to your include, can we log something  about an unsupported reloc here?",
+      "revId": "396e46bcd12c5d3da91533a6211f675b0a90feb4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
