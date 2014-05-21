@@ -16,6 +16,24 @@
       "revId": "bfa5a8e76fd9469cdecb3115685ded677d2d210a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9f2f188c_b4d3c68f",
+        "filename": "rsDefines.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-05-21T01:20:45Z",
+      "side": 1,
+      "message": "Do we actually want to define a \"MAX\"? Shouldn\u0027t unsupported/unknown flags just silently be ignored (maybe logged)? I suppose it depends on whether or not we will want to continue to implement optional flags in the future. Most of these already seem like they are optional.",
+      "parentUuid": "ff281483_18664aa9",
+      "revId": "bfa5a8e76fd9469cdecb3115685ded677d2d210a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
