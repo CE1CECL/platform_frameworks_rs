@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ff281483_18664aa9",
+        "filename": "rsDefines.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-05-21T01:18:03Z",
+      "side": 1,
+      "message": "I prefer the MAX approach to listing all the flags individually in the invalid check, because we\u0027re probably going to keep adding flags.",
+      "revId": "bfa5a8e76fd9469cdecb3115685ded677d2d210a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
