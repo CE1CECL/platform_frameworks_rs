@@ -16,6 +16,24 @@
       "revId": "e3af53b643677c40d228ffd3624cf259f4dc68ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bffcdced_995f2c9d",
+        "filename": "driver/runtime/rs_structs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-10T18:13:06Z",
+      "side": 1,
+      "message": "I\u0027d rather keep 32 before 64, but there\u0027s no ifdef for 32-bit equivalent to LP64, hence ifndef LP64.\n\ndefinitely not going to define the values, because they are magic values that just happen to correspond. if we add new HAL methods (or anything that impacts the vtable), then they may change and not line up as neatly anymore.",
+      "parentUuid": "1f696874_2652b3ed",
+      "revId": "e3af53b643677c40d228ffd3624cf259f4dc68ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
