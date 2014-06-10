@@ -34,6 +34,24 @@
       "revId": "e3af53b643677c40d228ffd3624cf259f4dc68ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff5d74d3_f740bfc5",
+        "filename": "driver/runtime/rs_structs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-06-10T18:42:25Z",
+      "side": 1,
+      "message": "SGTM",
+      "parentUuid": "bffcdced_995f2c9d",
+      "revId": "e3af53b643677c40d228ffd3624cf259f4dc68ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
