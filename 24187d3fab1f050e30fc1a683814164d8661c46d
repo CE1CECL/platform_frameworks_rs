@@ -16,6 +16,24 @@
       "revId": "24187d3fab1f050e30fc1a683814164d8661c46d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f6328c5_0c13c3bc",
+        "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
+        "patchSetId": 1
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1036486
+      },
+      "writtenOn": "2014-06-12T16:17:12Z",
+      "side": 1,
+      "message": "I guess I can retype them if another problem occurs.  I\u0027ll remove them",
+      "parentUuid": "3f854c8a_b17bffcb",
+      "revId": "24187d3fab1f050e30fc1a683814164d8661c46d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
