@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7f6424c8_692511c9",
+        "filename": "driver/runtime/ll64/allocation.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-12T22:12:58Z",
+      "side": 1,
+      "message": "Change to i64* to avoid any potential verification errors down the road.",
+      "revId": "baab052a17cf22fab28d34d8b2ca54d3b6b18264",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9f6e38af_d97a7395",
+        "filename": "scriptc/rs_types.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-12T22:12:58Z",
+      "side": 1,
+      "message": "Should be const long* const p ... instead, since we may refer to the actual contents of p at some point (and it should be enough to represent an actual pointer there).",
+      "revId": "baab052a17cf22fab28d34d8b2ca54d3b6b18264",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
