@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "df74307d_785cfda7",
+        "filename": "cpu_ref/linkloader/lib/StubLayout.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1036486
+      },
+      "writtenOn": "2014-06-12T15:59:03Z",
+      "side": 1,
+      "message": "// x86 (space after //)",
+      "range": {
+        "startLine": 148,
+        "startChar": 3,
+        "endLine": 148,
+        "endChar": 73
+      },
+      "revId": "76e165d85058236f61aa2899fb3f1d076ddc0095",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf713c8e_f4fbb826",
+        "filename": "cpu_ref/linkloader/lib/StubLayout.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1036486
+      },
+      "writtenOn": "2014-06-12T15:59:03Z",
+      "side": 1,
+      "message": "register?",
+      "range": {
+        "startLine": 148,
+        "startChar": 28,
+        "endLine": 148,
+        "endChar": 36
+      },
+      "revId": "76e165d85058236f61aa2899fb3f1d076ddc0095",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df74307d_98271940",
+        "filename": "cpu_ref/linkloader/lib/StubLayout.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1036486
+      },
+      "writtenOn": "2014-06-12T15:59:03Z",
+      "side": 1,
+      "message": "period",
+      "range": {
+        "startLine": 149,
+        "startChar": 45,
+        "endLine": 149,
+        "endChar": 49
+      },
+      "revId": "76e165d85058236f61aa2899fb3f1d076ddc0095",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
