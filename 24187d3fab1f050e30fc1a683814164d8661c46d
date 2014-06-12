@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3f854c8a_b17bffcb",
+        "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
+        "patchSetId": 1
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-12T05:30:13Z",
+      "side": 1,
+      "message": "Do you want to keep these logs?",
+      "revId": "24187d3fab1f050e30fc1a683814164d8661c46d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
