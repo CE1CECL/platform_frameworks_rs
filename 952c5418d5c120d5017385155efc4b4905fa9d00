@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf713c8e_11ce7bf6",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-13T20:12:04Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "952c5418d5c120d5017385155efc4b4905fa9d00",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
