@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5f4e8057_250a66f2",
+        "filename": "driver/rsdBcc.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-14T01:45:44Z",
+      "side": 1,
+      "message": "put it before v2",
+      "revId": "4d8256f316dd84ecf4bb4b8f9901ab117fe725d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf713c8e_c040abc6",
+        "filename": "driver/rsdSampler.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-14T01:45:44Z",
+      "side": 1,
+      "message": "this really should be before v2",
+      "revId": "4d8256f316dd84ecf4bb4b8f9901ab117fe725d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf713c8e_40e01bac",
+        "filename": "rsRuntime.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-14T01:45:44Z",
+      "side": 1,
+      "message": "may need some #ifdef compatibility here",
+      "revId": "4d8256f316dd84ecf4bb4b8f9901ab117fe725d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5f4e8057_45e04ae3",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-14T01:45:44Z",
+      "side": 1,
+      "message": "may need more ifdef compat",
+      "revId": "4d8256f316dd84ecf4bb4b8f9901ab117fe725d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "df74307d_f222d83e",
+        "filename": "rs_hal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-14T01:45:44Z",
+      "side": 1,
+      "message": "somewhere, probably right here, we need to have a large multi-line comment explaining exactly what each field is for. we probably need to repeat said comment in rsdType.cpp/rsdType.h",
+      "revId": "4d8256f316dd84ecf4bb4b8f9901ab117fe725d2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
