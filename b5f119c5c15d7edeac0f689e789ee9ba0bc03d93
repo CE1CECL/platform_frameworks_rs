@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f439833_3fb18fe5",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 433,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-16T22:50:27Z",
+      "side": 1,
+      "message": "you don\u0027t want to leave this in long-term",
+      "revId": "b5f119c5c15d7edeac0f689e789ee9ba0bc03d93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4f7a945_bd23bfc6",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-06-16T22:50:27Z",
+      "side": 1,
+      "message": "same with ALOGEs here",
+      "revId": "b5f119c5c15d7edeac0f689e789ee9ba0bc03d93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
