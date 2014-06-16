@@ -22,6 +22,30 @@
       "revId": "64af0822b0b7c71cea3a39c9aad10d1cdbf851ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9f439833_d14a44e3",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sampler.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-16T21:06:59Z",
+      "side": 1,
+      "message": "This is just to make it consistent with the one in Compat lib. I also really don\u0027t like pulling in * and then specializing beyond that.",
+      "parentUuid": "9f439833_6e39afeb",
+      "range": {
+        "startLine": 39,
+        "startChar": 1,
+        "endLine": 42,
+        "endChar": 35
+      },
+      "revId": "64af0822b0b7c71cea3a39c9aad10d1cdbf851ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
