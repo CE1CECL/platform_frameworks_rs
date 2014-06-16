@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f439833_1184cc82",
+        "filename": "cpu_ref/linkloader/android/librsloader.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-16T21:31:05Z",
+      "side": 1,
+      "message": "I am a bit confused by the __x86_64__ here. Why is __LP64__ not sufficient?",
+      "revId": "8d50174ff0e80bc3846f9dfd6f7d154fc4949db4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9f439833_114f6ca2",
+        "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
+        "patchSetId": 1
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-16T21:31:05Z",
+      "side": 1,
+      "message": "This is kind of unrelated to the goal of Windows compilation, so I would have preferred this stuff as a separate change. Let me verify that this doesn\u0027t affect RS CTS before submitting it.",
+      "revId": "8d50174ff0e80bc3846f9dfd6f7d154fc4949db4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
