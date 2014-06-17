@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0452fd22_b5daaaf2",
+        "filename": "cpu_ref/linkloader/android/librsloader.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1010186
+      },
+      "writtenOn": "2014-06-17T20:42:35Z",
+      "side": 1,
+      "message": "mingw compiler follows MSVC/C++\u0027s LLP64 model (long is 32-bit).  __LP64__ isn\u0027t defined in mingw",
+      "parentUuid": "9f439833_1184cc82",
+      "revId": "8d50174ff0e80bc3846f9dfd6f7d154fc4949db4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9f439833_114f6ca2",
         "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
         "patchSetId": 1
