@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "840eedb3_8ad02b31",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-06-26T07:28:59Z",
+      "side": 1,
+      "message": "I forgot to mention this in the CL description, but this is a missing unlock for an error path.",
+      "revId": "f9bf0b49d13acfbaec07a02ea36e4643ce919c62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
