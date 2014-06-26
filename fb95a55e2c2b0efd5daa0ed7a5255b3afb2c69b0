@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "24bf01e0_6cb3bf27",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-06-26T22:35:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4fb85cc_cafaa755",
+      "revId": "fb95a55e2c2b0efd5daa0ed7a5255b3afb2c69b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c4fb85cc_8a794f09",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2014-06-26T22:04:52Z",
       "side": 1,
       "message": "Dead code?",
+      "revId": "fb95a55e2c2b0efd5daa0ed7a5255b3afb2c69b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "44ba35ef_4758d863",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-06-26T22:35:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4fb85cc_8a794f09",
       "revId": "fb95a55e2c2b0efd5daa0ed7a5255b3afb2c69b0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "e4d5e933_3331b025",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 423,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-06-26T22:35:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e4fec9bb_2e0b8b44",
+      "revId": "fb95a55e2c2b0efd5daa0ed7a5255b3afb2c69b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c4fb85cc_2a37fb6a",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 2
@@ -70,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "24bf01e0_cca40bdd",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-06-26T22:35:22Z",
+      "side": 1,
+      "message": "I wanted the same function to create both what\u0027s created here and in Main.cpp, as they will eventually be compared against each other.\n\nI think we should do the change you suggest when we go to just using bcinfo.",
+      "parentUuid": "c4fb85cc_2a37fb6a",
+      "revId": "fb95a55e2c2b0efd5daa0ed7a5255b3afb2c69b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e4fec9bb_ae489b72",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 2
@@ -81,6 +153,24 @@
       "writtenOn": "2014-06-26T22:04:52Z",
       "side": 1,
       "message": "There should be a check here to see if it was the compileBitcode that failed, or if it was the loadScript. The messages should indicate that it was either a compilation failure or unable to load, so that we can distinguish what happened.",
+      "revId": "fb95a55e2c2b0efd5daa0ed7a5255b3afb2c69b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4d5e933_360bde44",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 462,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-06-26T22:35:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e4fec9bb_ae489b72",
       "revId": "fb95a55e2c2b0efd5daa0ed7a5255b3afb2c69b0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
