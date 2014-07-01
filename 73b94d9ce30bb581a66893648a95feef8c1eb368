@@ -1,0 +1,231 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "045e7dcf_ac152711",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Maybe a comment next to the \"0\" here to indicate that the input stride is now part of p.",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4464f599_0eaf8f83",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Trailing whitespace",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4464f599_2eacd38b",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Trailing whitespace",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "045e7dcf_2c5057e3",
+        "filename": "cpu_ref/rsCpuIntrinsic.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Needs a FIXME about possibly creating new preLaunch/postLaunch that contain all of the ains, instead of just the first parameter.",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "045e7dcf_8c938b45",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 919,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Yes, we can do that here. We never have checked explicitly before, but we certainly can/should. This also goes for checking the input/output dims in the single input/output case.",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "045e7dcf_6cde4feb",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 998,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "This doesn\u0027t work for 64-bit, since it will need to use just regular index. Why don\u0027t we pass this here as a uint64_t buffer and then cast/truncate that to \"const Allocation *\" (along with all the verification to make sure that upper 32 bits are 0 on 32-bit drivers).",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "646f3977_4f54a182",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Fix trailing whitespace in this file.",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "045e7dcf_4c1353ec",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Move this up in front of fp_mad (which takes a long time to run).",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4464f599_2e34d362",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_foreach_multi.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "2014",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "045e7dcf_6c516f91",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/foreach_multi.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "I think this is unused, so we should probably remove it.",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4464f599_ee7f9beb",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/foreach_multi.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "4 space indent",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4464f599_6e6c0b47",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/foreach_multi.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "We really want to discourage people from using pointers as globals, so perhaps we can switch this to use \"rs_allocation\", and then rsGetElementAt_uint() and rsGetElementAt_ushort().",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "045e7dcf_6c3acf53",
+        "filename": "rsScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-01T00:55:36Z",
+      "side": 1,
+      "message": "Trailing whitespace",
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
