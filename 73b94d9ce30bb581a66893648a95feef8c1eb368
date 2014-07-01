@@ -292,6 +292,30 @@
     },
     {
       "key": {
+        "uuid": "e4efa930_b1496849",
+        "filename": "rs_hal.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2014-07-01T20:48:03Z",
+      "side": 1,
+      "message": "The LLVM version of this struct that is built by libbcc only knows of members up to and including ar.  Those are the only members that are used by the expanded kernel and everything after that is used by the drivers.  If this is moved to the end of the struct we will need to teach libbcc about a bunch of driver specific information.\n\nIdeally I would like to split this struct into two different data structures, one for the expanded kernel and one for the driver.",
+      "parentUuid": "24ee2135_08946b2b",
+      "range": {
+        "startLine": 67,
+        "startChar": 4,
+        "endLine": 68,
+        "endChar": 25
+      },
+      "revId": "73b94d9ce30bb581a66893648a95feef8c1eb368",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "24ee2135_2864cf9e",
         "filename": "rs_hal.h",
         "patchSetId": 2
