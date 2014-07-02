@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a4c051c0_a3591a70",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-02T23:06:10Z",
+      "side": 1,
+      "message": "stride",
+      "range": {
+        "startLine": 571,
+        "startChar": 41,
+        "endLine": 571,
+        "endChar": 46
+      },
+      "revId": "4f114e77cc049222b46c390c23ff3c294a1ffd38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c6c9d8_79a6af38",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 949,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-02T23:06:10Z",
+      "side": 1,
+      "message": "Change this to an \"if\" + rsAssert + maybe an error log saying that we are skipping the launch + return;",
+      "revId": "4f114e77cc049222b46c390c23ff3c294a1ffd38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c6c9d8_3411de73",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-02T23:06:10Z",
+      "side": 1,
+      "message": "Add a check for getCellCount(), getDimLOD(), getDimFaces() as well. Perhaps getDimYuv() as well, although I am not sure that is set to a value for non-YUV types.",
+      "revId": "4f114e77cc049222b46c390c23ff3c294a1ffd38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
