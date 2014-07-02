@@ -56,6 +56,29 @@
       "revId": "4f114e77cc049222b46c390c23ff3c294a1ffd38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c6c9d8_149ca287",
+        "filename": "rs_hal.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-02T23:13:38Z",
+      "side": 1,
+      "message": "Let\u0027s move this out of rs_hal.h first.",
+      "range": {
+        "startLine": 87,
+        "startChar": 2,
+        "endLine": 87,
+        "endChar": 26
+      },
+      "revId": "4f114e77cc049222b46c390c23ff3c294a1ffd38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
