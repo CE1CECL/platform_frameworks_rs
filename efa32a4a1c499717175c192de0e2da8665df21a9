@@ -1,0 +1,163 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4c6c9d8_13c82fe9",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "This seems unnecessary, since there is nothing x86-specific about the affinity library calls.",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4462542_3282a879",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "You need to fix the coding style for this patch, since it conflicts with everything else. This should be \"if (status !\u003d 0) {\". Similarly, the \"} else {\" belong on the same line as well. Please try to be consistent with the rest of the file(s).",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4462542_95d3466f",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "Fix the typo in \"available\". This also is just attempting to find a hole in the cpu_set, not necessarily the (idx+1)th one (although in practice, that is likely to be always true based on the way these calls are made in the driver).",
+      "range": {
+        "startLine": 145,
+        "startChar": 28,
+        "endLine": 145,
+        "endChar": 37
+      },
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04cafddd_77206f02",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "I actually think this is incorrect. You should be using CPU_COUNT() instead, since it is possible that the total number of cores is not a multiple of 8.",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4462542_f5348a01",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "This line/loop seems redundant to me. Why is the \"cpuid \u003c n\" insufficient below for looping over all of the available cpus?",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4462542_92427c74",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "Please comment this line out. We don\u0027t want to spam the log with this, unless we really need to while debugging.",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04cafddd_770a2faf",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "Perhaps we should be removing this block as well, since this part of the file was written to also do some work with affinity. At this point, it should be obsolete.",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4462542_3540d247",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "Again, there is nothing x86-specific about this.",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4462542_f54d6a81",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-07T17:30:35Z",
+      "side": 1,
+      "message": "You make no check that cpuid is less than the number of cpus. What happens if there are threads that have set affinity on all available cpus?",
+      "revId": "efa32a4a1c499717175c192de0e2da8665df21a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
