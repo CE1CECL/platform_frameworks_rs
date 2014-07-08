@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4c6c9d8_2e6a26bc",
+        "filename": "rsContext.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 893,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-08T08:18:19Z",
+      "side": 1,
+      "message": "Maybe put this back to ALOGV",
+      "revId": "be92319804dc4b3cf2a94b60f809695f144a0ff2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "445315fd_d0631c22",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-08T08:18:19Z",
+      "side": 1,
+      "message": "ALOGV",
+      "revId": "be92319804dc4b3cf2a94b60f809695f144a0ff2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4c6c9d8_6e641eee",
+        "filename": "rs_hal.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-08T08:18:19Z",
+      "side": 1,
+      "message": "is",
+      "range": {
+        "startLine": 49,
+        "startChar": 43,
+        "endLine": 49,
+        "endChar": 45
+      },
+      "revId": "be92319804dc4b3cf2a94b60f809695f144a0ff2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

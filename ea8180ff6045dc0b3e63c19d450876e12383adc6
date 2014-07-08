@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "445315fd_f06820ff",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-08T08:18:19Z",
+      "side": 0,
+      "message": "You dropped these commented out debugging logs.",
+      "revId": "ea8180ff6045dc0b3e63c19d450876e12383adc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
