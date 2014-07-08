@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c4462542_e7493948",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-08T08:07:37Z",
+      "side": 1,
+      "message": "Let\u0027s do a setError() here like above. If the dimensions mismatch, the user has explicitly called low-level routines to execute their kernel.",
+      "revId": "1f059b2d4498341348208fb367ef657cb3f0eff3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "84326dd1_1fdbf7ab",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 938,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-08T08:07:37Z",
+      "side": 1,
+      "message": "Same error here",
+      "revId": "1f059b2d4498341348208fb367ef657cb3f0eff3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "643739c4_e8482674",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 957,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-08T08:07:37Z",
+      "side": 1,
+      "message": "Same error here",
+      "revId": "1f059b2d4498341348208fb367ef657cb3f0eff3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
