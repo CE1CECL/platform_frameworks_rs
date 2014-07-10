@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7988c4e2_84f0c843",
+        "filename": "driver/rsdCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-10T17:51:26Z",
+      "side": 1,
+      "message": "\"memset(FunctionTable, 0, sizeof(*FunctionTable));\" please. Actually, we could be really clever here and write 0xff across the board. Then write a loop (run in eng-builds only) below that checks that no pointer is actually 0xFFFFFFFF. This ensures that the function gets updated every time someone changes the table.",
+      "revId": "5190bd468141a8aa6a0e3219c3c4f1cea5d64d41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
