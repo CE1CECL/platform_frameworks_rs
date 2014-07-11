@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1980a8c3_bd3880bf",
+        "filename": "cpu_ref/linkloader/include/ELFObject.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-11T21:31:16Z",
+      "side": 1,
+      "message": "spacing",
+      "revId": "ada7f01b58f3af3c051a61cdc40790affdd0937e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59b4e0af_51ca8630",
+        "filename": "cpu_ref/linkloader/include/ELFReloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-11T21:31:16Z",
+      "side": 1,
+      "message": "Can you explain why/how these 2 functions have been swapped? It isn\u0027t obvious to me, so it would probably be best as a code comment.",
+      "revId": "ada7f01b58f3af3c051a61cdc40790affdd0937e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59b4e0af_91dc7e20",
+        "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
+        "patchSetId": 1
+      },
+      "lineNbr": 1020,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-11T21:31:16Z",
+      "side": 1,
+      "message": "spacing",
+      "revId": "ada7f01b58f3af3c051a61cdc40790affdd0937e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
