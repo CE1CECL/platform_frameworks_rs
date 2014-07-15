@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b9f79c98_f11ec07e",
+        "filename": "cpu_ref/linkloader/include/ELFObject.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1010382
+      },
+      "writtenOn": "2014-07-15T18:59:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1980a8c3_bd3880bf",
+      "revId": "ada7f01b58f3af3c051a61cdc40790affdd0937e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59b4e0af_51ca8630",
         "filename": "cpu_ref/linkloader/include/ELFReloc.h",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "19f188a2_b1371a18",
+        "filename": "cpu_ref/linkloader/include/ELFReloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1010382
+      },
+      "writtenOn": "2014-07-15T18:59:51Z",
+      "side": 1,
+      "message": "Here is how r_info part of the structure looks like on MIPS:\n\n  /* Symbol index.  */\n  unsigned long r_sym;\n  /* Special symbol.  */\n  unsigned char r_ssym;\n  /* Third relocation.  */\n  unsigned char r_type3;\n  /* Second relocation.  */\n  unsigned char r_type2;\n  /* First relocation.  */\n  unsigned char r_type;",
+      "parentUuid": "59b4e0af_51ca8630",
+      "revId": "ada7f01b58f3af3c051a61cdc40790affdd0937e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59b4e0af_91dc7e20",
         "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
         "patchSetId": 1
@@ -47,6 +83,24 @@
       "writtenOn": "2014-07-11T21:31:16Z",
       "side": 1,
       "message": "spacing",
+      "revId": "ada7f01b58f3af3c051a61cdc40790affdd0937e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9f79c98_114d4c86",
+        "filename": "cpu_ref/linkloader/include/impl/ELFObject.hxx",
+        "patchSetId": 1
+      },
+      "lineNbr": 1020,
+      "author": {
+        "id": 1010382
+      },
+      "writtenOn": "2014-07-15T18:59:51Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59b4e0af_91dc7e20",
       "revId": "ada7f01b58f3af3c051a61cdc40790affdd0937e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
