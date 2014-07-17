@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3942ccdc_223cd049",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 1495,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-07-17T20:09:00Z",
+      "side": 1,
+      "message": "When I added them I put them at the end to sort by \"added in API\".  I don\u0027t have a strong preference.",
+      "parentUuid": "f9711454_903b9ab7",
+      "range": {
+        "startLine": 1495,
+        "startChar": 6,
+        "endLine": 1495,
+        "endChar": 17
+      },
+      "revId": "3611f1c08149481e9673bab642d67b8e3c8ff0e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f9711454_f0145e1c",
         "filename": "api/rs_core_math.spec",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2014-07-17T19:57:48Z",
       "side": 1,
       "message": "This was not in your last message to our partner (and a few other functions below).",
+      "revId": "3611f1c08149481e9673bab642d67b8e3c8ff0e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3942ccdc_029aec20",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 1689,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-07-17T20:09:00Z",
+      "side": 1,
+      "message": "Yes.  We already have fast_normalize, distance, length.  These are intended as aliases for those so developers can rely on being able to prefex most any math function with Native to get the fast version if present.",
+      "parentUuid": "f9711454_f0145e1c",
       "revId": "3611f1c08149481e9673bab642d67b8e3c8ff0e3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
