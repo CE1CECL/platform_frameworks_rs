@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "79e44451_44a020be",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 1494,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-18T01:16:53Z",
+      "side": 1,
+      "message": "We should be undefining the THUNK_NATIVE macros here.",
+      "revId": "e627677ab0241f7e7440f97b3cf7bd85e2e55f80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
