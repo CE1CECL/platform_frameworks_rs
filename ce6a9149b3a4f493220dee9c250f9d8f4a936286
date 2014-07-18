@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f9ef5430_236fcec7",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 4
+      },
+      "lineNbr": 1697,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-07-18T00:20:07Z",
+      "side": 1,
+      "message": "Please add a blank line before this.",
+      "revId": "ce6a9149b3a4f493220dee9c250f9d8f4a936286",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
