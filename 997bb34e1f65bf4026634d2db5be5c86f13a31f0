@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "39bc8c31_c761b916",
+        "filename": "java/tests/HelloComputeNDK/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-07-23T15:40:27Z",
+      "side": 1,
+      "message": "?",
+      "revId": "997bb34e1f65bf4026634d2db5be5c86f13a31f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
