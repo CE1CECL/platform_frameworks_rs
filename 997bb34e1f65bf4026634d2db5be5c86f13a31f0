@@ -16,6 +16,24 @@
       "revId": "997bb34e1f65bf4026634d2db5be5c86f13a31f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f922f488_a591fe44",
+        "filename": "java/tests/HelloComputeNDK/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-24T01:09:47Z",
+      "side": 1,
+      "message": "Missing newline at end of file. I originally had functional changes to this file, but later removed them. I figured I would commit the cleanup of this missing newline, however.",
+      "parentUuid": "39bc8c31_c761b916",
+      "revId": "997bb34e1f65bf4026634d2db5be5c86f13a31f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
