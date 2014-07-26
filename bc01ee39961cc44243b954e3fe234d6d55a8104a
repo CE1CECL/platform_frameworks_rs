@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9949f84f_8fd5eaca",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:24:06Z",
+      "side": 1,
+      "message": "Cruft?",
+      "range": {
+        "startLine": 116,
+        "startChar": 8,
+        "endLine": 116,
+        "endChar": 86
+      },
+      "revId": "bc01ee39961cc44243b954e3fe234d6d55a8104a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
