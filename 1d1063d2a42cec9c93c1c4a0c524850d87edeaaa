@@ -1,0 +1,687 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f974b47c_147bcdff",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Unsual empty line.",
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_cff53264",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Indent?",
+      "range": {
+        "startLine": 531,
+        "startChar": 12,
+        "endLine": 531,
+        "endChar": 14
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_f4f49137",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 61,
+        "startChar": 22,
+        "endLine": 61,
+        "endChar": 26
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_546d453c",
+        "filename": "cpu_ref/rsCpuIntrinsic.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Consistency of having * separated?",
+      "range": {
+        "startLine": 31,
+        "startChar": 58,
+        "endLine": 31,
+        "endChar": 59
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f922f488_1f0cdbcd",
+        "filename": "cpu_ref/rsCpuIntrinsicColorMatrix.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 939,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Pretty unusual.",
+      "range": {
+        "startLine": 938,
+        "startChar": 0,
+        "endLine": 939,
+        "endChar": 4
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_cf1c5206",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 805,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 805,
+        "startChar": 19,
+        "endLine": 805,
+        "endChar": 23
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_af170edf",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 805,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 805,
+        "startChar": 83,
+        "endLine": 805,
+        "endChar": 87
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_ef1116eb",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 848,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 848,
+        "startChar": 29,
+        "endLine": 848,
+        "endChar": 33
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_14faed22",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 905,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 905,
+        "startChar": 26,
+        "endLine": 905,
+        "endChar": 30
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_34ffe912",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 906,
+        "startChar": 26,
+        "endLine": 906,
+        "endChar": 30
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_54fc651b",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 928,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 928,
+        "startChar": 34,
+        "endLine": 928,
+        "endChar": 38
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_74096194",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 931,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 931,
+        "startChar": 16,
+        "endLine": 931,
+        "endChar": 20
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_effaf652",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1223,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Should be on previous line.",
+      "range": {
+        "startLine": 1223,
+        "startChar": 0,
+        "endLine": 1223,
+        "endChar": 1
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_0f001a9a",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1230,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Should be on previous line.",
+      "range": {
+        "startLine": 1230,
+        "startChar": 0,
+        "endLine": 1230,
+        "endChar": 1
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_0f173ade",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 90,
+        "startChar": 29,
+        "endLine": 90,
+        "endChar": 33
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_9406fd81",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 112,
+        "startChar": 28,
+        "endLine": 112,
+        "endChar": 32
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_2f0cfecd",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 225,
+        "startChar": 27,
+        "endLine": 225,
+        "endChar": 31
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_b41139be",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 227,
+        "startChar": 24,
+        "endLine": 227,
+        "endChar": 28
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f922f488_3f0997be",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Unnecessary empty line.",
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_4f0942bd",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr around here",
+      "range": {
+        "startLine": 234,
+        "startChar": 56,
+        "endLine": 234,
+        "endChar": 60
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_d416b5b2",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 254,
+        "startChar": 22,
+        "endLine": 254,
+        "endChar": 26
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_f40bb187",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 256,
+        "startChar": 20,
+        "endLine": 256,
+        "endChar": 24
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_b4ea1952",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Unnecessary empty line.",
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_6f0606ae",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 275,
+        "startChar": 57,
+        "endLine": 275,
+        "endChar": 61
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f922f488_5f0653ad",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 286,
+        "startChar": 51,
+        "endLine": 286,
+        "endChar": 63
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_14110db9",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr",
+      "range": {
+        "startLine": 288,
+        "startChar": 21,
+        "endLine": 298,
+        "endChar": 33
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f974b47c_d4ef9560",
+        "filename": "driver/rsdBcc.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 76,
+        "startChar": 12,
+        "endLine": 76,
+        "endChar": 16
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_2fe5dead",
+        "filename": "driver/rsdBcc.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Tabs instead of spaces.",
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_4fe222a7",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "Unnecessary empty line.",
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_6fefe68d",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 208,
+        "startChar": 14,
+        "endLine": 208,
+        "endChar": 18
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9949f84f_8fec0a99",
+        "filename": "rsScriptGroup.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-07-26T04:56:26Z",
+      "side": 1,
+      "message": "nullptr?",
+      "range": {
+        "startLine": 326,
+        "startChar": 23,
+        "endLine": 326,
+        "endChar": 27
+      },
+      "revId": "1d1063d2a42cec9c93c1c4a0c524850d87edeaaa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
