@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1624f7a2_1605f1e2",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-07-30T19:33:35Z",
+      "side": 1,
+      "message": "if it\u0027s just a void*, we could just have void*[16] or something.\n\ndo we have a cap on the number of input allocations, btw? because we need to have a cap on the number of input allocations to keep vendors from getting nervous",
+      "parentUuid": "1624f7a2_b08e48da",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36f65b4a_bb2e0b12",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 3
