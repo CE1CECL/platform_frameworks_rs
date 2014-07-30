@@ -1,0 +1,140 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1624f7a2_b08e48da",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "I agree with Jason/Tim that we shouldn\u0027t be allocating in the middle of this function. It is easier to keep a constant-sized array of size 4(?) for both of these, and only do the new/delete if the number of input allocations exceeds 4.",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36f65b4a_bb2e0b12",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "Same comment about keeping a 4-element buffer for each of these allocations and only dynamically creating a buffer if it is larger.",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36f65b4a_fb99332b",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "I just wanted to note that the following CL drops the instep parameter (because it is unused here and in the related kernel definitions).",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1624f7a2_50f49436",
+        "filename": "driver/rsdBcc.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "Convert tabs to spaces in this file. Also, you can probably put sc on the same line as the rest of the call in both blocks here.",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36f65b4a_db9e6f12",
+        "filename": "rsScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "Weird formatting, since the Script and Allocation are actually separate things in my opinion.",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "560aef14_c9ea367b",
+        "filename": "rsScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "Whenever I do this trick, I try not to hardcode the \u00271\u0027. It is probably better to do \"sizeof(ains)/sizeof(ains[0])\". This is a bit more defensive and removes a magic number from the call. It might be a bit of personal preference there too, so you can ignore this comment if everyone else also feels it is ok to hardcode the 1 in these cases.",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36f65b4a_bba3ab53",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "Same comment about hardcoded 1.",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "560aef14_a9194215",
+        "filename": "rsScriptGroup.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-07-30T08:41:10Z",
+      "side": 1,
+      "message": "Same hardcoded 1.",
+      "revId": "31945cd8ae09ed4a36be5544d7add342eaddee3d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
