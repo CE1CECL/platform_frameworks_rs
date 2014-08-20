@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3344ad56_7070bc57",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-08-20T23:24:51Z",
+      "side": 1,
+      "message": "currentDir",
+      "range": {
+        "startLine": 88,
+        "startChar": 24,
+        "endLine": 88,
+        "endChar": 33
+      },
+      "revId": "8682d86db5739a8e7088b174060dd1e0c107adb0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
