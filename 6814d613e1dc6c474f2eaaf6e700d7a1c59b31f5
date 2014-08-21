@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d3a7d188_de53e5f4",
+        "filename": "cpp/util/RefBase.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1047255
+      },
+      "writtenOn": "2014-08-21T22:01:01Z",
+      "side": 1,
+      "message": "This file is included in a project that doesn\u0027t support C++11, so the whole file must use NULL instead of nullptr.",
+      "parentUuid": "33b90dab_ad1a89ce",
+      "range": {
+        "startLine": 377,
+        "startChar": 50,
+        "endLine": 377,
+        "endChar": 54
+      },
+      "revId": "6814d613e1dc6c474f2eaaf6e700d7a1c59b31f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "33b90dab_0dc5d5d5",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 3
