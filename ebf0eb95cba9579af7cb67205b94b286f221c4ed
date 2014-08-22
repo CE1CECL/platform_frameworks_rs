@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "131a49b4_4c45737c",
+        "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-08-22T20:24:23Z",
+      "side": 1,
+      "message": "The extern \"C\" declarations of these are not guarded by #ifdef SSSE3, and the neon declarations are in asm, so I think these were some that needed to have C linkage. Is that correct?",
+      "revId": "ebf0eb95cba9579af7cb67205b94b286f221c4ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
