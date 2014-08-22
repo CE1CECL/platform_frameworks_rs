@@ -16,6 +16,24 @@
       "revId": "ebf0eb95cba9579af7cb67205b94b286f221c4ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "33b3cdfb_cb13f573",
+        "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-08-22T21:49:10Z",
+      "side": 1,
+      "message": "These don\u0027t need C linkage so much as it simplified some ARM assembly files in the past. Let\u0027s check this in as-is and then I can clean this up later.",
+      "parentUuid": "131a49b4_4c45737c",
+      "revId": "ebf0eb95cba9579af7cb67205b94b286f221c4ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
