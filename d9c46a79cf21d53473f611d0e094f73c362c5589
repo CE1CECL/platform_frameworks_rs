@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d3fc31ef_5f5aaf61",
+        "filename": "driver/runtime/build_bc_lib.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1023415
+      },
+      "writtenOn": "2014-08-29T18:04:58Z",
+      "side": 1,
+      "message": "Should we update BCC_RS_TRIPLE for librsrt_mips.bc and librsrt_x86.bc in Android.mk?\n\nIn build_bc_lib_internal.mk, the set of BCC_RS_TRIPLE from RS_TRIPLE will never execute, should we remove it?",
+      "revId": "d9c46a79cf21d53473f611d0e094f73c362c5589",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
