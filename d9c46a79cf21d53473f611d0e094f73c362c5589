@@ -16,6 +16,24 @@
       "revId": "d9c46a79cf21d53473f611d0e094f73c362c5589",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f35a15dc_0d12232f",
+        "filename": "driver/runtime/build_bc_lib.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-08-29T18:07:16Z",
+      "side": 1,
+      "message": "No. Let me make that change separately. build_bc_lib_internal.mk might still want a different set of triples. I want to make the least invasive change here and then clean up later.",
+      "parentUuid": "d3fc31ef_5f5aaf61",
+      "revId": "d9c46a79cf21d53473f611d0e094f73c362c5589",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
