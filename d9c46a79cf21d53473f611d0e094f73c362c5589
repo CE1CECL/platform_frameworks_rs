@@ -34,6 +34,24 @@
       "revId": "d9c46a79cf21d53473f611d0e094f73c362c5589",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "13f3291c_24dcf62c",
+        "filename": "driver/runtime/build_bc_lib.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1023415
+      },
+      "writtenOn": "2014-08-29T18:13:16Z",
+      "side": 1,
+      "message": "It\u0027s ok for me, thanks!",
+      "parentUuid": "f35a15dc_0d12232f",
+      "revId": "d9c46a79cf21d53473f611d0e094f73c362c5589",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
