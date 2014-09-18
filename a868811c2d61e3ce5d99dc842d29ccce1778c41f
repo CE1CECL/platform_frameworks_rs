@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10479fed_3e393ee8",
+        "filename": "cpu_ref/linkloader/include/impl/ELFSectionRelTable.hxx",
+        "patchSetId": 2
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-18T16:24:41Z",
+      "side": 1,
+      "message": "Can we promote this declaration up a level now? It seems silly to have this as a block local variable inside of each case.",
+      "revId": "a868811c2d61e3ce5d99dc842d29ccce1778c41f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
