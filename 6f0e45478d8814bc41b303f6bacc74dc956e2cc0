@@ -1,0 +1,205 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50f83838_63ca36dc",
+        "filename": "java/tests/ImageProcessing2/res/layout/controls.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "2014",
+      "range": {
+        "startLine": 2,
+        "startChar": 19,
+        "endLine": 2,
+        "endChar": 23
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70fb7c34_64fc7e1c",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/Artistic1.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "2014, unless this is just to match the existing IP version.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "90f63048_73a568bc",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "2014 unless this is to match IP.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70fb7c34_04325a64",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "image_processing_compat_result would be better so that we don\u0027t accidentally squash or get confused with the non-compat results.",
+      "range": {
+        "startLine": 51,
+        "startChar": 39,
+        "endLine": 51,
+        "endChar": 62
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "90f63048_53114444",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPTestList.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "2014 unless this is to match IP.",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50f83838_a384be67",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "We can probably delete this line now.",
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70fb7c34_c4d912ac",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/artistic1.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "Same comment about 2014/IP",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70fb7c34_6498fedb",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/convolve3x3.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "Same 2014/IP",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "90f63048_f3c5f845",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/convolve5x5.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-29T22:31:37Z",
+      "side": 1,
+      "message": "2014/IP",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6f0e45478d8814bc41b303f6bacc74dc956e2cc0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
