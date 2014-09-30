@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1049607c_e66e406f",
+        "filename": "java/tests/ImageProcessing2/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-09-30T23:14:19Z",
+      "side": 1,
+      "message": "This actually has a really bad interaction with the rest of the build system, since the flag never gets cleared. This means that any subsequent Android.mk that we read in will have this defined as well. We need to add a new flag (like LOCAL_FORCE_BUILD_RS_COMPAT) and reset it in ClearVars.mk to do what you want here.",
+      "revId": "db58b402559b2c4d64d830f7370a1b98f88824b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
