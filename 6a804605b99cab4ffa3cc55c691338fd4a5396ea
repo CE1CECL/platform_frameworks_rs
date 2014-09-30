@@ -1,0 +1,532 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0150830_dc344101",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "mResolutionSpinner would be clearer.",
+      "range": {
+        "startLine": 53,
+        "startChar": 20,
+        "endLine": 53,
+        "endChar": 31
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50211894_9507c4b3",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Is there supposed to be as many entries as there are SETTING_*?  If so, we have 6 entries here but only 5 below.",
+      "range": {
+        "startLine": 60,
+        "startChar": 67,
+        "endLine": 60,
+        "endChar": 72
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0150830_9ce92916",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "mResolution.  I\u0027d avoid abbreviations for member variables. I see mRes and think \"result\" or maybe \"resource\".",
+      "range": {
+        "startLine": 90,
+        "startChar": 24,
+        "endLine": 90,
+        "endChar": 28
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0150830_3c757dbe",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "that\u0027s",
+      "range": {
+        "startLine": 105,
+        "startChar": 41,
+        "endLine": 105,
+        "endChar": 45
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b00a5412_7b52db2d",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Could we have very small devices (e.g. wearables) where setSelection won\u0027t be called at all?  mRes is not initialized either.",
+      "range": {
+        "startLine": 115,
+        "startChar": 8,
+        "endLine": 115,
+        "endChar": 9
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b00a5412_1b519f24",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Is this used?",
+      "range": {
+        "startLine": 132,
+        "startChar": 28,
+        "endLine": 132,
+        "endChar": 29
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b00a5412_9b8a4f23",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Without cleanup(), we don\u0027t need this anymore.",
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b00a5412_7b077b0b",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Same here.",
+      "range": {
+        "startLine": 188,
+        "startChar": 10,
+        "endLine": 188,
+        "endChar": 14
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0150830_1c33d99a",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "I have no idea what v is or what this method is supposed to do.",
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502678b6_61d47e4f",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 289,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Calling this geometricMean would make it a lot faster for me to figure out what the next 10 lines do.",
+      "range": {
+        "startLine": 289,
+        "startChar": 25,
+        "endLine": 289,
+        "endChar": 27
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50211894_d807b184",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "I would move this method above btnSelAll, so that all btnSel* methods are together.",
+      "range": {
+        "startLine": 316,
+        "startChar": 19,
+        "endLine": 316,
+        "endChar": 40
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0150830_1c4199d2",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/IPControls.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "It would be nice to have constants for the group numbers (0, 1, 2)",
+      "range": {
+        "startLine": 346,
+        "startChar": 19,
+        "endLine": 346,
+        "endChar": 20
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502678b6_81440a77",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Can we have a const for the 5 here and below?  I\u0027m not sure what mBars is.",
+      "range": {
+        "startLine": 52,
+        "startChar": 34,
+        "endLine": 52,
+        "endChar": 35
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502678b6_017ffa9e",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Toggle is an action that switches from one state to another but does not specify which.  Is that what that is here, or is it more like \"mLongTestEnabled\"?",
+      "range": {
+        "startLine": 65,
+        "startChar": 20,
+        "endLine": 65,
+        "endChar": 31
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0150830_a2615f33",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Missing periods herep and next paragraph.\nAdd \" and not yet completed.\"",
+      "range": {
+        "startLine": 74,
+        "startChar": 22,
+        "endLine": 74,
+        "endChar": 32
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502678b6_01949a4a",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Perhaps assert() that we are in mDemoMode?",
+      "range": {
+        "startLine": 98,
+        "startChar": 18,
+        "endLine": 99,
+        "endChar": 31
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0150830_2594394b",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "I don\u0027t know what these 5 bars correspond to.",
+      "range": {
+        "startLine": 139,
+        "startChar": 16,
+        "endLine": 139,
+        "endChar": 21
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "103080e8_cb48f527",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "default: assert(0); ?",
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "103080e8_abf3697d",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Only one t.",
+      "range": {
+        "startLine": 204,
+        "startChar": 16,
+        "endLine": 204,
+        "endChar": 27
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "103080e8_cb24754f",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Is this useful?",
+      "range": {
+        "startLine": 252,
+        "startChar": 18,
+        "endLine": 252,
+        "endChar": 21
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502678b6_e18aae75",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Not sure how this works...",
+      "range": {
+        "startLine": 253,
+        "startChar": 29,
+        "endLine": 253,
+        "endChar": 51
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "103080e8_ce0da357",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "You\u0027re including the time we\u0027re throttling.  Is this really what we want to do?  If so, I\u0027m not sure why we are adding to r.totalTime for each iteration and resetting t.  Seems like at the end, r.totalTime will be currentTimeMillis() - (the first starting time).",
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "103080e8_8e38bbc2",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Needed?",
+      "range": {
+        "startLine": 391,
+        "startChar": 30,
+        "endLine": 391,
+        "endChar": 41
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "103080e8_aed2570c",
+        "filename": "java/tests/ImageProcessing2/src/com/android/rs/image/ImageProcessingActivity2.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2014-09-30T22:01:06Z",
+      "side": 1,
+      "message": "Something.  Also period at the end.",
+      "range": {
+        "startLine": 401,
+        "startChar": 15,
+        "endLine": 401,
+        "endChar": 24
+      },
+      "revId": "6a804605b99cab4ffa3cc55c691338fd4a5396ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
