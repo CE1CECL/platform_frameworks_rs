@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10a5e082_a3adbaf9",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-01T23:26:19Z",
+      "side": 1,
+      "message": "Make sure you clean up these while you\u0027re at it.",
+      "range": {
+        "startLine": 47,
+        "startChar": 44,
+        "endLine": 47,
+        "endChar": 50
+      },
+      "revId": "4e2699ffe6ac1c579ca9539ed185f6a011865a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f02f6cb3_42c532c9",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-01T23:26:19Z",
+      "side": 1,
+      "message": "And these.",
+      "revId": "4e2699ffe6ac1c579ca9539ed185f6a011865a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
