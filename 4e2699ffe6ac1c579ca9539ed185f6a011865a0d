@@ -39,6 +39,40 @@
       "revId": "4e2699ffe6ac1c579ca9539ed185f6a011865a0d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "104a4099_3ba017ad",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-10-01T23:37:02Z",
+      "side": 1,
+      "message": "Remove libc++",
+      "revId": "4e2699ffe6ac1c579ca9539ed185f6a011865a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70437c81_21caa8da",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-10-01T23:37:02Z",
+      "side": 1,
+      "message": "Another one to remove",
+      "revId": "4e2699ffe6ac1c579ca9539ed185f6a011865a0d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
