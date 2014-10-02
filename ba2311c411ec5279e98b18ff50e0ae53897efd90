@@ -33,6 +33,24 @@
       "revId": "ba2311c411ec5279e98b18ff50e0ae53897efd90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70437c81_a517dde9",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2014-10-02T19:23:48Z",
+      "side": 1,
+      "message": "Thanks.  I ended up deleting this one, since this subproject doesn\u0027t really seem to use libcxx.  It builds without it.",
+      "parentUuid": "104a4099_fe2b3deb",
+      "revId": "ba2311c411ec5279e98b18ff50e0ae53897efd90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
