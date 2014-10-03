@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "706c5c15_05369c26",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-03T23:35:21Z",
+      "side": 1,
+      "message": "What does b/17677366 have to do with this change? b/17677366 is about adding the flags to the build system. Shouldn\u0027t that just be closed now?",
+      "revId": "bb6bd1d3366168e04c427ddafd39207ddfddb451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
