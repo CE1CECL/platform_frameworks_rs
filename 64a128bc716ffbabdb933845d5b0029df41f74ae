@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "70f1bca1_027e9a07",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2014-10-03T22:28:52Z",
+      "side": 1,
+      "message": "I removed global -no-integrated-as in build/core/clang/*mk to test compile every project. Only a few projects like this one needs -no-integrated-as.",
+      "parentUuid": "30fbc487_afb695ce",
+      "revId": "64a128bc716ffbabdb933845d5b0029df41f74ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50ee78c7_4152622d",
         "filename": "cpu_ref/Android.mk",
         "patchSetId": 1
