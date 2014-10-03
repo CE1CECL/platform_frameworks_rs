@@ -16,6 +16,24 @@
       "revId": "64a128bc716ffbabdb933845d5b0029df41f74ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0268cf7_0daed52a",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2014-10-03T22:16:34Z",
+      "side": 1,
+      "message": "It compiles now because -no-integrated-as is applied to all arm targets in build/core/clang/arm.mk.\nThis change is to specify -no-integrated-as in local projects and then later we can remove the global setting in build/core/clang/*mk.",
+      "parentUuid": "50ee78c7_4152622d",
+      "revId": "64a128bc716ffbabdb933845d5b0029df41f74ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
