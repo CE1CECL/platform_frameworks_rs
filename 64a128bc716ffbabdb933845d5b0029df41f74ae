@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "30fbc487_afb695ce",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-03T22:20:33Z",
+      "side": 1,
+      "message": "This project already uses clang... how are you uncovering an additional error?",
+      "revId": "64a128bc716ffbabdb933845d5b0029df41f74ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50ee78c7_4152622d",
         "filename": "cpu_ref/Android.mk",
         "patchSetId": 1
