@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "706c5c15_656af05d",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-03T22:41:40Z",
+      "side": 1,
+      "message": "Ah, okay. That was the missing piece of information. The bug referenced in the commit message doesn\u0027t make that clear. I\u0027ve filed b/17820427 for any changes related to making -integrated-as the default.",
+      "parentUuid": "70f1bca1_027e9a07",
+      "revId": "64a128bc716ffbabdb933845d5b0029df41f74ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50ee78c7_4152622d",
         "filename": "cpu_ref/Android.mk",
         "patchSetId": 1
@@ -66,6 +84,24 @@
       "side": 1,
       "message": "It compiles now because -no-integrated-as is applied to all arm targets in build/core/clang/arm.mk.\nThis change is to specify -no-integrated-as in local projects and then later we can remove the global setting in build/core/clang/*mk.",
       "parentUuid": "50ee78c7_4152622d",
+      "revId": "64a128bc716ffbabdb933845d5b0029df41f74ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30a8245b_a1c289ba",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-03T22:41:40Z",
+      "side": 1,
+      "message": "enh was just correcting spelling",
+      "parentUuid": "f0268cf7_0daed52a",
       "revId": "64a128bc716ffbabdb933845d5b0029df41f74ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
