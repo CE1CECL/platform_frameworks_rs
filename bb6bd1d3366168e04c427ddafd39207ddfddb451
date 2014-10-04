@@ -34,6 +34,24 @@
       "revId": "bb6bd1d3366168e04c427ddafd39207ddfddb451",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0268cf7_1998d7da",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-04T15:30:05Z",
+      "side": 1,
+      "message": "Minimize?",
+      "parentUuid": "902550f1_aaefafc2",
+      "revId": "bb6bd1d3366168e04c427ddafd39207ddfddb451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
