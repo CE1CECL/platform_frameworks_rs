@@ -16,6 +16,24 @@
       "revId": "bb6bd1d3366168e04c427ddafd39207ddfddb451",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "902550f1_aaefafc2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2014-10-04T02:12:54Z",
+      "side": 1,
+      "message": "I plan to collect all LOCAL_CLANG_*FLAGS_\u003ctarget\u003e CLs into b/17677366,\nand minimize them later.",
+      "parentUuid": "706c5c15_05369c26",
+      "revId": "bb6bd1d3366168e04c427ddafd39207ddfddb451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
