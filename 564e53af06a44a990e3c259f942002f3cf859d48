@@ -70,6 +70,24 @@
       "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5017588b_452d4a83",
+        "filename": "Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-05T18:41:17Z",
+      "side": 1,
+      "message": "The build servers run make -j79 ANDROID_USE_BUILDCACHE\u003dfalse PRODUCT-sdk_phone_armv7-win_sdk showcommands dist DIST_DIR\u003d/buildbot/dist_dirs/git_lmp-dev-plus-aosp-linux-sdk_phone_armv7-win_sdk/1490153 sdk_repo emulator_tests\n\nI think all you need is lunch sdk-eng \u0026\u0026 make -j40 PRODUCT-sdk_phone_armv7-win_sdk dist sdk_repo emulator_tests",
+      "parentUuid": "701a9cb5_afefb9c2",
+      "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
