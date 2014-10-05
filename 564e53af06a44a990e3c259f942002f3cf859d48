@@ -34,6 +34,24 @@
       "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0268cf7_ff97a31c",
+        "filename": "Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-05T16:09:43Z",
+      "side": 1,
+      "message": "You\u0027re right. I misread (don\u0027t know how I missed that). I\u0027m guessing what\u0027s actually going on here is that the order of the include directories has changed.\n\nI\u0027m still concerned about projects using libc++ through mingw. I\u0027ve never tested that it works, and I have no way to do so.",
+      "parentUuid": "701a9cb5_2c7ab7e9",
+      "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
