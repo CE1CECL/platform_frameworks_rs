@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3014a487_44deee6f",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-05T18:44:00Z",
+      "side": 0,
+      "message": "Turns out this file also pulls in libc++. I think we should just hold off on making any changes until srhines or someone else from the rs team can respond wrt libc++ on windows.",
+      "revId": "2f80b53e682a00494c222a12b29c62261b6ecadb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
