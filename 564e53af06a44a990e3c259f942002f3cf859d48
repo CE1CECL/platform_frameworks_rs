@@ -52,6 +52,24 @@
       "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "701a9cb5_afefb9c2",
+        "filename": "Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2014-10-05T17:57:10Z",
+      "side": 1,
+      "message": "Just removing this line seems to work on Hammerhead.  I\u0027m running a more complete build now.  I have no idea how to try on mingw without checking it in.",
+      "parentUuid": "f0268cf7_ff97a31c",
+      "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
