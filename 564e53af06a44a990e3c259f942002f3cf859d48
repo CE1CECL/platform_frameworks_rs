@@ -16,6 +16,24 @@
       "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "701a9cb5_2c7ab7e9",
+        "filename": "Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2014-10-05T16:03:48Z",
+      "side": 1,
+      "message": "It did already add external/libcxx/include to LOCAL_C_INCLUDES.  I assumed that meant it was using libc++?  My intention was to change as little as possible.  I\u0027ll see if removing this line breaks my cutils/atomic.h patch (which I had to revert for other reasons, which I currently only understand partially).",
+      "parentUuid": "902550f1_d0e9f214",
+      "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
