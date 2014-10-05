@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "902550f1_d0e9f214",
+        "filename": "Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 303,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-10-05T00:31:44Z",
+      "side": 1,
+      "message": "Looks like this project wasn\u0027t built with libc++ before. Was this intentional? This is causing build failures in the mingw build. I think there\u0027s probably a libc++ fix that should happen either way, but I\u0027m not sure we actually want to be using libc++ for Windows just yet (I have absolutely no idea how well it will behave, my guess is not well).",
+      "revId": "564e53af06a44a990e3c259f942002f3cf859d48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
