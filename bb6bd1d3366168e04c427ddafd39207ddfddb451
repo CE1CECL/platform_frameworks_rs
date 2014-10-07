@@ -52,6 +52,24 @@
       "revId": "bb6bd1d3366168e04c427ddafd39207ddfddb451",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "30e904d0_56fb14dc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2014-10-07T19:13:03Z",
+      "side": 1,
+      "message": "Okay, it is removed. PTAL.",
+      "parentUuid": "f0268cf7_1998d7da",
+      "revId": "bb6bd1d3366168e04c427ddafd39207ddfddb451",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
