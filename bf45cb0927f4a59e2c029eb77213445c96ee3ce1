@@ -22,6 +22,23 @@
       "revId": "bf45cb0927f4a59e2c029eb77213445c96ee3ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1a025ff8_c4859467",
+        "filename": "run_rs_cts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2014-11-11T01:52:47Z",
+      "side": 1,
+      "message": "I had a draft comment I forgot to submit asking the same thing :)",
+      "revId": "bf45cb0927f4a59e2c029eb77213445c96ee3ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
