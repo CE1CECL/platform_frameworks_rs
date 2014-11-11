@@ -39,6 +39,24 @@
       "revId": "bf45cb0927f4a59e2c029eb77213445c96ee3ce1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a4c838a_dfb89cea",
+        "filename": "run_rs_cts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-11-11T02:17:12Z",
+      "side": 1,
+      "message": "Done. I initially had it this way so that you didn\u0027t have to have run any other android commands, but I realize that you need everything else set up to do real work in any case.",
+      "parentUuid": "1a025ff8_c4859467",
+      "revId": "bf45cb0927f4a59e2c029eb77213445c96ee3ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
