@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5a7db79e_9b86f339",
+        "filename": "run_rs_cts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-11-11T03:40:13Z",
+      "side": 1,
+      "message": "you need to remove this. and make sure it still works.",
+      "revId": "67ed62f8d2b7cae4db231c862eaba21d74568cf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
