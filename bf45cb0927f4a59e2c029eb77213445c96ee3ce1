@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7ac51b23_d14d263a",
+        "filename": "run_rs_cts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-11-11T01:51:10Z",
+      "side": 1,
+      "message": "shall we just use ANDROID_BUILD_TOP?",
+      "range": {
+        "startLine": 8,
+        "startChar": 19,
+        "endLine": 8,
+        "endChar": 26
+      },
+      "revId": "bf45cb0927f4a59e2c029eb77213445c96ee3ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
