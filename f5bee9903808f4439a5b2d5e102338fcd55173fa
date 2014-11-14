@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "baa313b2_390a1315",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-11-14T00:34:33Z",
+      "side": 1,
+      "message": "Why not create a new static function instead of a macro for both of these cases? It would also let you strip off all of the (Allocation *) casts below.\n\nstatic Allocation* getAllocPtr(RS_TY_ALLOC a) {\n  return static_cast\u003cAllocation *\u003e(a-\u003ep);\n}\n\nYou also need to duplicate this for RS_TY_SCRIPT and have it return a Script*.",
+      "revId": "f5bee9903808f4439a5b2d5e102338fcd55173fa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
