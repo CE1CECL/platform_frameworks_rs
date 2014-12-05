@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c43aaec4_14ccda96",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "Prefer one of the specific sized ints here.  Ex: int32_t",
+      "range": {
+        "startLine": 261,
+        "startChar": 10,
+        "endLine": 261,
+        "endChar": 13
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_b4baaedd",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "int32_t or uint32_t",
+      "range": {
+        "startLine": 273,
+        "startChar": 8,
+        "endLine": 273,
+        "endChar": 11
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "041be66b_99e5bb35",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "int32_t or uint32_t",
+      "range": {
+        "startLine": 275,
+        "startChar": 8,
+        "endLine": 275,
+        "endChar": 11
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a43f7ab4_9388de80",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "int32_t or uint32_t",
+      "range": {
+        "startLine": 282,
+        "startChar": 8,
+        "endLine": 282,
+        "endChar": 11
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_f4827629",
+        "filename": "rsClosure.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "You probably want an ObjectBaseRef\u003c\u003e here",
+      "range": {
+        "startLine": 44,
+        "startChar": 2,
+        "endLine": 44,
+        "endChar": 34
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_b48cee5d",
+        "filename": "rsClosure.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "ObjectBaseRef",
+      "range": {
+        "startLine": 61,
+        "startChar": 31,
+        "endLine": 61,
+        "endChar": 50
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c43aaec4_51b2748c",
+        "filename": "rsDefines.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "This may not be necessary.  IIRC there are zero APIs to use a SG from the kernel language today.  So we can just replace it.",
+      "range": {
+        "startLine": 47,
+        "startChar": 14,
+        "endLine": 48,
+        "endChar": 24
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "041be66b_b663e6f7",
+        "filename": "rsScriptGroup2.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "These will be auto-generated, there is no need to define them.",
+      "range": {
+        "startLine": 43,
+        "startChar": 2,
+        "endLine": 44,
+        "endChar": 55
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "041be66b_766f8eec",
+        "filename": "rs_hal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2014-12-05T22:41:12Z",
+      "side": 1,
+      "message": "At the HAL level we should be able to keep this one object.  It\u0027s ok the change the behavior of an existing object as long as we can emulate the old public API on top of the new hal.",
+      "range": {
+        "startLine": 38,
+        "startChar": 1,
+        "endLine": 39,
+        "endChar": 19
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
