@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a4085aac_eb4b2daa",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c43aaec4_14ccda96",
+      "range": {
+        "startLine": 261,
+        "startChar": 10,
+        "endLine": 261,
+        "endChar": 13
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c43aaec4_b4baaedd",
         "filename": "rs.spec",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2014-12-05T22:41:12Z",
       "side": 1,
       "message": "int32_t or uint32_t",
+      "range": {
+        "startLine": 273,
+        "startChar": 8,
+        "endLine": 273,
+        "endChar": 11
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e40ed2b4_f08d5817",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c43aaec4_b4baaedd",
       "range": {
         "startLine": 273,
         "startChar": 8,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "a4085aac_ab453595",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "041be66b_99e5bb35",
+      "range": {
+        "startLine": 275,
+        "startChar": 8,
+        "endLine": 275,
+        "endChar": 11
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a43f7ab4_9388de80",
         "filename": "rs.spec",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2014-12-05T22:41:12Z",
       "side": 1,
       "message": "int32_t or uint32_t",
+      "range": {
+        "startLine": 282,
+        "startChar": 8,
+        "endLine": 282,
+        "endChar": 11
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e40ed2b4_b087e0f3",
+        "filename": "rs.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a43f7ab4_9388de80",
       "range": {
         "startLine": 282,
         "startChar": 8,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "c4138eda_ccabdf65",
+        "filename": "rsClosure.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c43aaec4_f4827629",
+      "range": {
+        "startLine": 44,
+        "startChar": 2,
+        "endLine": 44,
+        "endChar": 34
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c43aaec4_b48cee5d",
         "filename": "rsClosure.h",
         "patchSetId": 1
@@ -128,6 +248,30 @@
       "writtenOn": "2014-12-05T22:41:12Z",
       "side": 1,
       "message": "ObjectBaseRef",
+      "range": {
+        "startLine": 61,
+        "startChar": 31,
+        "endLine": 61,
+        "endChar": 50
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a4085aac_ce699717",
+        "filename": "rsClosure.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c43aaec4_b48cee5d",
       "range": {
         "startLine": 61,
         "startChar": 31,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "c4138eda_4f0a4144",
+        "filename": "rsDefines.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "some how, removing either of these caused build to fail.",
+      "parentUuid": "c43aaec4_51b2748c",
+      "range": {
+        "startLine": 47,
+        "startChar": 14,
+        "endLine": 48,
+        "endChar": 24
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "041be66b_b663e6f7",
         "filename": "rsScriptGroup2.h",
         "patchSetId": 1
@@ -186,6 +354,30 @@
     },
     {
       "key": {
+        "uuid": "a4085aac_0e60cf21",
+        "filename": "rsScriptGroup2.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "041be66b_b663e6f7",
+      "range": {
+        "startLine": 43,
+        "startChar": 2,
+        "endLine": 44,
+        "endChar": 55
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "041be66b_766f8eec",
         "filename": "rs_hal.h",
         "patchSetId": 1
@@ -197,6 +389,30 @@
       "writtenOn": "2014-12-05T22:41:12Z",
       "side": 1,
       "message": "At the HAL level we should be able to keep this one object.  It\u0027s ok the change the behavior of an existing object as long as we can emulate the old public API on top of the new hal.",
+      "range": {
+        "startLine": 38,
+        "startChar": 1,
+        "endLine": 39,
+        "endChar": 19
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4138eda_2f2eeda9",
+        "filename": "rs_hal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2014-12-11T23:36:17Z",
+      "side": 1,
+      "message": "This is part of the high-level hal disucssion.",
+      "parentUuid": "041be66b_766f8eec",
       "range": {
         "startLine": 38,
         "startChar": 1,
