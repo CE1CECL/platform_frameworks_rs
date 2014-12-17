@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a1d5ac01_c64db63a",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 435,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-17T19:37:50Z",
+      "side": 1,
+      "message": "If you use () on one function doc, it should be there for any others in that block/sentence.",
+      "range": {
+        "startLine": 435,
+        "startChar": 41,
+        "endLine": 435,
+        "endChar": 44
+      },
+      "revId": "9c5e2d0ee5ad4b430453f126180b4cad35c67a38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "81da6831_45735ed8",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 463,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-17T19:37:50Z",
+      "side": 1,
+      "message": "min()",
+      "range": {
+        "startLine": 463,
+        "startChar": 41,
+        "endLine": 463,
+        "endChar": 44
+      },
+      "revId": "9c5e2d0ee5ad4b430453f126180b4cad35c67a38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "812508f1_6d9f916f",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-17T19:37:50Z",
+      "side": 1,
+      "message": "hypotenuse",
+      "range": {
+        "startLine": 544,
+        "startChar": 13,
+        "endLine": 544,
+        "endChar": 24
+      },
+      "revId": "9c5e2d0ee5ad4b430453f126180b4cad35c67a38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "81da6831_6551422a",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 712,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-17T19:37:50Z",
+      "side": 1,
+      "message": "components",
+      "range": {
+        "startLine": 712,
+        "startChar": 6,
+        "endLine": 712,
+        "endChar": 15
+      },
+      "revId": "9c5e2d0ee5ad4b430453f126180b4cad35c67a38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a1d5ac01_a62ef2f8",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 1917,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-17T19:37:50Z",
+      "side": 1,
+      "message": "Approximately",
+      "range": {
+        "startLine": 1917,
+        "startChar": 1,
+        "endLine": 1917,
+        "endChar": 13
+      },
+      "revId": "9c5e2d0ee5ad4b430453f126180b4cad35c67a38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a1d5ac01_46ee0647",
+        "filename": "scriptc/rs_types.rsh",
+        "patchSetId": 3
+      },
+      "lineNbr": 561,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-17T19:37:50Z",
+      "side": 1,
+      "message": "drawing",
+      "range": {
+        "startLine": 561,
+        "startChar": 25,
+        "endLine": 561,
+        "endChar": 33
+      },
+      "revId": "9c5e2d0ee5ad4b430453f126180b4cad35c67a38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
