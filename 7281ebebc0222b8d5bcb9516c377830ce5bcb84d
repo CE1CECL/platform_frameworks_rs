@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "01e678ff_a1509ad5",
+        "filename": "cpp/rsDispatch.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-12-18T02:02:02Z",
+      "side": 1,
+      "message": "why is there only a SetSurface function pointer and not an IOSend function as well?",
+      "revId": "7281ebebc0222b8d5bcb9516c377830ce5bcb84d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01e678ff_a167babe",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-12-18T02:02:02Z",
+      "side": 1,
+      "message": "this is for constructing a particular allocation, not a general initialization of rsdAllocation. you\u0027d have to put that in rsdCore.cpp::rsdHalInit. which is actually the easy way to do this, because then you can just replace the functions in the table.",
+      "revId": "7281ebebc0222b8d5bcb9516c377830ce5bcb84d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "21e9bccf_b06700bf",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 817,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2014-12-18T02:02:02Z",
+      "side": 1,
+      "message": "this should be handled via the driver HAL, I think",
+      "revId": "7281ebebc0222b8d5bcb9516c377830ce5bcb84d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
