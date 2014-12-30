@@ -1,0 +1,158 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6126549e_a972b9d2",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "Probably remove this unused line.",
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2147fc3f_ef5bddf7",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "Does this trigger dead code warnings for building libRScpu_ref? If so, maybe the following code should be in an #else block.",
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c1db80ab_7eaa150e",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "ALOGV",
+      "range": {
+        "startLine": 251,
+        "startChar": 8,
+        "endLine": 251,
+        "endChar": 13
+      },
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2147fc3f_4f4b1125",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "ALOGV",
+      "range": {
+        "startLine": 254,
+        "startChar": 8,
+        "endLine": 254,
+        "endChar": 13
+      },
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6126549e_0982ed2b",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "We should really make these into kDebug checks instead (i.e. use the static const bool trick).",
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6126549e_297fa998",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 769,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "This seems incorrect to me. Perhaps you didn\u0027t refresh this patch? I expect there to be a compilation path through this part of the driver (as I saw from the running code today).",
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6126549e_498ce55b",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 886,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "if (!is_skip...",
+      "range": {
+        "startLine": 886,
+        "startChar": 6,
+        "endLine": 886,
+        "endChar": 9
+      },
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6126549e_6989a14a",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-12-30T02:19:07Z",
+      "side": 1,
+      "message": "Do all of these changes work both with/without using the skip_linkloader path? We should make sure that 32/64-bit CTS pass in both combinations (i.e. 4 runs of CTS total per arch).",
+      "revId": "fac0629d17882b9bf5fd6a011d77a1b1adb4e8b3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
