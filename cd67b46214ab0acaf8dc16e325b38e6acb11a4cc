@@ -422,6 +422,30 @@
       "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee5eb12a_f3ede2c9",
+        "filename": "rs_hal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-06T17:59:21Z",
+      "side": 1,
+      "message": "I have created a new common base class ScriptGroupBase for the old API (ScriptGroup) and the new API (ScriptGroup2). This way, I avoided adding a new object to hal. PTAL.",
+      "parentUuid": "041be66b_766f8eec",
+      "range": {
+        "startLine": 38,
+        "startChar": 1,
+        "endLine": 39,
+        "endChar": 19
+      },
+      "revId": "cd67b46214ab0acaf8dc16e325b38e6acb11a4cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
