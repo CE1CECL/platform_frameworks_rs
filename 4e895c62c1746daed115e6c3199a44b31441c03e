@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8e929510_9ffd73c7",
+        "filename": "java/tests/ImageProcessing2/res/values/strings.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-01-06T21:44:09Z",
+      "side": 1,
+      "message": "Could we change this to indicate which state checked means?  Toggle doesn\u0027t let the user know if checked \u003d on or off.",
+      "range": {
+        "startLine": 52,
+        "startChar": 14,
+        "endLine": 52,
+        "endChar": 20
+      },
+      "revId": "4e895c62c1746daed115e6c3199a44b31441c03e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
