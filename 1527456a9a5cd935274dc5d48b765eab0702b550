@@ -1,0 +1,220 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4bf88f38_e09d1c42",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 415,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "In a follow-up CL, we should refactor this along with the bcc compile path. ART has a similar process API that fork/execs and checks results. We really should do something similar, since I only expect the number of executable processes that we can call to go up (we won\u0027t remove the separate compile or link processes ever at this point).",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b0217f8_dec20144",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 827,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (mScriptSO...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b051bfe_ffeedbc3",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 889,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!store...)",
+      "range": {
+        "startLine": 889,
+        "startChar": 4,
+        "endLine": 889,
+        "endChar": 6
+      },
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b051bfe_1ffaa77f",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "Can you explain this comment?",
+      "range": {
+        "startLine": 971,
+        "startChar": 11,
+        "endLine": 971,
+        "endChar": 14
+      },
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b0217f8_fec5bd4d",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1180,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!is_skip...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b051bfe_ff693b94",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1239,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!is_skip...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4bf88f38_20ff8409",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1267,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!is_skip...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4bf88f38_8019b8eb",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1291,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!is_skip...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4bf88f38_80c2d8c7",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1315,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!is_skip...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b0217f8_5e0031df",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1363,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!is_skip...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b0217f8_feeeddc3",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1393,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "if (!is_skip...)",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b051bfe_9feb5781",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-14T23:57:29Z",
+      "side": 1,
+      "message": "Expanded roots should probably always just return void, but I don\u0027t think it matters in this case.",
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
