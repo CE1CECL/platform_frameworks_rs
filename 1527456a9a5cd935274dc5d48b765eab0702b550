@@ -168,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "ee3231d2_fea3890b",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-01-15T00:30:05Z",
+      "side": 1,
+      "message": "This code block is a clone of the script-\u003emHal initialization done in the CompatLib path (line 986).  I copied the comment as a reminder to follow up but forgot about it.  It originated with this commit: https://android.googlesource.com/platform/frameworks/rs/+/110f181b7966212a36ef18016f9b81c7322d0a2f.",
+      "parentUuid": "2b051bfe_1ffaa77f",
+      "range": {
+        "startLine": 971,
+        "startChar": 11,
+        "endLine": 971,
+        "endChar": 14
+      },
+      "revId": "1527456a9a5cd935274dc5d48b765eab0702b550",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0b0217f8_fec5bd4d",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 3
