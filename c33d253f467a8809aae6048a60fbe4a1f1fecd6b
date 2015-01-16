@@ -1,0 +1,169 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "abdbcb04_04c36649",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "FYI, this isn\u0027t in the manifest yet.",
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bcfdb48_40295eab",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bcfdb48_60433a76",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "I assume this is coming for the L1 functions.",
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "abdbcb04_a4cffa69",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "Trailing whitespace",
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "abdbcb04_c4cc7e77",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "Any reason for the parentheses around these enums?",
+      "range": {
+        "startLine": 124,
+        "startChar": 9,
+        "endLine": 124,
+        "endChar": 23
+      },
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6bc55323_d7267655",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 648,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "Unimplemented/Invalid Blas intrinsic. I also think we need to throw an error here and abort.",
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6bc55323_575cc6c9",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "indentation?",
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6bc55323_17663e98",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 670,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "indentation",
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6bc55323_f76cd274",
+        "filename": "rsDefines.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T04:11:38Z",
+      "side": 1,
+      "message": "I would prefer that we actually put concrete values here. It simplifies debugging (i.e. I saw a kernel 6 get called). More importantly, it also prevents accidental insertion/deletion, and refactoring tragedy (i.e. let me sort this alphabetically).",
+      "revId": "c33d253f467a8809aae6048a60fbe4a1f1fecd6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
