@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2b051bfe_455980fe",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T03:47:05Z",
+      "side": 1,
+      "message": "function",
+      "range": {
+        "startLine": 25,
+        "startChar": 6,
+        "endLine": 25,
+        "endChar": 14
+      },
+      "revId": "413d957040e4e6fa3ef3c82972d37174e1d71e48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bcfdb48_60f1faf5",
+        "filename": "rsContext.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T03:47:05Z",
+      "side": 1,
+      "message": "const char *",
+      "revId": "413d957040e4e6fa3ef3c82972d37174e1d71e48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bcfdb48_c0e22e2e",
+        "filename": "rsContext.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T03:47:05Z",
+      "side": 1,
+      "message": "const char *",
+      "revId": "413d957040e4e6fa3ef3c82972d37174e1d71e48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6bc55323_37e01aa1",
+        "filename": "rsContext.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T03:47:05Z",
+      "side": 1,
+      "message": "I don\u0027t think this is needed for Pirama\u0027s loader change, but it might not hurt us enough to keep an extra ifdef around. I also wonder if it isn\u0027t better to just copy the string into the context directly, rather than relying on the one passed in via JNI not to change (a la the race condition thing I mentioned in the other review).",
+      "revId": "413d957040e4e6fa3ef3c82972d37174e1d71e48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bcfdb48_80f666ed",
+        "filename": "rsContext.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-16T03:47:05Z",
+      "side": 1,
+      "message": "const char *",
+      "revId": "413d957040e4e6fa3ef3c82972d37174e1d71e48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
