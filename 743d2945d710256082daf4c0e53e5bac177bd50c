@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ab202bdf_cb49492e",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1206,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-01-20T22:21:03Z",
+      "side": 1,
+      "message": "mExportedForEachFuncList was only ever initialized in the linkloader path.  Is this list no longer needed, or should we populate this information in the new path, when not in compat mode?",
+      "revId": "743d2945d710256082daf4c0e53e5bac177bd50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
