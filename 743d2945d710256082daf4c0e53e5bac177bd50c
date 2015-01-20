@@ -16,6 +16,41 @@
       "revId": "743d2945d710256082daf4c0e53e5bac177bd50c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8b2527f1_474eeeba",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1206,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T23:30:56Z",
+      "side": 1,
+      "message": "This was removed. The other diffs against this file are due to Jason\u0027s cleanup CL.",
+      "parentUuid": "ab202bdf_cb49492e",
+      "revId": "743d2945d710256082daf4c0e53e5bac177bd50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8b2527f1_e73c4202",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T23:30:56Z",
+      "side": 1,
+      "message": "Also removed",
+      "revId": "743d2945d710256082daf4c0e53e5bac177bd50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
