@@ -1,0 +1,209 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ab202bdf_0bd7e107",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 352,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "We should switch to using a static const bool for guarding useful debugging statements like this (so that it is compile-time checked but discarded before optimization).",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab202bdf_0b2ec17f",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "stride",
+      "range": {
+        "startLine": 356,
+        "startChar": 23,
+        "endLine": 356,
+        "endChar": 28
+      },
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b696f05_1e927136",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "Do we want to use \"mtls-\u003exStart, mtls-\u003exEnd\" here? It makes it look much more like walk_2d.",
+      "range": {
+        "startLine": 439,
+        "startChar": 21,
+        "endLine": 439,
+        "endChar": 27
+      },
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb2b9fc1_0f924936",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "iterator",
+      "range": {
+        "startLine": 68,
+        "startChar": 19,
+        "endLine": 68,
+        "endChar": 28
+      },
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0bf85789_d1146466",
+        "filename": "cpu_ref/rsCpuIntrinsicBlur.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 357,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "This block needs to be wrapped in \"if (debugBlur)\".",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0bf85789_31432877",
+        "filename": "cpu_ref/rsCpuIntrinsicBlur.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "Remove?",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb2b9fc1_8f9d9943",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1091,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "Remove or wrap in debug check.",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab202bdf_cbeb0980",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "Remove or wrap in debug check.",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b63f728_7c244dd7",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1130,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "Remove or check",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b4d1baf_c59af079",
+        "filename": "java/tests/Balls/src/com/example/android/rs/balls/ball_physics.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "Remove?",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab202bdf_eb07edb9",
+        "filename": "rsScriptIntrinsic.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-01-20T22:24:30Z",
+      "side": 1,
+      "message": "Debug check",
+      "revId": "c2ac0a1716b7bb49b54d1b1ed72bfee1b03eee34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
