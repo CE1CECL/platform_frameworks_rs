@@ -16,6 +16,24 @@
       "revId": "d9bae689c1b8c3f2ed1a5f2b374dc9393584b8dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6b763314_c98a157a",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-22T03:20:00Z",
+      "side": 1,
+      "message": "Class ScriptExecutable is more about the static info of a shared object, i.e., exported symbols. E.g., exported foreach functions, invokes, and fields.\nBoundAllocs are dynamic information associated with a script, that is the \"values\"  (allocations) bound to a field.\nKeeping them separate probably makes more sense.",
+      "parentUuid": "2b70bb17_aa006b74",
+      "revId": "d9bae689c1b8c3f2ed1a5f2b374dc9393584b8dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
