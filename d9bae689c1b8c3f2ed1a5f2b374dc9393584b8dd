@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2b70bb17_aa006b74",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-01-22T02:40:17Z",
+      "side": 1,
+      "message": "Does it make sense to store Allocations as a part of ScriptExec class?  If the idea is to be able to have multiple Scripts in the same context, it makes sense to add it to ScriptExec.",
+      "revId": "d9bae689c1b8c3f2ed1a5f2b374dc9393584b8dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
