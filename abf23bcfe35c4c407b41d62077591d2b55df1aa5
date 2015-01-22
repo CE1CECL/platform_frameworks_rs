@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "2bfc3bc4_a709e423",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-01-22T22:16:58Z",
+      "side": 1,
+      "message": "Yes, this should be private.  It will not be used anywhere, but it is a helper function that needs to be moved along with loadSharedLibrary if we refactor later.",
+      "parentUuid": "aba3cbb1_dfe807b8",
+      "revId": "abf23bcfe35c4c407b41d62077591d2b55df1aa5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cb139fda_a96f7d19",
         "filename": "cpu_ref/rsCpuScript.h",
         "patchSetId": 1
