@@ -16,6 +16,29 @@
       "revId": "4a6e7eedfbdc71e0deaaac94fb88bd78744d6e4c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb0d5feb_f97f5746",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 684,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-23T22:58:23Z",
+      "side": 1,
+      "message": "Here you would have a memory leak of the pragma keys and values already allocated so far.",
+      "range": {
+        "startLine": 684,
+        "startChar": 12,
+        "endLine": 684,
+        "endChar": 18
+      },
+      "revId": "4a6e7eedfbdc71e0deaaac94fb88bd78744d6e4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
