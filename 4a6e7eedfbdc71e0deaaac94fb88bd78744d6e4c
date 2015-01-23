@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "ebd6a381_ea7f6746",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 652,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-23T23:19:03Z",
+      "side": 1,
+      "message": "I don\u0027t mind nuking that for compat lib (I don\u0027t know why it\u0027s there). we shouldn\u0027t care about the version; if we\u0027re loading a script in compat lib, it had better just work.",
+      "parentUuid": "ebd6a381_eaa007ad",
+      "revId": "4a6e7eedfbdc71e0deaaac94fb88bd78744d6e4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cb0d5feb_f97f5746",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 1
