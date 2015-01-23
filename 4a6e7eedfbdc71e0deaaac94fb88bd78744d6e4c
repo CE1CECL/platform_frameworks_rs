@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eb0863db_ba5b11d2",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 652,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-23T22:57:51Z",
+      "side": 1,
+      "message": "are there any pragmas we need to read for the compat lib case? if not, I\u0027d rather we don\u0027t read this data at all there",
+      "revId": "4a6e7eedfbdc71e0deaaac94fb88bd78744d6e4c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
