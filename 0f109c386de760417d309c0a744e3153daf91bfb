@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6bcab3df_e9adb17a",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-24T00:16:08Z",
+      "side": 1,
+      "message": "Can we pass in nativeLibDir as cacheDir for the case of 64-bit compat lib? That way, we don\u0027t have to define another interface to loadSharedLibrary with #ifdef\u0027s.",
+      "revId": "0f109c386de760417d309c0a744e3153daf91bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
