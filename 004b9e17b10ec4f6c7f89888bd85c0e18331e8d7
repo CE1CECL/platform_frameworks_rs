@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "f7ca0b90_7313a0d5",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-30T17:08:17Z",
+      "side": 1,
+      "message": "This is only for the definition of DEFAULT_TARGET_TRIPLE_STRING. No linking libbcc needed.\nI was thinking of redefining DEFAULT_TARGET_TRIPLE_STRING, but decided better leave it in that one place.",
+      "parentUuid": "37d10340_953aa4f5",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37d10340_552d2cb8",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 9
@@ -30,6 +48,24 @@
       "writtenOn": "2015-01-30T13:46:46Z",
       "side": 1,
       "message": "just so I\u0027m clear, this is the instanced script object, right (librs.\u003cname\u003e_\u003crandom suffix\u003e.so)?",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37d10340_f5f3182b",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-30T17:08:17Z",
+      "side": 1,
+      "message": "yes. the shared object created for the new script that contains the fused kernels.",
+      "parentUuid": "37d10340_552d2cb8",
       "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "f7ca0b90_331d28df",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-30T17:08:17Z",
+      "side": 1,
+      "message": "We need a array of arguments for execv() call later for the bcc command.",
+      "parentUuid": "f7ca0b90_d3139456",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f7ca0b90_b3181874",
         "filename": "cpu_ref/rsCpuScriptGroup2.h",
         "patchSetId": 9
@@ -64,6 +118,24 @@
       "writtenOn": "2015-01-30T13:46:46Z",
       "side": 1,
       "message": "global",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37d10340_d5f81c0a",
+        "filename": "cpu_ref/rsCpuScriptGroup2.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-01-30T17:08:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7ca0b90_b3181874",
       "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
