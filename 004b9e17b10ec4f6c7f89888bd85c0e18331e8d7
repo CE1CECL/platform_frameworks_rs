@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37d10340_953aa4f5",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:46:46Z",
+      "side": 1,
+      "message": "do we actually need bcc here? if so, is this something that\u0027s going to cause us to have to link libbcc? (I\u0027d still like to completely separate the two in the near future)",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37d10340_552d2cb8",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:46:46Z",
+      "side": 1,
+      "message": "just so I\u0027m clear, this is the instanced script object, right (librs.\u003cname\u003e_\u003crandom suffix\u003e.so)?",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7ca0b90_d3139456",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:46:46Z",
+      "side": 1,
+      "message": "maybe it\u0027d be better to just have this return a string and avoid convertListToString",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7ca0b90_b3181874",
+        "filename": "cpu_ref/rsCpuScriptGroup2.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:46:46Z",
+      "side": 1,
+      "message": "global",
+      "revId": "004b9e17b10ec4f6c7f89888bd85c0e18331e8d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
