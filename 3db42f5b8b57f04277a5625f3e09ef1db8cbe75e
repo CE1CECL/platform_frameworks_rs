@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b79c1385_0179aa64",
+        "filename": "rsClosure.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-01-30T01:53:30Z",
+      "side": 1,
+      "message": "I hate to be that guy but this really should follow the Android style for formatting.",
+      "range": {
+        "startLine": 113,
+        "startChar": 0,
+        "endLine": 122,
+        "endChar": 1
+      },
+      "revId": "3db42f5b8b57f04277a5625f3e09ef1db8cbe75e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b79c1385_21ef0eba",
+        "filename": "rsScript.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-01-30T01:53:30Z",
+      "side": 1,
+      "message": "I\u0027d be really tempted to make ScriptKernelID, ScriptFieldID, and ScriptInvokeID all share a common base class.",
+      "range": {
+        "startLine": 49,
+        "startChar": 30,
+        "endLine": 49,
+        "endChar": 40
+      },
+      "revId": "3db42f5b8b57f04277a5625f3e09ef1db8cbe75e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
