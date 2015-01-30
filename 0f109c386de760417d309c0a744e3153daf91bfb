@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "17cebfa3_14f9f4d5",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:51:52Z",
+      "side": 1,
+      "message": "shouldn\u0027t this be in ifdef LP64?",
+      "revId": "0f109c386de760417d309c0a744e3153daf91bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6bcab3df_e9adb17a",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 4
@@ -13,6 +30,58 @@
       "writtenOn": "2015-01-24T00:16:08Z",
       "side": 1,
       "message": "Can we pass in nativeLibDir as cacheDir for the case of 64-bit compat lib? That way, we don\u0027t have to define another interface to loadSharedLibrary with #ifdef\u0027s.",
+      "revId": "0f109c386de760417d309c0a744e3153daf91bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37d10340_157e9496",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:51:52Z",
+      "side": 1,
+      "message": "no, there are two separate directories for this in 64-bit that can\u0027t be easily derived from one another (I don\u0027t really understand why this is the case, but it is)",
+      "parentUuid": "6bcab3df_e9adb17a",
+      "revId": "0f109c386de760417d309c0a744e3153daf91bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "17cebfa3_34fcf0c5",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:51:52Z",
+      "side": 1,
+      "message": "I don\u0027t really like this. can\u0027t we fix the implementation of loadSharedLibrary to do the right thing in LP64 with compat rather than have two separate headers and update all callers?",
+      "revId": "0f109c386de760417d309c0a744e3153daf91bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "17cebfa3_54ff6cbc",
+        "filename": "rsContext.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-01-30T13:51:52Z",
+      "side": 1,
+      "message": "please use memcpy and take an explicit length",
       "revId": "0f109c386de760417d309c0a744e3153daf91bfb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
