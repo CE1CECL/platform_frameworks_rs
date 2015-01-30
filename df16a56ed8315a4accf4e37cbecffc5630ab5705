@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "7790db99_6f6ad184",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-01-30T23:36:15Z",
+      "side": 1,
+      "message": "not a must, just thought it might be better for them to have the same shape of RS_BASE_OBJ",
+      "parentUuid": "17cebfa3_f4143871",
+      "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "17cebfa3_d4193ca9",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 7
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "f7268b4e_5ca6919f",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1769,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-01-30T23:36:15Z",
+      "side": 1,
+      "message": "made this change after testing on x86_32 emulator, related to the changes about line 564 to address the calling convention issue.",
+      "parentUuid": "17cebfa3_d4193ca9",
+      "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "17cebfa3_b41ec08d",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 7
@@ -47,6 +83,24 @@
       "writtenOn": "2015-01-30T13:58:15Z",
       "side": 1,
       "message": "why are we casting to a long? doesn\u0027t this take a time_t* anyway?",
+      "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7268b4e_3c74f563",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1873,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-01-30T23:36:15Z",
+      "side": 1,
+      "message": "ya, this should be casted to time_t*.",
+      "parentUuid": "17cebfa3_b41ec08d",
       "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
