@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17515fa8_e5626cfe",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 766,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-02-02T17:14:35Z",
+      "side": 1,
+      "message": "We can also have a single error label for all exceptional cases and surround the \u0027deletes\u0027 with explicit nullptr checks.  Do you think that will make this error handling easier to understand/maintain? \n\nThis version also LGTM.",
+      "revId": "da31650ca294ef404706b05e33231a272679dd11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
