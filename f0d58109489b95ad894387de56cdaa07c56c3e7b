@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97854f8c_c319a8a9",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 783,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-02-03T01:06:44Z",
+      "side": 1,
+      "message": "do you need additional branches here in case you reach error before those arrays have been created?",
+      "revId": "f0d58109489b95ad894387de56cdaa07c56c3e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
