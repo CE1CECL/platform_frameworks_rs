@@ -122,6 +122,24 @@
       "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c24dca3_b9c99bd9",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1873,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-03T22:50:51Z",
+      "side": 1,
+      "message": "In that case, why do you even change this?",
+      "parentUuid": "dc10cc40_c39d7cff",
+      "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
