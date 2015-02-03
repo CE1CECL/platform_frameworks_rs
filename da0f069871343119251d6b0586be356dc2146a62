@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "578f57ad_44a202c3",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-02-03T02:45:55Z",
+      "side": 1,
+      "message": "assuming this deletion is intentional",
+      "revId": "da0f069871343119251d6b0586be356dc2146a62",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
