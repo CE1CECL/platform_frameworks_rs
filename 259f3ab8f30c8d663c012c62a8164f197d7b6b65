@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7c0fe024_9a4b6917",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-03T22:38:51Z",
+      "side": 1,
+      "message": "Can you update the comment above to explain what nativeLibDir is? Also this line seems too long (\u003e100).",
+      "revId": "259f3ab8f30c8d663c012c62a8164f197d7b6b65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
