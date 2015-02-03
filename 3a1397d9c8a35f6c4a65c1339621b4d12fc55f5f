@@ -34,6 +34,24 @@
       "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc10cc40_2e989f87",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-03T23:06:15Z",
+      "side": 1,
+      "message": "Rewrite RsBlasCall with a virtual function -- e.g. call it \"solve\" -- and define a subclass for each of these case here, for which solve() are basically the case blocks here.\n\nAlternatively, if we use function pointers, it would be something like this:\n(void (*))(...) blas_table[] \u003d { sgemv, sgbmv, ...,  };\nblas_table[call-\u003efunc](call)\n\nwhere sgemv, sgbmv are defined with function bodies containing code in each of these case statements here.\n\nSo instead of over 100 branches, it would be a single indirect call.",
+      "parentUuid": "dc10cc40_40d04252",
+      "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
