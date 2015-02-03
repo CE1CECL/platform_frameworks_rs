@@ -140,6 +140,42 @@
       "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc10cc40_aec4af30",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1873,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-02-03T23:09:48Z",
+      "side": 1,
+      "message": "Ah, actually, this is due to rebase, the (long *) is carried over from the original version, not changed by me.",
+      "parentUuid": "5c24dca3_b9c99bd9",
+      "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7c0fe024_1a7759f0",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1873,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-02-03T23:09:48Z",
+      "side": 1,
+      "message": "Found some other fixes WIP, will fix these together.",
+      "parentUuid": "dc10cc40_c39d7cff",
+      "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
