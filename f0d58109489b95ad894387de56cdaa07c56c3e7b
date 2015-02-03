@@ -16,6 +16,24 @@
       "revId": "f0d58109489b95ad894387de56cdaa07c56c3e7b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "578f57ad_1e5dad68",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 783,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-03T01:35:59Z",
+      "side": 1,
+      "message": "The pointers are initialized to nullptr, with which delete[] is simply a no-op. Legal.",
+      "parentUuid": "97854f8c_c319a8a9",
+      "revId": "f0d58109489b95ad894387de56cdaa07c56c3e7b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
