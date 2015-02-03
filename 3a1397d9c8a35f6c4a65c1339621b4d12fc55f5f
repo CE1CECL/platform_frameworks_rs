@@ -16,6 +16,24 @@
       "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc10cc40_40d04252",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-02-03T22:00:49Z",
+      "side": 1,
+      "message": "not sure I follow--can you provide an example?",
+      "parentUuid": "7c0fe024_97e90485",
+      "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
