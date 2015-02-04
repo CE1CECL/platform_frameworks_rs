@@ -52,6 +52,24 @@
       "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc4910a5_012b2ea5",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-04T23:44:36Z",
+      "side": 1,
+      "message": "In practice this should not be an issue for two reasons.\n\n1: It\u0027s not on the critical fast path\n2: Compilers are really good at optimizing this code",
+      "parentUuid": "dc10cc40_2e989f87",
+      "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
