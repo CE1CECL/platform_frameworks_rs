@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5c43fc80_1e326da0",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-04T23:23:30Z",
+      "side": 1,
+      "message": "We probably should move these implementations to the .cpp in the future.",
+      "range": {
+        "startLine": 70,
+        "startChar": 6,
+        "endLine": 108,
+        "endChar": 14
+      },
+      "revId": "e8f9fba78f0cb79fa8773373a635e30382113a75",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
