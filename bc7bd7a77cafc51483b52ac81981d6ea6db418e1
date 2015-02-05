@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7cb360fa_374058c9",
+        "filename": "cpu_ref/rsCpuRuntimeMathFuncs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-05T19:44:52Z",
+      "side": 1,
+      "message": "I am not sure if this will work.  While we are compiling scripts with half support, the platform will not be.  I think we need to convert these to floats in rs_cl.c",
+      "range": {
+        "startLine": 97,
+        "startChar": 29,
+        "endLine": 112,
+        "endChar": 38
+      },
+      "revId": "bc7bd7a77cafc51483b52ac81981d6ea6db418e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1cc26457_d4447c3b",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-05T19:44:52Z",
+      "side": 1,
+      "message": "Should we be casting the argument to (float) and calling the normal version here?  It seems this will require half implementation of all the functions which are not part of this cl.",
+      "range": {
+        "startLine": 28,
+        "startChar": 0,
+        "endLine": 48,
+        "endChar": 27
+      },
+      "revId": "bc7bd7a77cafc51483b52ac81981d6ea6db418e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
