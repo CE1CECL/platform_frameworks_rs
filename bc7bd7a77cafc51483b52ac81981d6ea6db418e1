@@ -2,6 +2,46 @@
   "comments": [
     {
       "key": {
+        "uuid": "dcb44ce0_1a37fde2",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 1833,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-02-05T19:49:43Z",
+      "side": 1,
+      "message": "Why did you change the number?",
+      "range": {
+        "startLine": 1833,
+        "startChar": 17,
+        "endLine": 1833,
+        "endChar": 21
+      },
+      "revId": "bc7bd7a77cafc51483b52ac81981d6ea6db418e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5cc85c75_f6aa6096",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 2079,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-02-05T19:49:43Z",
+      "side": 1,
+      "message": "Please insert these in alphabetical order.  The entire file is sorted that way.",
+      "revId": "bc7bd7a77cafc51483b52ac81981d6ea6db418e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7cb360fa_374058c9",
         "filename": "cpu_ref/rsCpuRuntimeMathFuncs.cpp",
         "patchSetId": 2
