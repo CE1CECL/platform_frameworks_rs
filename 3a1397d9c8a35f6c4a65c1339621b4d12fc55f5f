@@ -70,6 +70,24 @@
       "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c6cdc14_7682b0e2",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-05T01:22:11Z",
+      "side": 1,
+      "message": "Right, the compiler should be able to optimize this.\nIt is indeed on the critical path though, although it is probably a relatively small overhead compared to the computation following.",
+      "parentUuid": "fc4910a5_012b2ea5",
+      "revId": "3a1397d9c8a35f6c4a65c1339621b4d12fc55f5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
