@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d1999784_d5146e6a",
+        "filename": "java/tests/ImageProcessing/AndroidManifest.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-02-09T20:26:45Z",
+      "side": 0,
+      "message": "shouldn\u0027t be in this change`",
+      "revId": "841ba73b843babb8ca0117e9801b6db6ba6cd394",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
