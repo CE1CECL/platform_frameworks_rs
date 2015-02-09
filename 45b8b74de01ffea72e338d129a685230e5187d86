@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "51abe79d_be27b95d",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-09T23:30:00Z",
+      "side": 1,
+      "message": "For \"acceptable failures\" we should probably keep a record of which APIs we loaded and didn\u0027t load for future incremental compat work.",
+      "revId": "45b8b74de01ffea72e338d129a685230e5187d86",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
