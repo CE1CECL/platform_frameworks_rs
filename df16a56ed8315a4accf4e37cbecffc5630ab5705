@@ -176,6 +176,24 @@
       "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b433481_9e6ddd98",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1873,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-13T23:42:39Z",
+      "side": 1,
+      "message": "Shall we just have one version of rsLocaltime? The two in the original ocde look identical to each other.",
+      "parentUuid": "dc10cc40_aec4af30",
+      "revId": "df16a56ed8315a4accf4e37cbecffc5630ab5705",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
