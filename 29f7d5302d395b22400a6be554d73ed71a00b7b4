@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a8d676d9_f419361f",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-19T20:40:24Z",
+      "side": 1,
+      "message": "Put this in the anonymous namespace.",
+      "revId": "29f7d5302d395b22400a6be554d73ed71a00b7b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
