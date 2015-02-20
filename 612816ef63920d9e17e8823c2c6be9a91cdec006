@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "88ae1292_bb7613bb",
+        "filename": "rs_hal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-20T19:57:21Z",
+      "side": 1,
+      "message": "This is probably a good time to collapse this into elementData and elementRead and just always pass x,y,z.  Unlike the other APIs here, this only copies one element so there is otherwise no difference between the 1D,2D,3D variants.",
+      "range": {
+        "startLine": 239,
+        "startChar": 8,
+        "endLine": 247,
+        "endChar": 81
+      },
+      "revId": "612816ef63920d9e17e8823c2c6be9a91cdec006",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
