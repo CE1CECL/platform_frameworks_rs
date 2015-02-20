@@ -1,0 +1,112 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "88eff2fe_368be036",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-02-20T22:05:09Z",
+      "side": 1,
+      "message": "Perhaps this entire block should happen first in the .rs.info section (i.e. maybe before we even finish parsing the rest of the .rs.info). In that case, we auto-invalidate all outdated .so files (instead of skipping them in the else clause here).\n\nI also think it might be wise to put an incrementing version number into .rs.info to ensure that we can easily invalidate in the future (perhaps if formatting breaks/changes, rather than having to rely on the same goto error path that a malformed header would also appear as).",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "883d324f_e08ca2d3",
+        "filename": "cpu_ref/rsCpuExecutable.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-02-20T22:05:09Z",
+      "side": 1,
+      "message": "In the constructor, we don\u0027t really own buildChecksum. We are just assigning it. Can we handle this instead with std::unique_ptr and proper ownership transfer? Ideally, we can then use this to fix the other (nearby) places where we commit the same sin. :)",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "88eff2fe_5644243d",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-02-20T22:05:09Z",
+      "side": 1,
+      "message": "Is this sufficient? Perhaps we should check that it indeed says \"1\". I worry about this being altered back to \"0\" if you turn off developer options.",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "883d324f_836040e7",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-02-20T22:05:09Z",
+      "side": 1,
+      "message": "Should this be \"nread\" for consistency? You essentially just end up re-reading prior bytes this way on the last iteration, but it looks peculiar to me.",
+      "range": {
+        "startLine": 198,
+        "startChar": 66,
+        "endLine": 198,
+        "endChar": 77
+      },
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a838365d_c4c2d05c",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-02-20T22:05:09Z",
+      "side": 1,
+      "message": "You should really write the final NULL byte into checksumStr.",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "085142a8_9c966562",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-02-20T22:05:09Z",
+      "side": 1,
+      "message": "Note to myself in the future: We really should clean up our error paths here. I think a proper scoped locks would help make this existing function less error-prone and more readable.",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
