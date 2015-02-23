@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "a86916a4_59e0231d",
+        "filename": "cpu_ref/rsCpuExecutable.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-23T16:58:50Z",
+      "side": 1,
+      "message": "I originally used unique_ptr\u0027s here. However, there were issues compiling compat lib, because of stlport. In addition, it has been argued that STL references should be avoided in headers to avoid problems linking drivers from various vendors, in case they use different STL versions.\n\nAlso, I think this pointer is owned by this class, like all others. Those pointers were not allocated here, but owned once the executable object is created. Maybe we should put a comment.",
+      "parentUuid": "883d324f_e08ca2d3",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "88eff2fe_5644243d",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 1
