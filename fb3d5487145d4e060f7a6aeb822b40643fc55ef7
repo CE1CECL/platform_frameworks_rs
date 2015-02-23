@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0505adfd_3c03318c",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-02-23T22:13:50Z",
+      "side": 1,
+      "message": "I now embed a default checksum even if cache invalidation is not needed.  After that, the else clause becomes just an error path and stops being an \"outdated .so\" path.\n\nSteve and I discussed offline and decided to handle early checking of checksum along with versioning .rs.info in a future CL.",
+      "parentUuid": "88eff2fe_368be036",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "883d324f_e08ca2d3",
         "filename": "cpu_ref/rsCpuExecutable.h",
         "patchSetId": 1
@@ -54,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "25f8f137_1d8d13ce",
+        "filename": "cpu_ref/rsCpuExecutable.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-02-23T22:13:50Z",
+      "side": 1,
+      "message": "I didn\u0027t know unique_ptr\u0027s break compat lib.  I thought it was a discussion of having STL in private vs. public interfaces of the classes.",
+      "parentUuid": "a86916a4_59e0231d",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "88eff2fe_5644243d",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 1
@@ -65,6 +101,24 @@
       "writtenOn": "2015-02-20T22:05:09Z",
       "side": 1,
       "message": "Is this sufficient? Perhaps we should check that it indeed says \"1\". I worry about this being altered back to \"0\" if you turn off developer options.",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a80d96eb_59c9234a",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-02-23T22:13:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "88eff2fe_5644243d",
       "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -94,6 +148,30 @@
     },
     {
       "key": {
+        "uuid": "a80d96eb_b9967f33",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-02-23T22:13:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "883d324f_836040e7",
+      "range": {
+        "startLine": 198,
+        "startChar": 66,
+        "endLine": 198,
+        "endChar": 77
+      },
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a838365d_c4c2d05c",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 1
@@ -105,6 +183,24 @@
       "writtenOn": "2015-02-20T22:05:09Z",
       "side": 1,
       "message": "You should really write the final NULL byte into checksumStr.",
+      "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a80d96eb_999bbb5b",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-02-23T22:13:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a838365d_c4c2d05c",
       "revId": "fb3d5487145d4e060f7a6aeb822b40643fc55ef7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
