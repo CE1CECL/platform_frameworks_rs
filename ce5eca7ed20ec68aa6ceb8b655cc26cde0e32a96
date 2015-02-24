@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e59df926_3be79733",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1122,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-24T00:26:22Z",
+      "side": 1,
+      "message": "Probably should delete this also if its unused.",
+      "range": {
+        "startLine": 1122,
+        "startChar": 11,
+        "endLine": 1122,
+        "endChar": 16
+      },
+      "revId": "ce5eca7ed20ec68aa6ceb8b655cc26cde0e32a96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4597a502_9eb49df9",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1142,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-24T00:26:22Z",
+      "side": 1,
+      "message": "delete",
+      "range": {
+        "startLine": 1142,
+        "startChar": 11,
+        "endLine": 1142,
+        "endChar": 16
+      },
+      "revId": "ce5eca7ed20ec68aa6ceb8b655cc26cde0e32a96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
