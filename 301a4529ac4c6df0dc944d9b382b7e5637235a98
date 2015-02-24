@@ -69,6 +69,23 @@
       "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "45dfa523_de590546",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-24T17:28:38Z",
+      "side": 1,
+      "message": "why use mkstemp? why not mktemp? all we need here is a file name, since the call to the compiler below takes a string as the file name, rather than take a file. the file is closed here anyway.",
+      "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
