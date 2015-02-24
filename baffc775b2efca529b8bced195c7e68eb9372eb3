@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e548997a_a3915ab5",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1141,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-02-24T00:05:36Z",
+      "side": 1,
+      "message": "I don\u0027t think this is a bug.  GetOffsetPtr should include eSize internally.  I think this is just dead code from before that call existed.",
+      "range": {
+        "startLine": 1141,
+        "startChar": 13,
+        "endLine": 1141,
+        "endChar": 18
+      },
+      "revId": "baffc775b2efca529b8bced195c7e68eb9372eb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
