@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "65dae934_622a1875",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-24T21:23:36Z",
+      "side": 1,
+      "message": "add a .o to the filename pattern. This would guarantee a unique name for the compiler generated file.\n\nLater at line 303 you have to remove the .o suffix before passing it to fuseAndCompile.",
+      "revId": "b971d3e7a5c1ff35518e308731f231cf94f2916b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
