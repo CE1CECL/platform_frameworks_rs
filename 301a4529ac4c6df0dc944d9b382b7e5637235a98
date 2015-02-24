@@ -33,6 +33,24 @@
       "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a5d06110_81e71a31",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-24T16:58:08Z",
+      "side": 1,
+      "message": "this code sequence using string is better.\nalso note that cacheDir should never be null.\nwe can simply put an assert here, i.e.\n    rsAssert(cacheDir !\u003d nullptr);\n    string outputPath(cacheDir)\n    outputPath.append(\"fusedXXXXXX\");",
+      "parentUuid": "c558f571_5ad7d5c3",
+      "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
