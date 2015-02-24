@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "65dae934_a22d00bb",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2015-02-24T19:49:28Z",
+      "side": 1,
+      "message": "Done. Maybe using \u0026str[0] as non-const char array is safe in c++11.",
+      "parentUuid": "c52635f8_8a658b81",
+      "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "45dfa523_de590546",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 2
@@ -83,6 +101,24 @@
       "writtenOn": "2015-02-24T17:28:38Z",
       "side": 1,
       "message": "why use mkstemp? why not mktemp? all we need here is a file name, since the call to the compiler below takes a string as the file name, rather than take a file. the file is closed here anyway.",
+      "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "45ab259e_7e6011e8",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2015-02-24T19:49:28Z",
+      "side": 1,
+      "message": "In the man page of mktemp or tmpname, it shows it is not safe to use them. The reason is even if you can get a unique name when you call mktemp, you can\u0027t guarantee the name is still unique when you create the file. That\u0027s also why I don\u0027t remove the tempfile if the executable file is created successfully. You may check if it is the right logic here.",
+      "parentUuid": "45dfa523_de590546",
       "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -148,6 +184,30 @@
       "side": 1,
       "message": "I think it should be removed -- not only is it unused, but if it were used, it would be unsafe (adding \".o\" to a unique name is not guaranteed to result in a unique name).",
       "parentUuid": "65dae934_ff46bfe4",
+      "range": {
+        "startLine": 312,
+        "startChar": 11,
+        "endLine": 312,
+        "endChar": 22
+      },
+      "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "85a19dbc_60c2b20d",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1056364
+      },
+      "writtenOn": "2015-02-24T19:49:28Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "4576c513_e66ffe5c",
       "range": {
         "startLine": 312,
         "startChar": 11,
