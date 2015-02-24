@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a5878128_296bad81",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-24T19:44:09Z",
+      "side": 1,
+      "message": ".c_str() is what you really want.",
+      "range": {
+        "startLine": 298,
+        "startChar": 38,
+        "endLine": 298,
+        "endChar": 42
+      },
+      "revId": "fb144f2a99d12f534e4017364a0fc6023ec1a6ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
