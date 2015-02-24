@@ -109,6 +109,30 @@
       "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "65dae934_ff46bfe4",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-02-24T18:47:38Z",
+      "side": 1,
+      "message": "It was used by the now removed LinkerLoader. We can remove it now, since we use dlopen through SharedLibraryUtils.",
+      "parentUuid": "65dae934_bfc19708",
+      "range": {
+        "startLine": 312,
+        "startChar": 11,
+        "endLine": 312,
+        "endChar": 22
+      },
+      "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
