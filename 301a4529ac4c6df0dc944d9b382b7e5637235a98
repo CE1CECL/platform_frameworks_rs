@@ -133,6 +133,30 @@
       "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4576c513_e66ffe5c",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-02-24T18:56:14Z",
+      "side": 1,
+      "message": "I think it should be removed -- not only is it unused, but if it were used, it would be unsafe (adding \".o\" to a unique name is not guaranteed to result in a unique name).",
+      "parentUuid": "65dae934_ff46bfe4",
+      "range": {
+        "startLine": 312,
+        "startChar": 11,
+        "endLine": 312,
+        "endChar": 22
+      },
+      "revId": "301a4529ac4c6df0dc944d9b382b7e5637235a98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
