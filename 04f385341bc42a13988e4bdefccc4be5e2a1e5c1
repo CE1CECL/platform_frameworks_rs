@@ -16,6 +16,24 @@
       "revId": "04f385341bc42a13988e4bdefccc4be5e2a1e5c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "321d9af7_8e9aab6f",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-03T23:50:58Z",
+      "side": 1,
+      "message": "Good catch. mBuildChecksum should be owned by the instance, and freed in ~RsdCpuScriptImpl(). This is also relevant for the above call to constructBuildChecksum().",
+      "parentUuid": "b28d0a47_6e8f6f29",
+      "revId": "04f385341bc42a13988e4bdefccc4be5e2a1e5c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
