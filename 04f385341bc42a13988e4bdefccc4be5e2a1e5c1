@@ -34,6 +34,24 @@
       "revId": "04f385341bc42a13988e4bdefccc4be5e2a1e5c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "727f1222_0fdd495e",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-04T00:08:04Z",
+      "side": 1,
+      "message": "Done.  Thanks Yang.  I should have caught this :-(",
+      "parentUuid": "321d9af7_8e9aab6f",
+      "revId": "04f385341bc42a13988e4bdefccc4be5e2a1e5c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
