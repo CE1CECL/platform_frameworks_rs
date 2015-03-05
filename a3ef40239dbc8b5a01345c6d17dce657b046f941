@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1787a8d2_47cde2ad",
+        "filename": "cpp/ScriptIntrinsics.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-03-05T19:45:34Z",
+      "side": 1,
+      "message": "Good catch.",
+      "range": {
+        "startLine": 479,
+        "startChar": 72,
+        "endLine": 479,
+        "endChar": 74
+      },
+      "revId": "a3ef40239dbc8b5a01345c6d17dce657b046f941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
