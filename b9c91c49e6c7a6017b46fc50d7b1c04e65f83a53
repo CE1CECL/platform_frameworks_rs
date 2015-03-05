@@ -22,6 +22,30 @@
       "revId": "b9c91c49e6c7a6017b46fc50d7b1c04e65f83a53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "579cc029_c1a246a8",
+        "filename": "java/tests/VrDemo/src/com/example/android/rs/vr/loaders/Droid.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1063829
+      },
+      "writtenOn": "2015-03-05T21:31:04Z",
+      "side": 1,
+      "message": "copy paste error\nfixed",
+      "parentUuid": "77a1c45d_df09bf2a",
+      "range": {
+        "startLine": 90,
+        "startChar": 31,
+        "endLine": 90,
+        "endChar": 41
+      },
+      "revId": "b9c91c49e6c7a6017b46fc50d7b1c04e65f83a53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
