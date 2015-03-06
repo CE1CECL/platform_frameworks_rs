@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b797bc01_5e7b757c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-06T23:31:30Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "7247123f_8c60a7bf",
+      "revId": "93bc769adedbb551762136f1404bd689c646448e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f70a1413_785ae15d",
         "filename": "driver/runtime/Android.mk",
         "patchSetId": 2
@@ -30,6 +48,24 @@
       "writtenOn": "2015-03-05T02:59:00Z",
       "side": 1,
       "message": "I think the convention is to pass included directories in \u0027LOCAL_C_INCLUDES\u0027 and let the build system append the \u0027-I\u0027 in the front.\n\nAlso, it feels odd that we are including a header from cpu_ref in here.  The alternate is to have duplicate definitions of the struct.  That doesn\u0027t soundd righht either.  Maybe Steve or Jason can chime in regarding conventions for header file placements.",
+      "revId": "93bc769adedbb551762136f1404bd689c646448e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1787a8d2_e463d445",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-06T23:31:30Z",
+      "side": 1,
+      "message": "LOCAL_C_INCLUDES: According to Tim \"build_bc_lib_internal.mk doesn\u0027t use the normal build system flags, so there\u0027s no LOCAL_C_INCLUDES there\".\n\nI did discuss this header file placement with Jason and Tim.  I think the conclusion was that this is fine because of tight coupling between libclcore and libRSCpuRef.",
+      "parentUuid": "f70a1413_785ae15d",
       "revId": "93bc769adedbb551762136f1404bd689c646448e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "77a1c45d_9c502530",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/kernel2d.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-06T23:31:30Z",
+      "side": 1,
+      "message": "Fixed.",
+      "parentUuid": "17140832_39e10f19",
+      "revId": "93bc769adedbb551762136f1404bd689c646448e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7247123f_6c337bc6",
         "filename": "java/tests/RsTest/src/com/android/rs/test/kernel2d_oldstyle.rs",
         "patchSetId": 2
@@ -70,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "77a1c45d_7cad199c",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/kernel2d_oldstyle.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-06T23:31:30Z",
+      "side": 1,
+      "message": "Fixed.",
+      "parentUuid": "7247123f_6c337bc6",
+      "revId": "93bc769adedbb551762136f1404bd689c646448e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7247123f_ccd8eff5",
         "filename": "scriptc/rs_core.rsh",
         "patchSetId": 2
@@ -81,6 +153,24 @@
       "writtenOn": "2015-03-05T02:59:00Z",
       "side": 1,
       "message": "It might be useful to document the return value in case of a 1-d launch (or a 2-d launch for rsGetDimZ).\n\nThis can be done after Jean-Luc\u0027s change lands though - to avoid redundant work.",
+      "revId": "93bc769adedbb551762136f1404bd689c646448e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "77a1c45d_fcb4c9c9",
+        "filename": "scriptc/rs_core.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-06T23:31:30Z",
+      "side": 1,
+      "message": "Added comments.  (Small enough that redundant work is acceptable for the benefit of immediate clarity.)",
+      "parentUuid": "7247123f_ccd8eff5",
       "revId": "93bc769adedbb551762136f1404bd689c646448e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
