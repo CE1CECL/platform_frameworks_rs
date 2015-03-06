@@ -1,0 +1,186 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b76c1c16_96166ccb",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "You can just use strdup instead of strndup.",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "77a8e45b_8723e82c",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "Does it make sense to just use \u0027new\u0027 and \u0027strcpy\u0027 in CreateFromSharedObject?  This will ensure we consistently use new/delete instead of mixing pointers from \u0027new\u0027 and \u0027malloc\u0027.",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f72054e0_28ce2b2f",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "Another instance where we can be consistent regd. memory allocation",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37274cf6_2d49193e",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "(Just some observations.  This code looks good as is).\nIf there is an implicit ordering you expect in ScriptExecutable::forEachName w.r.t. CpuScriptGroupImpl::mBatches, you can use ScriptExecutable::{getInvokeName,getInvokeFunction} to enforce the ordering and avoid too many dlsym calls.\n\nAn alternative is to add a lookup function to ScriptExecutable similar to getFieldAddress to avoid calls to dlsym.  But that might be premature optimization.  It is probably worse if we cannot use STL maps in rsCpuExecutable.h.",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37274cf6_0da6d53a",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "You also need to seed a build checksum once you pull in my caching CL.  Otherwise, ScriptExecutable::CreateFromSharedObject will fail.",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "570f6078_43cd46ae",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "Note to self: this is the 3rd location we are doing a fork/exec in cpu_ref.  Refactor this out to a utility.",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37ccac7c_62c856a0",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "Is this redundant since invokables are always in their own batch? i.e. the !mIsKernel implies the first.\n\nIt might still be useful to ensure the invariant as an rsAssert.",
+      "range": {
+        "startLine": 335,
+        "startChar": 12,
+        "endLine": 335,
+        "endChar": 30
+      },
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37274cf6_6dacb1f0",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "How do the two branches of this statement differ?  Is this a performance optimization to call rsrSetObject directly instead of going through the HAL?  Or is this a correctness issue?",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37274cf6_8db2c54a",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "Redundant?",
+      "range": {
+        "startLine": 446,
+        "startChar": 8,
+        "endLine": 446,
+        "endChar": 30
+      },
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "37274cf6_cace63d7",
+        "filename": "rsClosure.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-06T18:47:52Z",
+      "side": 1,
+      "message": "You can delete this too.",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
