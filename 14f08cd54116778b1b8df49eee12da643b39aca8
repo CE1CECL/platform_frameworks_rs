@@ -1,0 +1,124 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f77cd4f2_0892672d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-06T23:48:24Z",
+      "side": 1,
+      "message": "This is still missing the \"Bug: XXXXXX\" message. Look at other CLs with git log to see that we always put newlines around this part of the message.",
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3783cc1e_6d05b10f",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-06T23:48:24Z",
+      "side": 1,
+      "message": "This is fine for now, but I really want to update how we use \"build_bc_lib.mk\" in the future. We really should have the equivalent of a LOCAL_INCLUDES, as well as LOCAL_CFLAGS (which is all we have these days).",
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f77cd4f2_880f37de",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/kernel2d.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-06T23:48:24Z",
+      "side": 1,
+      "message": "uint32_t - since we are comparing against uint32_t below.",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 3
+      },
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d77fd0e4_6705d20f",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/kernel2d_oldstyle.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-06T23:48:24Z",
+      "side": 1,
+      "message": "uint32_t",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 3
+      },
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d77fd0e4_2724bab1",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/kernel3d.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-06T23:48:24Z",
+      "side": 1,
+      "message": "uint32_t",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 3
+      },
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f77cd4f2_086a676e",
+        "filename": "scriptc/rs_core.rsh",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-06T23:48:24Z",
+      "side": 1,
+      "message": "Can this actually happen? I understand not having Y/Z, but I thought we needed an X. (Subsequently, the presence of Z necessitates Y being \u003e\u003d 1).",
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
