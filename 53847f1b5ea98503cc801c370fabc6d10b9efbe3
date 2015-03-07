@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "3783cc1e_6d15b1c1",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-07T00:05:05Z",
+      "side": 1,
+      "message": "Rewrote this.",
+      "parentUuid": "b76c1c16_96166ccb",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "77a8e45b_8723e82c",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2015-03-06T18:47:52Z",
       "side": 1,
       "message": "Does it make sense to just use \u0027new\u0027 and \u0027strcpy\u0027 in CreateFromSharedObject?  This will ensure we consistently use new/delete instead of mixing pointers from \u0027new\u0027 and \u0027malloc\u0027.",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d77fd0e4_473fee6e",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-07T00:05:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "77a8e45b_8723e82c",
       "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +123,24 @@
     },
     {
       "key": {
+        "uuid": "3783cc1e_8d42e5c5",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-07T00:05:05Z",
+      "side": 1,
+      "message": "put a default checksum in bcc for script group, which is not used anyway.",
+      "parentUuid": "37274cf6_0da6d53a",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "570f6078_43cd46ae",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 3
@@ -127,6 +181,30 @@
     },
     {
       "key": {
+        "uuid": "d77fd0e4_675232bc",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-07T00:05:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37ccac7c_62c856a0",
+      "range": {
+        "startLine": 335,
+        "startChar": 12,
+        "endLine": 335,
+        "endChar": 30
+      },
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37274cf6_6dacb1f0",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 3
@@ -144,6 +222,24 @@
     },
     {
       "key": {
+        "uuid": "d77fd0e4_e71622fa",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-07T00:05:05Z",
+      "side": 1,
+      "message": "If excc !\u003d nullptr, we should set the globals in the merged single module, otherwise, set them in their original module via the CpuScript class methods.",
+      "parentUuid": "37274cf6_6dacb1f0",
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37274cf6_8db2c54a",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 3
@@ -155,6 +251,30 @@
       "writtenOn": "2015-03-06T18:47:52Z",
       "side": 1,
       "message": "Redundant?",
+      "range": {
+        "startLine": 446,
+        "startChar": 8,
+        "endLine": 446,
+        "endChar": 30
+      },
+      "revId": "53847f1b5ea98503cc801c370fabc6d10b9efbe3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3783cc1e_4d10edd2",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-07T00:05:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "37274cf6_8db2c54a",
       "range": {
         "startLine": 446,
         "startChar": 8,
