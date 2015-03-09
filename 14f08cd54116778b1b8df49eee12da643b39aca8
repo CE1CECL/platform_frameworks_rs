@@ -137,6 +137,24 @@
       "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5c194571_d3cd54b1",
+        "filename": "scriptc/rs_core.rsh",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-09T22:28:44Z",
+      "side": 1,
+      "message": "What if I only want (say) lod, faces, and array dimensions?  Do I still need an X dimension?",
+      "parentUuid": "3ce81165_22dc2ee3",
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
