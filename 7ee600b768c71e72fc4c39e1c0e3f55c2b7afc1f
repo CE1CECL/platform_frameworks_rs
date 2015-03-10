@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1ce34d4b_216a2eed",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-10T21:55:29Z",
+      "side": 1,
+      "message": "Where does this set an error condition? I guess I don\u0027t have a great understanding here, so I am just concerned that we will map in a nullptr.",
+      "revId": "7ee600b768c71e72fc4c39e1c0e3f55c2b7afc1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ce34d4b_a1af5e97",
+        "filename": "rsClosure.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-10T21:55:29Z",
+      "side": 1,
+      "message": "is",
+      "range": {
+        "startLine": 54,
+        "startChar": 39,
+        "endLine": 54,
+        "endChar": 41
+      },
+      "revId": "7ee600b768c71e72fc4c39e1c0e3f55c2b7afc1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
