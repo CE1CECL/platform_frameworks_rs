@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "5cf865fa_9b444b78",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-10T22:21:16Z",
+      "side": 1,
+      "message": "This really should be an assert, although it does not affect execution afterwards by ignoring the compiled code. (The runtime null-checks mFunc before call the compiled method.)\n\nHowever, since we check for compiler fusion success (mExecutable!\u003dnullptr) before calling this function, mFunc really should not be null. I changed this into rsAssert.",
+      "parentUuid": "1ce34d4b_216a2eed",
+      "revId": "7ee600b768c71e72fc4c39e1c0e3f55c2b7afc1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ce34d4b_a1af5e97",
         "filename": "rsClosure.h",
         "patchSetId": 4
@@ -30,6 +48,30 @@
       "writtenOn": "2015-03-10T21:55:29Z",
       "side": 1,
       "message": "is",
+      "range": {
+        "startLine": 54,
+        "startChar": 39,
+        "endLine": 54,
+        "endChar": 41
+      },
+      "revId": "7ee600b768c71e72fc4c39e1c0e3f55c2b7afc1f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5cf865fa_9bcbab50",
+        "filename": "rsClosure.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-10T22:21:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ce34d4b_a1af5e97",
       "range": {
         "startLine": 54,
         "startChar": 39,
