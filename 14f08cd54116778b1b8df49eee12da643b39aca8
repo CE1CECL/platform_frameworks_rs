@@ -155,6 +155,24 @@
       "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c6bb16b_aae2ef1b",
+        "filename": "scriptc/rs_core.rsh",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-10T21:08:33Z",
+      "side": 1,
+      "message": "Yes. Everything has to have an X dimension.",
+      "parentUuid": "5c194571_d3cd54b1",
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
