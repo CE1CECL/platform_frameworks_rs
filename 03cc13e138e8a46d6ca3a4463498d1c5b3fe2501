@@ -110,6 +110,24 @@
     },
     {
       "key": {
+        "uuid": "e1b172f2_37fa1846",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-11T22:30:37Z",
+      "side": 1,
+      "message": "Yes, this was an old comment in the code I moved.  I\u0027ll get it in a follow on.  It might cause other unexpected side effects so I want it separate.",
+      "parentUuid": "dc5615ed_0f9f4560",
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc53d9fa_302708e5",
         "filename": "rs_hal.h",
         "patchSetId": 3
