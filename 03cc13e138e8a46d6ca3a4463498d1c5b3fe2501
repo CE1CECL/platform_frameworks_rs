@@ -1,0 +1,158 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dc5615ed_6feff102",
+        "filename": "driver/rsdCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "Insert number for missing entry.",
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc5615ed_af13998c",
+        "filename": "driver/rsdCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "Remove",
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc53d9fa_d0187cab",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "Delete",
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc3de1a0_2ef5e7d0",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc3de1a0_ee1d9f98",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "I think this block is actually unnecessary.",
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc5615ed_0f9f4560",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "We may need unloadRuntime()/unloadDriver() to ensure that we don\u0027t miss anything.",
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc53d9fa_302708e5",
+        "filename": "rs_hal.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "clean up any",
+      "range": {
+        "startLine": 34,
+        "startChar": 35,
+        "endLine": 34,
+        "endChar": 46
+      },
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bc3de1a0_2e27a7e4",
+        "filename": "rs_hal.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T02:14:45Z",
+      "side": 1,
+      "message": "clean up",
+      "range": {
+        "startLine": 488,
+        "startChar": 14,
+        "endLine": 488,
+        "endChar": 21
+      },
+      "revId": "03cc13e138e8a46d6ca3a4463498d1c5b3fe2501",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
