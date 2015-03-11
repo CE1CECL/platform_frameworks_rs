@@ -191,6 +191,24 @@
       "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "814d16b1_7c457922",
+        "filename": "scriptc/rs_core.rsh",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T19:12:02Z",
+      "side": 1,
+      "message": "Yes. I think you should take that line out.",
+      "parentUuid": "013a06f6_20eaaaf7",
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
