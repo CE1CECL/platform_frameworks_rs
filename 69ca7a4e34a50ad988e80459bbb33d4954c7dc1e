@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "61bd82c9_b652a6ec",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T22:43:10Z",
+      "side": 1,
+      "message": "These should really be std::string.",
+      "revId": "69ca7a4e34a50ad988e80459bbb33d4954c7dc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "61bd82c9_764ace32",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-11T22:43:10Z",
+      "side": 1,
+      "message": "These should also be strings.",
+      "revId": "69ca7a4e34a50ad988e80459bbb33d4954c7dc1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
