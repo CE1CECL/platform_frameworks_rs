@@ -173,6 +173,24 @@
       "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "013a06f6_20eaaaf7",
+        "filename": "scriptc/rs_core.rsh",
+        "patchSetId": 3
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-11T18:38:49Z",
+      "side": 1,
+      "message": "What\u0027s the recommendation -- just remove the \"Returns 0 if X\" line?",
+      "parentUuid": "3c6bb16b_aae2ef1b",
+      "revId": "14f08cd54116778b1b8df49eee12da643b39aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
