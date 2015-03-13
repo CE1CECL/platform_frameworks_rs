@@ -22,6 +22,30 @@
       "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86052c00_5fe70f2a",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_pointwise.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-13T17:04:19Z",
+      "side": 1,
+      "message": "Great suggestion. Thanks! I have a pending CL related to this.\nhttps://android-review.googlesource.com/141439\n\nWhile I prototyped a minimum API, we are now working on making the API better and easier to use.",
+      "parentUuid": "012da676_cbdfe986",
+      "range": {
+        "startLine": 63,
+        "startChar": 11,
+        "endLine": 65,
+        "endChar": 69
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
