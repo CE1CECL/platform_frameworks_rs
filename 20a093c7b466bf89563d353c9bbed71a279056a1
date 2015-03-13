@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "012da676_6e836b9b",
+        "filename": "cpu_ref/rsCpuCoreRuntime.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-13T17:31:43Z",
+      "side": 1,
+      "message": "This struct is needed by driver/runtime/rs_core.c, so it needs to be available in a C header file (see line 17); and furthermore, the declarations exposed to the runtime ought to be minimized; so I believe it makes sense to put this struct in its own header file, as I have done.",
+      "parentUuid": "2168ea9d_a5eae91f",
+      "revId": "20a093c7b466bf89563d353c9bbed71a279056a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c178ee71_65129057",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-03-13T00:26:44Z",
       "side": 1,
       "message": "Why not uint32_t*? Why decltype? If so, the memcpy\u0027s below should really be simple assignments.",
+      "revId": "20a093c7b466bf89563d353c9bbed71a279056a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86052c00_3f7fa3dd",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-13T17:31:43Z",
+      "side": 1,
+      "message": "The data type is not uint32_t*, a pointer -- it is uint32_t [RS_KERNEL_INPUT_LIMIT], an array.  I chose to use decltype rather than mimicking the type (e.g., \"uint32_t oldInStride[RS_KERNEL_INPUT_LIMIT]\") so that the type of this variable does not have to be kept manually in sync with the type of the field.  Using a typedef in both places would be an alternative; but decltype seems to be exactly appropriate for this situation.",
+      "parentUuid": "c178ee71_65129057",
       "revId": "20a093c7b466bf89563d353c9bbed71a279056a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
