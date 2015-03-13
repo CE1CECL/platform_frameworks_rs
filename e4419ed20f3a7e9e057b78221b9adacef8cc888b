@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "66191872_e702cac0",
+        "filename": "api/rs_object.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-13T23:46:11Z",
+      "side": 1,
+      "message": "These objects are not available when compiling using __LP64__.  That\u0027s the way the current .rsh files did it.  it\u0027s better to deprecate these objects altogether by using API levels but that will require fixing some build issues first, AFAIK.",
+      "parentUuid": "66191872_e7cbea9c",
+      "range": {
+        "startLine": 51,
+        "startChar": 1,
+        "endLine": 51,
+        "endChar": 8
+      },
+      "revId": "e4419ed20f3a7e9e057b78221b9adacef8cc888b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "66191872_33f2481b",
         "filename": "api/rs_types.spec",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "c178ee71_0dead7f7",
+        "filename": "api/rs_types.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-13T23:46:11Z",
+      "side": 1,
+      "message": "It will not show up in the documentation, at least.",
+      "parentUuid": "66191872_33f2481b",
+      "range": {
+        "startLine": 43,
+        "startChar": 1,
+        "endLine": 58,
+        "endChar": 4
+      },
+      "revId": "e4419ed20f3a7e9e057b78221b9adacef8cc888b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "66191872_36fd9683",
         "filename": "api/rs_types.spec",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2015-03-13T23:27:05Z",
       "side": 1,
       "message": "This is wrong, its 32/256 depending on 32 or 64 bit mode.",
+      "range": {
+        "startLine": 322,
+        "startChar": 1,
+        "endLine": 322,
+        "endChar": 8
+      },
+      "revId": "e4419ed20f3a7e9e057b78221b9adacef8cc888b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66191872_a78972bd",
+        "filename": "api/rs_types.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-13T23:46:11Z",
+      "side": 1,
+      "message": "You misinterpret what \"size:\" means.  As documented in Generator.cpp, \"size:\" is a restriction put on this specification, just like \"version:\" does.  The latter creates ifdefs based on the API level, the former whether we compile for 32 or 64 bits (or both if absent)",
+      "parentUuid": "66191872_36fd9683",
       "range": {
         "startLine": 322,
         "startChar": 1,
