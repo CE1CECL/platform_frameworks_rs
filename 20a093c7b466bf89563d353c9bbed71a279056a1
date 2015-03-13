@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2168ea9d_a5eae91f",
+        "filename": "cpu_ref/rsCpuCoreRuntime.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-13T00:26:44Z",
+      "side": 1,
+      "message": "struct RsExpandKernelDriverInfo was rsCpuCore.h.\nIf we modify it there, we could get rid of this header file all together.",
+      "revId": "20a093c7b466bf89563d353c9bbed71a279056a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c178ee71_65129057",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-13T00:26:44Z",
+      "side": 1,
+      "message": "Why not uint32_t*? Why decltype? If so, the memcpy\u0027s below should really be simple assignments.",
+      "revId": "20a093c7b466bf89563d353c9bbed71a279056a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
