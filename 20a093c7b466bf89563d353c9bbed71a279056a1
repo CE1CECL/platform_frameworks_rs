@@ -37,6 +37,23 @@
     },
     {
       "key": {
+        "uuid": "c178ee71_22032310",
+        "filename": "cpu_ref/rsCpuCoreRuntime.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-13T21:09:25Z",
+      "side": 1,
+      "message": "slang needs an update to ensure that we don\u0027t go above 8.",
+      "revId": "20a093c7b466bf89563d353c9bbed71a279056a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c178ee71_65129057",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 1
