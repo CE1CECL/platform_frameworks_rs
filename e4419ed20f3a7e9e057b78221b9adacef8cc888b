@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "66191872_e7cbea9c",
+        "filename": "api/rs_object.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-13T23:27:05Z",
+      "side": 1,
+      "message": "What does a size here mean?",
+      "range": {
+        "startLine": 51,
+        "startChar": 1,
+        "endLine": 51,
+        "endChar": 8
+      },
+      "revId": "e4419ed20f3a7e9e057b78221b9adacef8cc888b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66191872_33f2481b",
+        "filename": "api/rs_types.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-13T23:27:05Z",
+      "side": 1,
+      "message": "I\u0027d really like to find a way to hide this in the future.",
+      "range": {
+        "startLine": 43,
+        "startChar": 1,
+        "endLine": 58,
+        "endChar": 4
+      },
+      "revId": "e4419ed20f3a7e9e057b78221b9adacef8cc888b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66191872_36fd9683",
+        "filename": "api/rs_types.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-13T23:27:05Z",
+      "side": 1,
+      "message": "This is wrong, its 32/256 depending on 32 or 64 bit mode.",
+      "range": {
+        "startLine": 322,
+        "startChar": 1,
+        "endLine": 322,
+        "endChar": 8
+      },
+      "revId": "e4419ed20f3a7e9e057b78221b9adacef8cc888b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
