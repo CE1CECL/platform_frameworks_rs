@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "012da676_cbdfe986",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_pointwise.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1047883
+      },
+      "writtenOn": "2015-03-13T16:49:45Z",
+      "side": 1,
+      "message": "Can we consider using varargs (Object ... args) in ScriptGroup2.Builder.addKernels()  so we can avoid forcing the developer to create new Object[] to pass args? This does mean we have to pass the args *after* the expected HashMap (varargs must be last), but I think this API and the developers would benefit from this refactoring.",
+      "range": {
+        "startLine": 63,
+        "startChar": 11,
+        "endLine": 65,
+        "endChar": 69
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
