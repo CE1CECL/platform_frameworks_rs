@@ -1,0 +1,274 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e6a6e8c2_e349babd",
+        "filename": "api/rs_allocation.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "dst must not be same as source.",
+      "range": {
+        "startLine": 36,
+        "startChar": 16,
+        "endLine": 36,
+        "endChar": 18
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66bd98c9_3fe822aa",
+        "filename": "api/rs_allocation.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "dest must not be same as source",
+      "range": {
+        "startLine": 58,
+        "startChar": 6,
+        "endLine": 58,
+        "endChar": 24
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e6a6e8c2_fed5cd39",
+        "filename": "api/rs_allocation.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "if the allocation is a cubemap,",
+      "range": {
+        "startLine": 63,
+        "startChar": 29,
+        "endLine": 63,
+        "endChar": 57
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e6a6e8c2_f5fc103c",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 684,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "We should comment that the extra precision is not guaranteed in relaxed mode.  (actually in either mode today, we need a bug)",
+      "range": {
+        "startLine": 682,
+        "startChar": 2,
+        "endLine": 684,
+        "endChar": 33
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e6a6e8c2_031b1e9f",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 1037,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "In relaxed mode, mad may retain additional precision.",
+      "range": {
+        "startLine": 1035,
+        "startChar": 0,
+        "endLine": 1037,
+        "endChar": 33
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e6a6e8c2_231ae271",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 1270,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "Document allowed range.",
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6887037_0d199134",
+        "filename": "api/rs_core_math.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 1894,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "next \"representable\" number.  relaxed may skip some value if the value would be a denorm",
+      "range": {
+        "startLine": 1894,
+        "startChar": 11,
+        "endLine": 1894,
+        "endChar": 35
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66bd98c9_48fd2beb",
+        "filename": "api/rs_debug.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "we need a \"long\" variant.",
+      "range": {
+        "startLine": 95,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 4
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66bd98c9_e820b71d",
+        "filename": "api/rs_element.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "I think this should say NULL, not empty",
+      "range": {
+        "startLine": 92,
+        "startChar": 21,
+        "endLine": 92,
+        "endChar": 26
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66bd98c9_5f2f9e0a",
+        "filename": "api/rs_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 677,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "Is there a way to deprecate specific values?\n\nAlso the USAGE_IO and USAGE_SHARED are missing.",
+      "range": {
+        "startLine": 674,
+        "startChar": 0,
+        "endLine": 677,
+        "endChar": 58
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66bd98c9_7f245a2c",
+        "filename": "api/rs_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 698,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "Should be in graphics",
+      "range": {
+        "startLine": 684,
+        "startChar": 5,
+        "endLine": 698,
+        "endChar": 4
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66bd98c9_9f293606",
+        "filename": "api/rs_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 834,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-17T22:56:18Z",
+      "side": 1,
+      "message": "should be in graphics",
+      "range": {
+        "startLine": 771,
+        "startChar": 1,
+        "endLine": 834,
+        "endChar": 4
+      },
+      "revId": "02da4061b518e244d9f83643d4682a4144abdc61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
