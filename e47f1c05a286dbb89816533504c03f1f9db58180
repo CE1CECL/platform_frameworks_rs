@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "66259842_3045f104",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-20T23:46:07Z",
+      "side": 1,
+      "message": "We can\u0027t.  In some case, we want to generate two #endif, one for the version, one for the size.",
+      "parentUuid": "66259842_998d1b37",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "66259842_f998cf79",
         "filename": "api/GenerateHeaderFiles.cpp",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2015-03-20T19:01:12Z",
       "side": 1,
       "message": "Can intSize be \u003c\u003d 0?",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "46825452_23a7f20b",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-20T23:46:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66259842_f998cf79",
       "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
