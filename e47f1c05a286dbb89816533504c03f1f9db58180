@@ -156,6 +156,24 @@
       "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a69cf0d8_ed55c556",
+        "filename": "api/Utilities.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-20T23:47:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "66259842_d6184233",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
