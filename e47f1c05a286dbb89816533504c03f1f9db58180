@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "66259842_998d1b37",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-20T19:01:12Z",
+      "side": 1,
+      "message": "It seems that this if and the one below can be merged",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66259842_f998cf79",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-20T19:01:12Z",
+      "side": 1,
+      "message": "Can intSize be \u003c\u003d 0?",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "46825452_fc6e767e",
+        "filename": "api/Specification.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-20T19:01:12Z",
+      "side": 1,
+      "message": "These parameter names i1, i2, i3, and i4 are not meainingful. Consider rename or add some comments, or both.",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66259842_d6e7e2d8",
+        "filename": "api/Utilities.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-20T19:01:12Z",
+      "side": 1,
+      "message": "Why not keep this increment operation as part of the for statement above?",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66259842_d6184233",
+        "filename": "api/Utilities.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-20T19:01:12Z",
+      "side": 1,
+      "message": "s/fo/of/",
+      "revId": "e47f1c05a286dbb89816533504c03f1f9db58180",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
