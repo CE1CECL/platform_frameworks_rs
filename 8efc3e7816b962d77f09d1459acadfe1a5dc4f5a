@@ -46,6 +46,46 @@
       "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "66259842_72693122",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-03-20T21:13:23Z",
+      "side": 1,
+      "message": "I saw some of existing .rs files have copyright info, some don\u0027t. Not sure if we need to add it?",
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "46825452_beb0de42",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-03-20T21:13:23Z",
+      "side": 1,
+      "message": "does it do anything here?",
+      "range": {
+        "startLine": 3,
+        "startChar": 8,
+        "endLine": 3,
+        "endChar": 21
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
