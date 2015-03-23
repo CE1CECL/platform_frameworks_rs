@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "a6731093_58110155",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-23T23:45:07Z",
+      "side": 1,
+      "message": "It\u0027s better to avoid abbreviations.  So I\u0027d use UT_script_group2_...",
+      "range": {
+        "startLine": 87,
+        "startChar": 26,
+        "endLine": 87,
+        "endChar": 42
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86728c8f_379532bb",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_gatherscatter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-23T23:45:07Z",
+      "side": 1,
+      "message": "I would not have all the values be the same.  Maybe * 70 + 1/2/3/?",
+      "range": {
+        "startLine": 43,
+        "startChar": 33,
+        "endLine": 43,
+        "endChar": 34
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86728c8f_171756cd",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_gatherscatter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-23T23:45:07Z",
+      "side": 1,
+      "message": "Please add documentation of how the test works.",
+      "range": {
+        "startLine": 58,
+        "startChar": 21,
+        "endLine": 58,
+        "endChar": 28
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "012da676_cbdfe986",
         "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_pointwise.java",
         "patchSetId": 2
@@ -82,6 +151,92 @@
         "startChar": 8,
         "endLine": 3,
         "endChar": 21
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6731093_b8985579",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-23T23:45:07Z",
+      "side": 1,
+      "message": "Don\u0027t use tabs, use spaces.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6731093_38852509",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-23T23:45:07Z",
+      "side": 1,
+      "message": "\"doubble\" is mispelled.  Should be \"double\"",
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86728c8f_77616a7e",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/increment.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-23T23:45:07Z",
+      "side": 1,
+      "message": "We prefer the use of RS_KERNEL",
+      "range": {
+        "startLine": 5,
+        "startChar": 5,
+        "endLine": 5,
+        "endChar": 18
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86728c8f_370372c7",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/increment.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-23T23:45:07Z",
+      "side": 1,
+      "message": "Don\u0027t use tabs, use spaces.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
       },
       "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
