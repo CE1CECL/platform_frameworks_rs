@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "23eb9264_55da4c9f",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-24T21:56:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c3fb9632_c7823401",
+      "range": {
+        "startLine": 111,
+        "startChar": 10,
+        "endLine": 111,
+        "endChar": 16
+      },
+      "revId": "3defdd8529ec7f6fb4b5096068f8783e5c759e46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3f6a249_0382529b",
         "filename": "api/Specification.h",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2015-03-24T20:23:19Z",
       "side": 1,
       "message": "Return references instead of copies?",
+      "range": {
+        "startLine": 487,
+        "startChar": 0,
+        "endLine": 493,
+        "endChar": 5
+      },
+      "revId": "3defdd8529ec7f6fb4b5096068f8783e5c759e46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3f6a249_46c983a5",
+        "filename": "api/Specification.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-24T21:56:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a3f6a249_0382529b",
       "range": {
         "startLine": 487,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "a3f6a249_e6d76f42",
+        "filename": "api/Specification.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 497,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-24T21:56:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c3fb9632_07413c16",
+      "range": {
+        "startLine": 497,
+        "startChar": 24,
+        "endLine": 497,
+        "endChar": 34
+      },
+      "revId": "3defdd8529ec7f6fb4b5096068f8783e5c759e46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "23eb9264_ca7b57b9",
         "filename": "api/Specification.h",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2015-03-24T20:23:19Z",
       "side": 1,
       "message": "false?",
+      "range": {
+        "startLine": 498,
+        "startChar": 21,
+        "endLine": 498,
+        "endChar": 25
+      },
+      "revId": "3defdd8529ec7f6fb4b5096068f8783e5c759e46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "23eb9264_1568441c",
+        "filename": "api/Specification.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-03-24T21:56:53Z",
+      "side": 1,
+      "message": "I changed the comment and function name to be more clear.",
+      "parentUuid": "23eb9264_ca7b57b9",
       "range": {
         "startLine": 498,
         "startChar": 21,
