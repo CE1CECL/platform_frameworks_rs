@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "435fa627_ca08e3da",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6731093_58110155",
+      "range": {
+        "startLine": 87,
+        "startChar": 26,
+        "endLine": 87,
+        "endChar": 42
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86728c8f_379532bb",
         "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_gatherscatter.java",
         "patchSetId": 2
@@ -48,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "c3fb9632_a564bdcf",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_gatherscatter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86728c8f_379532bb",
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86728c8f_171756cd",
         "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_gatherscatter.java",
         "patchSetId": 2
@@ -65,6 +107,24 @@
         "endLine": 58,
         "endChar": 28
       },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c3fb9632_e5cd25e1",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_sg2_gatherscatter.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86728c8f_171756cd",
       "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -135,6 +195,24 @@
     },
     {
       "key": {
+        "uuid": "435fa627_cada23eb",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "added copyright info to all new files",
+      "parentUuid": "66259842_72693122",
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "46825452_beb0de42",
         "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
         "patchSetId": 2
@@ -146,6 +224,30 @@
       "writtenOn": "2015-03-20T21:13:23Z",
       "side": 1,
       "message": "does it do anything here?",
+      "range": {
+        "startLine": 3,
+        "startChar": 8,
+        "endLine": 3,
+        "endChar": 21
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "435fa627_aae7efac",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "46825452_beb0de42",
       "range": {
         "startLine": 3,
         "startChar": 8,
@@ -181,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "c3fb9632_e5bd25a7",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a6731093_b8985579",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a6731093_38852509",
         "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
         "patchSetId": 2
@@ -192,6 +318,24 @@
       "writtenOn": "2015-03-23T23:45:07Z",
       "side": 1,
       "message": "\"doubble\" is mispelled.  Should be \"double\"",
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a6731093_fbcf275a",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/doubble.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "Intentionally use doubble, sincle double is a reserved keyword. I renamed the kernel and the file to avoid the exact word all together.",
+      "parentUuid": "a6731093_38852509",
       "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -221,6 +365,30 @@
     },
     {
       "key": {
+        "uuid": "c3fb9632_28ce44af",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/increment.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86728c8f_77616a7e",
+      "range": {
+        "startLine": 5,
+        "startChar": 5,
+        "endLine": 5,
+        "endChar": 18
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86728c8f_370372c7",
         "filename": "java/tests/RsTest/src/com/android/rs/test/increment.rs",
         "patchSetId": 2
@@ -232,6 +400,30 @@
       "writtenOn": "2015-03-23T23:45:07Z",
       "side": 1,
       "message": "Don\u0027t use tabs, use spaces.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "8efc3e7816b962d77f09d1459acadfe1a5dc4f5a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3f6a249_3f5c3a80",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/increment.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-25T00:24:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "86728c8f_370372c7",
       "range": {
         "startLine": 7,
         "startChar": 0,
