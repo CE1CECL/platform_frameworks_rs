@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c352b622_033f013a",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-26T00:57:28Z",
+      "side": 1,
+      "message": "Why is this better as a char*?",
+      "range": {
+        "startLine": 236,
+        "startChar": 14,
+        "endLine": 236,
+        "endChar": 20
+      },
+      "revId": "672ee5dedabcdcd577dc547912f26b15329c9774",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
