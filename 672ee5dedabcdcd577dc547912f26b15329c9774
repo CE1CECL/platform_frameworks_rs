@@ -22,6 +22,30 @@
       "revId": "672ee5dedabcdcd577dc547912f26b15329c9774",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "831efe57_1427346a",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 236,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-26T01:11:28Z",
+      "side": 1,
+      "message": "The callsite relied on implicit type conversion from char * to string for this parameter.  The temporary string got deleted and we ended with garbage in \u0027args\u0027.\n\nI guess I can also explicitly create a string at the caller and pass that.  I\u0027ll do that so these parameters are consistent.",
+      "parentUuid": "c352b622_033f013a",
+      "range": {
+        "startLine": 236,
+        "startChar": 14,
+        "endLine": 236,
+        "endChar": 20
+      },
+      "revId": "672ee5dedabcdcd577dc547912f26b15329c9774",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
