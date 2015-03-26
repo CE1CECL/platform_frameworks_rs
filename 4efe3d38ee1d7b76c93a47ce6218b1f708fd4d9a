@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43d246e8_d2c3e4b5",
+        "filename": "rsContext.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 732,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-03-26T20:09:41Z",
+      "side": 1,
+      "message": "Typo",
+      "range": {
+        "startLine": 732,
+        "startChar": 19,
+        "endLine": 732,
+        "endChar": 24
+      },
+      "revId": "4efe3d38ee1d7b76c93a47ce6218b1f708fd4d9a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
