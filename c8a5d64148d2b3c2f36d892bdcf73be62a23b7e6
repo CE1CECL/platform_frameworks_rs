@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "63758ab8_42d94cf7",
+        "filename": "rsClosure.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-26T23:18:20Z",
+      "side": 1,
+      "message": "sysref",
+      "range": {
+        "startLine": 28,
+        "startChar": 7,
+        "endLine": 28,
+        "endChar": 17
+      },
+      "revId": "c8a5d64148d2b3c2f36d892bdcf73be62a23b7e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a37b02ac_29fc3585",
+        "filename": "rsScriptGroup2.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-03-26T23:18:20Z",
+      "side": 1,
+      "message": "This probably should be a system ref. \n\nIf the reference is held internally by cpp code, its a sys ref.  If its passed to java/cpp API then its a user ref.",
+      "range": {
+        "startLine": 14,
+        "startChar": 11,
+        "endLine": 14,
+        "endChar": 21
+      },
+      "revId": "c8a5d64148d2b3c2f36d892bdcf73be62a23b7e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
