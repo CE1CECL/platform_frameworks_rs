@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "834c3e8c_99ca47c6",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-26T01:24:24Z",
+      "side": 1,
+      "message": "I guess this is the culprit. We should really be passing down a stable std::string for this.",
+      "range": {
+        "startLine": 288,
+        "startChar": 34,
+        "endLine": 288,
+        "endChar": 46
+      },
+      "revId": "2fa8a238dd69afebdeb757adcb1d674043d78e32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c352b622_c6f0d7e0",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-03-26T01:24:24Z",
+      "side": 1,
+      "message": "Btw, we really suck at naming consistency (camelCase versus underscores). This looks good to me, though.",
+      "range": {
+        "startLine": 353,
+        "startChar": 64,
+        "endLine": 353,
+        "endChar": 74
+      },
+      "revId": "2fa8a238dd69afebdeb757adcb1d674043d78e32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
