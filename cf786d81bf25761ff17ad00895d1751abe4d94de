@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "63758ab8_0bde08e1",
+        "filename": "rsClosure.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-03-27T18:28:21Z",
+      "side": 1,
+      "message": "I don\u0027t understand why you didn\u0027t change this to incSysRef.  Is this because you are returning the object back to Java?\n\nLGTM otherwise.",
+      "revId": "cf786d81bf25761ff17ad00895d1751abe4d94de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
