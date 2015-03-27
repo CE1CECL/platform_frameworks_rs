@@ -16,6 +16,24 @@
       "revId": "cf786d81bf25761ff17ad00895d1751abe4d94de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63758ab8_41b621f1",
+        "filename": "rsClosure.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-27T20:23:38Z",
+      "side": 1,
+      "message": "Yes, this is returned to java.\nJava class BaseObj -- which is the super class of Java class Closure that wraps this -- has a finalizer that will decUserRef and delete it if the counter goes zero.",
+      "parentUuid": "63758ab8_0bde08e1",
+      "revId": "cf786d81bf25761ff17ad00895d1751abe4d94de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
