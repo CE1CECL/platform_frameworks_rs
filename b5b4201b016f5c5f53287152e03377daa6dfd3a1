@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "83143e89_aa6a0b5c",
+        "filename": "cpp/rsDispatch.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-03-30T23:58:39Z",
+      "side": 1,
+      "message": "I have a pending cl that changes this size_t* into int*.\nYou can leave a TODO here for me to update this later.",
+      "range": {
+        "startLine": 34,
+        "startChar": 178,
+        "endLine": 34,
+        "endChar": 184
+      },
+      "revId": "b5b4201b016f5c5f53287152e03377daa6dfd3a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
