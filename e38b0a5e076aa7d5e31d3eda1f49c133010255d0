@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a371421d_ee00aeba",
+        "filename": "rsDefines.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 425,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-04-01T20:51:46Z",
+      "side": 1,
+      "message": "Please assign this a hard value with room for changes in the base API",
+      "range": {
+        "startLine": 422,
+        "startChar": 0,
+        "endLine": 425,
+        "endChar": 2
+      },
+      "revId": "e38b0a5e076aa7d5e31d3eda1f49c133010255d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
