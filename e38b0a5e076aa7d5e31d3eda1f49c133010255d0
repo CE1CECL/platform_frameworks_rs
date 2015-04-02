@@ -22,6 +22,30 @@
       "revId": "e38b0a5e076aa7d5e31d3eda1f49c133010255d0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63de6a5c_d914be44",
+        "filename": "rsDefines.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 425,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-02T23:15:18Z",
+      "side": 1,
+      "message": "In all honesty, the previous ones should also have concrete values too. Everywhere else that we use enums, we enforce this style restriction.",
+      "parentUuid": "a371421d_ee00aeba",
+      "range": {
+        "startLine": 422,
+        "startChar": 0,
+        "endLine": 425,
+        "endChar": 2
+      },
+      "revId": "e38b0a5e076aa7d5e31d3eda1f49c133010255d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
