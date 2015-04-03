@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "23c4727c_0aa88353",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-04-03T23:12:52Z",
+      "side": 1,
+      "message": "Is this an appropriate description?  I think in our abstract model, the kernel is invoked once per point in the iteration space, and any number of these invocations can occur concurrently.  What terminology do we use to describe the way kernels are invoked on points in the iteration space?  If I read this description in a literal-minded way, it seems as if the kernel is invoked once and iterates (sequentially) over every point in the space.",
+      "range": {
+        "startLine": 50,
+        "startChar": 1,
+        "endLine": 51,
+        "endChar": 11
+      },
+      "revId": "6065a24957d04e21a73eabfac26b5148ed5b4b37",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "63f74ae2_e011fb8b",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-04-03T23:12:52Z",
+      "side": 1,
+      "message": "Why \"@\" on one function but not the other?",
+      "range": {
+        "startLine": 55,
+        "startChar": 23,
+        "endLine": 55,
+        "endChar": 53
+      },
+      "revId": "6065a24957d04e21a73eabfac26b5148ed5b4b37",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
