@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "63f74ae2_9b68761f",
+        "filename": "api/rs_object_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-04T00:19:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3bdfae6_01abc553",
+      "range": {
+        "startLine": 138,
+        "startChar": 75,
+        "endLine": 138,
+        "endChar": 84
+      },
+      "revId": "a938c30bf17d7089af8dacefc55e43d8f1838320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "63f74ae2_3b38629c",
         "filename": "scriptc/rs_object_types.rsh",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2015-04-03T23:59:42Z",
       "side": 1,
       "message": "Should say \"shared with\".  We support both directions of sharing.",
+      "range": {
+        "startLine": 153,
+        "startChar": 73,
+        "endLine": 153,
+        "endChar": 82
+      },
+      "revId": "a938c30bf17d7089af8dacefc55e43d8f1838320",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "23c4727c_0173c9e6",
+        "filename": "scriptc/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-04T00:19:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "63f74ae2_3b38629c",
       "range": {
         "startLine": 153,
         "startChar": 73,
