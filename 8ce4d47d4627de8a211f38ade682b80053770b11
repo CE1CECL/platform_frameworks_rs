@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a34222dc_fd620712",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-04-05T23:11:26Z",
+      "side": 1,
+      "message": "The ElementAt section looks fine to me.  But it is worth a closer look.",
+      "revId": "8ce4d47d4627de8a211f38ade682b80053770b11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a34222dc_5d721be3",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-04-05T23:11:26Z",
+      "side": 1,
+      "message": "I\u0027ve added a comment on why we need different signatures for 32-bit and 64-bit based on my understanding.  Please correct me if I am wrong.",
+      "revId": "8ce4d47d4627de8a211f38ade682b80053770b11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
