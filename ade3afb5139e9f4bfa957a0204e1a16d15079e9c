@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c34716eb_ec2a49a8",
+        "filename": "cpp/Element.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-04-06T22:36:45Z",
+      "side": 1,
+      "message": "we need a size_t length for any char*",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c34716eb_8c1ce595",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-04-06T22:36:45Z",
+      "side": 1,
+      "message": "length",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2320f22c_fcb0c5f5",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-04-06T22:36:45Z",
+      "side": 1,
+      "message": "length",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a34222dc_d5f2771b",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 1107,
+      "author": {
+        "id": 1017430
+      },
+      "writtenOn": "2015-04-06T22:36:45Z",
+      "side": 1,
+      "message": "need lengths for each string",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
