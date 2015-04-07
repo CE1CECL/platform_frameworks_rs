@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "23e3924b_2786be16",
+        "filename": "java/tests/ImageProcessing_jb/src/com/android/rs/image/ImageProcessingTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 354,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-04-07T21:39:55Z",
+      "side": 1,
+      "message": "Why is this commented out?",
+      "revId": "7f99c1635f74e83a3cf595780700d0e75936b60b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "23e3924b_475b0259",
+        "filename": "java/tests/ImageProcessing_jb/src/com/android/rs/image/threshold.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-04-07T21:39:55Z",
+      "side": 1,
+      "message": "We should typedef this to \"half\" in rs_types.rsh.",
+      "range": {
+        "startLine": 126,
+        "startChar": 13,
+        "endLine": 126,
+        "endChar": 21
+      },
+      "revId": "7f99c1635f74e83a3cf595780700d0e75936b60b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
