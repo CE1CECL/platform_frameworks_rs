@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2320f22c_ee4003f9",
+        "filename": "cpp/Element.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-07T02:06:22Z",
+      "side": 1,
+      "message": "Is that true? We can verify/compute on our own with strlen, and it is just as safe.",
+      "parentUuid": "c34716eb_ec2a49a8",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c34716eb_8c1ce595",
         "filename": "cpp/RenderScript.cpp",
         "patchSetId": 4
@@ -30,6 +48,24 @@
       "writtenOn": "2015-04-06T22:36:45Z",
       "side": 1,
       "message": "length",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a34222dc_d1da8613",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-07T02:06:22Z",
+      "side": 1,
+      "message": "Same question about the necessity here.",
+      "parentUuid": "c34716eb_8c1ce595",
       "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "a34222dc_11a54e7f",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-07T02:06:22Z",
+      "side": 1,
+      "message": "Same question. I think we only need to know the length of the name buffer if we are going to populate something on behalf of the user. If not, and this is a well-formed NULL-terminated C string, we don\u0027t need a length parameter. If we are worried about garbage coming in, we can enforce an upper bound on the size that we are willing to check here.",
+      "parentUuid": "2320f22c_fcb0c5f5",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a34222dc_d5f2771b",
         "filename": "cpp/rsCppStructs.h",
         "patchSetId": 4
@@ -64,6 +118,24 @@
       "writtenOn": "2015-04-06T22:36:45Z",
       "side": 1,
       "message": "need lengths for each string",
+      "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a34222dc_d1a7e684",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 1107,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-07T02:06:22Z",
+      "side": 1,
+      "message": "Again, I don\u0027t think we need this. We own/copied these strings reasonably, so we can recompute strlen() safely if necessary. I don\u0027t think there is any optimization to be done here either.",
+      "parentUuid": "a34222dc_d5f2771b",
       "revId": "ade3afb5139e9f4bfa957a0204e1a16d15079e9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
