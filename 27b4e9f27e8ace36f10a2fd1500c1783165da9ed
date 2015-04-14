@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0299e86_b0d3c289",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 406,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-04-14T17:13:29Z",
+      "side": 1,
+      "message": "It might also be safe to set mScriptObj to nullptr.  There is an exceptional return in line 420, and the destructor may then call dlclose again.\n\ndlclose decrements a handle\u0027s refcount and can lead to bad behavior if the same .so is dlopen-ed multiple times.  We don\u0027t do that right now, but it is better to be safe.",
+      "revId": "27b4e9f27e8ace36f10a2fd1500c1783165da9ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
