@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9033a6f4_870655a2",
+        "filename": "cpp/Element.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 409,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-04-14T00:00:25Z",
+      "side": 1,
+      "message": "fixed, should be size_t.",
+      "parentUuid": "b0242aae_3b52196b",
+      "range": {
+        "startLine": 409,
+        "startChar": 27,
+        "endLine": 409,
+        "endChar": 35
+      },
+      "revId": "086a6ee7f3542e240aa2e3bf07981705f46be452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0242aae_9ee57b25",
         "filename": "cpp/Element.cpp",
         "patchSetId": 9
@@ -36,6 +60,30 @@
       "writtenOn": "2015-04-13T23:08:50Z",
       "side": 1,
       "message": "As I noted above, this size_t isn\u0027t consistent with the uint32_t above. I am assuming that size_t is the correct thing here, since these are char*/size_t pairs.",
+      "range": {
+        "startLine": 450,
+        "startChar": 42,
+        "endLine": 450,
+        "endChar": 48
+      },
+      "revId": "086a6ee7f3542e240aa2e3bf07981705f46be452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0299e86_3fa44884",
+        "filename": "cpp/Element.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-04-14T00:00:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0242aae_9ee57b25",
       "range": {
         "startLine": 450,
         "startChar": 42,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "9033a6f4_670b69ac",
+        "filename": "cpp/Element.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-04-14T00:00:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0299e86_89f54a53",
+      "range": {
+        "startLine": 451,
+        "startChar": 89,
+        "endLine": 451,
+        "endChar": 97
+      },
+      "revId": "086a6ee7f3542e240aa2e3bf07981705f46be452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0242aae_5e1a73a5",
         "filename": "cpp/RenderScript.cpp",
         "patchSetId": 9
@@ -88,6 +160,24 @@
     },
     {
       "key": {
+        "uuid": "d0299e86_1fa98c5c",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-04-14T00:00:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0242aae_5e1a73a5",
+      "revId": "086a6ee7f3542e240aa2e3bf07981705f46be452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0299e86_690b3eac",
         "filename": "cpp/rsCppStructs.h",
         "patchSetId": 9
@@ -99,6 +189,24 @@
       "writtenOn": "2015-04-13T23:08:50Z",
       "side": 1,
       "message": "Again this is the same inconsistent uint32_t/size_t stuff.",
+      "revId": "086a6ee7f3542e240aa2e3bf07981705f46be452",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9033a6f4_a7283105",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 1140,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-04-14T00:00:25Z",
+      "side": 1,
+      "message": "yeah, this should be size_t. thanks for catching it.",
+      "parentUuid": "d0299e86_690b3eac",
       "revId": "086a6ee7f3542e240aa2e3bf07981705f46be452",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
