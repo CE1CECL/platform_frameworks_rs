@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "904c868c_27a0d418",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-04-14T16:26:50Z",
+      "side": 1,
+      "message": "Do you need to explicitly zero out the last byte of mChecksum somewhere?  I don\u0027t think member array elements are guaranteed to be zero initialized, but I might be wrong.",
+      "revId": "e58e8fb64acebd895ea018bae81535d2e5c8743e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "506daeeb_5df12fac",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-04-14T16:26:50Z",
+      "side": 1,
+      "message": "delete mExecutable and dlclose(mScriptObj)?",
+      "revId": "e58e8fb64acebd895ea018bae81535d2e5c8743e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
