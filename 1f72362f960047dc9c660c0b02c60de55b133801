@@ -16,6 +16,24 @@
       "revId": "1f72362f960047dc9c660c0b02c60de55b133801",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0299e86_a681454b",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-04-14T20:16:59Z",
+      "side": 1,
+      "message": "This works.  It is where I started to implement it before I realized I didn\u0027t have the extractor.",
+      "parentUuid": "10597645_77c31a3d",
+      "revId": "1f72362f960047dc9c660c0b02c60de55b133801",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
