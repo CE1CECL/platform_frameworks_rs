@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b07b4aac_d2ed2508",
+        "filename": "cpp/Type.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-04-15T21:00:37Z",
+      "side": 1,
+      "message": "We really need to return an error here.",
+      "range": {
+        "startLine": 193,
+        "startChar": 12,
+        "endLine": 193,
+        "endChar": 49
+      },
+      "revId": "ac63c2ae6a8c839cacab18423333607c834fe925",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
