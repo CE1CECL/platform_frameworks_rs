@@ -1,0 +1,244 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "904c868c_ca4ea7c8",
+        "filename": "java/tests/HelloComputeBLAS/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 16,
+        "endLine": 2,
+        "endChar": 20
+      },
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "506daeeb_43c86ca5",
+        "filename": "java/tests/HelloComputeBLAS/AndroidManifest.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 19,
+        "endLine": 2,
+        "endChar": 23
+      },
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "904c868c_aa4b6bb6",
+        "filename": "java/tests/HelloComputeBLAS/AndroidManifest.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "21 is definitely wrong for this. You should probably remove this line entirely.",
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "506daeeb_23c3f88b",
+        "filename": "java/tests/HelloComputeBLAS/res/layout/main.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 19,
+        "endLine": 2,
+        "endChar": 23
+      },
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "506daeeb_e3cc20bb",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/HelloComputeBLAS.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "904c868c_8a48afba",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/HelloComputeBLAS.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "whitespace",
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "904c868c_0dc859a4",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/HelloComputeBLAS.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "These dump routines look like they could be removed now.",
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "904c868c_6db90d0e",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/HelloComputeBLAS.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "I love HATS, but can this be something more related to the test?",
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "904c868c_4dbe51f8",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/blas.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10597645_e3fd0936",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/blas.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "It might be better to remove all of the rsDebug from this script.",
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "904c868c_2dc3158c",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/blas.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "Do we need this function at all? It seems like it is just here for you to debug your initial code.",
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10597645_63ea3975",
+        "filename": "java/tests/HelloComputeBLAS/src/com/example/android/rs/hellocomputeblas/mono.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-15T15:39:40Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "6e96e6fdd2338c92168022b2f3987aa591d71674",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
