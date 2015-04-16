@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d080bec6_f1485fbb",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-16T01:14:33Z",
+      "side": 1,
+      "message": ":\u003d",
+      "range": {
+        "startLine": 29,
+        "startChar": 9,
+        "endLine": 29,
+        "endChar": 10
+      },
+      "revId": "0ff4c30ce596edadb3d1ee5d7bdf828fdfd1d9c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907ac6a8_a0c4cfe3",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-16T01:14:33Z",
+      "side": 1,
+      "message": ":\u003d",
+      "range": {
+        "startLine": 31,
+        "startChar": 9,
+        "endLine": 31,
+        "endChar": 10
+      },
+      "revId": "0ff4c30ce596edadb3d1ee5d7bdf828fdfd1d9c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
