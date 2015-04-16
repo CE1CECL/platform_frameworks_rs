@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "907ac6a8_4304dbcf",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-16T21:49:43Z",
+      "side": 1,
+      "message": "Switch to Vector.",
+      "revId": "35fe27602282f06e1a1a0ca757a3a2328b1cd301",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
