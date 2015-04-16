@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "10dc16fc_a4c29aa0",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-16T20:46:16Z",
+      "side": 1,
+      "message": "I understand why \"1\" works here, but couldn\u0027t we look at and use the launch option dimensions to drive this better? With a 1 here, the rsMin below will always make a slice size of 1.",
+      "revId": "832cc1e8d674fc891145ec48698f8c2023e78897",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d080bec6_b82de315",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 552,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-16T20:46:16Z",
+      "side": 1,
+      "message": "We need to clearly document that allocation-less launches only occur in x and y.",
+      "revId": "832cc1e8d674fc891145ec48698f8c2023e78897",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "907ac6a8_ad8b6071",
+        "filename": "java/tests/ImageProcessing_jb/src/com/android/rs/image/Histogram.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-16T20:46:16Z",
+      "side": 1,
+      "message": "Is this really needed here?",
+      "revId": "832cc1e8d674fc891145ec48698f8c2023e78897",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
