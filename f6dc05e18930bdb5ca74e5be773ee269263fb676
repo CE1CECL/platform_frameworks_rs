@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d06c3e17_000cc73c",
+        "filename": "driver/rsdCore.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-04-20T17:12:37Z",
+      "side": 0,
+      "message": "Contrary to the commit message, this is not a typedef.",
+      "range": {
+        "startLine": 54,
+        "startChar": 5,
+        "endLine": 54,
+        "endChar": 21
+      },
+      "revId": "f6dc05e18930bdb5ca74e5be773ee269263fb676",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
