@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0d99e70_512316d4",
+        "filename": "api/GenerateDocumentation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-24T23:49:43Z",
+      "side": 1,
+      "message": "We should really consider if it is worth putting this content in a file to be shared with other projects that potentially want to reuse it. Although we might be the only customer like this, it might be easier to maintain that way (for making small updates).",
+      "revId": "2217eb7b12e598e5b435a732207647918c171560",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
