@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0d99e70_689166ca",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-28T23:04:51Z",
+      "side": 1,
+      "message": "This naming convention is terrible, since our documented header names here show these as \"arrayStart\", \"array1Start\", ..., \"array3Start\". Numbering 2-4 internally just means we are going to mess this up in the future.",
+      "range": {
+        "startLine": 615,
+        "startChar": 65,
+        "endLine": 615,
+        "endChar": 76
+      },
+      "revId": "80afd424b02291e6f088cab2961537c7ba1ee2a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
