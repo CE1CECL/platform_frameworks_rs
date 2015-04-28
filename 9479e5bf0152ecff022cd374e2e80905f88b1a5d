@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f0f222e5_8ad48c3b",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-04-28T23:13:02Z",
+      "side": 1,
+      "message": "this is ok for a fix.\nbut we got to clean this up by avoiding memcpy with a magic size. probably leave a todo here?",
+      "range": {
+        "startLine": 200,
+        "startChar": 28,
+        "endLine": 200,
+        "endChar": 29
+      },
+      "revId": "9479e5bf0152ecff022cd374e2e80905f88b1a5d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
