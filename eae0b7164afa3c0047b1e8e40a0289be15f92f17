@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "d0d99e70_c8b3ba79",
+        "filename": "api/rs_allocation_data.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0f222e5_360bcc5f",
+      "range": {
+        "startLine": 115,
+        "startChar": 61,
+        "endLine": 115,
+        "endChar": 68
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0d99e70_88093261",
         "filename": "api/rs_math.spec",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "towards",
+      "range": {
+        "startLine": 44,
+        "startChar": 53,
+        "endLine": 44,
+        "endChar": 59
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0f222e5_d6e1204e",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0d99e70_88093261",
       "range": {
         "startLine": 44,
         "startChar": 53,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "b0d42a38_bac1cc2f",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0d99e70_6806064f",
+      "range": {
+        "startLine": 47,
+        "startChar": 47,
+        "endLine": 47,
+        "endChar": 53
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0d42a38_26102801",
         "filename": "api/rs_object_info.spec",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "Allocation\n\nI always prefer to see our actual types capitalized (like they are in the APIs). It helps prevent some ambiguity, particularly for words like \"Type\".",
+      "range": {
+        "startLine": 39,
+        "startChar": 21,
+        "endLine": 39,
+        "endChar": 31
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0d99e70_08a0a218",
+        "filename": "api/rs_object_info.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d42a38_26102801",
       "range": {
         "startLine": 39,
         "startChar": 21,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "f0f222e5_b6ee9c33",
+        "filename": "api/rs_object_info.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d42a38_4641f4f7",
+      "range": {
+        "startLine": 57,
+        "startChar": 15,
+        "endLine": 57,
+        "endChar": 26
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f0f222e5_56aad07f",
         "filename": "api/rs_object_info.spec",
         "patchSetId": 1
@@ -128,6 +248,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "Allocation. Perhaps we should fix these in a follow-up change, unless you want to just search/replace for them.",
+      "range": {
+        "startLine": 73,
+        "startChar": 8,
+        "endLine": 73,
+        "endChar": 18
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0d99e70_881ff2e0",
+        "filename": "api/rs_object_info.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0f222e5_56aad07f",
       "range": {
         "startLine": 73,
         "startChar": 8,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "b0d42a38_5a20a852",
+        "filename": "api/rs_object_info.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d42a38_c65f24bf",
+      "range": {
+        "startLine": 281,
+        "startChar": 45,
+        "endLine": 281,
+        "endChar": 52
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0d99e70_08cd4266",
         "filename": "api/rs_object_types.spec",
         "patchSetId": 1
@@ -174,6 +342,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "value.",
+      "range": {
+        "startLine": 122,
+        "startChar": 50,
+        "endLine": 122,
+        "endChar": 51
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0d99e70_68ce06e0",
+        "filename": "api/rs_object_types.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0d99e70_08cd4266",
       "range": {
         "startLine": 122,
         "startChar": 50,
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "f0f222e5_16632841",
+        "filename": "api/rs_object_types.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0f222e5_560c103d",
+      "range": {
+        "startLine": 123,
+        "startChar": 53,
+        "endLine": 123,
+        "endChar": 54
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0d42a38_06988cf0",
         "filename": "api/rs_object_types.spec",
         "patchSetId": 1
@@ -220,6 +436,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "a",
+      "range": {
+        "startLine": 142,
+        "startChar": 44,
+        "endLine": 142,
+        "endChar": 46
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0d99e70_48fa2af5",
+        "filename": "api/rs_object_types.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d42a38_06988cf0",
       "range": {
         "startLine": 142,
         "startChar": 44,
@@ -255,6 +495,30 @@
     },
     {
       "key": {
+        "uuid": "f0f222e5_f657845a",
+        "filename": "api/rs_vector_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d42a38_26c828d4",
+      "range": {
+        "startLine": 30,
+        "startChar": 53,
+        "endLine": 30,
+        "endChar": 59
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f0f222e5_768a74ed",
         "filename": "api/rs_vector_math.spec",
         "patchSetId": 1
@@ -266,6 +530,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "towards",
+      "range": {
+        "startLine": 33,
+        "startChar": 47,
+        "endLine": 33,
+        "endChar": 53
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0d99e70_a8ebce23",
+        "filename": "api/rs_vector_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0f222e5_768a74ed",
       "range": {
         "startLine": 33,
         "startChar": 47,
@@ -301,6 +589,30 @@
     },
     {
       "key": {
+        "uuid": "d0d99e70_48a58a02",
+        "filename": "scriptc/rs_math.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0d99e70_e8a3167c",
+      "range": {
+        "startLine": 46,
+        "startChar": 55,
+        "endLine": 46,
+        "endChar": 61
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f0f222e5_364e2c4e",
         "filename": "scriptc/rs_math.rsh",
         "patchSetId": 1
@@ -324,6 +636,30 @@
     },
     {
       "key": {
+        "uuid": "d0d99e70_28aa3ed5",
+        "filename": "scriptc/rs_math.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0f222e5_364e2c4e",
+      "range": {
+        "startLine": 49,
+        "startChar": 49,
+        "endLine": 49,
+        "endChar": 55
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b0d42a38_06b76c36",
         "filename": "scriptc/rs_object_info.rsh",
         "patchSetId": 1
@@ -335,6 +671,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "Allocation",
+      "range": {
+        "startLine": 44,
+        "startChar": 25,
+        "endLine": 44,
+        "endChar": 35
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0f222e5_6ab9680e",
+        "filename": "scriptc/rs_object_info.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d42a38_06b76c36",
       "range": {
         "startLine": 44,
         "startChar": 25,
@@ -381,6 +741,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "Allocation",
+      "range": {
+        "startLine": 138,
+        "startChar": 60,
+        "endLine": 138,
+        "endChar": 70
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0d99e70_e85c3681",
+        "filename": "scriptc/rs_object_info.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0f222e5_36c98c2d",
       "range": {
         "startLine": 138,
         "startChar": 60,
@@ -450,6 +834,30 @@
       "writtenOn": "2015-04-28T22:54:38Z",
       "side": 1,
       "message": "Allocation",
+      "range": {
+        "startLine": 146,
+        "startChar": 31,
+        "endLine": 146,
+        "endChar": 41
+      },
+      "revId": "eae0b7164afa3c0047b1e8e40a0289be15f92f17",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b0d42a38_da3378a0",
+        "filename": "scriptc/rs_object_info.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-04-28T23:16:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d42a38_1a1a20a5",
       "range": {
         "startLine": 146,
         "startChar": 31,
