@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "70f8f2fa_d3622a86",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-04-30T21:20:13Z",
+      "side": 1,
+      "message": "I believe that RS_SERVER didn\u0027t ever depend on libcutils, but I could be wrong.",
+      "revId": "75bc4920e7542fde93fa9307d7fe07e9ca06b086",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
