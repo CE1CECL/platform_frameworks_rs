@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d407d41_b6d87018",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-05-06T16:29:35Z",
+      "side": 1,
+      "message": "We should skip this check for compat lib.  In the corresponding libbcc patch, bcc_compat skips the new pass (and rightly so - no need to bloat the compat lib apks with these symbols).",
+      "revId": "8409d6414dd4a42aa59779fcfe9fce18648cb135",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d36f5df_b5798ac1",
+        "filename": "cpu_ref/rsCpuExecutable.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-05-06T16:29:35Z",
+      "side": 1,
+      "message": "nullptr checks here?  Calling these functions from the support library path will fail fast and early, but it wouldn\u0027t hurt having those checks.",
+      "revId": "8409d6414dd4a42aa59779fcfe9fce18648cb135",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
