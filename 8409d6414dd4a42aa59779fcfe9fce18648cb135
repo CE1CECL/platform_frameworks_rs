@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8d1e2d58_5efa6289",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 547,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-05-06T16:51:35Z",
+      "side": 1,
+      "message": "Never mind my comments.  I misread the \u0027else\u0027 path as an exceptional path.  It just has a logging call, so everything should work as expected even if the new symbols are not found.",
+      "parentUuid": "0d407d41_b6d87018",
+      "revId": "8409d6414dd4a42aa59779fcfe9fce18648cb135",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d36f5df_b5798ac1",
         "filename": "cpu_ref/rsCpuExecutable.h",
         "patchSetId": 2
