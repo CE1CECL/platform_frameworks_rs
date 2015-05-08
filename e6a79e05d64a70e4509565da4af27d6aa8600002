@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d1e2d58_4d39564f",
+        "filename": "rsContext.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-05-08T16:55:31Z",
+      "side": 1,
+      "message": "A flag enabled at context create requires a developer to recompile their app to enable debugging.  I wonder if keying off a system property (say debug.rs.wait-for-debugger) is more appropriate.  \n\nThat said, we can use a flag here and enable it in Renderscript.java:internalCreate (https://android-review.googlesource.com/#/c/149920/1/rs/java/android/renderscript/RenderScript.java) by reading the appropriate property.",
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
