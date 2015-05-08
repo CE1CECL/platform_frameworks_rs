@@ -2,6 +2,46 @@
   "comments": [
     {
       "key": {
+        "uuid": "8d1e2d58_888bdc70",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-05-08T17:42:47Z",
+      "side": 1,
+      "message": "Is this supposed to be \"twice the last valid flag\"?",
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d1e2d58_a888d875",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-05-08T17:42:47Z",
+      "side": 1,
+      "message": "Would be good to have a comment giving semantics.",
+      "range": {
+        "startLine": 84,
+        "startChar": 5,
+        "endLine": 84,
+        "endChar": 23
+      },
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_4d39564f",
         "filename": "rsContext.cpp",
         "patchSetId": 1
