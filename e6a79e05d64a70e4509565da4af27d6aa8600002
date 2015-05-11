@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "0d679d0f_55757b76",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-05-11T17:53:27Z",
+      "side": 1,
+      "message": "I don\u0027t think gerrit marked it as a new flag -- but it does mark the end-of-line comma as new :-)\n\nMy point was that if this is supposed to be \"twice the last valid flag\" then its value ought to change when a new flag is added, as you are doing.  (Whether your flag should have value 4 or 8 is a separate question.)\n\nI have some confusion about RSInitFlags versus RsContextFlags.  Can you explain?",
+      "parentUuid": "cd290587_e8d84ff2",
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_a888d875",
         "filename": "cpp/rsCppStructs.h",
         "patchSetId": 1
@@ -131,6 +149,23 @@
       "side": 1,
       "message": "Thanks for the feedback, I agree, it would be better if the developer doesn\u0027t have to recompile their application just for the debug hook. Like you say we can change that at a later date.",
       "parentUuid": "8d1e2d58_0dbebe0f",
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d70e1c2_6cd796c5",
+        "filename": "rsContext.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-05-11T17:53:27Z",
+      "side": 1,
+      "message": "Global variables always make me nervous.  This cannot be made part of some existing object?",
       "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
