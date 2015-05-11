@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "cd290587_837d2c6c",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1072765
+      },
+      "writtenOn": "2015-05-11T18:16:45Z",
+      "side": 1,
+      "message": "My understanding is that the RSInitFlags are part of the C++ API while the RsContextFlags are the internal flags for use with the implementation. I wasn\u0027t sure if RsContextFlags are exposed to the developer while I noticed that the RSInitFlags are used in some of the native tests, like this:(https://android.googlesource.com/platform/frameworks/rs/+/master/tests/latency/latency.cpp). Will change the value of the MAX flag.",
+      "parentUuid": "0d679d0f_55757b76",
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_a888d875",
         "filename": "cpp/rsCppStructs.h",
         "patchSetId": 1
