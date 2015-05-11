@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "cd290587_e8d84ff2",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1072765
+      },
+      "writtenOn": "2015-05-11T15:02:27Z",
+      "side": 1,
+      "message": "Not sure why git marked that as a new flag as it is present in the original file. One issue I noticed, here 0x4 is the MAX flag while in the Java API 0x4 is assigned to  CREATE_FLAG_LOW_POWER which leaves me with 0x8 in the Java API but that would leave a gap here.",
+      "parentUuid": "8d1e2d58_888bdc70",
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d1e2d58_a888d875",
         "filename": "cpp/rsCppStructs.h",
         "patchSetId": 1
@@ -30,6 +48,30 @@
       "writtenOn": "2015-05-08T17:42:47Z",
       "side": 1,
       "message": "Would be good to have a comment giving semantics.",
+      "range": {
+        "startLine": 84,
+        "startChar": 5,
+        "endLine": 84,
+        "endChar": 23
+      },
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd290587_28cd3705",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1072765
+      },
+      "writtenOn": "2015-05-11T15:02:27Z",
+      "side": 1,
+      "message": "Added: ///\u003c Kernel execution will hold to give time for a debugger to be attached",
+      "parentUuid": "8d1e2d58_a888d875",
       "range": {
         "startLine": 84,
         "startChar": 5,
@@ -71,6 +113,24 @@
       "side": 1,
       "message": "Stephen, you don\u0027t have to update this CL to read off a system property.  Detecting debugger in the Java side and passing a flag at context create is also viable.  Let\u0027s leave this CL as-is for testing purposes while we brainstorm for alternate solutions.",
       "parentUuid": "8d1e2d58_4d39564f",
+      "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad24d1ad_a71a76ed",
+        "filename": "rsContext.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 490,
+      "author": {
+        "id": 1072765
+      },
+      "writtenOn": "2015-05-11T15:02:27Z",
+      "side": 1,
+      "message": "Thanks for the feedback, I agree, it would be better if the developer doesn\u0027t have to recompile their application just for the debug hook. Like you say we can change that at a later date.",
+      "parentUuid": "8d1e2d58_0dbebe0f",
       "revId": "e6a79e05d64a70e4509565da4af27d6aa8600002",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
