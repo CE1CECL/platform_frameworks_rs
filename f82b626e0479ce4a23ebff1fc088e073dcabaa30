@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2d338121_c355bd23",
+        "filename": "cpp/Allocation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-05-12T21:23:59Z",
+      "side": 1,
+      "message": "I don\u0027t think we want this in the public Java API.  \n\nI\u0027m open to a better way to restrict this on the C++ side.",
+      "parentUuid": "2d338121_8ae58fd5",
+      "range": {
+        "startLine": 52,
+        "startChar": 19,
+        "endLine": 52,
+        "endChar": 42
+      },
+      "revId": "f82b626e0479ce4a23ebff1fc088e073dcabaa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad3e91ea_d1a114a6",
         "filename": "driver/rsdCore.cpp",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "2d338121_e36f21f7",
+        "filename": "driver/rsdCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-05-12T21:23:59Z",
+      "side": 1,
+      "message": "No, a non-vendor driver will not implement this API.",
+      "parentUuid": "ad3e91ea_d1a114a6",
+      "range": {
+        "startLine": 106,
+        "startChar": 27,
+        "endLine": 106,
+        "endChar": 34
+      },
+      "revId": "f82b626e0479ce4a23ebff1fc088e073dcabaa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd43c57f_074dfcc9",
         "filename": "rsAllocation.cpp",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2015-05-12T01:29:34Z",
       "side": 1,
       "message": "Are we intentionally making this a nullptr instead of \u0027ptr\"? (to protect data from external HW storage from getPointer()?)",
+      "range": {
+        "startLine": 77,
+        "startChar": 65,
+        "endLine": 77,
+        "endChar": 72
+      },
+      "revId": "f82b626e0479ce4a23ebff1fc088e073dcabaa30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad3e91ea_1fec1508",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-05-12T21:23:59Z",
+      "side": 1,
+      "message": "Yes, The reason is it will carry vendor defined payload.  If we pass it as a user data store it will then get used as such and deleted.  In practice its probably a handle to a zero-copy buffer and not an allocation.",
+      "parentUuid": "cd43c57f_074dfcc9",
       "range": {
         "startLine": 77,
         "startChar": 65,
