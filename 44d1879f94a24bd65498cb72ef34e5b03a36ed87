@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cd43c57f_e57f2525",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-05-12T17:49:21Z",
+      "side": 1,
+      "message": "Probably worthwhile indicating why 4 is skipped.",
+      "range": {
+        "startLine": 83,
+        "startChar": 5,
+        "endLine": 83,
+        "endChar": 28
+      },
+      "revId": "44d1879f94a24bd65498cb72ef34e5b03a36ed87",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
