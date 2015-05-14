@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8dc2ad55_7d7b8b3b",
+        "filename": "rsContext.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-14T17:12:02Z",
+      "side": 1,
+      "message": "It\u0027s",
+      "range": {
+        "startLine": 50,
+        "startChar": 3,
+        "endLine": 50,
+        "endChar": 6
+      },
+      "revId": "4a07ae0aa211925fb771e6128e97bdf948846df8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
