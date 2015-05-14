@@ -16,6 +16,24 @@
       "revId": "b691c64e3a0212e6050771e7dc6bd539f44126d8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad885137_308226d9",
+        "filename": "rsContext.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1072765
+      },
+      "writtenOn": "2015-05-14T17:02:27Z",
+      "side": 1,
+      "message": "Primarily for simplicity. The debugger can just lookup the global and flip the value while making it a context specific flag means that the debugger needs to know the type makeup in advance Doing it this way also allows us to attach a debugger *before* the context is initialized and helps maintenance wise as the flag is independent of any possible internal structural changes. Will add a comment.",
+      "parentUuid": "6dbd79c9_d9367361",
+      "revId": "b691c64e3a0212e6050771e7dc6bd539f44126d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
