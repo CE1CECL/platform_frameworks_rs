@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6dbd79c9_d9367361",
+        "filename": "rsContext.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-14T16:24:29Z",
+      "side": 1,
+      "message": "I understand that this is for the debugger to poke later, but wouldn\u0027t a function to modify a context-specific flag be better? If not, can you add a comment in the code for why we are doing it this way (so that it is obvious why this is not part of the Context object today).",
+      "revId": "b691c64e3a0212e6050771e7dc6bd539f44126d8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
