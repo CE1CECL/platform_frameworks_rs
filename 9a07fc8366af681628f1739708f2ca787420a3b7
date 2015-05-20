@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d8cfd85_66342f58",
+        "filename": "java/tests/ImageProcessing/src/com/android/rs/image/bwfilter.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-05-20T00:25:21Z",
+      "side": 1,
+      "message": "cast to int",
+      "range": {
+        "startLine": 51,
+        "startChar": 37,
+        "endLine": 51,
+        "endChar": 40
+      },
+      "revId": "9a07fc8366af681628f1739708f2ca787420a3b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d37016d_23436007",
+        "filename": "java/tests/ImageProcessing/src/com/android/rs/image/vibrance.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-05-20T00:25:21Z",
+      "side": 1,
+      "message": "Cast Rc to int",
+      "range": {
+        "startLine": 48,
+        "startChar": 6,
+        "endLine": 50,
+        "endChar": 32
+      },
+      "revId": "9a07fc8366af681628f1739708f2ca787420a3b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d37016d_03297c3c",
+        "filename": "java/tests/ImageProcessing_jb/src/com/android/rs/image/bwfilter.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-05-20T00:25:21Z",
+      "side": 1,
+      "message": "cast avg to int",
+      "range": {
+        "startLine": 51,
+        "startChar": 31,
+        "endLine": 51,
+        "endChar": 53
+      },
+      "revId": "9a07fc8366af681628f1739708f2ca787420a3b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d8cfd85_c6095bb3",
+        "filename": "java/tests/ImageProcessing_jb/src/com/android/rs/image/vibrance.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1004537
+      },
+      "writtenOn": "2015-05-20T00:25:21Z",
+      "side": 1,
+      "message": "Function change, should cast Rc to int.",
+      "range": {
+        "startLine": 48,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 32
+      },
+      "revId": "9a07fc8366af681628f1739708f2ca787420a3b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
