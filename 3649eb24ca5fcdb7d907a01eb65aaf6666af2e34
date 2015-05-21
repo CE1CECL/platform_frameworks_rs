@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "adfdb1c1_70b94b56",
+        "filename": "rsDefines.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-05-21T19:11:55Z",
+      "side": 1,
+      "message": "Why not, e.g., static const char kRsInfo[] \u003d \".rs.info\".\n\nIf not, then at least, e.g., static const char *const kRsInfo \u003d \".rs.info\".",
+      "range": {
+        "startLine": 475,
+        "startChar": 3,
+        "endLine": 475,
+        "endChar": 65
+      },
+      "revId": "3649eb24ca5fcdb7d907a01eb65aaf6666af2e34",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
