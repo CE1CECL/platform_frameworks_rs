@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6da65929_f158008e",
+        "filename": "cpu_ref/rsd_cpu.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-05-22T18:06:23Z",
+      "side": 1,
+      "message": "IIUC, override ensures that there is a virtual function in the base class with the same signature.  This function being pure is irrelevant, I think.",
+      "parentUuid": "0d031dc0_0df11767",
+      "range": {
+        "startLine": 115,
+        "startChar": 23,
+        "endLine": 115,
+        "endChar": 31
+      },
+      "revId": "2520b7c0924d992f0e3300ca8b2ee3709d8a64d0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d0995dc_a1e63db1",
         "filename": "cpu_ref/rsd_cpu.h",
         "patchSetId": 1
