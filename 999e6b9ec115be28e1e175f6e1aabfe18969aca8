@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d5f9dfa_48be6b47",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-05-27T00:10:10Z",
+      "side": 1,
+      "message": "This still is assuming they have an RsdCpuScript. I thought that you were going to convert this to be a virtual function in rsd_cpu.h, which would allow them to call through to whichever implementation they like (either mimicking our cpu_ref copy or providing their own).",
+      "range": {
+        "startLine": 277,
+        "startChar": 12,
+        "endLine": 277,
+        "endChar": 38
+      },
+      "revId": "999e6b9ec115be28e1e175f6e1aabfe18969aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
