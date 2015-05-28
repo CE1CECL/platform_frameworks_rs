@@ -22,6 +22,30 @@
       "revId": "999e6b9ec115be28e1e175f6e1aabfe18969aca8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d54fde2_813dbd8d",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-05-28T21:08:59Z",
+      "side": 1,
+      "message": "The vendor driver should have a pointer to the CPU ref driver. And this lookupScript callback is the current way to get to the CPU script.",
+      "parentUuid": "0d5f9dfa_48be6b47",
+      "range": {
+        "startLine": 277,
+        "startChar": 12,
+        "endLine": 277,
+        "endChar": 38
+      },
+      "revId": "999e6b9ec115be28e1e175f6e1aabfe18969aca8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
