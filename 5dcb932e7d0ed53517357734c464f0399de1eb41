@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b92b3816_0db1bc83",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-11T20:45:55Z",
+      "side": 1,
+      "message": "Is there a reason to mark this DO NOT MERGE? That tends to be pretty flaky, and this change is already in master. Even if it means you have to submit both changes to AOSP (since I know this one needed a followup), that would be better.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 14
+      },
+      "revId": "5dcb932e7d0ed53517357734c464f0399de1eb41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
