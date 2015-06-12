@@ -16,6 +16,24 @@
       "revId": "8b5b0a781c6ebcc64762d47a6b17a3cc2f58f908",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59095cdc_e35e806d",
+        "filename": "cpp/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2015-06-12T19:45:49Z",
+      "side": 1,
+      "message": "I\u0027m not sure what the problem is exactly, did not have time to run an experiment.\nYou disabled sanitization of SDK code last year in https://android-review.googlesource.com/#/c/119287/",
+      "parentUuid": "390ca8ed_3f952f48",
+      "revId": "8b5b0a781c6ebcc64762d47a6b17a3cc2f58f908",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
