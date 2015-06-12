@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "390ca8ed_3f952f48",
+        "filename": "cpp/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2015-06-12T18:15:36Z",
+      "side": 1,
+      "message": "If the problem is that we can\u0027t sanitize any NDK code, that should be handled in the build system.",
+      "revId": "8b5b0a781c6ebcc64762d47a6b17a3cc2f58f908",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
