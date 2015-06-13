@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "19b8c43c_3096081d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-06-13T05:09:21Z",
+      "side": 1,
+      "message": "Is there any bug tracking this issue?",
+      "revId": "4c824975a5c42ff7353a83a46ea3d292b5120124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
