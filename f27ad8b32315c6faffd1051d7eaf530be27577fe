@@ -16,6 +16,24 @@
       "revId": "f27ad8b32315c6faffd1051d7eaf530be27577fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "597cfc56_e2822650",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-13T02:42:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f98e907f_12900a1d",
+      "revId": "f27ad8b32315c6faffd1051d7eaf530be27577fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
