@@ -16,6 +16,24 @@
       "revId": "4c824975a5c42ff7353a83a46ea3d292b5120124",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_b704d84e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-15T20:18:25Z",
+      "side": 1,
+      "message": "I added the bug in PS4.",
+      "parentUuid": "19b8c43c_3096081d",
+      "revId": "4c824975a5c42ff7353a83a46ea3d292b5120124",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
