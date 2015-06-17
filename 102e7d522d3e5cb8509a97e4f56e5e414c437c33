@@ -1,0 +1,354 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "796d40b3_723ed198",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "namespaces",
+      "range": {
+        "startLine": 179,
+        "startChar": 72,
+        "endLine": 179,
+        "endChar": 83
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_11e3ce1a",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "mangle",
+      "range": {
+        "startLine": 179,
+        "startChar": 17,
+        "endLine": 179,
+        "endChar": 24
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "597cfc56_f7457163",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "parses",
+      "range": {
+        "startLine": 185,
+        "startChar": 60,
+        "endLine": 185,
+        "endChar": 65
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_b1ecda05",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "builtins",
+      "range": {
+        "startLine": 186,
+        "startChar": 69,
+        "endLine": 186,
+        "endChar": 78
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_71f252e6",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "false",
+      "range": {
+        "startLine": 186,
+        "startChar": 45,
+        "endLine": 186,
+        "endChar": 51
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_11582e5b",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "Add a period, since that seems to be the commenting style here.",
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f95690ec_c3afd6ec",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "parameter",
+      "range": {
+        "startLine": 276,
+        "startChar": 58,
+        "endLine": 276,
+        "endChar": 66
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f95690ec_03babe2e",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "Add a period.",
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "597cfc56_372b598c",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "so",
+      "range": {
+        "startLine": 343,
+        "startChar": 70,
+        "endLine": 343,
+        "endChar": 72
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "594a3c43_0f5f3a6b",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "structures",
+      "range": {
+        "startLine": 403,
+        "startChar": 17,
+        "endLine": 403,
+        "endChar": 26
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_113f4ee9",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 427,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "separator",
+      "range": {
+        "startLine": 427,
+        "startChar": 16,
+        "endLine": 427,
+        "endChar": 25
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_914b5e7a",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "This shouldn\u0027t be included in all of the other files. It should only be present for pre-L, where it is valid.",
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "796d40b3_9227ed66",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 473,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "I would prefer \"unsigned int\" for this even though it probably doesn\u0027t matter (i.e. nothing will ever overflow). If we have to change things later, a signed int would cause a lot of issues when printing stuff out.",
+      "range": {
+        "startLine": 473,
+        "startChar": 4,
+        "endLine": 473,
+        "endChar": 7
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "796d40b3_522d5548",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 511,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "Tab!",
+      "range": {
+        "startLine": 511,
+        "startChar": 0,
+        "endLine": 511,
+        "endChar": 1
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "594a3c43_6f4446c8",
+        "filename": "api/Specification.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "within",
+      "range": {
+        "startLine": 138,
+        "startChar": 46,
+        "endLine": 138,
+        "endChar": 53
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b98a589d_4e5f716a",
+        "filename": "api/generate.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-17T00:26:02Z",
+      "side": 1,
+      "message": "Can we please change this to clang? I actually think that it would be even better to put in a top-level Android.mk here that builds this as an official host tool, even if we aren\u0027t using its output directly as part of a top-level m checkbuild.",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 4
+      },
+      "revId": "102e7d522d3e5cb8509a97e4f56e5e414c437c33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
