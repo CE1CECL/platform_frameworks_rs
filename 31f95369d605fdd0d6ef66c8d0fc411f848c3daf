@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9e7adaa8_3a42270f",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-22T21:57:12Z",
+      "side": 0,
+      "message": "Yay dead code",
+      "revId": "31f95369d605fdd0d6ef66c8d0fc411f848c3daf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

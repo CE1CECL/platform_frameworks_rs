@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3e2acebf_cf72f109",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-06-22T21:57:12Z",
+      "side": 1,
+      "message": "This is a cleanup, since we are now properly using SYSLIBPATH* down below, and we were redefining it unnecessarily in the .cpp file.",
+      "revId": "6a236ad3a3760e8124b68a1b6220ed6e4fbfb152",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
