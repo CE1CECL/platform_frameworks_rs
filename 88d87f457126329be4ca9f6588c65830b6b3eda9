@@ -22,6 +22,30 @@
       "revId": "88d87f457126329be4ca9f6588c65830b6b3eda9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "389bc68e_61e876a3",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1054243
+      },
+      "writtenOn": "2015-07-14T10:32:55Z",
+      "side": 1,
+      "message": "It is. My fault. I have modified it in the patch set #2.",
+      "parentUuid": "98975254_80ec668a",
+      "range": {
+        "startLine": 137,
+        "startChar": 33,
+        "endLine": 137,
+        "endChar": 41
+      },
+      "revId": "88d87f457126329be4ca9f6588c65830b6b3eda9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
