@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "78b0de09_55b64cc6",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T04:03:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9870321a_d932dff8",
+      "revId": "fd6ef065d0c189c250d518105712d27c4e94ba7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "58987a8f_5c1435f8",
         "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
         "patchSetId": 1
@@ -30,6 +48,30 @@
       "writtenOn": "2015-07-15T02:07:47Z",
       "side": 1,
       "message": "This comment no longer makes sense here, because it is describing details of a function that is implemented elsewhere. We should either remove it or move it to a more appropriate location (maybe documentation to some extent, ...).",
+      "range": {
+        "startLine": 661,
+        "startChar": 0,
+        "endLine": 664,
+        "endChar": 71
+      },
+      "revId": "fd6ef065d0c189c250d518105712d27c4e94ba7e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58987a8f_3c4051b5",
+        "filename": "cpu_ref/rsCpuIntrinsicBLAS.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T04:03:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58987a8f_5c1435f8",
       "range": {
         "startLine": 661,
         "startChar": 0,
