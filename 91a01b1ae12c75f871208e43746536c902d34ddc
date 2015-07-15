@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "58987a8f_dc2e051a",
+        "filename": "cpu_ref/rsCpuBLAS.inc",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T03:57:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98975254_229c8fb6",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9870321a_79248bba",
         "filename": "cpu_ref/rsCpuBLAS.inc",
         "patchSetId": 2
@@ -30,6 +48,30 @@
       "writtenOn": "2015-07-15T02:05:21Z",
       "side": 1,
       "message": "RSBLASFOO may be what I accidentally suggested, but I think there might be a better name for this. \"RS_APPLY_MACRO_TO\" denotes more of what is actually happening here.",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 9
+      },
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "98975254_5d3a5c56",
+        "filename": "cpu_ref/rsCpuBLAS.inc",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T03:57:17Z",
+      "side": 1,
+      "message": "ha, I was too lazy to think of a new name. ;-) RS_APPLY_MACRO_TO is a good name",
+      "parentUuid": "9870321a_79248bba",
       "range": {
         "startLine": 4,
         "startChar": 0,
@@ -59,6 +101,24 @@
     },
     {
       "key": {
+        "uuid": "58987a8f_9c499de6",
+        "filename": "cpu_ref/rsCpuBLAS.inc",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T03:57:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "78b0de09_95fa94b1",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9870321a_b90c4344",
         "filename": "cpu_ref/rsCpuBLASDispatch.h",
         "patchSetId": 2
@@ -70,6 +130,24 @@
       "writtenOn": "2015-07-15T02:05:21Z",
       "side": 1,
       "message": "Add a comment above this line:\n\"Declare our function pointers for the dispatch table.\"",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "98975254_7d2f1817",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T03:57:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9870321a_b90c4344",
       "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -93,6 +171,24 @@
     },
     {
       "key": {
+        "uuid": "78b0de09_f59c3846",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T03:57:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58987a8f_9c019dc7",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "98975254_825d4372",
         "filename": "cpu_ref/rsCpuBLASDispatch.h",
         "patchSetId": 2
@@ -104,6 +200,24 @@
       "writtenOn": "2015-07-15T02:05:21Z",
       "side": 1,
       "message": "ALOGE(\"Failed to load \" #x \" for RS BLAS implementation.\");",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9870321a_39a05327",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-15T03:57:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "98975254_825d4372",
       "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
