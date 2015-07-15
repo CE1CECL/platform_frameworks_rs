@@ -1,0 +1,112 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "98975254_229c8fb6",
+        "filename": "cpu_ref/rsCpuBLAS.inc",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T02:05:21Z",
+      "side": 1,
+      "message": "Before you start using the supplied macro function, you can do a #if !defined(RSBLASFOO)... #error \"You must define the macro RSBLASFOO to include this file\". You should also have a comment at the start of this file that it is meant to be included multiple times.",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9870321a_79248bba",
+        "filename": "cpu_ref/rsCpuBLAS.inc",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T02:05:21Z",
+      "side": 1,
+      "message": "RSBLASFOO may be what I accidentally suggested, but I think there might be a better name for this. \"RS_APPLY_MACRO_TO\" denotes more of what is actually happening here.",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 9
+      },
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "78b0de09_95fa94b1",
+        "filename": "cpu_ref/rsCpuBLAS.inc",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T02:05:21Z",
+      "side": 1,
+      "message": "Add a comment above this line saying something like:\n\"// Undefine the macro so that we can include this file multiple times to generate different functionality.\"",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9870321a_b90c4344",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T02:05:21Z",
+      "side": 1,
+      "message": "Add a comment above this line:\n\"Declare our function pointers for the dispatch table.\"",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58987a8f_9c019dc7",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T02:05:21Z",
+      "side": 1,
+      "message": "There should always be a space after the start of the comment (// ), and any complete thought should start with a capital letter and end with a period.",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "98975254_825d4372",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 459,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T02:05:21Z",
+      "side": 1,
+      "message": "ALOGE(\"Failed to load \" #x \" for RS BLAS implementation.\");",
+      "revId": "91a01b1ae12c75f871208e43746536c902d34ddc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
