@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "58987a8f_dc59655d",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T01:09:19Z",
+      "side": 1,
+      "message": "Remove trailing whitespace from this file.",
+      "revId": "720ec5f83700f77c482d0e2f9d6e87b0ce71348a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "78b0de09_ca007b75",
+        "filename": "cpu_ref/rsCpuBLASDispatch.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 596,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-15T01:09:19Z",
+      "side": 1,
+      "message": "Perhaps a macro is more useful here. If you do this, you can use a rsBlas.inc file to hold the various names.",
+      "range": {
+        "startLine": 593,
+        "startChar": 0,
+        "endLine": 596,
+        "endChar": 5
+      },
+      "revId": "720ec5f83700f77c482d0e2f9d6e87b0ce71348a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
