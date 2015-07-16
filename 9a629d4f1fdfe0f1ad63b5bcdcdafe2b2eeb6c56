@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "982af212_b4f5807d",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-07-16T15:59:50Z",
+      "side": 1,
+      "message": "Please use rsAssert instead of assert in RS runtime and driver, because assert is a NOOP here.\nIn fact, you want a ALOGW here with your message string.",
+      "range": {
+        "startLine": 119,
+        "startChar": 8,
+        "endLine": 119,
+        "endChar": 14
+      },
+      "revId": "9a629d4f1fdfe0f1ad63b5bcdcdafe2b2eeb6c56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
