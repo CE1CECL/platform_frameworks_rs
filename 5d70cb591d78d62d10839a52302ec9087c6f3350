@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "188c4286_ff1aeb28",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-17T20:27:55Z",
+      "side": 1,
+      "message": "I think 4096 is large enough for cpuinfo file. But the problem it that fget() will end if it reach newline. I found the problem when executing it on Nexus4, where proc/cpuinfo is something like:\nProcessor       : ARMv7 Processor rev 2 (v7l)\nprocessor       : 0\nBogoMIPS        : 13.53\n\nprocessor       : 1\nBogoMIPS        : 13.53\n\nprocessor       : 2\nBogoMIPS        : 13.53\n\nprocessor       : 3\nBogoMIPS        : 13.53\n\nFeatures        : swp half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 \nCPU implementer : 0x51\nCPU architecture: 7\nCPU variant     : 0x0\nCPU part        : 0x06f\nCPU revision    : 2\n\nHardware        : QCT APQ8064 MAKO\nRevision        : 000b\nSerial          : 0000000000000000",
+      "parentUuid": "b8709650_81cfcace",
+      "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "188c4286_dfecc78d",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 1
@@ -47,6 +65,24 @@
       "writtenOn": "2015-07-17T20:27:08Z",
       "side": 1,
       "message": "If the last line of the file is non-empty and there is no error reading it, fgets() should return non-null.",
+      "parentUuid": "188c4286_dfecc78d",
+      "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "386e667b_f2e21e50",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-17T20:27:55Z",
+      "side": 1,
+      "message": "not sure, but will the pattern \"(neon|asimd|sse3)\" then be \" neon asimd sse3\"?",
       "parentUuid": "188c4286_dfecc78d",
       "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
