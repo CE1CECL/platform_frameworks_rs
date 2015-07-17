@@ -22,6 +22,30 @@
       "revId": "9a629d4f1fdfe0f1ad63b5bcdcdafe2b2eeb6c56",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58823a52_154316c5",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T02:49:47Z",
+      "side": 1,
+      "message": "We don\u0027t want rsAssert at all, since we can just assume -O3 here with no consequences.",
+      "parentUuid": "982af212_b4f5807d",
+      "range": {
+        "startLine": 119,
+        "startChar": 8,
+        "endLine": 119,
+        "endChar": 14
+      },
+      "revId": "9a629d4f1fdfe0f1ad63b5bcdcdafe2b2eeb6c56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
