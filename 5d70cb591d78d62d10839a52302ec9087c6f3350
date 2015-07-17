@@ -105,6 +105,24 @@
       "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "787a9e34_1f681399",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-07-17T20:32:07Z",
+      "side": 1,
+      "message": "never mind. non-empty last line should be fine. A line with just EOF would be fine with this code too.",
+      "parentUuid": "386e667b_f2e21e50",
+      "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
