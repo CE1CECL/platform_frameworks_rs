@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "188c4286_dfecc78d",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-07-17T20:20:33Z",
+      "side": 1,
+      "message": "what if the wanted pattern \"(neon|asimd|sse3)\" is the last line of /proc/cpuinfo?",
+      "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
