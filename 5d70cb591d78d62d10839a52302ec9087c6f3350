@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "188c4286_5f0a17da",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-07-17T20:30:08Z",
+      "side": 1,
+      "message": "Oh, woops, I didn\u0027t think about the case where it had to read a newline. In that case, this looks good to me.",
+      "parentUuid": "188c4286_ff1aeb28",
+      "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "188c4286_dfecc78d",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 1
