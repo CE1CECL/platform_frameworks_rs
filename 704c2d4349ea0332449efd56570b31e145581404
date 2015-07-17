@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "586b1a6a_33443a69",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 290,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-07-17T15:56:59Z",
+      "side": 1,
+      "message": "See the comment above. We probably need a better way to handle that. Until we do, please keep the output filename the last argument.",
+      "range": {
+        "startLine": 284,
+        "startChar": 0,
+        "endLine": 290,
+        "endChar": 54
+      },
+      "revId": "704c2d4349ea0332449efd56570b31e145581404",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
