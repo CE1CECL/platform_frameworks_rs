@@ -33,6 +33,24 @@
       "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b8709650_e1a7ae17",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-07-17T20:27:08Z",
+      "side": 1,
+      "message": "If the last line of the file is non-empty and there is no error reading it, fgets() should return non-null.",
+      "parentUuid": "188c4286_dfecc78d",
+      "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
