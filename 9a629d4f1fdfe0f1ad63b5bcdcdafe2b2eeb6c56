@@ -46,6 +46,30 @@
       "revId": "9a629d4f1fdfe0f1ad63b5bcdcdafe2b2eeb6c56",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f88e8e7f_23470271",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-07-17T15:56:59Z",
+      "side": 1,
+      "message": "All patch set 2 does is to catch unexpected opt levels. I agree we don\u0027t want an assert but probably a W level or I level log. Otherwise, we may as well ignore patch set 2 altogether.",
+      "parentUuid": "58823a52_154316c5",
+      "range": {
+        "startLine": 119,
+        "startChar": 8,
+        "endLine": 119,
+        "endChar": 14
+      },
+      "revId": "9a629d4f1fdfe0f1ad63b5bcdcdafe2b2eeb6c56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
