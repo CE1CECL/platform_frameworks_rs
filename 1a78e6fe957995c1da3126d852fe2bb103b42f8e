@@ -1,0 +1,456 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "38858659_f7e1b814",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Please break apart commit lines at ~72 characters. It is easier to read in git/gerrit that way because of wrapping/indentation.",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "787a9e34_51c2142b",
+        "filename": "tests/lldb/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "I think I mentioned that you can add this same Android.mk to the tests/ directory too.",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d8754a3f_147ebc24",
+        "filename": "tests/lldb/config_default.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "user\u0027s",
+      "range": {
+        "startLine": 8,
+        "startChar": 12,
+        "endLine": 8,
+        "endChar": 17
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "987f5221_92287cbf",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "are",
+      "range": {
+        "startLine": 15,
+        "startChar": 30,
+        "endLine": 15,
+        "endChar": 32
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "586b1a6a_f0f1b862",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "show tearing",
+      "range": {
+        "startLine": 16,
+        "startChar": 83,
+        "endLine": 16,
+        "endChar": 99
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b8709650_f34d4813",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Just delete this line.",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "38858659_d7dcb457",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Add a space at the start of a comment.",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "787a9e34_11cc8c58",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Add a space at the start of a comment.",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "386e667b_ef331531",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "apply a filter",
+      "range": {
+        "startLine": 91,
+        "startChar": 63,
+        "endLine": 91,
+        "endChar": 77
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "987f5221_f2330031",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Delete \"intrinsics\", since you are actually using a custom kernel here.",
+      "range": {
+        "startLine": 91,
+        "startChar": 49,
+        "endLine": 91,
+        "endChar": 59
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d8754a3f_545d24bc",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Allocation",
+      "range": {
+        "startLine": 92,
+        "startChar": 59,
+        "endLine": 92,
+        "endChar": 69
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f88e8e7f_18cca958",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "operations are finished and we reach",
+      "range": {
+        "startLine": 93,
+        "startChar": 16,
+        "endLine": 93,
+        "endChar": 40
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f88e8e7f_38c96d49",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "The comment style here is a little off. The prior comments start each line with a star, and indent further. Please make this comment block look similar.",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "188c4286_19a02faa",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "AsyncTask",
+      "range": {
+        "startLine": 146,
+        "startChar": 11,
+        "endLine": 146,
+        "endChar": 21
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "188c4286_399df36a",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "only",
+      "range": {
+        "startLine": 148,
+        "startChar": 4,
+        "endLine": 148,
+        "endChar": 8
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "987f5221_b22d78ce",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/infiniteLoop.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58823a52_95006674",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/infiniteLoop.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "I would call this saturation if it were indeed doing a saturation. It looks, however, like this file got modified to do something completely different.",
+      "range": {
+        "startLine": 24,
+        "startChar": 34,
+        "endLine": 24,
+        "endChar": 57
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f88e8e7f_d8f6218b",
+        "filename": "tests/lldb/java/InfiniteLoop/src/com/android/rs/infiniteLoop/infiniteLoop.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Isn\u0027t this just setting every pixel to the same exact color? Did you mean to do a different operation here?",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "188c4286_99841f18",
+        "filename": "tests/lldb/java/NoDebugWaitAttach/AndroidManifest.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "JavaNoDebugWaitAttach",
+      "range": {
+        "startLine": 5,
+        "startChar": 32,
+        "endLine": 5,
+        "endChar": 51
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "188c4286_b989e32e",
+        "filename": "tests/lldb/java/NoDebugWaitAttach/src/com/android/rs/waitattach/MainActivity.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Should these be nodebugwaitattach instead? You really don\u0027t want conflicting names for your packages.",
+      "range": {
+        "startLine": 1,
+        "startChar": 23,
+        "endLine": 1,
+        "endChar": 33
+      },
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58823a52_55fbdeee",
+        "filename": "tests/lldb/java/NoDebugWaitAttach/src/rs/simple.rs",
+        "patchSetId": 4
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "Same comment about this kernel not using temp.",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "987f5221_722070d4",
+        "filename": "tests/lldb/tests/harness/util_android.py",
+        "patchSetId": 4
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-17T03:35:37Z",
+      "side": 1,
+      "message": "This can/should work with ANDROID_SERIAL, which is an environment variable you can set to have adb only communicate with that one particular device. Serial numbers can be seen when using \"adb devices -l\".",
+      "revId": "1a78e6fe957995c1da3126d852fe2bb103b42f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
