@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "b8709650_81cfcace",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-07-17T20:22:46Z",
+      "side": 1,
+      "message": "Is there a case in practice where the /proc/cpuinfo entries are so long that we don\u0027t get a SIMD feature string in the first 4096 bytes?\n\nIf we\u0027re sure that we need to read the whole file to check for SIMD rather than the first 4096 bytes of the file, we need to be careful. What if one of the substrings \" neon\" or \" asimd\" or \" sse3\" is only partially read into the buffer?",
+      "revId": "5d70cb591d78d62d10839a52302ec9087c6f3350",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "188c4286_dfecc78d",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 1
