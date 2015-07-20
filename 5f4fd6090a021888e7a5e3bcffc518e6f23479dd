@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d143a33_3990efa4",
+        "filename": "rsScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-07-20T22:58:50Z",
+      "side": 1,
+      "message": "Compared to rsi_ScriptForEach, I see rsiScriptReduce lacks params/paramLen.  Is this for the (source-level) usr parameter (not supported for reduce kernels)?",
+      "range": {
+        "startLine": 227,
+        "startChar": 5,
+        "endLine": 227,
+        "endChar": 21
+      },
+      "revId": "5f4fd6090a021888e7a5e3bcffc518e6f23479dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d00f2f0_9bafeb14",
+        "filename": "rsScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-07-20T22:58:50Z",
+      "side": 1,
+      "message": "Parameter should have an associated name (for the sake of documentation).",
+      "range": {
+        "startLine": 229,
+        "startChar": 46,
+        "endLine": 229,
+        "endChar": 52
+      },
+      "revId": "5f4fd6090a021888e7a5e3bcffc518e6f23479dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
