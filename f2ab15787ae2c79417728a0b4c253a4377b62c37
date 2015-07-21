@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "185442e3_5f79f7a2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-21T02:13:47Z",
+      "side": 1,
+      "message": "This actually needs the Bug: number for the reduce feature.",
+      "revId": "f2ab15787ae2c79417728a0b4c253a4377b62c37",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
