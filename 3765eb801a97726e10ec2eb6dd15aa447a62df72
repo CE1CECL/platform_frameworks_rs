@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6d83be1d_79957394",
+        "filename": "tests/lldb/java/KernelLocalVariables/src/rs/simple.rs",
+        "patchSetId": 6
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-07-24T21:01:23Z",
+      "side": 1,
+      "message": "This is undefined behavior and doesn\u0027t really make a lot of sense. Adding all of these components together will end up producing a double (because of implicit casts), and then you implicit cast that double to a uchar, which gets expanded to a uchar4. The real issue there is that the value here is statically computable to something that is out of bounds for a uchar4 (probably negative). The optimizer then deletes all of the code here and just returns nothing if you even set -O1.",
+      "revId": "3765eb801a97726e10ec2eb6dd15aa447a62df72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
