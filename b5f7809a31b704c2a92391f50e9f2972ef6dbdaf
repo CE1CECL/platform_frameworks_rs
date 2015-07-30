@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0a0ea828_001eccf0",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dae5efb_3bd70bbe",
+      "range": {
+        "startLine": 306,
+        "startChar": 81,
+        "endLine": 306,
+        "endChar": 93
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad1696fe_23eb54ec",
         "filename": "driver/rsdAllocation.cpp",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2015-07-29T02:45:44Z",
       "side": 1,
       "message": "Can we please promote this to a proper constant and label it as \"kMinimumRSAlignment\"? Then we can replace all of the 16\u0027s that are in this file with something more descriptive.",
+      "range": {
+        "startLine": 363,
+        "startChar": 62,
+        "endLine": 363,
+        "endChar": 64
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2a0b6c19_6c922362",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad1696fe_23eb54ec",
       "range": {
         "startLine": 363,
         "startChar": 62,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "eafb1432_87230caf",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0dbb223c_e9093939",
+      "range": {
+        "startLine": 378,
+        "startChar": 92,
+        "endLine": 378,
+        "endChar": 103
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd174afa_e9849de8",
         "filename": "driver/rsdAllocation.cpp",
         "patchSetId": 4
@@ -88,6 +160,24 @@
     },
     {
       "key": {
+        "uuid": "0a0ea828_e01ab8fa",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd174afa_e9849de8",
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0d06c2cf_e0e79855",
         "filename": "driver/rsdAllocation.cpp",
         "patchSetId": 4
@@ -99,6 +189,30 @@
       "writtenOn": "2015-07-29T02:45:44Z",
       "side": 1,
       "message": "properly aligned based on the requiredStride",
+      "range": {
+        "startLine": 421,
+        "startChar": 24,
+        "endLine": 421,
+        "endChar": 39
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2af28c55_899d61f2",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 421,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d06c2cf_e0e79855",
       "range": {
         "startLine": 421,
         "startChar": 24,
@@ -134,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "2a0b6c19_ec7d1390",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad1696fe_83e868ee",
+      "range": {
+        "startLine": 498,
+        "startChar": 59,
+        "endLine": 498,
+        "endChar": 61
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eda16e0d_48620380",
         "filename": "driver/rsdAllocation.h",
         "patchSetId": 4
@@ -145,6 +283,30 @@
       "writtenOn": "2015-07-29T02:45:44Z",
       "side": 1,
       "message": "I think this should be named requiredStride.",
+      "range": {
+        "startLine": 90,
+        "startChar": 53,
+        "endLine": 90,
+        "endChar": 65
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4a142033_625a2c01",
+        "filename": "driver/rsdAllocation.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eda16e0d_48620380",
       "range": {
         "startLine": 90,
         "startChar": 53,
@@ -180,6 +342,30 @@
     },
     {
       "key": {
+        "uuid": "0a0ea828_c027b43c",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6dae5efb_bbe93b79",
+      "range": {
+        "startLine": 64,
+        "startChar": 56,
+        "endLine": 64,
+        "endChar": 67
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0dbb223c_09eabd99",
         "filename": "rsAllocation.cpp",
         "patchSetId": 4
@@ -191,6 +377,30 @@
       "writtenOn": "2015-07-29T02:45:44Z",
       "side": 1,
       "message": "kMinimumRSAlignment",
+      "range": {
+        "startLine": 104,
+        "startChar": 75,
+        "endLine": 104,
+        "endChar": 77
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "caf6504b_264e7c10",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0dbb223c_09eabd99",
       "range": {
         "startLine": 104,
         "startChar": 75,
@@ -226,6 +436,30 @@
     },
     {
       "key": {
+        "uuid": "caf6504b_06638084",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 743,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0dbb223c_49e4c5c9",
+      "range": {
+        "startLine": 743,
+        "startChar": 48,
+        "endLine": 743,
+        "endChar": 59
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2db8e63c_6468d294",
         "filename": "rs_compat.spec",
         "patchSetId": 4
@@ -249,6 +483,30 @@
     },
     {
       "key": {
+        "uuid": "0a0ea828_6038e85a",
+        "filename": "rs_compat.spec",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2db8e63c_6468d294",
+      "range": {
+        "startLine": 7,
+        "startChar": 17,
+        "endLine": 7,
+        "endChar": 28
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd174afa_a98aa5f4",
         "filename": "rs_hal.h",
         "patchSetId": 4
@@ -260,6 +518,30 @@
       "writtenOn": "2015-07-29T02:45:44Z",
       "side": 1,
       "message": "requiredStride",
+      "range": {
+        "startLine": 283,
+        "startChar": 90,
+        "endLine": 283,
+        "endChar": 101
+      },
+      "revId": "b5f7809a31b704c2a92391f50e9f2972ef6dbdaf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2a0b6c19_8cfa1783",
+        "filename": "rs_hal.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-07-30T00:06:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd174afa_a98aa5f4",
       "range": {
         "startLine": 283,
         "startChar": 90,
