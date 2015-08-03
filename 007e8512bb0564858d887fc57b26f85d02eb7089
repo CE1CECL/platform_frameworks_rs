@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4a01803c_77600801",
+        "filename": "cpp/rsDispatch.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-03T18:42:24Z",
+      "side": 1,
+      "message": "Moved ScriptForEachMulti so it has the same position as in rs.spec.\n\nAlso down below.",
+      "revId": "007e8512bb0564858d887fc57b26f85d02eb7089",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
