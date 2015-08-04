@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "8a0ff877_6687b01e",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-08-04T00:04:31Z",
+      "side": 1,
+      "message": "since Reduce is not available in M (probably a API 24 feature), this should be moved into a \"device_api \u003e\u003d 23\" if clause.",
+      "range": {
+        "startLine": 419,
+        "startChar": 0,
+        "endLine": 419,
+        "endChar": 86
+      },
+      "revId": "007e8512bb0564858d887fc57b26f85d02eb7089",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4a01803c_77600801",
         "filename": "cpp/rsDispatch.h",
         "patchSetId": 2
