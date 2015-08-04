@@ -1,0 +1,209 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2ad60c0d_e3838ca3",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "launch",
+      "range": {
+        "startLine": 334,
+        "startChar": 68,
+        "endLine": 334,
+        "endChar": 73
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ca157084_4b86f9f1",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "I think \"fep\" refers to \"forEach parameters\" (i.e. the parameters to the expanded kernel itself).",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a0ff877_46d1d4c8",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "This is missing words. :)",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ad9483e_a5034ac6",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "We actually could be more specific about these types in cpu_ref, but that is cleanup for another day.",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6acc847d_e8de07fe",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "This probably needs to be taken out now (since these are in the same topic).",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2ad60c0d_63493c07",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "Unnecessary",
+      "range": {
+        "startLine": 481,
+        "startChar": 29,
+        "endLine": 481,
+        "endChar": 30
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ad9483e_a52c2a4b",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "Remove",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ca157084_ab484d32",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "Wow, and here we are missing the ForEach equivalent in this structure. I am not sure we intended to drop it.",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2ad60c0d_c343e8c4",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "Should this be fep.dim like with forEach?",
+      "range": {
+        "startLine": 563,
+        "startChar": 41,
+        "endLine": 563,
+        "endChar": 44
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ca157084_4b7b9965",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "rsCpuCore.h already has the definitions for the various function pointers below.",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6acc847d_e8bb67a8",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-04T01:38:15Z",
+      "side": 1,
+      "message": "These really need to eventually be promoted to a shared header (with appropriate actual types, as mentioned above and in the prior rsCpuCore.h comment).",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
