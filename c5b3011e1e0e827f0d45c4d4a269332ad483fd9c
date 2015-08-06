@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0a06a8cf_f78000d7",
+        "filename": "cpp/Script.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-06T02:09:57Z",
+      "side": 1,
+      "message": "Gah, the C++ API is also missing RsScriptCall variants today.",
+      "revId": "c5b3011e1e0e827f0d45c4d4a269332ad483fd9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6a09e4dc_9a6a8d60",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-06T02:09:57Z",
+      "side": 1,
+      "message": "Is this intended?",
+      "revId": "c5b3011e1e0e827f0d45c4d4a269332ad483fd9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
