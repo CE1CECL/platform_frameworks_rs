@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4a0c20ee_596763c4",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-06T03:01:51Z",
+      "side": 1,
+      "message": "This should also check that requiredAlignment \u003e\u003d kMinimumRSAlignment.",
+      "revId": "936ed5daf1d45768691d3743fc92c5a1ed567a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
