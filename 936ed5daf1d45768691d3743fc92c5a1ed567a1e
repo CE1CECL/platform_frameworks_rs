@@ -16,6 +16,24 @@
       "revId": "936ed5daf1d45768691d3743fc92c5a1ed567a1e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eaa1540d_91fede75",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-08-06T17:27:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a0c20ee_596763c4",
+      "revId": "936ed5daf1d45768691d3743fc92c5a1ed567a1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
