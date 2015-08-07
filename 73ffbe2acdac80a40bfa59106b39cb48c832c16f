@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e7fb4f32_41d29445",
+        "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-08-07T00:08:26Z",
+      "side": 1,
+      "message": "Can you provide more details of what the problem is?  Is it due to bug 22047392?  If so, adding this in the comment would be good.",
+      "range": {
+        "startLine": 71,
+        "startChar": 22,
+        "endLine": 71,
+        "endChar": 28
+      },
+      "revId": "73ffbe2acdac80a40bfa59106b39cb48c832c16f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
