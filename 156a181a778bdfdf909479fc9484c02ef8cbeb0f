@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "0a06a8cf_2b0b312f",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "What does this mean?  \"Controlled\" in what sense?",
+      "range": {
+        "startLine": 157,
+        "startChar": 3,
+        "endLine": 157,
+        "endChar": 70
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2ad60c0d_e3838ca3",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 2
@@ -42,6 +65,29 @@
     },
     {
       "key": {
+        "uuid": "2abb6cf3_df226cd9",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "What is \"dimension offset information\"?",
+      "range": {
+        "startLine": 336,
+        "startChar": 42,
+        "endLine": 336,
+        "endChar": 70
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8a0ff877_46d1d4c8",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 2
@@ -59,6 +105,29 @@
     },
     {
       "key": {
+        "uuid": "6a09e4dc_ceea836a",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Should this be renamed to launchForEach?",
+      "range": {
+        "startLine": 475,
+        "startChar": 5,
+        "endLine": 475,
+        "endChar": 39
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0ad9483e_a5034ac6",
         "filename": "cpu_ref/rsCpuCore.h",
         "patchSetId": 2
@@ -70,6 +139,52 @@
       "writtenOn": "2015-08-04T01:38:15Z",
       "side": 1,
       "message": "We actually could be more specific about these types in cpu_ref, but that is cleanup for another day.",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6a09e4dc_6e409708",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "It\u0027s confusing that we have both MTLaunchStructCommon::dim and MTLaunchStructForEach::fep::dim.  Are they expected to have the same value always?  Would it be feasible to change MTLaunchStructCommon::dim to MTLaunchStructReduce::dim, to remove the duplication?  Although if there is common code that looks at dim for both foreach and reduce, we\u0027d need more-complex code (e.g., virtual accessor functions) if dim is in different places for foreach than for reduce.",
+      "range": {
+        "startLine": 65,
+        "startChar": 4,
+        "endLine": 65,
+        "endChar": 33
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a3068cc_cd80ddd7",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Should this be \"%s():\" to match invoke and reduce?",
+      "range": {
+        "startLine": 445,
+        "startChar": 63,
+        "endLine": 445,
+        "endChar": 66
+      },
       "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -150,6 +265,69 @@
     },
     {
       "key": {
+        "uuid": "47141b33_c217b877",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 521,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "It\u0027s good that you were able to abstract this code so that we don\u0027t have the 7 instances of boilerplate.  I wish there were a way to do this without a macro, but I haven\u0027t been able to think of one that doesn\u0027t involve a mess of lambdas or pointers-to-member.",
+      "range": {
+        "startLine": 521,
+        "startChar": 0,
+        "endLine": 521,
+        "endChar": 63
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a3068cc_ed74c147",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Delete blank line?",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c7f64b4b_a6f28c59",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "forEachMtlsSetup() has some lod sanity checking.  Shouldn\u0027t this also apply to reduce?  We do call getPointerUnchecked() which references lod[0].mallocPtr.",
+      "range": {
+        "startLine": 551,
+        "startChar": 23,
+        "endLine": 551,
+        "endChar": 38
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2ad60c0d_c343e8c4",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 2
@@ -167,6 +345,47 @@
         "endLine": 563,
         "endChar": 44
       },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e7fb4f32_072edc45",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "MTLaunchStructReduce has no fep.",
+      "parentUuid": "2ad60c0d_c343e8c4",
+      "range": {
+        "startLine": 563,
+        "startChar": 41,
+        "endLine": 563,
+        "endChar": 44
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e7242fa6_9c7fed1c",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 570,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Should mSliceSize and mSliceNum be initialized to recognizable inapplicable values?",
       "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -201,6 +420,253 @@
       "writtenOn": "2015-08-04T01:38:15Z",
       "side": 1,
       "message": "These really need to eventually be promoted to a shared header (with appropriate actual types, as mentioned above and in the prior rsCpuCore.h comment).",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47141b33_9fec7b33",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Does anything have to be done for script groups to work nicely with reduce kernels?  Or to ensure that no one tries to use script groups with reduce kernels?",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eaa1540d_d40e946e",
+        "filename": "driver/rsdBcc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Why \"dc\" rather than (as ForEach entry points) \"rsc\"?",
+      "range": {
+        "startLine": 46,
+        "startChar": 65,
+        "endLine": 46,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eaa1540d_744d208f",
+        "filename": "rsScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "runForEach has a default value of nullptr for this parameter; runReduce does not.  Is this an intentional difference?",
+      "range": {
+        "startLine": 135,
+        "startChar": 65,
+        "endLine": 135,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a06a8cf_8be99df2",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Compared to ScriptC::runForEach(), I see we are not performing some graphics-related operations -- setupGLState(), Context::PushState.  What happens if we try to mix graphics with reduction kernels (as opposed to what happens if we mix graphics with foreach kernels)?",
+      "range": {
+        "startLine": 241,
+        "startChar": 5,
+        "endLine": 241,
+        "endChar": 23
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ea1cf420_bff93b92",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "If I understand correctly, this provides less information than the tracing mechanism used by ScriptC::runForEach() -- the latter does extra work to identify the foreach kernel being invoked.  Should we do the same here for the reduce kernel being invoked?",
+      "range": {
+        "startLine": 243,
+        "startChar": 4,
+        "endLine": 243,
+        "endChar": 18
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a06a8cf_0b23cdde",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "An equivalent check is present in ScriptC::Invoke() but not ScriptC::runForEach() -- any idea why the latter lacks it?  (The check looks sensible.)",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 248,
+        "endChar": 5
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0abea8e2_4b4105bc",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Should this be preceded by \"if (mRSC-\u003ehadFatalError()) return;\"",
+      "range": {
+        "startLine": 250,
+        "startChar": 0,
+        "endLine": 250,
+        "endChar": 21
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2abb6cf3_0d7c41de",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Equivalent logging is present in ScriptC::Invoke() but not ScriptC::runForEach() -- any idea why the latter lacks it?",
+      "range": {
+        "startLine": 252,
+        "startChar": 0,
+        "endLine": 254,
+        "endChar": 5
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8ac9b89e_a218c005",
+        "filename": "rsScriptC.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "The corresponding parameter to runForEach has a default value of nullptr.  Is this difference intentional?",
+      "range": {
+        "startLine": 55,
+        "startChar": 45,
+        "endLine": 55,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ea1cf420_bf9dbb49",
+        "filename": "rsScriptIntrinsic.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "Why is the function body empty?  Does this imply that reduction intrinsics are not supported?  Should there be an assertion here -- or, like Invoke(), should we really have an empty body?",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 1
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0abea8e2_6bf28912",
+        "filename": "rsScriptIntrinsic.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-07T18:14:27Z",
+      "side": 1,
+      "message": "For the functions \"foo()\" in this class that overrides those from Script, would it make sense to change \"virtual void foo()\" to \"void foo() override\"?",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 21
+      },
       "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
