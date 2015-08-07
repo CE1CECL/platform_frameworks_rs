@@ -22,6 +22,30 @@
       "revId": "73ffbe2acdac80a40bfa59106b39cb48c832c16f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a3068cc_8ad7ab70",
+        "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1023415
+      },
+      "writtenOn": "2015-08-07T06:19:42Z",
+      "side": 1,
+      "message": "The _mm_blendv_epi8() gets wrong result with -O2 or above, It can pass with few data testing, but failed with multiple data testing. it should be one llvm bug.\n\nShow one failure example:\ns0 \u003d {78007777, 79007878, 7A007979, 7B007A7A}\ns1 \u003d {78000000, 79000000, 7A000000, 7B000000}\nmask \u003d {0xff000000, 0xff000000, 0xff000000, 0xff000000}\n\nWe should get t0 \u003d _mm_blendv_epi8(s0, s1, mask) result:\ncorrect t0 \u003d {78007777, 79007878, 7A007979, 7B007A7A}\nbut we get wrong result as below:\nwrong t0 \u003d {78007777, 79007878, 7A000000, 7B000000}",
+      "parentUuid": "e7fb4f32_41d29445",
+      "range": {
+        "startLine": 71,
+        "startChar": 22,
+        "endLine": 71,
+        "endChar": 28
+      },
+      "revId": "73ffbe2acdac80a40bfa59106b39cb48c832c16f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
