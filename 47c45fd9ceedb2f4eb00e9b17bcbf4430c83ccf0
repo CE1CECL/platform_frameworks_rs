@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e7fb4f32_04b13ac9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-07T06:52:57Z",
+      "side": 1,
+      "message": "Please add a line here that references the bug number from the code that you are removing like so:\n\nBug: 22047392",
+      "revId": "47c45fd9ceedb2f4eb00e9b17bcbf4430c83ccf0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47141b33_fc782538",
+        "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-07T06:52:57Z",
+      "side": 1,
+      "message": "This really would be better with an LLVM bug link so that we can track the fix, rather than just saying that _mm_blendv_epi8 is broken when optimizations are enabled.",
+      "revId": "47c45fd9ceedb2f4eb00e9b17bcbf4430c83ccf0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
