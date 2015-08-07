@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e7242fa6_f92dd349",
+        "filename": "java/tests/LivePreview/src/com/android/rs/livepreview/CameraPreviewActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-07T07:06:03Z",
+      "side": 1,
+      "message": "I would rather delete code if it is actually unnecessary. I assume this is removed so that the failed frame is mostly silent (except for the logging). Is this a case that is expected to happen often? Should we be tearing down the entire app instead if such a condition occurs? I am not all that familiar with this camera API, nor have I seen this fail.",
+      "revId": "910f8cd84888c7467b162cd961050fbe4a0e4eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
