@@ -16,6 +16,24 @@
       "revId": "910f8cd84888c7467b162cd961050fbe4a0e4eec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "67e67f2a_b2ca4016",
+        "filename": "java/tests/LivePreview/src/com/android/rs/livepreview/CameraPreviewActivity.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1072672
+      },
+      "writtenOn": "2015-08-10T09:24:45Z",
+      "side": 1,
+      "message": "Hi, Stephen,\nWhen switch preview resolution time to time, there\u0027s a high probability \"Mismatched size of buffer\" will happen. When this issue happen, RS preview frame will be static if we stop camera preview here. Actually, at that point, buffer data is the old one, it didn\u0027t match the new resolution. Maybe camera preview buffer data queue is not totally cleared when reset resolution on above \"startPreview\" function. I found it\u0027s safe to keep doing camera preview here, buffer data will be matched on next frames.",
+      "parentUuid": "e7242fa6_f92dd349",
+      "revId": "910f8cd84888c7467b162cd961050fbe4a0e4eec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
