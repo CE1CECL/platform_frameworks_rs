@@ -342,6 +342,30 @@
     },
     {
       "key": {
+        "uuid": "c4f6494b_1db513e8",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-11T22:43:51Z",
+      "side": 1,
+      "message": "I thought launchThreads() is only used for a foreach kernel, and therefore should be able to get its dimensions directly from MTLaunchStructForEach.",
+      "parentUuid": "470c1bee_5925a35b",
+      "range": {
+        "startLine": 65,
+        "startChar": 4,
+        "endLine": 65,
+        "endChar": 33
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0a3068cc_cd80ddd7",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 2
@@ -1525,6 +1549,30 @@
       "side": 1,
       "message": "Good idea.\n\nThis actually caught a spelling error (isIntrinsic() was misspelled)....",
       "parentUuid": "0abea8e2_6bf28912",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 21
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4f6494b_1df2b390",
+        "filename": "rsScriptIntrinsic.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-11T22:43:51Z",
+      "side": 1,
+      "message": "Wow, \"override\" did what it\u0027s supposed to do :-)\n\nShould remove \"virtual\", which is redundant when \"override\".  (I didn\u0027t even realize it\u0027s legal to combine them.)",
+      "parentUuid": "075783ea_4f2ead94",
       "range": {
         "startLine": 28,
         "startChar": 6,
