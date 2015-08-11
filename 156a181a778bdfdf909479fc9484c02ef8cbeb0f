@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a747973d_8c6ee7a7",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a06a8cf_2b0b312f",
+      "range": {
+        "startLine": 157,
+        "startChar": 3,
+        "endLine": 157,
+        "endChar": 70
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2ad60c0d_e3838ca3",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2015-08-04T01:38:15Z",
       "side": 1,
       "message": "launch",
+      "range": {
+        "startLine": 334,
+        "startChar": 68,
+        "endLine": 334,
+        "endChar": 73
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47e97bf9_c023a8dd",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ad60c0d_e3838ca3",
       "range": {
         "startLine": 334,
         "startChar": 68,
@@ -65,6 +113,24 @@
     },
     {
       "key": {
+        "uuid": "67e67f2a_260e0eef",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca157084_4b86f9f1",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2abb6cf3_df226cd9",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 2
@@ -76,6 +142,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "What is \"dimension offset information\"?",
+      "range": {
+        "startLine": 336,
+        "startChar": 42,
+        "endLine": 336,
+        "endChar": 70
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e7d42f30_d0d4a4e9",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2abb6cf3_df226cd9",
       "range": {
         "startLine": 336,
         "startChar": 42,
@@ -105,6 +195,24 @@
     },
     {
       "key": {
+        "uuid": "47c41b7d_0dad61f4",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8a0ff877_46d1d4c8",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6a09e4dc_ceea836a",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 2
@@ -116,6 +224,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "Should this be renamed to launchForEach?",
+      "range": {
+        "startLine": 475,
+        "startChar": 5,
+        "endLine": 475,
+        "endChar": 39
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "275487e3_9065143e",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 475,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6a09e4dc_ceea836a",
       "range": {
         "startLine": 475,
         "startChar": 5,
@@ -145,6 +277,24 @@
     },
     {
       "key": {
+        "uuid": "07bb033c_afd73935",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "I saw your comment in another file and went ahead and cleaned up these types.",
+      "parentUuid": "0ad9483e_a5034ac6",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6a09e4dc_6e409708",
         "filename": "cpu_ref/rsCpuCore.h",
         "patchSetId": 2
@@ -156,6 +306,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "It\u0027s confusing that we have both MTLaunchStructCommon::dim and MTLaunchStructForEach::fep::dim.  Are they expected to have the same value always?  Would it be feasible to change MTLaunchStructCommon::dim to MTLaunchStructReduce::dim, to remove the duplication?  Although if there is common code that looks at dim for both foreach and reduce, we\u0027d need more-complex code (e.g., virtual accessor functions) if dim is in different places for foreach than for reduce.",
+      "range": {
+        "startLine": 65,
+        "startChar": 4,
+        "endLine": 65,
+        "endChar": 33
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "470c1bee_5925a35b",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Both MTLaunchStructCommon::dim and MTLaunchStructForEach::fep::dim should have the same value.\n\nThe MTLaunchStructCommon::dim field is accessed by launchThreads().\n\nRefactoring to use virtual accessor methods would change the role of this structure in the driver. Right now, this struct is used and passed around as a collection of data, and is initialized with memset. This would have to be redone in a more object-friendly style if we were to start adding member functions.\n\nI suppose a pointer to the appropriate dim field would avoid the data duplication and be compatible with the current way the code uses this structure.",
+      "parentUuid": "6a09e4dc_6e409708",
       "range": {
         "startLine": 65,
         "startChar": 4,
@@ -191,6 +365,30 @@
     },
     {
       "key": {
+        "uuid": "27b8073d_103144f1",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 445,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a3068cc_cd80ddd7",
+      "range": {
+        "startLine": 445,
+        "startChar": 63,
+        "endLine": 445,
+        "endChar": 66
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6acc847d_e8de07fe",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 2
@@ -202,6 +400,24 @@
       "writtenOn": "2015-08-04T01:38:15Z",
       "side": 1,
       "message": "This probably needs to be taken out now (since these are in the same topic).",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "67e67f2a_a621de5e",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6acc847d_e8de07fe",
       "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -231,6 +447,30 @@
     },
     {
       "key": {
+        "uuid": "67e67f2a_8607fad3",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 481,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ad60c0d_63493c07",
+      "range": {
+        "startLine": 481,
+        "startChar": 29,
+        "endLine": 481,
+        "endChar": 30
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0ad9483e_a52c2a4b",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 2
@@ -248,6 +488,24 @@
     },
     {
       "key": {
+        "uuid": "a7ceb7a1_ce0c077d",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ad9483e_a52c2a4b",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca157084_ab484d32",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 2
@@ -259,6 +517,24 @@
       "writtenOn": "2015-08-04T01:38:15Z",
       "side": 1,
       "message": "Wow, and here we are missing the ForEach equivalent in this structure. I am not sure we intended to drop it.",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27b8073d_1095c410",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 493,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca157084_ab484d32",
       "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -305,6 +581,24 @@
     },
     {
       "key": {
+        "uuid": "c7172bfa_f5e47857",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a3068cc_ed74c147",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c7f64b4b_a6f28c59",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 2
@@ -316,6 +610,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "forEachMtlsSetup() has some lod sanity checking.  Shouldn\u0027t this also apply to reduce?  We do call getPointerUnchecked() which references lod[0].mallocPtr.",
+      "range": {
+        "startLine": 551,
+        "startChar": 23,
+        "endLine": 551,
+        "endChar": 38
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47b17b56_943eca74",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7f64b4b_a6f28c59",
       "range": {
         "startLine": 551,
         "startChar": 23,
@@ -392,6 +710,24 @@
     },
     {
       "key": {
+        "uuid": "c7172bfa_b501607e",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 570,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "mSliceSize is already 0, which is fine. I suppose mSliceNum could be set to -1.",
+      "parentUuid": "e7242fa6_9c7fed1c",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca157084_4b7b9965",
         "filename": "cpu_ref/rsCpuScript.h",
         "patchSetId": 2
@@ -409,6 +745,24 @@
     },
     {
       "key": {
+        "uuid": "470c1bee_39ab8f0f",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca157084_4b7b9965",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6acc847d_e8bb67a8",
         "filename": "cpu_ref/rsCpuScript.h",
         "patchSetId": 2
@@ -420,6 +774,24 @@
       "writtenOn": "2015-08-04T01:38:15Z",
       "side": 1,
       "message": "These really need to eventually be promoted to a shared header (with appropriate actual types, as mentioned above and in the prior rsCpuCore.h comment).",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47b17b56_b1b68074",
+        "filename": "cpu_ref/rsCpuScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6acc847d_e8bb67a8",
       "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -461,6 +833,24 @@
     },
     {
       "key": {
+        "uuid": "67ae7ffb_3550ba29",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "As Steve mentioned, ScriptGroup API is orthogonal to the reduce kernels. Right now they do not interact or affect each other. I suppose there is some future work in making them interact, but I am not pursuing this.",
+      "parentUuid": "47141b33_9fec7b33",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eaa1540d_d40e946e",
         "filename": "driver/rsdBcc.h",
         "patchSetId": 2
@@ -472,6 +862,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "Why \"dc\" rather than (as ForEach entry points) \"rsc\"?",
+      "range": {
+        "startLine": 46,
+        "startChar": 65,
+        "endLine": 46,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27b8073d_d62854bc",
+        "filename": "driver/rsdBcc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "No reason that I\u0027m aware, but a number of other entries also use \"dc\".\n\nI changed to use \"rsc\", since I don\u0027t know what \"dc\" stands for.",
+      "parentUuid": "eaa1540d_d40e946e",
       "range": {
         "startLine": 46,
         "startChar": 65,
@@ -518,6 +932,30 @@
       "writtenOn": "2015-08-11T21:40:02Z",
       "side": 1,
       "message": "I think that is a holdover that can be deleted for runForEach() as well. All callers now specify an sc, while we probably didn\u0027t have that when we first added it.",
+      "parentUuid": "eaa1540d_744d208f",
+      "range": {
+        "startLine": 135,
+        "startChar": 65,
+        "endLine": 135,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "275487e3_905514d0",
+        "filename": "rsScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "The version of runForEach with a default argument actually gets used in the code (in ScriptGroup, I believe). There is no place in the code where we call runReduce() with an explicit nullptr argument for sc, so I don\u0027t see a need for the default argument.",
       "parentUuid": "eaa1540d_744d208f",
       "range": {
         "startLine": 135,
@@ -602,6 +1040,30 @@
     },
     {
       "key": {
+        "uuid": "4736dbc8_8965f93d",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "frameworks/rs/api/graphics.spec: The graphics subsystem of RenderScript was removed at API level 23.\n\nReduce isn\u0027t in 23.",
+      "parentUuid": "a7207783_04d576b1",
+      "range": {
+        "startLine": 241,
+        "startChar": 5,
+        "endLine": 241,
+        "endChar": 23
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ea1cf420_bff93b92",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -673,6 +1135,30 @@
     },
     {
       "key": {
+        "uuid": "04f5c13c_ffc37f7f",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4736dbc8_c9fb71ec",
+      "range": {
+        "startLine": 243,
+        "startChar": 4,
+        "endLine": 243,
+        "endChar": 18
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0a06a8cf_0b23cdde",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -720,6 +1206,30 @@
     },
     {
       "key": {
+        "uuid": "27b8073d_d63a14f0",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "There is no reason for it to be missing in runForEach().\n\nAdded.",
+      "parentUuid": "0a06a8cf_0b23cdde",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 248,
+        "endChar": 5
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0abea8e2_4b4105bc",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -731,6 +1241,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "Should this be preceded by \"if (mRSC-\u003ehadFatalError()) return;\"",
+      "range": {
+        "startLine": 250,
+        "startChar": 0,
+        "endLine": 250,
+        "endChar": 21
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27b8073d_3669e0ed",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0abea8e2_4b4105bc",
       "range": {
         "startLine": 250,
         "startChar": 0,
@@ -790,6 +1324,30 @@
     },
     {
       "key": {
+        "uuid": "a7ceb7a1_1d57d7a0",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "There is no reason for it to be missing in runForEach().\n\nAdded.",
+      "parentUuid": "2abb6cf3_0d7c41de",
+      "range": {
+        "startLine": 252,
+        "startChar": 0,
+        "endLine": 254,
+        "endChar": 5
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ac9b89e_a218c005",
         "filename": "rsScriptC.h",
         "patchSetId": 2
@@ -824,6 +1382,30 @@
       "writtenOn": "2015-08-11T21:40:02Z",
       "side": 1,
       "message": "I don\u0027t think it is necessary to have the default value, since we are explicit about this in the calling functions these days.",
+      "parentUuid": "8ac9b89e_a218c005",
+      "range": {
+        "startLine": 55,
+        "startChar": 45,
+        "endLine": 55,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "275487e3_d0ca3c17",
+        "filename": "rsScriptC.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "See my other comment.",
       "parentUuid": "8ac9b89e_a218c005",
       "range": {
         "startLine": 55,
@@ -918,6 +1500,30 @@
       "writtenOn": "2015-08-11T21:40:02Z",
       "side": 1,
       "message": "I like this suggestion. It would be better to explicitly denote this.",
+      "parentUuid": "0abea8e2_6bf28912",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 21
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "075783ea_4f2ead94",
+        "filename": "rsScriptIntrinsic.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-11T22:18:58Z",
+      "side": 1,
+      "message": "Good idea.\n\nThis actually caught a spelling error (isIntrinsic() was misspelled)....",
       "parentUuid": "0abea8e2_6bf28912",
       "range": {
         "startLine": 28,
