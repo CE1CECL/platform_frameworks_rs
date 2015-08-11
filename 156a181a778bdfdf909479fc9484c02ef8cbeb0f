@@ -578,6 +578,30 @@
     },
     {
       "key": {
+        "uuid": "a7207783_04d576b1",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-11T21:59:17Z",
+      "side": 1,
+      "message": "Does this mean the graphics stuff is unavailable at the first API where reduce kernels are available?",
+      "parentUuid": "073063cc_a7174a04",
+      "range": {
+        "startLine": 241,
+        "startChar": 5,
+        "endLine": 241,
+        "endChar": 23
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ea1cf420_bff93b92",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -613,6 +637,30 @@
       "side": 1,
       "message": "The existing part in ForEach is actually broken (and was disabled, so we didn\u0027t see the breakage until Matt started this out). When we fix ForEach, we can update Reduce as well.",
       "parentUuid": "ea1cf420_bff93b92",
+      "range": {
+        "startLine": 243,
+        "startChar": 4,
+        "endLine": 243,
+        "endChar": 18
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4736dbc8_c9fb71ec",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-11T21:59:17Z",
+      "side": 1,
+      "message": "May merit a \"TODO\" comment in the code in that case.",
+      "parentUuid": "a747973d_ec2e8b15",
       "range": {
         "startLine": 243,
         "startChar": 4,
