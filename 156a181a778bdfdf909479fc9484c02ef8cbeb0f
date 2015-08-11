@@ -443,6 +443,24 @@
     },
     {
       "key": {
+        "uuid": "4736dbc8_29d24dca",
+        "filename": "cpu_ref/rsCpuScriptGroup.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "You wouldn\u0027t be able to connect them today without a new ScriptGroup API that allows you to do so. The existing APIs merely allow connection to KernelIDs, which doesn\u0027t cover reduce.",
+      "parentUuid": "47141b33_9fec7b33",
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "eaa1540d_d40e946e",
         "filename": "driver/rsdBcc.h",
         "patchSetId": 2
@@ -489,6 +507,30 @@
     },
     {
       "key": {
+        "uuid": "075783ea_2f2b2936",
+        "filename": "rsScript.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "I think that is a holdover that can be deleted for runForEach() as well. All callers now specify an sc, while we probably didn\u0027t have that when we first added it.",
+      "parentUuid": "eaa1540d_744d208f",
+      "range": {
+        "startLine": 135,
+        "startChar": 65,
+        "endLine": 135,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0a06a8cf_8be99df2",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -500,6 +542,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "Compared to ScriptC::runForEach(), I see we are not performing some graphics-related operations -- setupGLState(), Context::PushState.  What happens if we try to mix graphics with reduction kernels (as opposed to what happens if we mix graphics with foreach kernels)?",
+      "range": {
+        "startLine": 241,
+        "startChar": 5,
+        "endLine": 241,
+        "endChar": 23
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "073063cc_a7174a04",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "We don\u0027t need the GL state stuff here, because reduce is only available after the graphics stuff was deprecated. I don\u0027t think those functions actually even do anything on the ForEach kernel, but I wouldn\u0027t remove them until I could verify that (since I don\u0027t think it is possible for a kernel to actually call a graphics root() function).",
+      "parentUuid": "0a06a8cf_8be99df2",
       "range": {
         "startLine": 241,
         "startChar": 5,
@@ -535,6 +601,30 @@
     },
     {
       "key": {
+        "uuid": "a747973d_ec2e8b15",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 243,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "The existing part in ForEach is actually broken (and was disabled, so we didn\u0027t see the breakage until Matt started this out). When we fix ForEach, we can update Reduce as well.",
+      "parentUuid": "ea1cf420_bff93b92",
+      "range": {
+        "startLine": 243,
+        "startChar": 4,
+        "endLine": 243,
+        "endChar": 18
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0a06a8cf_0b23cdde",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -546,6 +636,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "An equivalent check is present in ScriptC::Invoke() but not ScriptC::runForEach() -- any idea why the latter lacks it?  (The check looks sensible.)",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 248,
+        "endChar": 5
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "275487e3_f382eadc",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 248,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "This is just something we should fix for ForEach.",
+      "parentUuid": "0a06a8cf_0b23cdde",
       "range": {
         "startLine": 245,
         "startChar": 0,
@@ -604,6 +718,30 @@
     },
     {
       "key": {
+        "uuid": "64e83d66_22f2ee90",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "It is just an oversight. We should clean these up and make our execution consistent.",
+      "parentUuid": "2abb6cf3_0d7c41de",
+      "range": {
+        "startLine": 252,
+        "startChar": 0,
+        "endLine": 254,
+        "endChar": 5
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ac9b89e_a218c005",
         "filename": "rsScriptC.h",
         "patchSetId": 2
@@ -615,6 +753,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "The corresponding parameter to runForEach has a default value of nullptr.  Is this difference intentional?",
+      "range": {
+        "startLine": 55,
+        "startChar": 45,
+        "endLine": 55,
+        "endChar": 67
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "073063cc_2760baae",
+        "filename": "rsScriptC.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "I don\u0027t think it is necessary to have the default value, since we are explicit about this in the calling functions these days.",
+      "parentUuid": "8ac9b89e_a218c005",
       "range": {
         "startLine": 55,
         "startChar": 45,
@@ -650,6 +812,30 @@
     },
     {
       "key": {
+        "uuid": "a7207783_e48cda43",
+        "filename": "rsScriptIntrinsic.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "It should be empty. There is nothing to do in the generic case, although perhaps we should be asserting on all of these calls to a base class function that is truly never intended to be called.",
+      "parentUuid": "ea1cf420_bf9dbb49",
+      "range": {
+        "startLine": 71,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 1
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0abea8e2_6bf28912",
         "filename": "rsScriptIntrinsic.h",
         "patchSetId": 2
@@ -661,6 +847,30 @@
       "writtenOn": "2015-08-07T18:14:27Z",
       "side": 1,
       "message": "For the functions \"foo()\" in this class that overrides those from Script, would it make sense to change \"virtual void foo()\" to \"void foo() override\"?",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 21
+      },
+      "revId": "156a181a778bdfdf909479fc9484c02ef8cbeb0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c721eb86_455a0acb",
+        "filename": "rsScriptIntrinsic.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:40:02Z",
+      "side": 1,
+      "message": "I like this suggestion. It would be better to explicitly denote this.",
+      "parentUuid": "0abea8e2_6bf28912",
       "range": {
         "startLine": 28,
         "startChar": 6,
