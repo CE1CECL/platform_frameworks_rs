@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a7207783_c4d43eea",
+        "filename": "java/tests/ImageProcessing/src/com/android/rs/image/ImageProcessingTest.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:34:14Z",
+      "side": 1,
+      "message": "How can this also be 42? Can you please add the test to the very bottom of the list? We should only be appending to things like this.",
+      "range": {
+        "startLine": 414,
+        "startChar": 17,
+        "endLine": 414,
+        "endChar": 19
+      },
+      "revId": "1cbfb1e19b4d0e544fb595b87f6f2902b0c2f691",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "275487e3_939c3e4c",
+        "filename": "java/tests/ImageProcessing/src/com/android/rs/image/mandelbrot.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-11T21:34:14Z",
+      "side": 1,
+      "message": "Even though we added double precision mandelbrot to this same file, it was really a mistake. This should be separated out to enable some drivers to actually accelerate the workload.",
+      "revId": "1cbfb1e19b4d0e544fb595b87f6f2902b0c2f691",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
