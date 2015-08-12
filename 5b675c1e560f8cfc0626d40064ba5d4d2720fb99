@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64367de0_bbb97bb1",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-12T21:18:01Z",
+      "side": 1,
+      "message": "Would \"dimPtr\" be any clearer a name?",
+      "range": {
+        "startLine": 67,
+        "startChar": 24,
+        "endLine": 67,
+        "endChar": 27
+      },
+      "revId": "5b675c1e560f8cfc0626d40064ba5d4d2720fb99",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
