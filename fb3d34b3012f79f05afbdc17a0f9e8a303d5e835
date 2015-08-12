@@ -46,6 +46,30 @@
       "revId": "fb3d34b3012f79f05afbdc17a0f9e8a303d5e835",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4f6494b_d118b4a9",
+        "filename": "cpu_ref/rsCpuCore.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-12T21:18:01Z",
+      "side": 1,
+      "message": "That\u0027s a better name, thanks.",
+      "parentUuid": "04f5c13c_e2a64844",
+      "range": {
+        "startLine": 84,
+        "startChar": 23,
+        "endLine": 84,
+        "endChar": 31
+      },
+      "revId": "fb3d34b3012f79f05afbdc17a0f9e8a303d5e835",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
