@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e4298d86_5d304721",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/ctxt_default.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-12T21:07:59Z",
+      "side": 1,
+      "message": "Rename test to context_default.rs.",
+      "revId": "1988be9104e4e46a01021838209382ff4f35db97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
