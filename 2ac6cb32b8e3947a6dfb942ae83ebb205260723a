@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8448d1a1_811bbe77",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-14T01:41:25Z",
+      "side": 1,
+      "message": "We should have a comment here with a bug number tracking how we are going to actually fix this.",
+      "revId": "2ac6cb32b8e3947a6dfb942ae83ebb205260723a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a4a8755c_2abbdb2c",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-14T01:41:25Z",
+      "side": 1,
+      "message": "Is this still necessary though?",
+      "revId": "2ac6cb32b8e3947a6dfb942ae83ebb205260723a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
