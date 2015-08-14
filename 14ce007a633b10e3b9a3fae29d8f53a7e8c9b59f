@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64591d73_094b557f",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-14T20:43:08Z",
+      "side": 1,
+      "message": "While this looks correct, would it be better to use Allocation::getPointerUnchecked() instead?  And maybe mimic ForEach by storing Allocation rather than buffer pointer in mtls.",
+      "range": {
+        "startLine": 464,
+        "startChar": 0,
+        "endLine": 465,
+        "endChar": 73
+      },
+      "revId": "14ce007a633b10e3b9a3fae29d8f53a7e8c9b59f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
