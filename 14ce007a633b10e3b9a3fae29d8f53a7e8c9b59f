@@ -22,6 +22,30 @@
       "revId": "14ce007a633b10e3b9a3fae29d8f53a7e8c9b59f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a4a8755c_9ec7ad3b",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 465,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-14T21:33:22Z",
+      "side": 1,
+      "message": "For the multithreaded version of the code, the input or output buffers could point to temporarily allocated memory that won\u0027t necessarily be attached to Allocations.",
+      "parentUuid": "64591d73_094b557f",
+      "range": {
+        "startLine": 464,
+        "startChar": 0,
+        "endLine": 465,
+        "endChar": 73
+      },
+      "revId": "14ce007a633b10e3b9a3fae29d8f53a7e8c9b59f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
