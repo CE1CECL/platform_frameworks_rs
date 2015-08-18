@@ -33,6 +33,24 @@
       "revId": "c5b3011e1e0e827f0d45c4d4a269332ad483fd9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4434d7f_9503e884",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-18T21:13:13Z",
+      "side": 1,
+      "message": "Changed so that the code at least compiles, to avoid bitrot.",
+      "parentUuid": "6a09e4dc_9a6a8d60",
+      "revId": "c5b3011e1e0e827f0d45c4d4a269332ad483fd9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
