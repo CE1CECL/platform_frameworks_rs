@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "048f817d_a3c9b223",
+        "filename": "tests/cppreduce/compute.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-21T02:46:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a47f9520_0052f6b6",
+      "revId": "977ac2c3b95e51eff8e8a0d73dbc8efe91ba04e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4485f957_5a722909",
         "filename": "tests/cppreduce/compute.cpp",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-08-21T02:34:06Z",
       "side": 1,
       "message": "Remove tabs and trailing whitespace in this file.",
+      "revId": "977ac2c3b95e51eff8e8a0d73dbc8efe91ba04e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "248c8586_65066cdb",
+        "filename": "tests/cppreduce/compute.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-21T02:46:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4485f957_5a722909",
       "revId": "977ac2c3b95e51eff8e8a0d73dbc8efe91ba04e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -59,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "c42ba915_a92a0501",
+        "filename": "tests/cppreduce/reduce.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-21T02:46:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c42ba915_090d39c6",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "977ac2c3b95e51eff8e8a0d73dbc8efe91ba04e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4485f957_5a5b097f",
         "filename": "tests/cppreduce/reduce.rs",
         "patchSetId": 1
@@ -70,6 +130,30 @@
       "writtenOn": "2015-08-21T02:34:06Z",
       "side": 1,
       "message": "I somehow thought that we already had RS_REDUCE, but it isn\u0027t there.",
+      "range": {
+        "startLine": 20,
+        "startChar": 5,
+        "endLine": 20,
+        "endChar": 38
+      },
+      "revId": "977ac2c3b95e51eff8e8a0d73dbc8efe91ba04e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "84253145_e23c98ef",
+        "filename": "tests/cppreduce/reduce.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1074808
+      },
+      "writtenOn": "2015-08-21T02:46:22Z",
+      "side": 1,
+      "message": "I have not done anything to add that yet.",
+      "parentUuid": "4485f957_5a5b097f",
       "range": {
         "startLine": 20,
         "startChar": 5,
