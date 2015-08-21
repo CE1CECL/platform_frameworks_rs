@@ -163,6 +163,30 @@
       "revId": "977ac2c3b95e51eff8e8a0d73dbc8efe91ba04e6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a42a3512_a398e4fc",
+        "filename": "tests/cppreduce/reduce.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-21T03:13:06Z",
+      "side": 1,
+      "message": "No problem. I think I imagined it into existence in my own head.",
+      "parentUuid": "84253145_e23c98ef",
+      "range": {
+        "startLine": 20,
+        "startChar": 5,
+        "endLine": 20,
+        "endChar": 38
+      },
+      "revId": "977ac2c3b95e51eff8e8a0d73dbc8efe91ba04e6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
