@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "849451c2_24f7b800",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-27T01:13:32Z",
+      "side": 1,
+      "message": "What is the relationship between this bug and the problem/solution described and implemented here?",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 12
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "849451c2_04bb9c2c",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-27T01:13:32Z",
+      "side": 1,
+      "message": "Is this a change in behavior?  Previously, if s.empty(), we\u0027d return s.  Now we continue to the next loop iteration.  Why?",
+      "range": {
+        "startLine": 74,
+        "startChar": 20,
+        "endLine": 74,
+        "endChar": 35
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "849451c2_c46b740e",
+        "filename": "scriptc/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-08-27T01:13:32Z",
+      "side": 1,
+      "message": "I don\u0027t like that the type name (here, \"rs_element\") has to be repeated; the macro definition could be modified so that this does not happen.\n\nHowever, because the header is automatically generated, as long as  there\u0027s no repetition in the data file for the generator then I don\u0027t have a problem with this.",
+      "range": {
+        "startLine": 54,
+        "startChar": 0,
+        "endLine": 54,
+        "endChar": 47
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
