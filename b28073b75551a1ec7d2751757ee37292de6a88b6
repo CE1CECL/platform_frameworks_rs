@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e430ad80_ae8af69f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-27T02:06:07Z",
+      "side": 1,
+      "message": "Oh, I thought that was another catchall for assertion errors, but that one is specifically for legacy bitcode writers. I will go ahead and change this.",
+      "parentUuid": "849451c2_24f7b800",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 12
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "849451c2_04bb9c2c",
         "filename": "api/GenerateStubsWhiteList.cpp",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "a47f9520_3b8f0e3a",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-27T02:06:07Z",
+      "side": 1,
+      "message": "I can drop this. There are currently no empty strings here anyways, and I think I convinced myself that if we ever did have an empty string we would want to fall through. Now, I think I would prefer not affecting the behavior, and instead fixing that if/when we get there.",
+      "parentUuid": "849451c2_04bb9c2c",
+      "range": {
+        "startLine": 74,
+        "startChar": 20,
+        "endLine": 74,
+        "endChar": 35
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "849451c2_c46b740e",
         "filename": "scriptc/rs_object_types.rsh",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2015-08-27T01:13:32Z",
       "side": 1,
       "message": "I don\u0027t like that the type name (here, \"rs_element\") has to be repeated; the macro definition could be modified so that this does not happen.\n\nHowever, because the header is automatically generated, as long as  there\u0027s no repetition in the data file for the generator then I don\u0027t have a problem with this.",
+      "range": {
+        "startLine": 54,
+        "startChar": 0,
+        "endLine": 54,
+        "endChar": 47
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c42ba915_dd012d14",
+        "filename": "scriptc/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-08-27T02:06:07Z",
+      "side": 1,
+      "message": "Unfortunately it is harder to change this without altering other parts of the generator. Let me try changing that, or we can always resort back to the duplicate naming here.",
+      "parentUuid": "849451c2_c46b740e",
       "range": {
         "startLine": 54,
         "startChar": 0,
