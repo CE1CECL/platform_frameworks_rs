@@ -1,0 +1,222 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84529221_7c6776ae",
+        "filename": "java/tests/HealingBrush/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 16,
+        "endLine": 2,
+        "endChar": 20
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e486eed4_6dafa0fd",
+        "filename": "java/tests/HealingBrush/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "Are you using new RS APIs introduced in 21? if not, we can change LOCAL_RENDERSCRIPT_TARGET_API to be 19 or lower so that older devices may have a chance running this using native RS runtime.",
+      "range": {
+        "startLine": 30,
+        "startChar": 36,
+        "endLine": 30,
+        "endChar": 38
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "84529221_3c269e50",
+        "filename": "java/tests/HealingBrush/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "it is better to add android:targetSdkVersion to be 19 or lower, if you are not using higher API features. This allows older devices able to run healingbrush using native runtime.",
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0484e2ca_9f67acad",
+        "filename": "java/tests/HealingBrush/src/rs/example/android/com/healingbrush/Healing.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 138,
+        "startChar": 0,
+        "endLine": 140,
+        "endChar": 65
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4618eea_d5963f3a",
+        "filename": "java/tests/HealingBrush/src/rs/example/android/com/healingbrush/MediaStoreSaver.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "add copyright",
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4618eea_158df726",
+        "filename": "java/tests/HealingBrush/src/rs/example/android/com/healingbrush/MediaStoreSaver.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "remove the spaces to align with the previous line?",
+      "range": {
+        "startLine": 19,
+        "startChar": 36,
+        "endLine": 19,
+        "endChar": 39
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0484e2ca_1f739c70",
+        "filename": "java/tests/HealingBrush/src/rs/example/android/com/healingbrush/Region.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 139,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "remove dead code",
+      "range": {
+        "startLine": 138,
+        "startChar": 0,
+        "endLine": 139,
+        "endChar": 84
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "644d9e85_1f3d1b56",
+        "filename": "java/tests/HealingBrush/src/rs/example/android/com/healingbrush/find_region.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "algorithm",
+      "range": {
+        "startLine": 27,
+        "startChar": 21,
+        "endLine": 27,
+        "endChar": 30
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e486eed4_8d3ea454",
+        "filename": "java/tests/HealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "algorithm",
+      "range": {
+        "startLine": 22,
+        "startChar": 21,
+        "endLine": 22,
+        "endChar": 30
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "045f8228_11750b0c",
+        "filename": "java/tests/HealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-02T17:04:59Z",
+      "side": 1,
+      "message": "the comments is not complete here",
+      "range": {
+        "startLine": 23,
+        "startChar": 2,
+        "endLine": 23,
+        "endChar": 12
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
