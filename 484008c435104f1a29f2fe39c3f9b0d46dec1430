@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "e486eed4_40386366",
+        "filename": "java/tests/HealingBrush/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1063829
+      },
+      "writtenOn": "2015-09-02T18:57:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e486eed4_6dafa0fd",
+      "range": {
+        "startLine": 30,
+        "startChar": 36,
+        "endLine": 30,
+        "endChar": 38
+      },
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "84529221_3c269e50",
         "filename": "java/tests/HealingBrush/AndroidManifest.xml",
         "patchSetId": 3
@@ -83,6 +107,24 @@
       "writtenOn": "2015-09-02T17:04:59Z",
       "side": 1,
       "message": "it is better to add android:targetSdkVersion to be 19 or lower, if you are not using higher API features. This allows older devices able to run healingbrush using native runtime.",
+      "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "64ecbece_1050aa49",
+        "filename": "java/tests/HealingBrush/AndroidManifest.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1063829
+      },
+      "writtenOn": "2015-09-02T18:57:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84529221_3c269e50",
       "revId": "484008c435104f1a29f2fe39c3f9b0d46dec1430",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
