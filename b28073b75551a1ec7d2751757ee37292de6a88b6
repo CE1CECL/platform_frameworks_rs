@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "244c8613_db4ab39b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e430ad80_ae8af69f",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 12
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a47f9520_9b69629b",
         "filename": "api/GenerateHeaderFiles.cpp",
         "patchSetId": 2
@@ -60,6 +84,30 @@
       "writtenOn": "2015-08-27T05:26:27Z",
       "side": 1,
       "message": "I would just hard code the macro and get fancy when we need it.",
+      "range": {
+        "startLine": 142,
+        "startChar": 26,
+        "endLine": 142,
+        "endChar": 41
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4ef2afe_a6bd573e",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "I am doing that now. It also necessitated moving the \"struct\" part out over here as well, since we have the duplicated naming (and we still have to handle attribute nested between them).",
+      "parentUuid": "a47f9520_9b69629b",
       "range": {
         "startLine": 142,
         "startChar": 26,
@@ -143,6 +191,47 @@
     },
     {
       "key": {
+        "uuid": "e4c34e74_42120890",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c42ba915_1dc005f8",
+      "range": {
+        "startLine": 74,
+        "startChar": 20,
+        "endLine": 74,
+        "endChar": 35
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "64cf5e9f_be07bd1f",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "I removed this empty check as well, since it also just returns \"\". I am a big fan of consistency.",
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c4700952_84f4aa48",
         "filename": "api/Specification.h",
         "patchSetId": 2
@@ -154,6 +243,30 @@
       "writtenOn": "2015-08-27T05:26:27Z",
       "side": 1,
       "message": "RS_OBJECT, I think.",
+      "range": {
+        "startLine": 274,
+        "startChar": 4,
+        "endLine": 274,
+        "endChar": 12
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04c1426c_20a5cee6",
+        "filename": "api/Specification.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 274,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4700952_84f4aa48",
       "range": {
         "startLine": 274,
         "startChar": 4,
@@ -189,6 +302,30 @@
     },
     {
       "key": {
+        "uuid": "24c9e69c_792b7f18",
+        "filename": "api/Specification.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4700952_24129618",
+      "range": {
+        "startLine": 292,
+        "startChar": 16,
+        "endLine": 292,
+        "endChar": 29
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a47f9520_dbadaa6f",
         "filename": "api/rs_object_types.spec",
         "patchSetId": 2
@@ -200,6 +337,30 @@
       "writtenOn": "2015-08-27T05:26:27Z",
       "side": 1,
       "message": "We dons\u0027t need __RS_OBJECT_DECL, rsobject is sufficient",
+      "range": {
+        "startLine": 43,
+        "startChar": 10,
+        "endLine": 43,
+        "endChar": 25
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04c1426c_0081aa35",
+        "filename": "api/rs_object_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a47f9520_dbadaa6f",
       "range": {
         "startLine": 43,
         "startChar": 10,
@@ -271,6 +432,30 @@
       "side": 1,
       "message": "I can modify that after you submit it, because of time considerations.",
       "parentUuid": "c42ba915_dd012d14",
+      "range": {
+        "startLine": 54,
+        "startChar": 0,
+        "endLine": 54,
+        "endChar": 47
+      },
+      "revId": "b28073b75551a1ec7d2751757ee37292de6a88b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "84d4522f_5c4f95fe",
+        "filename": "scriptc/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-09T02:04:13Z",
+      "side": 1,
+      "message": "The name is always going to appear twice, because there isn\u0027t really a nice way to have this interact with attributes for the deprecated graphics object types. Those use preprocessor macros themselves because of the API targeting. When we remove the graphics API completely, we can rewrite this to look cleaner (since there will be no attachable attributes for these types).",
+      "parentUuid": "84253145_51642598",
       "range": {
         "startLine": 54,
         "startChar": 0,
