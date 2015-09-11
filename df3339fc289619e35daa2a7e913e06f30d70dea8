@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e467cecb_7c6b15e5",
+        "filename": "cpp/ScriptIntrinsics.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-11T22:48:24Z",
+      "side": 1,
+      "message": "I feel like this all should really be split into a separate file (i.e. non-BLAS intrinsics and then BLAS intrinsics). Any other opinions here? I just hate seeing a ~600 line file become a ~2500 line file, when there is such a clear separation of items.",
+      "revId": "df3339fc289619e35daa2a7e913e06f30d70dea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "648afea0_40a6708e",
+        "filename": "cpp/ScriptIntrinsics.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 679,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-11T22:48:24Z",
+      "side": 1,
+      "message": "This should be a helper function and not duplicated so much.",
+      "range": {
+        "startLine": 658,
+        "startChar": 0,
+        "endLine": 679,
+        "endChar": 21
+      },
+      "revId": "df3339fc289619e35daa2a7e913e06f30d70dea8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
