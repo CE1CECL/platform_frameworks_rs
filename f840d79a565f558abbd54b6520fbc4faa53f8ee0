@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84d4522f_b1fb6781",
+        "filename": "api/GenerateDocumentation.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 362,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-09-11T01:21:46Z",
+      "side": 1,
+      "message": "We should write the tag always, not just when deprecated.  The tag will includes things like \"Valid in version 12-33\" or \"Introduced in version 21\", i.e. not yet deprecated.",
+      "revId": "f840d79a565f558abbd54b6520fbc4faa53f8ee0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
