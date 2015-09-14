@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a46156bd_a623d8e9",
+        "filename": "cpp/Type.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-09-14T22:11:03Z",
+      "side": 1,
+      "message": "\"integers\".  And what about the array iterators?",
+      "range": {
+        "startLine": 82,
+        "startChar": 17,
+        "endLine": 82,
+        "endChar": 24
+      },
+      "revId": "03d7915b6f4f18a57747a2ec9e228e9653241dbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6473de94_64cd349c",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-09-14T22:11:03Z",
+      "side": 1,
+      "message": "\"Function\"",
+      "range": {
+        "startLine": 28,
+        "startChar": 7,
+        "endLine": 28,
+        "endChar": 15
+      },
+      "revId": "03d7915b6f4f18a57747a2ec9e228e9653241dbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
