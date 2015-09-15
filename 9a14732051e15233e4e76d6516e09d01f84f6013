@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "648afea0_fca2c09b",
+        "filename": "cpp/Type.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-09-15T18:02:41Z",
+      "side": 1,
+      "message": "I\u0027m not referring to buffer locations -- I\u0027m referring to array ITERATORS, as in the rsGet[Dim]Array{n}() methods, such as http://developer.android.com/guide/topics/renderscript/reference/rs_for_each.html#android_rs:rsGetArray0.",
+      "parentUuid": "a46156bd_8c6b53e4",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 83,
+        "endChar": 57
+      },
+      "revId": "9a14732051e15233e4e76d6516e09d01f84f6013",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8478d270_3d5c308c",
         "filename": "cpp/Type.cpp",
         "patchSetId": 3
