@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a9420f4a_3eab35f2",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-15T07:47:56Z",
+      "side": 1,
+      "message": "because. You ended the prior line with just a comma.",
+      "range": {
+        "startLine": 83,
+        "startChar": 3,
+        "endLine": 83,
+        "endChar": 10
+      },
+      "revId": "f25c5ce9c22cd9dee2de86f5b490122692bc9955",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
