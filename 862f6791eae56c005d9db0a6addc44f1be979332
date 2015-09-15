@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "848ff2ac_d8eb55b1",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-15T00:41:10Z",
+      "side": 1,
+      "message": "Remove this \"But\".",
+      "range": {
+        "startLine": 251,
+        "startChar": 25,
+        "endLine": 251,
+        "endChar": 28
+      },
+      "revId": "862f6791eae56c005d9db0a6addc44f1be979332",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
