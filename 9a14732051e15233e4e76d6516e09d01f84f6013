@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "44725a92_c69b64d9",
+        "filename": "cpp/Type.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-15T21:18:50Z",
+      "side": 1,
+      "message": "It is unclear if we will release the *Array APIs, since there aren\u0027t really any pressing use-cases, and there are still some bugs there too. For now, this covers the extent of what is actually copyable in a Type.",
+      "parentUuid": "848ff2ac_65f8d584",
+      "range": {
+        "startLine": 82,
+        "startChar": 0,
+        "endLine": 83,
+        "endChar": 57
+      },
+      "revId": "9a14732051e15233e4e76d6516e09d01f84f6013",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8478d270_3d5c308c",
         "filename": "cpp/Type.cpp",
         "patchSetId": 3
