@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "6473de94_d44f95a8",
+        "filename": "cpp/ScriptIntrinsicBLAS.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-16T00:05:51Z",
+      "side": 1,
+      "message": "ahhh, good call! what was something left-over from my debug... Thanks for catching that!",
+      "parentUuid": "e467cecb_e8611b49",
+      "revId": "d2c3effb68991cdcdbcb741e56bbeb5a30229da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6473de94_cf7f013f",
         "filename": "cpp/ScriptIntrinsicBLAS.cpp",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2015-09-15T08:00:17Z",
       "side": 1,
       "message": "Same question for betaF.",
+      "revId": "d2c3effb68991cdcdbcb741e56bbeb5a30229da4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "44725a92_4c67755b",
+        "filename": "cpp/ScriptIntrinsicBLAS.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-16T00:05:51Z",
+      "side": 1,
+      "message": "same as above.",
+      "parentUuid": "6473de94_cf7f013f",
       "revId": "d2c3effb68991cdcdbcb741e56bbeb5a30229da4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
