@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "69dad736_c68bf310",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-09-19T00:30:54Z",
+      "side": 1,
+      "message": "This is a generated file, but manually changing it is the right approach for prototyping.\n\nWhen we decide the final form of these functions, we should use the api generator (frameworks/rs/api).  The generator will also generate the whitelist in libbcc.",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
