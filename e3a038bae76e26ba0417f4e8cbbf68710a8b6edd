@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49fc33c5_2a1dbb6d",
+        "filename": "cpu_ref/rsCpuIntrinsicBlend.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-09-21T22:52:01Z",
+      "side": 0,
+      "message": "Does this WAR need to be removed as well?",
+      "range": {
+        "startLine": 124,
+        "startChar": 0,
+        "endLine": 125,
+        "endChar": 18
+      },
+      "revId": "e3a038bae76e26ba0417f4e8cbbf68710a8b6edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
