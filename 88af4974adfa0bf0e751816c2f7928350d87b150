@@ -16,6 +16,24 @@
       "revId": "88af4974adfa0bf0e751816c2f7928350d87b150",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "29de1f5b_3196483c",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-09-21T22:49:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0934fb64_2896ef3b",
+      "revId": "88af4974adfa0bf0e751816c2f7928350d87b150",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
