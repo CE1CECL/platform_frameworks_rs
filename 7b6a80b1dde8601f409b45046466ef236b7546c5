@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "69fd77bf_885ef70b",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-09-21T23:00:44Z",
+      "side": 1,
+      "message": "Do you need the \"(T*)\"?",
+      "revId": "7b6a80b1dde8601f409b45046466ef236b7546c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
