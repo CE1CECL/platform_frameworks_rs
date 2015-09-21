@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0934fb64_2896ef3b",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-09-21T22:36:51Z",
+      "side": 1,
+      "message": "data() already returns a T*.  No need for all the casting.",
+      "revId": "88af4974adfa0bf0e751816c2f7928350d87b150",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
