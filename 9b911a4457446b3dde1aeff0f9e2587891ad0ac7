@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "69fd77bf_e50c76b7",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-09-21T22:16:46Z",
+      "side": 1,
+      "message": "I think you want data() instead of begin().  begin() returns an iterator.  It\u0027s not safe to cast it to a type*, this makes assumption about how the iterator is implemented.",
+      "revId": "9b911a4457446b3dde1aeff0f9e2587891ad0ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
