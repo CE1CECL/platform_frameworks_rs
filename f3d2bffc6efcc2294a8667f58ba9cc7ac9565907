@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "0e5fa128_d0f5348a",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "691737fc_b89af5aa",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "699c97d8_10e82ae8",
         "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/UT_on_device_launch.java",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-09-23T06:15:00Z",
       "side": 1,
       "message": "Remove dead code.",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6e4d7d85_2b5adde1",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/UT_on_device_launch.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "699c97d8_10e82ae8",
       "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "ae5bf53d_10398ab7",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/on_device_launch.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a905afc4_ba6aedb4",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4916f301_17ac96d3",
         "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/on_device_launch.rs",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2015-09-23T06:15:00Z",
       "side": 1,
       "message": "Tabs should be spaces.",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e470569_4ce3f3c3",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/on_device_launch.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4916f301_17ac96d3",
       "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "4e4c398b_0aecbf88",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a905afc4_5a9d9123",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "09aebbf9_f56472ea",
         "filename": "java/tests/RsTest/src/com/android/rs/test/on_device_launch.rs",
         "patchSetId": 1
@@ -98,6 +188,24 @@
       "writtenOn": "2015-09-23T06:15:00Z",
       "side": 1,
       "message": "Switch tabs to spaces.",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6e4d7d85_cb70e962",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/on_device_launch.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09aebbf9_f56472ea",
       "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -121,6 +229,24 @@
     },
     {
       "key": {
+        "uuid": "2e2e2591_71e570df",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "69dad736_c68bf310",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "09aebbf9_b56aeab4",
         "filename": "scriptc/rs_for_each.rsh",
         "patchSetId": 1
@@ -132,6 +258,24 @@
       "writtenOn": "2015-09-23T06:15:00Z",
       "side": 1,
       "message": "Don\u0027t reformat these files beyond what you need for prototyping.",
+      "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e2e2591_916c5cff",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-24T17:33:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09aebbf9_b56aeab4",
       "revId": "f3d2bffc6efcc2294a8667f58ba9cc7ac9565907",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
