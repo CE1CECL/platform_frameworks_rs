@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "8e52b121_b5986a65",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-25T20:15:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce582944_0295befd",
+      "range": {
+        "startLine": 377,
+        "startChar": 43,
+        "endLine": 377,
+        "endChar": 46
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8e52b121_5a4165d5",
         "filename": "api/rs_for_each.spec",
         "patchSetId": 3
@@ -388,6 +412,54 @@
         "startChar": 55,
         "endLine": 193,
         "endChar": 56
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e2e2591_faa5b51c",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-25T20:15:53Z",
+      "side": 1,
+      "message": "Also, we don\u0027t use periods in other summaries here. I will keep this consistent",
+      "parentUuid": "ee616dea_3e345dbf",
+      "range": {
+        "startLine": 193,
+        "startChar": 55,
+        "endLine": 193,
+        "endChar": 56
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e470569_40904f0e",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-09-25T20:15:53Z",
+      "side": 1,
+      "message": "We seem to capitalize all summary lines in this file. So I will keep it this way.",
+      "parentUuid": "ce582944_82688ec1",
+      "range": {
+        "startLine": 193,
+        "startChar": 10,
+        "endLine": 193,
+        "endChar": 18
       },
       "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
