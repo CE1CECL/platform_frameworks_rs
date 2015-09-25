@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "8e52b121_80e76a58",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T21:24:21Z",
+      "side": 1,
+      "message": "I liked David\u0027s suggestion of \"zero or more\" better here.",
+      "range": {
+        "startLine": 177,
+        "startChar": 23,
+        "endLine": 177,
+        "endChar": 44
+      },
+      "revId": "58c7b4ec2eb17734753eb7ec224d41522f517bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ce582944_d2753191",
         "filename": "api/rs_for_each.spec",
         "patchSetId": 6
@@ -18,6 +41,76 @@
         "startChar": 64,
         "endLine": 178,
         "endChar": 51
+      },
+      "revId": "58c7b4ec2eb17734753eb7ec224d41522f517bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e2e2591_805644cd",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T21:24:21Z",
+      "side": 1,
+      "message": "No. It shouldn\u0027t be.",
+      "parentUuid": "ce582944_d2753191",
+      "range": {
+        "startLine": 177,
+        "startChar": 64,
+        "endLine": 178,
+        "endChar": 51
+      },
+      "revId": "58c7b4ec2eb17734753eb7ec224d41522f517bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e470569_963c4d5c",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T21:24:21Z",
+      "side": 1,
+      "message": "and/or",
+      "range": {
+        "startLine": 178,
+        "startChar": 75,
+        "endLine": 178,
+        "endChar": 78
+      },
+      "revId": "58c7b4ec2eb17734753eb7ec224d41522f517bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae5bf53d_7f2beac4",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T21:24:21Z",
+      "side": 1,
+      "message": "\"any\" - It isn\u0027t required that there is an output Allocation.",
+      "range": {
+        "startLine": 181,
+        "startChar": 40,
+        "endLine": 181,
+        "endChar": 43
       },
       "revId": "58c7b4ec2eb17734753eb7ec224d41522f517bfb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
