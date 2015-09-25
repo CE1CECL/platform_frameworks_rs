@@ -1,0 +1,326 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ce582944_0295befd",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "Remove \"the\". Also add a period at the end of the second sentence.",
+      "range": {
+        "startLine": 377,
+        "startChar": 43,
+        "endLine": 377,
+        "endChar": 46
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e52b121_5a4165d5",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "\"Allocations\" - note capitalization and the typo fix for \"oi\".",
+      "range": {
+        "startLine": 174,
+        "startChar": 28,
+        "endLine": 174,
+        "endChar": 39
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e52b121_1a3bed61",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "S",
+      "range": {
+        "startLine": 175,
+        "startChar": 40,
+        "endLine": 175,
+        "endChar": 41
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6e4d7d85_9a16b94e",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "in",
+      "range": {
+        "startLine": 175,
+        "startChar": 25,
+        "endLine": 175,
+        "endChar": 27
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e52b121_fa4ff1ff",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "zero, one, ...",
+      "range": {
+        "startLine": 177,
+        "startChar": 23,
+        "endLine": 177,
+        "endChar": 26
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee616dea_1e3999b7",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "A",
+      "range": {
+        "startLine": 177,
+        "startChar": 45,
+        "endLine": 177,
+        "endChar": 46
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae5bf53d_b054f95f",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "A",
+      "range": {
+        "startLine": 178,
+        "startChar": 17,
+        "endLine": 178,
+        "endChar": 18
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e5fa128_7f9bf367",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "up to a single",
+      "range": {
+        "startLine": 178,
+        "startChar": 7,
+        "endLine": 178,
+        "endChar": 9
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee616dea_7e3ad5b0",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "dimensions.",
+      "range": {
+        "startLine": 179,
+        "startChar": 39,
+        "endLine": 179,
+        "endChar": 53
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae5bf53d_d0576d63",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "A",
+      "range": {
+        "startLine": 181,
+        "startChar": 24,
+        "endLine": 181,
+        "endChar": 25
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8e52b121_3a36a979",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "\"any results\"",
+      "range": {
+        "startLine": 181,
+        "startChar": 40,
+        "endLine": 181,
+        "endChar": 47
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e2e2591_da72f9d8",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "A",
+      "range": {
+        "startLine": 182,
+        "startChar": 2,
+        "endLine": 182,
+        "endChar": 3
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ce582944_82688ec1",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "Internal",
+      "range": {
+        "startLine": 193,
+        "startChar": 10,
+        "endLine": 193,
+        "endChar": 18
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee616dea_3e345dbf",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-09-25T02:09:23Z",
+      "side": 1,
+      "message": "S - This sentence is also missing a period.",
+      "range": {
+        "startLine": 193,
+        "startChar": 55,
+        "endLine": 193,
+        "endChar": 56
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
