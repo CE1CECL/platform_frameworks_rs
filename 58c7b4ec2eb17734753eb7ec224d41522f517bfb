@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ce582944_d2753191",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-09-25T21:11:07Z",
+      "side": 1,
+      "message": "So it is mandatory to have an output Allocation?",
+      "range": {
+        "startLine": 177,
+        "startChar": 64,
+        "endLine": 178,
+        "endChar": 51
+      },
+      "revId": "58c7b4ec2eb17734753eb7ec224d41522f517bfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
