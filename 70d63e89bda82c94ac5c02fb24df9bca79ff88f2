@@ -140,6 +140,30 @@
     },
     {
       "key": {
+        "uuid": "4e4c398b_6ba0d296",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-09-25T17:32:50Z",
+      "side": 1,
+      "message": "Or: \"zero or more\"",
+      "parentUuid": "8e52b121_fa4ff1ff",
+      "range": {
+        "startLine": 177,
+        "startChar": 23,
+        "endLine": 177,
+        "endChar": 26
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ae5bf53d_b054f95f",
         "filename": "api/rs_for_each.spec",
         "patchSetId": 3
@@ -186,6 +210,30 @@
     },
     {
       "key": {
+        "uuid": "ce582944_ddd7875c",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-09-25T17:32:50Z",
+      "side": 1,
+      "message": "Or: \"and optionally writes the result into a single\"",
+      "parentUuid": "0e5fa128_7f9bf367",
+      "range": {
+        "startLine": 178,
+        "startChar": 7,
+        "endLine": 178,
+        "endChar": 9
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ee616dea_7e3ad5b0",
         "filename": "api/rs_for_each.spec",
         "patchSetId": 3
@@ -202,6 +250,29 @@
         "startChar": 39,
         "endLine": 179,
         "endChar": 53
+      },
+      "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e5fa128_b13abff6",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-09-25T17:32:50Z",
+      "side": 1,
+      "message": "\"will\"",
+      "range": {
+        "startLine": 180,
+        "startChar": 36,
+        "endLine": 180,
+        "endChar": 41
       },
       "revId": "70d63e89bda82c94ac5c02fb24df9bca79ff88f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
