@@ -49,6 +49,23 @@
     },
     {
       "key": {
+        "uuid": "b5398a03_1aca6dd8",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-12T21:04:32Z",
+      "side": 1,
+      "message": "I think it would be fine to just leave it as it was.  I don\u0027t think we\u0027ll ever reach version greater than INT_MAX, so going to UINT_MAX is not really useful.",
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "45426131_b71cc307",
         "filename": "api/GenerateHeaderFiles.cpp",
         "patchSetId": 10
@@ -131,6 +148,52 @@
     },
     {
       "key": {
+        "uuid": "15a33681_f82d956d",
+        "filename": "api/Scanner.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-12T21:04:32Z",
+      "side": 1,
+      "message": "\"...\" is not truly a name.",
+      "range": {
+        "startLine": 179,
+        "startChar": 19,
+        "endLine": 179,
+        "endChar": 23
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b5398a03_fa9fc9c7",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-12T21:04:32Z",
+      "side": 1,
+      "message": "Need to think about this.",
+      "range": {
+        "startLine": 209,
+        "startChar": 29,
+        "endLine": 209,
+        "endChar": 31
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf5b2e3e_67eb72a8",
         "filename": "api/Specification.cpp",
         "patchSetId": 10
@@ -160,6 +223,29 @@
       "side": 1,
       "message": "I should keep this around (in case we use a smaller maxApiLevel in the future)",
       "parentUuid": "bf5b2e3e_67eb72a8",
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "354d9aaf_f1152a4b",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-12T21:04:32Z",
+      "side": 1,
+      "message": "Don\u0027t leave commented code without an explanation of when this code should be re-enabled.",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 2
+      },
       "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
