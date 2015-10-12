@@ -71,6 +71,30 @@
     },
     {
       "key": {
+        "uuid": "df39c202_e6b3bacf",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 13
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-12T22:08:44Z",
+      "side": 1,
+      "message": "Yes, please wait for follow-up CLs. :)",
+      "parentUuid": "bfb7aeb4_0dcf15e7",
+      "range": {
+        "startLine": 187,
+        "startChar": 10,
+        "endLine": 187,
+        "endChar": 27
+      },
+      "revId": "983e72328d63115062ece694088954adf538e706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dfb462b2_ee115b1f",
         "filename": "scriptc/rs_for_each.rsh",
         "patchSetId": 13
@@ -82,6 +106,30 @@
       "writtenOn": "2015-10-12T21:22:40Z",
       "side": 1,
       "message": "Should be \"const void*\"?  I\u0027d still prefer a function pointer :-)",
+      "range": {
+        "startLine": 100,
+        "startChar": 8,
+        "endLine": 100,
+        "endChar": 13
+      },
+      "revId": "983e72328d63115062ece694088954adf538e706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff32061b_c771525d",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 13
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-12T22:08:44Z",
+      "side": 1,
+      "message": "rs_kernel is the type which a user sees. void* and const void* does not differ as an implementation. The compiler will enforce semantics/restrictions on rs_kernel anyway. (Checks coming in follow up CLs to slang.)\n\nFunction pointers won\u0027t work here since there is no generic function pointer type that we can put here and have all possible kernel types convert (implicitly cast) to it.",
+      "parentUuid": "dfb462b2_ee115b1f",
       "range": {
         "startLine": 100,
         "startChar": 8,
