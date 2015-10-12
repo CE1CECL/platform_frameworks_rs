@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5fa8725b_8799a8f0",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 13
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-12T21:22:40Z",
+      "side": 1,
+      "message": "and POSSIBLY writes",
+      "range": {
+        "startLine": 177,
+        "startChar": 55,
+        "endLine": 177,
+        "endChar": 65
+      },
+      "revId": "983e72328d63115062ece694088954adf538e706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff32061b_e78f3627",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 13
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-12T21:22:40Z",
+      "side": 1,
+      "message": "present",
+      "range": {
+        "startLine": 179,
+        "startChar": 2,
+        "endLine": 179,
+        "endChar": 11
+      },
+      "revId": "983e72328d63115062ece694088954adf538e706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bfb7aeb4_0dcf15e7",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 13
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-12T21:22:40Z",
+      "side": 1,
+      "message": "Doesn\u0027t this need to support multiple input allocations?",
+      "range": {
+        "startLine": 187,
+        "startChar": 10,
+        "endLine": 187,
+        "endChar": 27
+      },
+      "revId": "983e72328d63115062ece694088954adf538e706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfb462b2_ee115b1f",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 13
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-12T21:22:40Z",
+      "side": 1,
+      "message": "Should be \"const void*\"?  I\u0027d still prefer a function pointer :-)",
+      "range": {
+        "startLine": 100,
+        "startChar": 8,
+        "endLine": 100,
+        "endChar": 13
+      },
+      "revId": "983e72328d63115062ece694088954adf538e706",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
