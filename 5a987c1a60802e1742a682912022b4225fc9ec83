@@ -1,0 +1,153 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0536a9c7_1810711d",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-12T04:40:14Z",
+      "side": 1,
+      "message": "Mixing INT_MAX and UINT_MAX seems wrong.",
+      "range": {
+        "startLine": 60,
+        "startChar": 35,
+        "endLine": 60,
+        "endChar": 42
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "45426131_b71cc307",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-12T04:40:14Z",
+      "side": 1,
+      "message": "This is checking against MAX?",
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf5b2e3e_8766660e",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-12T04:40:14Z",
+      "side": 1,
+      "message": "This again is mixing uint and int. I think we should fall on the side of uint, because level isn\u0027t something that can be negative (but maybe I am just a performance-hating pedant). Anyone else have an opinion on int vs. uint?",
+      "range": {
+        "startLine": 346,
+        "startChar": 9,
+        "endLine": 346,
+        "endChar": 13
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf5b2e3e_67eb72a8",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-12T04:40:14Z",
+      "side": 1,
+      "message": "Don\u0027t comment out code. Delete it or fix it.",
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0536a9c7_380d3508",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 10
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-12T04:40:14Z",
+      "side": 1,
+      "message": "non-void",
+      "range": {
+        "startLine": 179,
+        "startChar": 37,
+        "endLine": 179,
+        "endChar": 45
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bf5b2e3e_47f06e92",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 10
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-12T04:40:14Z",
+      "side": 1,
+      "message": "cells",
+      "range": {
+        "startLine": 182,
+        "startChar": 27,
+        "endLine": 182,
+        "endChar": 35
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2ae8da64_9126a68c",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 10
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-12T04:40:14Z",
+      "side": 1,
+      "message": "I don\u0027t think this is better.",
+      "range": {
+        "startLine": 99,
+        "startChar": 27,
+        "endLine": 99,
+        "endChar": 54
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
