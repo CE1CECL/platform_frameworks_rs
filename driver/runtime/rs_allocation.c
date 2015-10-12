@@ -399,3 +399,58 @@ VOP(double3)
 VOP(double4)
 
 #undef VOP
+
+#ifdef __LP64__
+static rs_element kInvalidElement = {0, 0, 0, 0};
+static rs_allocation kInvalidAllocation = {0, 0, 0, 0};
+#else
+static rs_element kInvalidElement = {0};
+static rs_allocation kInvalidAllocation = {0};
+#endif
+
+extern rs_element __attribute__((overloadable)) rsCreateElement(
+        int32_t dt, int32_t dk, bool isNormalized, uint32_t vecSize);
+
+extern rs_type __attribute__((overloadable)) rsCreateType(
+    rs_element element, uint32_t dimX, uint32_t dimY, uint32_t dimZ,
+    bool mipmaps, bool faces, rs_yuv_format yuv_format);
+
+extern rs_allocation __attribute__((overloadable)) rsCreateAllocation(
+        rs_type type, rs_allocation_mipmap_control mipmaps, uint32_t usages,
+        void *ptr);
+
+#if (defined(RS_VERSION) && (RS_VERSION >= 4294967295))
+rs_element __attribute__((overloadable)) rsCreateElement(
+        rs_data_type data_type) {
+    return rsCreateElement(data_type, RS_KIND_USER, false, 1);
+}
+
+rs_element __attribute__((overloadable)) rsCreateVectorElement(
+        rs_data_type data_type, uint32_t vector_width) {
+    if (vector_width < 2 || vector_width > 4)
+        return kInvalidElement;
+    return rsCreateElement(data_type, RS_KIND_USER, false, vector_width);
+}
+
+rs_element __attribute__((overloadable)) rsCreatePixelElement(
+        rs_data_type data_type, rs_data_kind data_kind) {
+    return rsCreateElement(data_type, data_kind, true, 1);
+}
+
+rs_type __attribute__((overloadable)) rsCreateType(rs_element element,
+                                                   uint32_t dimX, uint32_t dimY,
+                                                   uint32_t dimZ) {
+    return rsCreateType(element, dimX, dimY, dimZ, false, false, RS_YUV_NONE);
+}
+
+rs_type __attribute__((overloadable)) rsCreateType(rs_element element,
+                                                   uint32_t dimX,
+                                                   uint32_t dimY) {
+    return rsCreateType(element, dimX, dimY, 0, false, false, RS_YUV_NONE);
+}
+
+rs_type __attribute__((overloadable)) rsCreateType(rs_element element,
+                                                   uint32_t dimX) {
+    return rsCreateType(element, dimX, 0, 0, false, false, RS_YUV_NONE);
+}
+#endif
