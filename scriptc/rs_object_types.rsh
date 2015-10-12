@@ -196,6 +196,20 @@ typedef enum {
 #endif
 
 /*
+ * rs_yuv_format: YUV format
+ *
+ *  TODO
+ */
+#if (defined(RS_VERSION) && (RS_VERSION >= 23))
+typedef enum {
+    RS_YUV_NONE = 0,
+    RS_YUV_YV12    = 0x32315659,
+    RS_YUV_NV21    = 0x11,
+    RS_YUV_420_888 = 0x23
+} rs_yuv_format;
+#endif
+
+/*
  * rs_sampler_value: Sampler wrap T value
  *
  */
