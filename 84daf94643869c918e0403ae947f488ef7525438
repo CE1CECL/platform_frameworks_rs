@@ -46,6 +46,30 @@
       "revId": "84daf94643869c918e0403ae947f488ef7525438",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3fa3be81_e352d2a2",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_on_device_launch.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-12T17:40:35Z",
+      "side": 1,
+      "message": "Yes, UT_single_source_script sounds good.",
+      "parentUuid": "1f30ba11_a2cfdeb1",
+      "range": {
+        "startLine": 23,
+        "startChar": 13,
+        "endLine": 23,
+        "endChar": 32
+      },
+      "revId": "84daf94643869c918e0403ae947f488ef7525438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
