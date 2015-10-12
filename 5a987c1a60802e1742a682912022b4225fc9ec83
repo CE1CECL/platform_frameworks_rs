@@ -66,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "7fa9b65d_8bc211b7",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-12T21:18:16Z",
+      "side": 1,
+      "message": "I use INT_MAX internally for API level under development.\nExternally, it is -1 for API level under development in the spec file, and UINT_MAX in the generated header files (to be consistent with slang, which sets the macro of RS_VERSION)",
+      "parentUuid": "b5398a03_1aca6dd8",
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "45426131_b71cc307",
         "filename": "api/GenerateHeaderFiles.cpp",
         "patchSetId": 10
@@ -171,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "bfb7aeb4_4d5e6dd7",
+        "filename": "api/Scanner.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-12T21:18:16Z",
+      "side": 1,
+      "message": "Just trying to reuse the existing struct you defined.\nIt is kind of a special name though.\nDo you have any suggestions on this? Using a boolean field for this to indicate ellipsis?",
+      "parentUuid": "15a33681_f82d956d",
+      "range": {
+        "startLine": 179,
+        "startChar": 19,
+        "endLine": 179,
+        "endChar": 23
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b5398a03_fa9fc9c7",
         "filename": "api/Specification.cpp",
         "patchSetId": 10
@@ -182,6 +224,30 @@
       "writtenOn": "2015-10-12T21:04:32Z",
       "side": 1,
       "message": "Need to think about this.",
+      "range": {
+        "startLine": 209,
+        "startChar": 29,
+        "endLine": 209,
+        "endChar": 31
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fae6a64_69eec128",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-12T21:18:16Z",
+      "side": 1,
+      "message": "This is just a special combination for API level still underdevelopment. See my changes to rs_for_each.spec for an example of this.\n\nAnd not I assign minVersion to INT_MAX below. And that\u0027s why I check for INT_MAX later GenerateHeaderFile.cpp",
+      "parentUuid": "b5398a03_fa9fc9c7",
       "range": {
         "startLine": 209,
         "startChar": 29,
@@ -240,6 +306,30 @@
       "writtenOn": "2015-10-12T21:04:32Z",
       "side": 1,
       "message": "Don\u0027t leave commented code without an explanation of when this code should be re-enabled.",
+      "range": {
+        "startLine": 227,
+        "startChar": 0,
+        "endLine": 227,
+        "endChar": 2
+      },
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff32061b_a757ee3a",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-12T21:18:16Z",
+      "side": 1,
+      "message": "Uncommented in the latest patchset.",
+      "parentUuid": "354d9aaf_f1152a4b",
       "range": {
         "startLine": 227,
         "startChar": 0,
