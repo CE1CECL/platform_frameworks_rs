@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ff32061b_e7057628",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-10-12T21:28:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfb462b2_2e477315",
+      "revId": "857b6767986594fc4a5a859b939f1ba9825d9753",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dfb462b2_6e4d6b35",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-10-12T21:23:42Z",
       "side": 1,
       "message": "Weird, the gerrit interface shows this as \"Bug:\" instead of what you wrote (\"bug:\"). Can you switch this to capital B for consistency?",
+      "revId": "857b6767986594fc4a5a859b939f1ba9825d9753",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfb462b2_ce8a57ab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-10-12T21:28:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfb462b2_6e4d6b35",
       "revId": "857b6767986594fc4a5a859b939f1ba9825d9753",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
