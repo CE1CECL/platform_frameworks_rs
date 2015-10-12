@@ -22,6 +22,30 @@
       "revId": "84daf94643869c918e0403ae947f488ef7525438",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f30ba11_a2cfdeb1",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_on_device_launch.java",
+        "patchSetId": 12
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-12T17:39:37Z",
+      "side": 1,
+      "message": "\"In script\" sounds a bit better. However if you are to reuse this for in-script allocation creation as well, I probably should not call this in_script_launch. Maybe UT_single_source_script (SingleSourceScript)?",
+      "parentUuid": "3fa3be81_c3b8f652",
+      "range": {
+        "startLine": 23,
+        "startChar": 13,
+        "endLine": 23,
+        "endChar": 32
+      },
+      "revId": "84daf94643869c918e0403ae947f488ef7525438",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
