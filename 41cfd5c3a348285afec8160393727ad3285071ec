@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1f30ba11_e93706c7",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-10-13T21:52:34Z",
+      "side": 1,
+      "message": "This is a great question. I found that our Java \u0026\u0026 C++ API don\u0027t have checks for either the Element and the Dimension (1D, 2D) for an allocation copy to another one.\nIt simply uses the element of the dst Allocation. And if I get it right, when a 2D allocation is used in AllocationCopy1DRange, only the first row (y\u003d0) will be copied.\nI am a little bit worried about breaking existing apps if the checks are not enforced wisely. I will file a separate bug for this",
+      "parentUuid": "dfb462b2_fd64ab4a",
+      "range": {
+        "startLine": 177,
+        "startChar": 35,
+        "endLine": 177,
+        "endChar": 58
+      },
+      "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff32061b_3babf7c7",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2015-10-13T18:29:12Z",
       "side": 1,
       "message": "Why is this buffer needed?  (Same question for 2D case.)",
+      "range": {
+        "startLine": 194,
+        "startChar": 0,
+        "endLine": 195,
+        "endChar": 62
+      },
+      "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f30ba11_89e2ba85",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-10-13T21:52:34Z",
+      "side": 1,
+      "message": "Just tried to make the error report consistent with other parts. (say line 272)",
+      "parentUuid": "ff32061b_3babf7c7",
       "range": {
         "startLine": 194,
         "startChar": 0,
