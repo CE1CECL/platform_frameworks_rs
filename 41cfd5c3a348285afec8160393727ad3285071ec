@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dfb462b2_fd64ab4a",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-13T18:29:12Z",
+      "side": 1,
+      "message": "Do we need to check that these are 1D allocations and that their types match?  (Similar question for 2D case.)",
+      "range": {
+        "startLine": 177,
+        "startChar": 35,
+        "endLine": 177,
+        "endChar": 58
+      },
+      "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff32061b_3babf7c7",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-13T18:29:12Z",
+      "side": 1,
+      "message": "Why is this buffer needed?  (Same question for 2D case.)",
+      "range": {
+        "startLine": 194,
+        "startChar": 0,
+        "endLine": 195,
+        "endChar": 62
+      },
+      "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
