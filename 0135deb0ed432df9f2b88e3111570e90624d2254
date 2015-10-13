@@ -1,0 +1,170 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9fae6a64_fae35187",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "s/invokable/inside a script/\nA static function should be able to call these as long as itself is not reachable from a kernel.",
+      "range": {
+        "startLine": 25,
+        "startChar": 63,
+        "endLine": 25,
+        "endChar": 72
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfb462b2_dd03e78c",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "All version numbers in this file should be the special API level for API under development. You need to rebase this on top of my coming CL.",
+      "range": {
+        "startLine": 29,
+        "startChar": 9,
+        "endLine": 29,
+        "endChar": 11
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fae6a64_dab9b51d",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "Please add a description of the argument. Just append a comma and a double-quoted string to this line.",
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff32061b_bb6ee778",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "Description, please.",
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff32061b_fb918fdd",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "Creates a single-dimension Allocation of the given primitive type",
+      "range": {
+        "startLine": 33,
+        "startChar": 9,
+        "endLine": 33,
+        "endChar": 43
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7fa9b65d_3a432529",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "You need to adapt this description to each variant of this function.",
+      "range": {
+        "startLine": 37,
+        "startChar": 1,
+        "endLine": 39,
+        "endChar": 51
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fae6a64_9a8a5d58",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "I understand this is still WIP. Don\u0027t forget to add or update function and argument description to this function and the others below.",
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9fae6a64_fa64b14a",
+        "filename": "scriptc/rs_allocation_create.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-13T21:23:10Z",
+      "side": 1,
+      "message": "Don\u0027t forget to update this (in the .spec file) to the special API level for API under development once my CL is merged.",
+      "range": {
+        "startLine": 38,
+        "startChar": 40,
+        "endLine": 38,
+        "endChar": 45
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
