@@ -84,6 +84,24 @@
     },
     {
       "key": {
+        "uuid": "9fae6a64_9bfd7fd1",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-14T01:06:17Z",
+      "side": 1,
+      "message": "Realized the issue here after our discussion. Will make it better by breaking out the two cases.",
+      "parentUuid": "7fa9b65d_8bc211b7",
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "45426131_b71cc307",
         "filename": "api/GenerateHeaderFiles.cpp",
         "patchSetId": 10
