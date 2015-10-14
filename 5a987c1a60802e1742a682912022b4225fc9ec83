@@ -102,6 +102,24 @@
     },
     {
       "key": {
+        "uuid": "bf908e0a_02db4c51",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-14T17:11:46Z",
+      "side": 1,
+      "message": "The pattern to indicate under-development API is minVersion \u003d INT_MAX, and maxVersion \u003d 0. See Specification.cpp:209 for this.\n\nTherefore, this change here is uncessary. I restored it. Thanks for catching this.",
+      "parentUuid": "9fae6a64_9bfd7fd1",
+      "revId": "5a987c1a60802e1742a682912022b4225fc9ec83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "45426131_b71cc307",
         "filename": "api/GenerateHeaderFiles.cpp",
         "patchSetId": 10
