@@ -93,6 +93,30 @@
       "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff32061b_7e48c826",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-14T15:57:16Z",
+      "side": 1,
+      "message": "Buffer is needed at 272 because sprintf is actually doing formatting.  For the code you\u0027ve added, the string needs no formatting -- it\u0027s a literal -- and so I think the buffer is wasteful and confusing, unless it\u0027s actually needed for some non-obvious reason.",
+      "parentUuid": "1f30ba11_89e2ba85",
+      "range": {
+        "startLine": 194,
+        "startChar": 0,
+        "endLine": 195,
+        "endChar": 62
+      },
+      "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
