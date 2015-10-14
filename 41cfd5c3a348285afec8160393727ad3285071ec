@@ -117,6 +117,30 @@
       "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfb462b2_3e6796da",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-10-14T17:36:20Z",
+      "side": 1,
+      "message": "Oh, I see. Got it fixed. Thanks a lot!",
+      "parentUuid": "ff32061b_7e48c826",
+      "range": {
+        "startLine": 194,
+        "startChar": 0,
+        "endLine": 195,
+        "endChar": 62
+      },
+      "revId": "41cfd5c3a348285afec8160393727ad3285071ec",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
