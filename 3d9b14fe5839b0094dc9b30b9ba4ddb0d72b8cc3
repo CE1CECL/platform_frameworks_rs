@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "79d47637_76172613",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-16T22:57:45Z",
+      "side": 1,
+      "message": "Redundant blank line.",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f91146d4_5209cafe",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-16T22:57:45Z",
+      "side": 1,
+      "message": "shall we log anything here?",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f91146d4_320656ef",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-16T22:57:45Z",
+      "side": 1,
+      "message": "ALOGE?",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
