@@ -1,0 +1,281 @@
+--------- beginning of system
+08-27 22:08:48.932   600   904 I PowerManagerService: Waking up from sleep (uid 1000)...
+--------- beginning of main
+08-27 22:08:48.933   600   600 V KeyguardServiceDelegate: onScreenTurnedOn(showListener = com.android.internal.policy.impl.PhoneWindowManager$2@e4041e3)
+08-27 22:08:48.935   600   668 I DisplayPowerController: Blocking screen on until initial contents have been drawn.
+08-27 22:08:48.942   190   190 D SurfaceFlinger: Set power mode=2, type=0 flinger=0xb6aa4000
+08-27 22:08:48.943   600   666 I DisplayManagerService: Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:0", 1200 x 1920, 60.0 fps, supportedRefreshRates [60.0], density 320, 320.842 x 322.966 dpi, appVsyncOff 0, presDeadline 17666667, touch INTERNAL, rotation 0, type BUILT_IN, state ON, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
+08-27 22:08:48.948   600   600 V ActivityManager: Display changed displayId=0
+08-27 22:08:48.948   600   600 W InputMethodManagerService: Got RemoteException sending setActive(false) notification to pid 6848 uid 10049
+08-27 22:08:48.965   196   219 E ANDR-PERF-LOCK: Failed to reset optimization for resource: 4 level: 0
+08-27 22:08:48.967   203  1892 D audio_hw_primary: adev_set_parameters: enter: screen_state=on
+08-27 22:08:48.968   600  1588 E WifiStateMachine: cancelDelayedScan -> 25
+08-27 22:08:48.979   600  1710 V KeyguardServiceDelegate: **** SHOWN CALLED ****
+08-27 22:08:48.987  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_TECH_CFG_EVT; status=0x0
+08-27 22:08:48.988  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_PROTO_CFG_EVT; status=0x0
+08-27 22:08:48.988  2066  2658 D BrcmNfcJni: RoutingManager::commitRouting
+08-27 22:08:48.988  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_UPDATED_EVT
+08-27 22:08:49.038   600   668 I DisplayPowerController: Unblocked screen on after 102 ms
+08-27 22:08:49.177   600  1616 D SurfaceControl: Excessive delay in setPowerMode(): 235ms
+08-27 22:08:50.242  1720  1720 D PhoneStatusBar: disable: < expand ICONS alerts SYSTEM_INFO back HOME RECENT clock SEARCH >
+08-27 22:08:51.274   600   666 E WindowAnimator: Timeout waiting for animation to startup
+08-27 22:08:51.278  1720  1720 W AudioTrack: AUDIO_OUTPUT_FLAG_FAST denied by client
+08-27 22:08:51.282   203   577 D audio_hw_primary: select_devices: out_snd_device(2: speaker) in_snd_device(0: none)
+08-27 22:08:51.282   203   577 D ACDB-LOADER: ACDB -> send_afe_cal
+08-27 22:08:51.282   203   577 D audio_hw_primary: enable_snd_device: snd_device(2: speaker)
+08-27 22:08:51.284  1720  1720 D PhoneStatusBar: disable: < expand icons* alerts system_info* back HOME RECENT clock SEARCH >
+08-27 22:08:51.291   203   577 D audio_hw_primary: enable_audio_route: apply and update mixer path: low-latency-playback
+08-27 22:08:51.295  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:08:51.295  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:08:51.358  1720  1720 D PhoneStatusBar: disable: < expand icons alerts system_info back home* recent* clock search* >
+08-27 22:08:51.358  2066  2203 E BrcmNfcJni: nfaConnectionCallback: unknown event ????
+08-27 22:08:51.359  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_TECH_CFG_EVT; status=0x0
+08-27 22:08:51.359  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_PROTO_CFG_EVT; status=0x0
+08-27 22:08:51.359  2066  2663 D BrcmNfcJni: RoutingManager::commitRouting
+08-27 22:08:51.360  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_UPDATED_EVT
+08-27 22:08:51.414  2232  2298 I Adreno-EGL: <qeglDrvAPI_eglInitialize:379>: QUALCOMM Build: 07/28/15, 61cb840, Ib3d3b1f936
+08-27 22:08:51.414  2232  2298 I OpenGLRenderer: Initialized EGL, version 1.4
+08-27 22:08:51.475   600   650 W InputMethodManagerService: Got RemoteException sending setActive(false) notification to pid 6848 uid 10049
+08-27 22:08:51.514  2232  2298 V RenderScript: 0xa0487000 Launching thread(s), CPUs 4
+08-27 22:08:52.030  2232  2298 W OpenGLRenderer: Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+08-27 22:08:52.030  2232  2298 W OpenGLRenderer: Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+08-27 22:08:53.359   600  3084 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.rs.test/.RSTest bnds=[408,901][600,1093] (has extras)} from uid 10006 on display 0
+08-27 22:08:53.362   600  3084 V WindowManager: addAppToken: AppWindowToken{146491a token=Token{2175bc5 ActivityRecord{849b23c u0 com.android.rs.test/.RSTest t15}}} to stack=1 task=15 at 0
+08-27 22:08:53.379   600  1595 I ActivityManager: Start proc 7045:com.android.rs.test/u0a49 for activity com.android.rs.test/.RSTest
+08-27 22:08:53.393   600   666 V WindowManager: Adding window Window{798e9c3 u0 Starting com.android.rs.test} at 3 of 8 (after Window{ed7ca9d u0 com.android.launcher/com.android.launcher2.Launcher})
+08-27 22:08:53.439  7045  7045 W System  : ClassLoader referenced unknown path: /data/app/com.android.rs.test-1/lib/arm
+08-27 22:08:53.464  7045  7066 E RenderScript: Failed loading RS driver: dlopen failed: cannot locate symbol "_ZN7android12renderscript15RsdCpuReference6createEPNS0_7ContextEjjPFPKNS1_9CpuSymbolES3_PKcEPFPNS1_9CpuScriptES3_PKNS0_6ScriptEEPFPN4llvm6ModuleEPN3bcc8RSScriptESK_SK_EPFS8_S8_jES8_" referenced by "/system/vendor/lib/libRSDriver_adreno.so"...
+08-27 22:08:53.464  7045  7066 E RenderScript: Failed to load runtime libRSDriver_adreno.so, loading default
+08-27 22:08:53.480  7045  7066 V RenderScript: 0xaaa61000 Launching thread(s), CPUs 4
+08-27 22:08:53.527  7045  7073 E RenderScript: Failed loading RS driver: dlopen failed: cannot locate symbol "_ZN7android12renderscript15RsdCpuReference6createEPNS0_7ContextEjjPFPKNS1_9CpuSymbolES3_PKcEPFPNS1_9CpuScriptES3_PKNS0_6ScriptEEPFPN4llvm6ModuleEPN3bcc8RSScriptESK_SK_EPFS8_S8_jES8_" referenced by "/system/vendor/lib/libRSDriver_adreno.so"...
+08-27 22:08:53.527  7045  7073 E RenderScript: Failed to load runtime libRSDriver_adreno.so, loading default
+08-27 22:08:53.529  7045  7073 V RenderScript: 0xaf13e000 Launching thread(s), CPUs 4
+08-27 22:08:53.532  7045  7074 D OpenGLRenderer: Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+08-27 22:08:53.547  7045  7045 D Atlas   : Validating map...
+08-27 22:08:53.551  7045  7073 E RenderScript: Unable to open shared library (/data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/librs.on_device_launch.so): (null)
+08-27 22:08:53.552  7045  7073 V RenderScript: Invoking /system/bin/bcc with args '/system/bin/bcc -unroll-runtime -scalarize-load-store -rs-global-info -rs-global-info-skip-constant -o on_device_launch -output_path /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache -bclib /system/lib/libclcore.bc -mtriple armv7-none-linux-gnueabi -O 3 -fPIC -embedRSInfo /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/on_device_launch.bc -build-checksum 5fef6f40'
+08-27 22:08:53.562   600  1706 V WindowManager: Adding window Window{37c226c u0 com.android.rs.test/com.android.rs.test.RSTest} at 3 of 9 (before Window{798e9c3 u0 Starting com.android.rs.test})
+08-27 22:08:53.590  7045  7074 I Adreno-EGL: <qeglDrvAPI_eglInitialize:379>: QUALCOMM Build: 07/28/15, 61cb840, Ib3d3b1f936
+08-27 22:08:53.592  7045  7074 I OpenGLRenderer: Initialized EGL, version 1.4
+08-27 22:08:53.601  7045  7074 D OpenGLRenderer: Enabling debug mode 0
+08-27 22:08:53.780   600   666 I ActivityManager: Displayed com.android.rs.test/.RSTest: +412ms (total +8s165ms)
+08-27 22:08:54.098  7045  7073 V RenderScript: Invoking /system/bin/ld.mc with args '/system/bin/ld.mc -shared -nostdlib /system/lib/libcompiler_rt.so -mtriple=armv7-none-linux-gnueabi --library-path=/system/vendor/lib --library-path=/system/lib -lRSDriver -lm -lc /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/on_device_launch.o -o /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/librs.on_device_launch.so'
+08-27 22:08:54.217  7045  7073 D RenderScript: row     0  0x0
+08-27 22:08:54.217  7045  7073 D RenderScript: column  1  0x1
+08-27 22:08:54.217  7045  7073 D RenderScript: expects 2  0x2
+08-27 22:08:54.217  7045  7073 D RenderScript: got     1  0x1
+08-27 22:08:54.217  7045  7073 D RenderScript: FAILED 0  0x0
+08-27 22:08:54.217  7045  7078 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:08:54.217  7045  7078 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:08:56.544   203   923 D audio_hw_primary: disable_audio_route: reset and update mixer path: low-latency-playback
+08-27 22:08:56.545   203   923 D audio_hw_primary: disable_snd_device: snd_device(2: speaker)
+08-27 22:08:56.880   600  1619 D TaskPersister: removeObsoleteFile: deleting file=14_task.xml
+08-27 22:08:56.881   600  1619 D TaskPersister: removeObsoleteFile: deleting file=14_task_thumbnail.png
+08-27 22:09:23.303   600   668 I PowerManagerService: Going to sleep due to screen timeout (uid 1000)...
+08-27 22:09:23.305   600   668 I PowerManagerService: Sleeping (uid 1000)...
+08-27 22:09:23.358   600  1588 E WifiStateMachine: cancelDelayedScan -> 26
+08-27 22:09:23.375   600   600 W qcom_sensors_hal: _hal_sensors_activate: Deactivating dirty sensor 0
+08-27 22:09:23.377   203   927 D audio_hw_primary: adev_set_parameters: enter: screen_state=off
+08-27 22:09:23.926   190   190 D SurfaceFlinger: Set power mode=0, type=0 flinger=0xb6aa4000
+08-27 22:09:23.926   600   666 I DisplayManagerService: Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:0", 1200 x 1920, 60.0 fps, supportedRefreshRates [60.0], density 320, 320.842 x 322.966 dpi, appVsyncOff 0, presDeadline 17666667, touch INTERNAL, rotation 0, type BUILT_IN, state OFF, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
+08-27 22:09:23.928   600   600 V ActivityManager: Display changed displayId=0
+08-27 22:09:24.213   600  1616 D SurfaceControl: Excessive delay in setPowerMode(): 286ms
+08-27 22:09:24.214   196   219 E ANDR-PERF-LOCK: Failed to apply optimization for resource: 4 level: 0
+08-27 22:09:28.377  1720  1720 D PhoneStatusBar: disable: < expand ICONS* alerts SYSTEM_INFO* back home recent clock search >
+08-27 22:09:28.397  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:09:28.397  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:09:28.415  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:09:28.415  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:09:28.463  1720  1720 D PhoneStatusBar: disable: < expand ICONS alerts SYSTEM_INFO back HOME* RECENT* clock SEARCH* >
+08-27 22:09:38.074   199   199 E         : invalid crash request of size 4 (from pid=6930 uid=0)
+08-27 22:09:38.124  7120  7120 E Sensors : sns_fsa_la.c(386):fsa: fflush failed, 9
+08-27 22:09:38.124  7120  7120 E Sensors : sns_fsa_la.c(386):fsa: fflush failed, 9
+08-27 22:09:38.147  7120  7123 W Sensors : sns_smr_la.c(446):smr_la: smr_apps_la_thread_main is starting, fd=12, sns_smr.en_rx_msg_ptr=b7013a04
+08-27 22:09:38.158  7120  7125 W Sensors : sns_sam_app.c(6827):sns_sam_reg_algo: Registering algo service 16, err 0
+08-27 22:09:38.170  7120  7127 E Sensors : sns_debug_main.c(565):Debug Config File missing in EFS!
+08-27 22:09:40.370  7132  7132 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+08-27 22:09:40.377  7132  7132 D AndroidRuntime: CheckJNI is OFF
+08-27 22:09:40.436  7132  7132 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+08-27 22:09:40.548  7132  7132 D AndroidRuntime: Calling main entry com.android.commands.pm.Pm
+08-27 22:09:40.565  4298  4309 D DefContainer: Copying /data/local/tmp/RSTest.apk to base.apk
+08-27 22:09:40.617   600   672 I PackageManager.DexOptimizer: Running dexopt (dex2oat) on: /data/app/vmdl843299128.tmp/base.apk pkg=com.android.rs.test isa=arm vmSafeMode=false debuggable=false oatDir = /data/app/vmdl843299128.tmp/oat
+08-27 22:09:40.675  7146  7146 I dex2oat : Starting dex2oat.
+08-27 22:09:42.334  7146  7146 I dex2oat : dex2oat took 1.660s (threads: 4) arena alloc=2MB java alloc=389KB native alloc=4MB free=3MB
+08-27 22:09:42.355   600   672 D PackageManager: Renaming /data/app/vmdl843299128.tmp to /data/app/com.android.rs.test-2
+08-27 22:09:42.356   600   661 I ActivityManager: Force stopping com.android.rs.test appid=10049 user=-1: uninstall pkg
+08-27 22:09:42.356   600   661 I ActivityManager: Killing 7045:com.android.rs.test/u0a49 (adj 0): stop com.android.rs.test
+08-27 22:09:42.370   600   651 I WindowState: WIN DEATH: Window{37c226c u0 com.android.rs.test/com.android.rs.test.RSTest}
+08-27 22:09:42.401   600   672 I PackageManager: Package com.android.rs.test codePath changed from /data/app/com.android.rs.test-1 to /data/app/com.android.rs.test-2; Retaining data and using new
+08-27 22:09:42.404   600   672 W PackageManager: Code path for pkg : com.android.rs.test changing from /data/app/com.android.rs.test-1 to /data/app/com.android.rs.test-2
+08-27 22:09:42.404   600   672 W PackageManager: Resource path for pkg : com.android.rs.test changing from /data/app/com.android.rs.test-1 to /data/app/com.android.rs.test-2
+08-27 22:09:42.500   600   661 I ActivityManager: Start proc 7163:com.android.rs.test/u0a49 for activity com.android.rs.test/.RSTest
+08-27 22:09:42.500   600   661 I ActivityManager:   Force finishing activity 3 ActivityRecord{849b23c u0 com.android.rs.test/.RSTest t15}
+08-27 22:09:42.505   600  3085 W ActivityManager: Spurious death for ProcessRecord{660d82a 0:com.android.rs.test/u0a49}, curProc for 7045: null
+08-27 22:09:42.506   600   661 I ActivityManager: Force stopping com.android.rs.test appid=10049 user=-1: update pkg
+08-27 22:09:42.506   600   661 I ActivityManager: Killing 7163:com.android.rs.test/u0a49 (adj -100): stop com.android.rs.test
+08-27 22:09:42.619   600   661 I ActivityManager:   Force finishing activity 3 ActivityRecord{849b23c u0 com.android.rs.test/.RSTest t15 f}
+08-27 22:09:42.619   600   661 W ActivityManager: Duplicate finish request for ActivityRecord{849b23c u0 com.android.rs.test/.RSTest t15 f}
+08-27 22:09:42.619   600   672 W art     : Long monitor contention event with owner method=void com.android.server.am.ActivityManagerService$MainHandler.handleMessage(android.os.Message) from ActivityManagerService.java:1594 waiters=0 for 113ms
+08-27 22:09:42.620   600   672 I ActivityManager: Force stopping com.android.rs.test appid=10049 user=0: pkg removed
+08-27 22:09:42.620   600   672 I ActivityManager:   Force finishing activity 3 ActivityRecord{849b23c u0 com.android.rs.test/.RSTest t15 f}
+08-27 22:09:42.620   600   672 W ActivityManager: Duplicate finish request for ActivityRecord{849b23c u0 com.android.rs.test/.RSTest t15 f}
+08-27 22:09:42.628   600   672 W Settings: Setting install_non_market_apps has moved from android.provider.Settings.Global to android.provider.Settings.Secure, returning read-only value.
+08-27 22:09:42.628   600   672 I art     : Waiting for a blocking GC Explicit
+08-27 22:09:42.638   600   600 D JobSchedulerService: Receieved: android.intent.action.PACKAGE_REMOVED
+08-27 22:09:42.638   600   600 D BackupManagerService: Received broadcast Intent { act=android.intent.action.PACKAGE_REMOVED dat=package:com.android.rs.test flg=0x4000010 (has extras) }
+08-27 22:09:42.660   600   904 I InputReader: Reconfiguring input devices.  changes=0x00000010
+08-27 22:09:42.671   600   904 I InputReader: Reconfiguring input devices.  changes=0x00000010
+08-27 22:09:42.677   600   904 I PowerManagerService: Waking up from sleep (uid 1000)...
+08-27 22:09:42.687   600   668 I DisplayPowerController: Blocking screen on until initial contents have been drawn.
+08-27 22:09:42.693   196   219 E ANDR-PERF-LOCK: Failed to reset optimization for resource: 4 level: 0
+08-27 22:09:42.693   190   190 D SurfaceFlinger: Set power mode=2, type=0 flinger=0xb6aa4000
+08-27 22:09:42.696   600   904 I InputReader: Reconfiguring input devices.  changes=0x00000010
+08-27 22:09:42.698   600   666 I DisplayManagerService: Display device changed: DisplayDeviceInfo{"Built-in Screen": uniqueId="local:0", 1200 x 1920, 60.0 fps, supportedRefreshRates [60.0], density 320, 320.842 x 322.966 dpi, appVsyncOff 0, presDeadline 17666667, touch INTERNAL, rotation 0, type BUILT_IN, state ON, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
+08-27 22:09:42.704   600   600 D BackupManagerService: Received broadcast Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.android.rs.test flg=0x4000010 (has extras) }
+08-27 22:09:42.705   600   600 W BackupManagerService: Removing schedule queue dupe of com.android.rs.test
+08-27 22:09:42.715   600   600 V KeyguardServiceDelegate: onScreenTurnedOn(showListener = com.android.internal.policy.impl.PhoneWindowManager$2@e4041e3)
+08-27 22:09:42.720   600   600 V ActivityManager: Display changed displayId=0
+08-27 22:09:42.735  4583  4583 W ContextImpl: Calling a method in the system process without a qualified user: android.app.ContextImpl.startService:1692 android.content.ContextWrapper.startService:516 android.content.ContextWrapper.startService:516 com.android.keychain.KeyChainBroadcastReceiver.onReceive:12 android.app.ActivityThread.handleReceiver:2637 
+08-27 22:09:42.754   600   610 I art     : Background partial concurrent mark sweep GC freed 12428(1077KB) AllocSpace objects, 11(2MB) LOS objects, 33% free, 14MB/21MB, paused 5.828ms total 128.051ms
+08-27 22:09:42.757   600   672 I art     : WaitForGcToComplete blocked for 128.936ms for cause Explicit
+08-27 22:09:42.757   600   672 I art     : Starting a blocking GC Explicit
+08-27 22:09:42.784   600  3083 V KeyguardServiceDelegate: **** SHOWN CALLED ****
+08-27 22:09:42.785   600   668 I DisplayPowerController: Unblocked screen on after 98 ms
+08-27 22:09:42.798   600   600 W InputMethodManagerService: Got RemoteException sending setActive(false) notification to pid 7045 uid 10049
+08-27 22:09:42.800   600  1588 E WifiStateMachine: cancelDelayedScan -> 27
+08-27 22:09:42.802   203  1892 D audio_hw_primary: adev_set_parameters: enter: screen_state=on
+08-27 22:09:42.823   600   672 I art     : Explicit concurrent mark sweep GC freed 3750(196KB) AllocSpace objects, 0(0B) LOS objects, 33% free, 14MB/21MB, paused 1.373ms total 65.734ms
+08-27 22:09:42.829   600   672 W PackageManager: Couldn't remove dex file for package:  at location /data/app/com.android.rs.test-1/base.apk, retcode=-1
+08-27 22:09:42.831  7132  7132 I art     : System.exit called, status: 0
+08-27 22:09:42.831  7132  7132 I AndroidRuntime: VM exiting with result code 0.
+08-27 22:09:42.833   600   660 W VoiceInteractionManagerService: no available voice recognition services found for user 0
+08-27 22:09:42.837  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_TECH_CFG_EVT; status=0x0
+08-27 22:09:42.837  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_PROTO_CFG_EVT; status=0x0
+08-27 22:09:42.837  2066  2197 D BrcmNfcJni: RoutingManager::commitRouting
+08-27 22:09:42.837  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_UPDATED_EVT
+08-27 22:09:42.861  2232  2232 I Launcher: Deferring update until onResume
+08-27 22:09:42.934   600  1616 D SurfaceControl: Excessive delay in setPowerMode(): 241ms
+08-27 22:09:43.901  1720  1720 D PhoneStatusBar: disable: < expand ICONS alerts SYSTEM_INFO back HOME RECENT clock SEARCH >
+08-27 22:09:44.933   600   666 E WindowAnimator: Timeout waiting for animation to startup
+08-27 22:09:44.936  1720  1720 W AudioTrack: AUDIO_OUTPUT_FLAG_FAST denied by client
+08-27 22:09:44.941  1720  1720 D PhoneStatusBar: disable: < expand icons* alerts system_info* back HOME RECENT clock SEARCH >
+08-27 22:09:44.942   203   577 D audio_hw_primary: select_devices: out_snd_device(2: speaker) in_snd_device(0: none)
+08-27 22:09:44.942   203   577 D ACDB-LOADER: ACDB -> send_afe_cal
+08-27 22:09:44.942   203   577 D audio_hw_primary: enable_snd_device: snd_device(2: speaker)
+08-27 22:09:44.948  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:09:44.949  1720  2363 D BluetoothAdapter: 160505464: getState() :  mService = null. Returning STATE_OFF
+08-27 22:09:44.952   203   577 D audio_hw_primary: enable_audio_route: apply and update mixer path: low-latency-playback
+08-27 22:09:45.002  1720  1720 D PhoneStatusBar: disable: < expand icons alerts system_info back home* recent* clock search* >
+08-27 22:09:45.013  2066  2203 E BrcmNfcJni: nfaConnectionCallback: unknown event ????
+08-27 22:09:45.013  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_TECH_CFG_EVT; status=0x0
+08-27 22:09:45.013  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_SET_PROTO_CFG_EVT; status=0x0
+08-27 22:09:45.013  2066  2495 D BrcmNfcJni: RoutingManager::commitRouting
+08-27 22:09:45.014  2066  2203 D BrcmNfcJni: RoutingManager::nfaEeCallback: NFA_EE_UPDATED_EVT
+08-27 22:09:45.066  2232  2298 I Adreno-EGL: <qeglDrvAPI_eglInitialize:379>: QUALCOMM Build: 07/28/15, 61cb840, Ib3d3b1f936
+08-27 22:09:45.066  2232  2298 I OpenGLRenderer: Initialized EGL, version 1.4
+08-27 22:09:45.119   600  3084 W InputMethodManagerService: Got RemoteException sending setActive(false) notification to pid 7045 uid 10049
+08-27 22:09:45.158  2232  2298 V RenderScript: 0xa0487000 Launching thread(s), CPUs 4
+08-27 22:09:45.672  2232  2298 W OpenGLRenderer: Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+08-27 22:09:45.672  2232  2298 W OpenGLRenderer: Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+08-27 22:09:46.997   600  1707 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.rs.test/.RSTest bnds=[408,901][600,1093] (has extras)} from uid 10006 on display 0
+08-27 22:09:47.002   600  1707 V WindowManager: addAppToken: AppWindowToken{897adfb token=Token{167b38a ActivityRecord{6eb29f5 u0 com.android.rs.test/.RSTest t16}}} to stack=1 task=16 at 0
+08-27 22:09:47.018   600   666 V WindowManager: Adding window Window{e5e3830 u0 Starting com.android.rs.test} at 3 of 8 (after Window{ed7ca9d u0 com.android.launcher/com.android.launcher2.Launcher})
+08-27 22:09:47.022   600   650 I ActivityManager: Start proc 7213:com.android.rs.test/u0a49 for activity com.android.rs.test/.RSTest
+08-27 22:09:47.067  7213  7213 W System  : ClassLoader referenced unknown path: /data/app/com.android.rs.test-2/lib/arm
+08-27 22:09:47.107  7213  7227 E RenderScript: Failed loading RS driver: dlopen failed: cannot locate symbol "_ZN7android12renderscript15RsdCpuReference6createEPNS0_7ContextEjjPFPKNS1_9CpuSymbolES3_PKcEPFPNS1_9CpuScriptES3_PKNS0_6ScriptEEPFPN4llvm6ModuleEPN3bcc8RSScriptESK_SK_EPFS8_S8_jES8_" referenced by "/system/vendor/lib/libRSDriver_adreno.so"...
+08-27 22:09:47.107  7213  7227 E RenderScript: Failed to load runtime libRSDriver_adreno.so, loading default
+08-27 22:09:47.130  7213  7227 V RenderScript: 0xaaa61000 Launching thread(s), CPUs 4
+08-27 22:09:47.202  7213  7233 E RenderScript: Failed loading RS driver: dlopen failed: cannot locate symbol "_ZN7android12renderscript15RsdCpuReference6createEPNS0_7ContextEjjPFPKNS1_9CpuSymbolES3_PKcEPFPNS1_9CpuScriptES3_PKNS0_6ScriptEEPFPN4llvm6ModuleEPN3bcc8RSScriptESK_SK_EPFS8_S8_jES8_" referenced by "/system/vendor/lib/libRSDriver_adreno.so"...
+08-27 22:09:47.202  7213  7233 E RenderScript: Failed to load runtime libRSDriver_adreno.so, loading default
+08-27 22:09:47.202  7213  7233 V RenderScript: 0xaf326000 Launching thread(s), CPUs 4
+08-27 22:09:47.206  7213  7241 D OpenGLRenderer: Use EGL_SWAP_BEHAVIOR_PRESERVED: true
+08-27 22:09:47.221  7213  7213 D Atlas   : Validating map...
+08-27 22:09:47.221  7213  7233 E RenderScript: Unable to open shared library (/data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/librs.on_device_launch.so): (null)
+08-27 22:09:47.222  7213  7233 V RenderScript: Invoking /system/bin/bcc with args '/system/bin/bcc -unroll-runtime -scalarize-load-store -rs-global-info -rs-global-info-skip-constant -o on_device_launch -output_path /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache -bclib /system/lib/libclcore.bc -mtriple armv7-none-linux-gnueabi -O 3 -fPIC -embedRSInfo /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/on_device_launch.bc -build-checksum 5fef6f40'
+08-27 22:09:47.234   600  3083 V WindowManager: Adding window Window{1b7a65 u0 com.android.rs.test/com.android.rs.test.RSTest} at 3 of 9 (before Window{e5e3830 u0 Starting com.android.rs.test})
+08-27 22:09:47.266  7213  7241 I Adreno-EGL: <qeglDrvAPI_eglInitialize:379>: QUALCOMM Build: 07/28/15, 61cb840, Ib3d3b1f936
+08-27 22:09:47.268  7213  7241 I OpenGLRenderer: Initialized EGL, version 1.4
+08-27 22:09:47.277  7213  7241 D OpenGLRenderer: Enabling debug mode 0
+08-27 22:09:47.442   600   666 I ActivityManager: Displayed com.android.rs.test/.RSTest: +431ms (total +4s953ms)
+08-27 22:09:47.730  7213  7233 V RenderScript: Invoking /system/bin/ld.mc with args '/system/bin/ld.mc -shared -nostdlib /system/lib/libcompiler_rt.so -mtriple=armv7-none-linux-gnueabi --library-path=/system/vendor/lib --library-path=/system/lib -lRSDriver -lm -lc /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/on_device_launch.o -o /data/data/com.android.rs.test/code_cache/com.android.renderscript.cache/librs.on_device_launch.so'
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.817  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.818  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.818  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.818  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.818  7213  7233 D RenderScript: row     0  0x0
+08-27 22:09:47.818  7213  7233 D RenderScript: column  1  0x1
+08-27 22:09:47.818  7213  7245 E RenderScript_jni: non fatal RS error, rsForEach called with null allocations
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: got     1  0x1
+08-27 22:09:47.818  7213  7233 D RenderScript: row     0  0x0
+08-27 22:09:47.818  7213  7233 D RenderScript: column  2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 4  0x4
+08-27 22:09:47.818  7213  7233 D RenderScript: got     2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: row     0  0x0
+08-27 22:09:47.818  7213  7233 D RenderScript: column  3  0x3
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 6  0x6
+08-27 22:09:47.818  7213  7233 D RenderScript: got     3  0x3
+08-27 22:09:47.818  7213  7233 D RenderScript: row     1  0x1
+08-27 22:09:47.818  7213  7233 D RenderScript: column  0  0x0
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 8  0x8
+08-27 22:09:47.818  7213  7233 D RenderScript: got     4  0x4
+08-27 22:09:47.818  7213  7233 D RenderScript: row     1  0x1
+08-27 22:09:47.818  7213  7233 D RenderScript: column  1  0x1
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 10  0xa
+08-27 22:09:47.818  7213  7233 D RenderScript: got     5  0x5
+08-27 22:09:47.818  7213  7233 D RenderScript: row     1  0x1
+08-27 22:09:47.818  7213  7233 D RenderScript: column  2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 12  0xc
+08-27 22:09:47.818  7213  7233 D RenderScript: got     6  0x6
+08-27 22:09:47.818  7213  7233 D RenderScript: row     1  0x1
+08-27 22:09:47.818  7213  7233 D RenderScript: column  3  0x3
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 14  0xe
+08-27 22:09:47.818  7213  7233 D RenderScript: got     7  0x7
+08-27 22:09:47.818  7213  7233 D RenderScript: row     2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: column  0  0x0
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 16  0x10
+08-27 22:09:47.818  7213  7233 D RenderScript: got     8  0x8
+08-27 22:09:47.818  7213  7233 D RenderScript: row     2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: column  1  0x1
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 18  0x12
+08-27 22:09:47.818  7213  7233 D RenderScript: got     9  0x9
+08-27 22:09:47.818  7213  7233 D RenderScript: row     2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: column  2  0x2
+08-27 22:09:47.818  7213  7233 D RenderScript: expects 20  0x14
+08-27 22:09:47.819  7213  7233 D RenderScript: got     10  0xa
+08-27 22:09:47.819  7213  7233 D RenderScript: row     2  0x2
+08-27 22:09:47.819  7213  7233 D RenderScript: column  3  0x3
+08-27 22:09:47.819  7213  7233 D RenderScript: expects 22  0x16
+08-27 22:09:47.819  7213  7233 D RenderScript: got     11  0xb
+08-27 22:09:47.819  7213  7233 D RenderScript: row     3  0x3
+08-27 22:09:47.819  7213  7233 D RenderScript: column  0  0x0
+08-27 22:09:47.819  7213  7233 D RenderScript: expects 24  0x18
+08-27 22:09:47.819  7213  7233 D RenderScript: got     12  0xc
+08-27 22:09:47.819  7213  7233 D RenderScript: row     3  0x3
+08-27 22:09:47.819  7213  7233 D RenderScript: column  1  0x1
+08-27 22:09:47.819  7213  7233 D RenderScript: expects 26  0x1a
+08-27 22:09:47.819  7213  7233 D RenderScript: got     13  0xd
+08-27 22:09:47.819  7213  7233 D RenderScript: row     3  0x3
+08-27 22:09:47.819  7213  7233 D RenderScript: column  2  0x2
+08-27 22:09:47.819  7213  7233 D RenderScript: expects 28  0x1c
+08-27 22:09:47.819  7213  7233 D RenderScript: got     14  0xe
+08-27 22:09:47.819  7213  7233 D RenderScript: row     3  0x3
+08-27 22:09:47.819  7213  7233 D RenderScript: column  3  0x3
+08-27 22:09:47.819  7213  7233 D RenderScript: expects 30  0x1e
+08-27 22:09:47.819  7213  7233 D RenderScript: got     15  0xf
+08-27 22:09:47.819  7213  7233 D RenderScript: FAILED 0  0x0
+08-27 22:09:50.185   203   923 D audio_hw_primary: disable_audio_route: reset and update mixer path: low-latency-playback
+08-27 22:09:50.185   203   923 D audio_hw_primary: disable_snd_device: snd_device(2: speaker)
+08-27 22:09:50.529   600  1619 D TaskPersister: removeObsoleteFile: deleting file=15_task.xml
+08-27 22:09:50.530   600  1619 D TaskPersister: removeObsoleteFile: deleting file=15_task_thumbnail.png
