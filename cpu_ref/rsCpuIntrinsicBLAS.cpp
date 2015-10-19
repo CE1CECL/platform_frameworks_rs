@@ -54,7 +54,7 @@ protected:
                            const uint8_t* a, uint8_t a_offset, size_t lda,
                            const uint8_t* b, uint8_t b_offset, size_t ldb,
                            uint8_t* c, int32_t c_offset, size_t ldc,
-                           int32_t c_mult_int);
+                           int32_t c_mult_int, uint32_t mThread);
 
 
 
@@ -656,7 +656,7 @@ void RsdCpuScriptIntrinsicBLAS::invokeForEach(uint32_t slot,
                     (const uint8_t*)A, call->a_offset, lda,
                     (const uint8_t*)B, call->b_offset, ldb,
                     (uint8_t*)C, call->c_offset, ldc,
-                    call->c_mult_int);
+                    call->c_mult_int, mCtx->getThreadCount());
 
         break;
 
@@ -671,7 +671,7 @@ void RsdCpuScriptIntrinsicBLAS::kernelBNNM(size_t m, size_t n, size_t k,
                                            const uint8_t* a, uint8_t a_offset, size_t lda,
                                            const uint8_t* b, uint8_t b_offset, size_t ldb,
                                            uint8_t* c, int32_t c_offset, size_t ldc,
-                                           int32_t c_mult_int) {
+                                           int32_t c_mult_int, uint32_t mThread) {
     const int c_shift = 21;
 #if defined(ARCH_ARM_HAVE_VFP) || defined(ARCH_ARM_USE_INTRINSICS)
     // Non-optimized path for ARMv7 devices without SIMD instructions.
@@ -717,6 +717,7 @@ void RsdCpuScriptIntrinsicBLAS::kernelBNNM(size_t m, size_t n, size_t k,
     bool transpose_a = true;
     bool transpose_b = false;
     bool transpose_c = true;
+    gemmlowp::eight_bit_int_gemm::SetMaxNumThreads(mThread);
     gemmlowp::eight_bit_int_gemm::EightBitIntGemm(transpose_a, transpose_b, transpose_c,
                                                   m, n, k, a, -a_offset, lda,
                                                   b, -b_offset, ldb, c, c_offset,
