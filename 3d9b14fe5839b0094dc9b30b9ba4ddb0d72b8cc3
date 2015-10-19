@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "d90802ae_b7db5201",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-19T15:59:08Z",
+      "side": 1,
+      "message": "These two enums are not used anywhere.",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "79d47637_76172613",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 6
