@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99020a8c_408212cc",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-19T23:25:19Z",
+      "side": 1,
+      "message": "s/rs_data_type/data_type/\nBetter rephrase the whole description as in the spec.",
+      "range": {
+        "startLine": 33,
+        "startChar": 31,
+        "endLine": 33,
+        "endChar": 43
+      },
+      "revId": "49cc62fe5d1c0f197f363662240f1f5352c64a95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f91146d4_4b1eac76",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-19T23:25:19Z",
+      "side": 1,
+      "message": "As discussed offline, this vector width should be uint32_t.\nAlso, name it vector_width to be consistent with other arguments, e.g., data_type.",
+      "revId": "49cc62fe5d1c0f197f363662240f1f5352c64a95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b90b4ea8_ff275a81",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 6
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-19T23:25:19Z",
+      "side": 1,
+      "message": "Rephrase: Creates a single-dimension allocation with elements of the vector type specified by data_type and vector_width, and with the specified size on x dimension.",
+      "revId": "49cc62fe5d1c0f197f363662240f1f5352c64a95",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
