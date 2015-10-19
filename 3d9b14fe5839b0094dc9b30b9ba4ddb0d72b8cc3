@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b9f26ee4_e41ec0a9",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-19T23:13:13Z",
+      "side": 1,
+      "message": "They are used as a parameter type for createAllocationTyped.  Now that I think about it, it\u0027s fine to change those to int32_t for this particular use case.  It is only needed if this function gets exposed directly in the API.\n\nI\u0027ll keep things as they are for now, in case we add any function to the API (say, rsTypeCreate) that\u0027d need these enums to be defined here.",
+      "parentUuid": "d90802ae_b7db5201",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "79d47637_76172613",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 6
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "99f3ea1a_2714f80b",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-19T23:13:13Z",
+      "side": 1,
+      "message": "I\u0027ll fix this during my next update.  Rev-ing this CL will cause \"CL was rebased\" updates to all my fw/rs CLs in this topic.",
+      "parentUuid": "79d47637_76172613",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f91146d4_5209cafe",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 6
@@ -47,6 +83,24 @@
       "writtenOn": "2015-10-16T22:57:45Z",
       "side": 1,
       "message": "shall we log anything here?",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9f26ee4_04454487",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-19T23:13:13Z",
+      "side": 1,
+      "message": "If the return value is null here, rsrElementCreate already sends a fatal error to the driver.  See createRef in rsElement.cpp.\n\nSince we are already in a failing path with a description, I don\u0027t think there is a need for more logging here.  Same for rsrTypeCreate below.",
+      "parentUuid": "f91146d4_5209cafe",
       "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
