@@ -50,11 +50,12 @@ protected:
 #ifdef RS_COMPATIBILITY_LIB
     bool isBlasLibInitialized = false;
 #endif
-    static void kernelBNNM(size_t m, size_t n, size_t k,
-                           const uint8_t* a, uint8_t a_offset, size_t lda,
-                           const uint8_t* b, uint8_t b_offset, size_t ldb,
-                           uint8_t* c, int32_t c_offset, size_t ldc,
-                           int32_t c_mult_int);
+    uint32_t mThreadCount = 0;
+    void kernelBNNM(size_t m, size_t n, size_t k,
+                    const uint8_t* a, uint8_t a_offset, size_t lda,
+                    const uint8_t* b, uint8_t b_offset, size_t ldb,
+                    uint8_t* c, int32_t c_offset, size_t ldc,
+                    int32_t c_mult_int);
 
 
 
@@ -717,6 +718,7 @@ void RsdCpuScriptIntrinsicBLAS::kernelBNNM(size_t m, size_t n, size_t k,
     bool transpose_a = true;
     bool transpose_b = false;
     bool transpose_c = true;
+    gemmlowp::eight_bit_int_gemm::SetMaxNumThreads(mThreadCount);
     gemmlowp::eight_bit_int_gemm::EightBitIntGemm(transpose_a, transpose_b, transpose_c,
                                                   m, n, k, a, -a_offset, lda,
                                                   b, -b_offset, ldb, c, c_offset,
@@ -733,7 +735,7 @@ RsdCpuScriptIntrinsicBLAS::RsdCpuScriptIntrinsicBLAS(RsdCpuReferenceImpl *ctx,
                                                    const Script *s)
             : RsdCpuScriptIntrinsic(ctx, s, nullptr, RS_SCRIPT_INTRINSIC_ID_BLAS) {
 
-
+    mThreadCount = mCtx->getThreadCount();
 }
 
 RsdCpuScriptIntrinsicBLAS::~RsdCpuScriptIntrinsicBLAS() {
