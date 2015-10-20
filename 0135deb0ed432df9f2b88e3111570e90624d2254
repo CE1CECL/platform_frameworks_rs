@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b9ec2e3d_687252d0",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:08:32Z",
+      "side": 1,
+      "message": "Description clarified.",
+      "parentUuid": "9fae6a64_fae35187",
+      "range": {
+        "startLine": 25,
+        "startChar": 63,
+        "endLine": 25,
+        "endChar": 72
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dfb462b2_dd03e78c",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2015-10-13T21:23:10Z",
       "side": 1,
       "message": "All version numbers in this file should be the special API level for API under development. You need to rebase this on top of my coming CL.",
+      "range": {
+        "startLine": 29,
+        "startChar": 9,
+        "endLine": 29,
+        "endChar": 11
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9ec2e3d_486f8ee8",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:08:32Z",
+      "side": 1,
+      "message": "I\u0027ll be sure to fix this once your CL is submitted.",
+      "parentUuid": "dfb462b2_dd03e78c",
       "range": {
         "startLine": 29,
         "startChar": 9,
@@ -65,6 +113,24 @@
     },
     {
       "key": {
+        "uuid": "b9f26ee4_38af48d0",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:08:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9fae6a64_dab9b51d",
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff32061b_bb6ee778",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 1
@@ -82,6 +148,24 @@
     },
     {
       "key": {
+        "uuid": "39de7e5b_54c53dc0",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:08:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ff32061b_bb6ee778",
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ff32061b_fb918fdd",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 1
@@ -93,6 +177,30 @@
       "writtenOn": "2015-10-13T21:23:10Z",
       "side": 1,
       "message": "Creates a single-dimension Allocation of the given primitive type",
+      "range": {
+        "startLine": 33,
+        "startChar": 9,
+        "endLine": 33,
+        "endChar": 43
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79d47637_cfd07486",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:08:32Z",
+      "side": 1,
+      "message": "The API generator currently does not accept descriptions for overloads of a function.  So I am describing all overloads in this description.",
+      "parentUuid": "ff32061b_fb918fdd",
       "range": {
         "startLine": 33,
         "startChar": 9,
@@ -128,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "79d47637_afd52874",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:08:32Z",
+      "side": 1,
+      "message": "See above.",
+      "parentUuid": "7fa9b65d_3a432529",
+      "range": {
+        "startLine": 37,
+        "startChar": 1,
+        "endLine": 39,
+        "endChar": 51
+      },
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9fae6a64_9a8a5d58",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 1
@@ -139,6 +271,24 @@
       "writtenOn": "2015-10-13T21:23:10Z",
       "side": 1,
       "message": "I understand this is still WIP. Don\u0027t forget to add or update function and argument description to this function and the others below.",
+      "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99020a8c_8d53a2fe",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:08:32Z",
+      "side": 1,
+      "message": "Done.  I skipped redundant descriptions (for x in 2D, 3D and for y in 3D).  This follows the same convention for rsGetElementAt* in rs_allocation_data.spec.",
+      "parentUuid": "9fae6a64_9a8a5d58",
       "revId": "0135deb0ed432df9f2b88e3111570e90624d2254",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
