@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "f91146d4_8b3ee481",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T00:09:59Z",
+      "side": 1,
+      "message": "Why not RsDataType and RsDataKind? These are already defined in rs_object_types.rsh. It is error-prone and simply strange redefining them here as empty enums.",
+      "parentUuid": "b9f26ee4_e41ec0a9",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "79d47637_76172613",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 6
