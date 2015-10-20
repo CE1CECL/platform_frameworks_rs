@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "79d47637_0f5c3cd9",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 118,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:01:57Z",
+      "side": 1,
+      "message": "I was trying to be defensive against a situation that does not exist now.  I have removed this.",
+      "parentUuid": "f91146d4_8b3ee481",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "79d47637_76172613",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 6
@@ -84,6 +102,24 @@
       "side": 1,
       "message": "I\u0027ll fix this during my next update.  Rev-ing this CL will cause \"CL was rebased\" updates to all my fw/rs CLs in this topic.",
       "parentUuid": "79d47637_76172613",
+      "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99f3ea1a_5840056c",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-20T18:01:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99f3ea1a_2714f80b",
       "revId": "3d9b14fe5839b0094dc9b30b9ba4ddb0d72b8cc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
