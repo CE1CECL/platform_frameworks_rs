@@ -1,0 +1,118 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "99f3ea1a_d3a356ef",
+        "filename": "apt/test/makefile",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "use ${ANDROID_HOST_OUT} instead. My out directory is not part of the source tree.",
+      "range": {
+        "startLine": 17,
+        "startChar": 13,
+        "endLine": 17,
+        "endChar": 43
+      },
+      "revId": "729330fa46401ee47874d39060b9516688aa461f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d90802ae_7eac8e73",
+        "filename": "apt/test/makefile",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "use ${ANDROID_PRODUCT_OUT}/../.. instead",
+      "range": {
+        "startLine": 18,
+        "startChar": 19,
+        "endLine": 18,
+        "endChar": 42
+      },
+      "revId": "729330fa46401ee47874d39060b9516688aa461f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "39de7e5b_2a1eca2c",
+        "filename": "apt/test/makefile",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "Please use spaces instead of tabs.\nAnd remove tailing spaces.",
+      "revId": "729330fa46401ee47874d39060b9516688aa461f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f91146d4_17e7b6c4",
+        "filename": "apt/test/makefile",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "s/tab/spaces",
+      "revId": "729330fa46401ee47874d39060b9516688aa461f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99020a8c_c313a99f",
+        "filename": "apt/test/makefile",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "s/tab/space\nremove trailing space",
+      "revId": "729330fa46401ee47874d39060b9516688aa461f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d90802ae_7ed36ee6",
+        "filename": "apt/test/makefile",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "tab",
+      "revId": "729330fa46401ee47874d39060b9516688aa461f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
