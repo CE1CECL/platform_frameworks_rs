@@ -1,0 +1,135 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f91146d4_dca0249c",
+        "filename": "apt/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "2015",
+      "range": {
+        "startLine": 2,
+        "startChar": 16,
+        "endLine": 2,
+        "endChar": 20
+      },
+      "revId": "59540b70437a9ef41649e066781029d5b0db3c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9ec2e3d_e845c230",
+        "filename": "apt/src/java/android/renderscript/rsapt/APT.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "redundant blank line",
+      "revId": "59540b70437a9ef41649e066781029d5b0db3c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9f26ee4_bb2a12b1",
+        "filename": "apt/src/java/android/renderscript/rsapt/APT.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "Remove or hide behind a flag.",
+      "revId": "59540b70437a9ef41649e066781029d5b0db3c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9f26ee4_9ba2ae17",
+        "filename": "apt/src/java/android/renderscript/rsapt/APT.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "remove or hide.",
+      "revId": "59540b70437a9ef41649e066781029d5b0db3c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d90802ae_a89d30a5",
+        "filename": "apt/src/java/android/renderscript/rsapt/APT.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "Android Java coding style requires lines no longer than 100 characters.\n\nPlease wrap it properly.",
+      "revId": "59540b70437a9ef41649e066781029d5b0db3c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99020a8c_70d95d55",
+        "filename": "apt/src/java/android/renderscript/rsapt/AnnotationHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "Why isn\u0027t this simply a Map.get(Object key) operation?",
+      "revId": "59540b70437a9ef41649e066781029d5b0db3c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79d47637_eaf1de4c",
+        "filename": "apt/src/java/android/renderscript/rsapt/CodeBuilder.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-20T22:20:33Z",
+      "side": 1,
+      "message": "Can you make this 4 spaces?",
+      "range": {
+        "startLine": 51,
+        "startChar": 27,
+        "endLine": 51,
+        "endChar": 30
+      },
+      "revId": "59540b70437a9ef41649e066781029d5b0db3c59",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
