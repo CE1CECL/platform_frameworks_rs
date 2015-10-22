@@ -274,6 +274,24 @@
     },
     {
       "key": {
+        "uuid": "d6661112_98e7d547",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T20:34:43Z",
+      "side": 1,
+      "message": "Please take the changes listed here.  We agree on the functionality of rsForEach and don\u0027t expect more changes.  Part of the changes I\u0027ve made are for clarity and other are for consistent style with the rest of the runtime documentation.",
+      "parentUuid": "993daaa1_089e5ba0",
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "19337ad8_79ec137a",
         "filename": "api/rs_for_each.spec",
         "patchSetId": 16
