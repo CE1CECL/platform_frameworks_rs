@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "19337ad8_64ab864c",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T17:11:38Z",
+      "side": 1,
+      "message": "Instead of constants having values in the .spec file, let\u0027s have them have a type and use it here.  E.g. instead of\n\nconstant: M_2_SQRTPI\nvalue: 1.128379167095512573896158903121545172f\n\nhave:\n\nconstant: M_2_SQRTPI\ntype: float\n\nBe sure to modify the file format description found at the start of Generator.cpp.",
+      "range": {
+        "startLine": 124,
+        "startChar": 27,
+        "endLine": 124,
+        "endChar": 32
+      },
+      "revId": "c81113d82d4a67d7c7454779cbeaaa4fcad37985",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
