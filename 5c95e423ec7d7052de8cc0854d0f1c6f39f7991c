@@ -22,6 +22,30 @@
       "revId": "5c95e423ec7d7052de8cc0854d0f1c6f39f7991c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d953a2fb_a45e5a09",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-10-22T18:00:23Z",
+      "side": 1,
+      "message": "This is because libRS is in C++.  The script and libRS link via mangled names and must agree on the exact signature of this function.  Just relying on parameter coercion will not work.\n\nUsing RSDataType means libclcore needs an empty enum declaration for RSDataType.  Using rs_data_type, as I had done before, needs an empty enum declaration here.",
+      "parentUuid": "19337ad8_e425b6e2",
+      "range": {
+        "startLine": 283,
+        "startChar": 61,
+        "endLine": 283,
+        "endChar": 68
+      },
+      "revId": "5c95e423ec7d7052de8cc0854d0f1c6f39f7991c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
