@@ -209,6 +209,23 @@
     },
     {
       "key": {
+        "uuid": "993daaa1_089e5ba0",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-22T16:42:40Z",
+      "side": 1,
+      "message": "Thanks for all the comments!\n\nWhile I am working on the coding part for the rest of the feedbacks, can we leave the documentation part as is for now? I am starting seeing we are running in circles here for these doc comments now.\n\nWe can work out the wording in the design doc, and fix the doc here once for all in the end before shipping. What\u0027s here is basic should be a verbose copy of the design doc.",
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "19337ad8_79ec137a",
         "filename": "api/rs_for_each.spec",
         "patchSetId": 16
