@@ -22,6 +22,30 @@
       "revId": "e3a038bae76e26ba0417f4e8cbbf68710a8b6edd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d953a2fb_19e5cf8f",
+        "filename": "cpu_ref/rsCpuIntrinsicBlend.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1023415
+      },
+      "writtenOn": "2015-10-22T01:51:32Z",
+      "side": 0,
+      "message": "This patch fixes BLEND for X86 platform. \nWe still need further check the ARM failure, it can\u0027t be removed so far.",
+      "parentUuid": "49fc33c5_2a1dbb6d",
+      "range": {
+        "startLine": 124,
+        "startChar": 0,
+        "endLine": 125,
+        "endChar": 18
+      },
+      "revId": "e3a038bae76e26ba0417f4e8cbbf68710a8b6edd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
