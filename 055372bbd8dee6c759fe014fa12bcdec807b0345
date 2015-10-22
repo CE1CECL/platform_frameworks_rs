@@ -1,0 +1,613 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f91146d4_66e9a71a",
+        "filename": "api/GenerateHeaderFiles.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "If we do the changes listed elsewhere (set minVersion to UINT_MAX), we won\u0027t need to do any tests here.",
+      "range": {
+        "startLine": 68,
+        "startChar": 25,
+        "endLine": 68,
+        "endChar": 32
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99784a71_45e4b402",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "If we do the change mentioned elsewhere (setting both min and max to UINT_MAX, we don\u0027t need this change.",
+      "range": {
+        "startLine": 334,
+        "startChar": 13,
+        "endLine": 334,
+        "endChar": 23
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3942fe30_f49d6ea4",
+        "filename": "api/Generator.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Probably better to have UINT_MAX and be compatible with Slang.",
+      "range": {
+        "startLine": 193,
+        "startChar": 22,
+        "endLine": 193,
+        "endChar": 29
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b90b4ea8_b5f7c386",
+        "filename": "api/Scanner.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "This needs to be added to the documentation of the .spec file format found at the beginning of ???.cpp",
+      "range": {
+        "startLine": 178,
+        "startChar": 21,
+        "endLine": 178,
+        "endChar": 27
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "79d47637_0c744a8c",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Instead of using the magic value -1, I\u0027d rather have the string \"NEW\" or \"DEVELOPMENT\" in the spec file.  It\u0027s less error prone and more greppable.  We could just test for that before we do the sscanf.\n\nWe should also document this as possible value in the file format documentation found at the start of Generator.cpp.",
+      "range": {
+        "startLine": 209,
+        "startChar": 26,
+        "endLine": 209,
+        "endChar": 28
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "194a9a42_ecfcc79e",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "We need to document this special value in the definition of VersionInfo in Specification.h.  \n\nLet\u0027s change minVersion and maxVersion to be unsigned int, that way we can set minVersion to UINT_MAX from the start.  I would add a comment like you have elsewhere that we are using UINT_MAX because Slang uses that convention.",
+      "range": {
+        "startLine": 213,
+        "startChar": 25,
+        "endLine": 213,
+        "endChar": 32
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d953a2fb_d939876e",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "If we set maxVersion to UINT_MAX too, there\u0027s code we won\u0027t have to change.",
+      "range": {
+        "startLine": 214,
+        "startChar": 24,
+        "endLine": 214,
+        "endChar": 27
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3942fe30_b493e698",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 836,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "It would be nice to have DEVELOPMENT_VERSION defined in Specification.h alongside VersionInfo and use this value in here (and above).",
+      "range": {
+        "startLine": 836,
+        "startChar": 27,
+        "endLine": 836,
+        "endChar": 34
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f91146d4_46e6a34a",
+        "filename": "api/Specification.h",
+        "patchSetId": 16
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "I like that approach of having two entries rather than having just one with magic conversion.",
+      "range": {
+        "startLine": 347,
+        "startChar": 9,
+        "endLine": 347,
+        "endChar": 19
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19337ad8_79ec137a",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Instead of -1, let\u0027s use the string DEVELOPMENT or maybe the string NEW.  It will be easier to find the new APIs and less error prone than magic values.",
+      "range": {
+        "startLine": 160,
+        "startChar": 10,
+        "endLine": 160,
+        "endChar": 11
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3942fe30_34ce16b9",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Two spaces after a period.",
+      "range": {
+        "startLine": 164,
+        "startChar": 75,
+        "endLine": 164,
+        "endChar": 76
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99784a71_ca937398",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "An opaque handle to a kernel function.",
+      "range": {
+        "startLine": 164,
+        "startChar": 2,
+        "endLine": 164,
+        "endChar": 74
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9618ebd_e6c6b0a1",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Add an ampersand so that the hyperlinking works, e.g. @rsParallelFor.",
+      "range": {
+        "startLine": 165,
+        "startChar": 32,
+        "endLine": 165,
+        "endChar": 45
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d953a2fb_19a22f19",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Same as above.",
+      "range": {
+        "startLine": 169,
+        "startChar": 8,
+        "endLine": 169,
+        "endChar": 11
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "194a9a42_8cbc1bf1",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "a",
+      "range": {
+        "startLine": 173,
+        "startChar": 50,
+        "endLine": 173,
+        "endChar": 53
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99020a8c_3b386b94",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "We\u0027re trying to encourage the use of RS_KERNEL.",
+      "range": {
+        "startLine": 173,
+        "startChar": 85,
+        "endLine": 173,
+        "endChar": 91
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d953a2fb_599cb7dc",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Function designator to a kernel function.",
+      "range": {
+        "startLine": 173,
+        "startChar": 24,
+        "endLine": 173,
+        "endChar": 92
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f935c6bb_b8ccc59c",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "a",
+      "range": {
+        "startLine": 174,
+        "startChar": 28,
+        "endLine": 174,
+        "endChar": 29
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59725292_0819f7bf",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Run a kernel defined",
+      "range": {
+        "startLine": 175,
+        "startChar": 9,
+        "endLine": 175,
+        "endChar": 24
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b956eeeb_7ebcfdef",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Runs the kernel over the specified allocations.\n\nZero or more input allocations can be used.  They are passed after the @rs_kernel argument.  If the specified kernel returns a value, an output allocation must be specified as the last argument.\n\nThis call is synchronous: unlike the similar Java or C++ method, the function only returns once all the work has completed for all cells of the allocations.",
+      "range": {
+        "startLine": 177,
+        "startChar": 2,
+        "endLine": 182,
+        "endChar": 79
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b9618ebd_e69dd0ad",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 16
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "See above.",
+      "range": {
+        "startLine": 188,
+        "startChar": 9,
+        "endLine": 188,
+        "endChar": 10
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d953a2fb_f93e4b53",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_script.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Coding standard says to avoid abbreviations.",
+      "range": {
+        "startLine": 25,
+        "startChar": 24,
+        "endLine": 25,
+        "endChar": 25
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "19337ad8_f95ac3db",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_script.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Can we make this a bit larger, say 30 x 16?",
+      "range": {
+        "startLine": 34,
+        "startChar": 13,
+        "endLine": 35,
+        "endChar": 17
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3942fe30_94750afc",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_script.java",
+        "patchSetId": 16
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Can we test with two different allocations instead?  This could mask troubles.   Testing both A, A and A, B would be cool.",
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "993daaa1_88608b0e",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_script.rs",
+        "patchSetId": 16
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Please add one more space to everything.",
+      "range": {
+        "startLine": 23,
+        "startChar": 32,
+        "endLine": 23,
+        "endChar": 34
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "59725292_08549735",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_script.rs",
+        "patchSetId": 16
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Remove this line.",
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3942fe30_748a5e5c",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_script.rs",
+        "patchSetId": 16
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-22T06:45:50Z",
+      "side": 1,
+      "message": "Nice test!",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 17
+      },
+      "revId": "055372bbd8dee6c759fe014fa12bcdec807b0345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
