@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "19337ad8_e425b6e2",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-10-22T16:32:56Z",
+      "side": 1,
+      "message": "This works. But why not RsDataType and RsDataKind below?\nMy understanding is RsDataType is the type we use in the driver, and rs_data_type is what we use in libclcore and user-facing header files. But they can convert/cast to each other.\nUsing integers would work, but hurts readability also more error-prone because we lost the type information.",
+      "range": {
+        "startLine": 283,
+        "startChar": 61,
+        "endLine": 283,
+        "endChar": 68
+      },
+      "revId": "5c95e423ec7d7052de8cc0854d0f1c6f39f7991c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
