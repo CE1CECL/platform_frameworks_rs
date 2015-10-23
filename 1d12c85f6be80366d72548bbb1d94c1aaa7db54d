@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "96df3923_fe32418b",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-23T19:17:06Z",
+      "side": 1,
+      "message": "Shouldn\u0027t this be enough? I know that a system property will affect more than the single context, but it does seem a bit redundant. I am also very protective over adding new flags. Anyone else from RS have any thoughts here?",
+      "revId": "1d12c85f6be80366d72548bbb1d94c1aaa7db54d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
