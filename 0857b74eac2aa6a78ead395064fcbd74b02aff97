@@ -1,0 +1,182 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6ceb575_4484400c",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "Note that rs_allocation_data.rsh comments specifically state that these functions do not validate.  Those comments should now be changed :-)",
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6d8bd3b_22e810ab",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "Mip level probably affects the interpetation of the other dimensions.  Perhaps for now, if one or the other allocation has an LOD dimension, we should not do any checking -- file a bug to track this.  Or go off and find the right answer :-)",
+      "range": {
+        "startLine": 179,
+        "startChar": 34,
+        "endLine": 179,
+        "endChar": 40
+      },
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6d8bd3b_822c7cce",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "Why isn\u0027t this an error condition?",
+      "range": {
+        "startLine": 188,
+        "startChar": 0,
+        "endLine": 190,
+        "endChar": 5
+      },
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96df3923_8101dc53",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "Should be X, shouldn\u0027t it?",
+      "range": {
+        "startLine": 192,
+        "startChar": 53,
+        "endLine": 192,
+        "endChar": 54
+      },
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16b509da_7d01d350",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "\"outside\"?",
+      "range": {
+        "startLine": 194,
+        "startChar": 60,
+        "endLine": 194,
+        "endChar": 71
+      },
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36e4cdf6_5e7ed135",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "Mip level probably affects the interpetation of the other dimensions.  Perhaps for now, if one or the other allocation has an LOD dimension, we should not do any checking -- file a bug to track this.  Or go off and find the right answer :-)",
+      "range": {
+        "startLine": 204,
+        "startChar": 17,
+        "endLine": 204,
+        "endChar": 23
+      },
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6ceb575_842c88ce",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 217,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "Why isn\u0027t this an error condition?",
+      "range": {
+        "startLine": 215,
+        "startChar": 0,
+        "endLine": 217,
+        "endChar": 5
+      },
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16b509da_9de5c703",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T20:23:27Z",
+      "side": 1,
+      "message": "\"outside\"?",
+      "range": {
+        "startLine": 225,
+        "startChar": 60,
+        "endLine": 225,
+        "endChar": 71
+      },
+      "revId": "0857b74eac2aa6a78ead395064fcbd74b02aff97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
