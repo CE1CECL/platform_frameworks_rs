@@ -461,6 +461,7 @@ Context::Context() {
     mContextType = RS_CONTEXT_TYPE_NORMAL;
     mOptLevel = 3;
     mSynchronous = false;
+    mSingleThreaded = false;
     mFatalErrorOccured = false;
 
     memset(mCacheDir, 0, sizeof(mCacheDir));
@@ -499,6 +500,9 @@ Context * Context::createContext(Device *dev, const RsSurfaceConfig *sc,
     }
     if (flags & RS_CONTEXT_OPT_LEVEL_0) {
         rsc->mOptLevel = 0;
+    }
+    if (flags & RS_CONTEXT_SINGLE_THREADED) {
+        rsc->mSingleThreaded = true;
     }
     rsc->mContextType = ct;
     rsc->mHal.flags = flags;
