@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "16b509da_5dda4fd5",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 20
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-23T21:26:58Z",
+      "side": 1,
+      "message": "Allocations",
+      "range": {
+        "startLine": 164,
+        "startChar": 44,
+        "endLine": 164,
+        "endChar": 55
+      },
+      "revId": "12398d81f32e5e0479d02b8608a83c75cd991bb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76dac536_c3868a18",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 20
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-23T21:26:58Z",
+      "side": 1,
+      "message": "Allocation",
+      "range": {
+        "startLine": 165,
+        "startChar": 75,
+        "endLine": 165,
+        "endChar": 85
+      },
+      "revId": "12398d81f32e5e0479d02b8608a83c75cd991bb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6d53101_03a7907f",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 20
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-23T21:26:58Z",
+      "side": 1,
+      "message": "Allocations",
+      "range": {
+        "startLine": 166,
+        "startChar": 54,
+        "endLine": 166,
+        "endChar": 65
+      },
+      "revId": "12398d81f32e5e0479d02b8608a83c75cd991bb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6d8bd3b_82839c99",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 20
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-23T21:26:58Z",
+      "side": 1,
+      "message": "Allocation",
+      "range": {
+        "startLine": 167,
+        "startChar": 19,
+        "endLine": 167,
+        "endChar": 29
+      },
+      "revId": "12398d81f32e5e0479d02b8608a83c75cd991bb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36e4cdf6_a157ba3a",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 20
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-23T21:26:58Z",
+      "side": 1,
+      "message": "Allocations",
+      "range": {
+        "startLine": 170,
+        "startChar": 54,
+        "endLine": 170,
+        "endChar": 65
+      },
+      "revId": "12398d81f32e5e0479d02b8608a83c75cd991bb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96df3923_612cd066",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 20
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-23T21:26:58Z",
+      "side": 1,
+      "message": "Allocation",
+      "range": {
+        "startLine": 172,
+        "startChar": 36,
+        "endLine": 172,
+        "endChar": 46
+      },
+      "revId": "12398d81f32e5e0479d02b8608a83c75cd991bb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
