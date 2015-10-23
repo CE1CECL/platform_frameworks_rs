@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6699de6_3d76b705",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 19
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-23T01:22:41Z",
+      "side": 1,
+      "message": "The paragraphs break are important for clarity and ease or reading.  It may not have been obvious but my previous comment included three paragraph breaks.",
+      "range": {
+        "startLine": 177,
+        "startChar": 2,
+        "endLine": 177,
+        "endChar": 6
+      },
+      "revId": "85d828797362d37d84b4845e5bbeed2aefe7b845",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3675adb9_dc15410c",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 19
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-23T01:22:41Z",
+      "side": 1,
+      "message": "Use commas instead of --.",
+      "range": {
+        "startLine": 180,
+        "startChar": 2,
+        "endLine": 180,
+        "endChar": 4
+      },
+      "revId": "85d828797362d37d84b4845e5bbeed2aefe7b845",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6d4f5d4_976a2c65",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 19
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-23T01:22:41Z",
+      "side": 1,
+      "message": "This is a long run-on sentence.  It\u0027s better to make two, or trim the one sentence to the essential as I\u0027ve done.  Usage of parenthesis should be limited and should not be used for run-on sentences.",
+      "range": {
+        "startLine": 182,
+        "startChar": 65,
+        "endLine": 183,
+        "endChar": 81
+      },
+      "revId": "85d828797362d37d84b4845e5bbeed2aefe7b845",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6699de6_bd61673b",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_script.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-23T01:22:41Z",
+      "side": 1,
+      "message": "Can we make it not square, i.e. have X different than Y?",
+      "range": {
+        "startLine": 35,
+        "startChar": 16,
+        "endLine": 35,
+        "endChar": 20
+      },
+      "revId": "85d828797362d37d84b4845e5bbeed2aefe7b845",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6661112_3e31d1bb",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_script.java",
+        "patchSetId": 19
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-23T01:22:41Z",
+      "side": 1,
+      "message": "If we have two calls, we would need to waitForMessage or better two tests.  I think one is enough, using testAllocation1 and testAllocation2.",
+      "range": {
+        "startLine": 50,
+        "startChar": 10,
+        "endLine": 50,
+        "endChar": 27
+      },
+      "revId": "85d828797362d37d84b4845e5bbeed2aefe7b845",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
