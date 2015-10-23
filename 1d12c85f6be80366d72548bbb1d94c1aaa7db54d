@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "d6ae1193_58f33d55",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-10-23T19:28:03Z",
+      "side": 1,
+      "message": "What is the intended use case?  Is there a way in the debugger to say \"run all kernels single threaded\"?",
+      "revId": "1d12c85f6be80366d72548bbb1d94c1aaa7db54d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "96df3923_fe32418b",
         "filename": "cpu_ref/rsCpuCore.cpp",
         "patchSetId": 1
