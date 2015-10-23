@@ -585,4 +585,6 @@ extern SystemSpecification systemSpecification;
 extern const NumericalType TYPES[];
 extern const int NUM_TYPES;
 
+void getVectorSizeAndBaseType(const std::string& type, std::string& vectorSize, std::string& baseType);
+
 #endif  // ANDROID_RS_API_GENERATOR_SPECIFICATION_H
