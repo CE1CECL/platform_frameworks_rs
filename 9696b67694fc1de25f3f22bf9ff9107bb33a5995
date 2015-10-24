@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6b795e1_3f274f86",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-24T19:26:15Z",
+      "side": 1,
+      "message": "We should use the constant defined elsewhere.  Better to use a string (if it\u0027s not crossing driver boundaries), much less likely to create a problem.",
+      "range": {
+        "startLine": 87,
+        "startChar": 22,
+        "endLine": 87,
+        "endChar": 25
+      },
+      "revId": "9696b67694fc1de25f3f22bf9ff9107bb33a5995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6ae1193_019a30df",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-24T19:26:15Z",
+      "side": 1,
+      "message": "const char*",
+      "range": {
+        "startLine": 28,
+        "startChar": 22,
+        "endLine": 28,
+        "endChar": 26
+      },
+      "revId": "9696b67694fc1de25f3f22bf9ff9107bb33a5995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "56e941ce_e2e70246",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-24T19:26:15Z",
+      "side": 1,
+      "message": "That\u0027s not needed.  You\u0027ll be copying it into a buffer of that length.  The original message doesn\u0027t have to be that long.  It can also be const char.",
+      "range": {
+        "startLine": 41,
+        "startChar": 24,
+        "endLine": 41,
+        "endChar": 44
+      },
+      "revId": "9696b67694fc1de25f3f22bf9ff9107bb33a5995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "56e941ce_02e5ce3d",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-10-24T19:26:15Z",
+      "side": 1,
+      "message": "That\u0027s a lot of common boiler plate.  Can we have a macro that does all the work?",
+      "range": {
+        "startLine": 46,
+        "startChar": 3,
+        "endLine": 51,
+        "endChar": 5
+      },
+      "revId": "9696b67694fc1de25f3f22bf9ff9107bb33a5995",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
