@@ -84,8 +84,9 @@ static bool loadSO(const char* filename, int targetApi) {
         return false;
     }
 
-    if (loadSymbols(handle, *RS::dispatch, targetApi) == false) {
-        ALOGV("%s init failed!", filename);
+    char errorMessage[256] = "";
+    if (loadSymbols(handle, *RS::dispatch, errorMessage, targetApi) == false) {
+        ALOGV("%s init failed: %s", filename, errorMessage);
         return false;
     }
     return true;

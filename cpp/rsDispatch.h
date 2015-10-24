@@ -19,6 +19,7 @@
 
 #include "rsInternalDefines.h"
 #include "jni.h"
+#define ERROR_MESSAGE_LENGTH 256
 
 typedef void (*SetNativeLibDirFnPtr)(RsContext con, const char *nativeLibDir, size_t length);
 typedef const void* (*AllocationGetTypeFnPtr)(RsContext con, RsAllocation va);
@@ -187,7 +188,7 @@ struct dispatchTable {
     AllocationCreateStridedFnPtr AllocationCreateStrided;
 };
 
-bool loadSymbols(void* handle, dispatchTable& dispatchTab, int device_api = 0);
+bool loadSymbols(void* handle, dispatchTable& dispatchTab, char* errorMessage, int device_api = 0);
 
 // USAGE_IO for RS Support lib
 typedef void (*sAllocationSetSurfaceFnPtr) (JNIEnv *, jobject, RsContext, RsAllocation, RsNativeWindow, dispatchTable);
@@ -196,5 +197,5 @@ struct ioSuppDT {
     sAllocationSetSurfaceFnPtr sAllocationSetSurface;
 };
 
-bool loadIOSuppSyms(void* handleIO, ioSuppDT& ioDispatch);
+bool loadIOSuppSyms(void* handleIO, ioSuppDT& ioDispatch, char* errorMessage);
 #endif
