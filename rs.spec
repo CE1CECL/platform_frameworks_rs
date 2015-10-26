@@ -80,6 +80,17 @@ AllocationCubeCreateFromBitmap {
     ret RsAllocation
 }
 
+AllocationShareBufferQueue {
+    param RsAllocation alloc1
+    param RsAllocation alloc2
+    sync
+}
+
+AllocationGetTimeStamp {
+    param RsAllocation alloc
+    ret int64_t
+}
+
 AllocationGetSurface {
     param RsAllocation alloc
     sync
@@ -527,4 +538,5 @@ AllocationIoSend {
 
 AllocationIoReceive {
     param RsAllocation alloc
+    ret int64_t
     }
