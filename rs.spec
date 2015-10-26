@@ -80,6 +80,12 @@ AllocationCubeCreateFromBitmap {
     ret RsAllocation
 }
 
+AllocationShareBufferQueue {
+    param RsAllocation alloc1
+    param RsAllocation alloc2
+    sync
+    }
+
 AllocationGetSurface {
     param RsAllocation alloc
     sync

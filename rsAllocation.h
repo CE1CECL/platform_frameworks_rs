@@ -180,6 +180,7 @@ public:
         return mHal.state.mipmapControl != RS_ALLOCATION_MIPMAP_NONE;
     }
 
+    void shareBufferQueue(const Allocation *alloc);
     void * getSurface(const Context *rsc);
     void setSurface(const Context *rsc, RsNativeWindow sur);
     void ioSend(const Context *rsc);
@@ -219,13 +220,17 @@ protected:
     class NewBufferListener : public android::ConsumerBase::FrameAvailableListener {
     public:
         const android::renderscript::Context *rsc;
-        const android::renderscript::Allocation *alloc;
+        const android::renderscript::Allocation *alloc[android::renderscript::GrallocConsumer::MAX_NUM_ALLOC];
+        uint32_t mNumAlloc;
 
         virtual void onFrameAvailable(const BufferItem& item);
     };
 
     sp<NewBufferListener> mBufferListener;
     sp< GrallocConsumer > mGrallocConsumer;
+    sp<IGraphicBufferProducer> mGraphicBufferProducer;
+    bool mBufferQueueInited = false;
+    uint32_t mCurrentIdx;
 #endif
 
 
