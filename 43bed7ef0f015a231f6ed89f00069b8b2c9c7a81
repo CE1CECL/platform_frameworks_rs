@@ -16,6 +16,24 @@
       "revId": "43bed7ef0f015a231f6ed89f00069b8b2c9c7a81",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6d8bd3b_5316c463",
+        "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 783,
+      "author": {
+        "id": 1023415
+      },
+      "writtenOn": "2015-10-26T03:52:18Z",
+      "side": 1,
+      "message": "Yes, these changes fix blend intrinsic bugs.",
+      "parentUuid": "f6b795e1_ff8eb7bc",
+      "revId": "43bed7ef0f015a231f6ed89f00069b8b2c9c7a81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
