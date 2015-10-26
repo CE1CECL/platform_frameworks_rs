@@ -154,7 +154,7 @@ void Allocation::updateCache() {
 Allocation::~Allocation() {
 #if !defined(RS_SERVER) && !defined(RS_COMPATIBILITY_LIB)
     if (mGrallocConsumer.get()) {
-        mGrallocConsumer->unlockBuffer();
+        mGrallocConsumer->releaseIdx(mCurrentIdx);
         mGrallocConsumer = nullptr;
     }
 #endif
@@ -577,32 +577,72 @@ void Allocation::resize2D(Context *rsc, uint32_t dimX, uint32_t dimY) {
 }
 
 #ifndef RS_COMPATIBILITY_LIB
+Allocation::NewBufferListener::NewBufferListener() {
+    for (uint32_t i = 0; i < android::renderscript::GrallocConsumer::MAX_NUM_ALLOC; i++) {
+        alloc[i] = nullptr;
+    }
+}
 void Allocation::NewBufferListener::onFrameAvailable(const BufferItem& /* item */) {
-    intptr_t ip = (intptr_t)alloc;
-    rsc->sendMessageToClient(&ip, RS_MESSAGE_TO_CLIENT_NEW_BUFFER, 0, sizeof(ip), true);
+    for (uint32_t i = 0; i < android::renderscript::GrallocConsumer::MAX_NUM_ALLOC; i++) {
+        if (alloc[i] != nullptr) {
+            intptr_t ip = (intptr_t)alloc[i];
+            rsc->sendMessageToClient(&ip, RS_MESSAGE_TO_CLIENT_NEW_BUFFER, 0, sizeof(ip), true);
+        }
+    }
 }
 #endif
 
 void * Allocation::getSurface(const Context *rsc) {
 #ifndef RS_COMPATIBILITY_LIB
     // Configure GrallocConsumer to be in asynchronous mode
-    sp<IGraphicBufferProducer> bp;
-    sp<IGraphicBufferConsumer> bc;
-    BufferQueue::createBufferQueue(&bp, &bc);
-    mGrallocConsumer = new GrallocConsumer(this, bc, mHal.drvState.grallocFlags);
-    bp->incStrong(nullptr);
+    if (!mBufferQueueInited) {
+        sp<IGraphicBufferConsumer> bc;
+        BufferQueue::createBufferQueue(&mGraphicBufferProducer, &bc);
+        mGrallocConsumer = new GrallocConsumer(this, bc, mHal.drvState.grallocFlags);
 
-    mBufferListener = new NewBufferListener();
-    mBufferListener->rsc = rsc;
-    mBufferListener->alloc = this;
+        mBufferListener = new NewBufferListener();
+        mBufferListener->rsc = rsc;
+        mBufferListener->alloc[0] = this;
+        mCurrentIdx = 0;
+        mBufferQueueInited = true;
 
-    mGrallocConsumer->setFrameAvailableListener(mBufferListener);
-    return bp.get();
+        mGrallocConsumer->setFrameAvailableListener(mBufferListener);
+    }
+    mGraphicBufferProducer->incStrong(nullptr);
+    return mGraphicBufferProducer.get();
 #else
     return nullptr;
 #endif
     //return rsc->mHal.funcs.allocation.getSurface(rsc, this);
 }
+
+void Allocation::shareBufferQueue(const Context *rsc, const Allocation *alloc) {
+#ifndef RS_COMPATIBILITY_LIB
+    if (mBufferQueueInited) {
+        // If already attached to a bufferQueue, detach it first.
+        if (mGrallocConsumer.get()) {
+            mGrallocConsumer->releaseIdx(mCurrentIdx);
+            mGrallocConsumer = nullptr;
+        }
+        mBufferListener->alloc[mCurrentIdx] = nullptr;
+        mGraphicBufferProducer = nullptr;
+        mBufferListener = nullptr;
+        mBufferQueueInited = false;
+    }
+    mGrallocConsumer = alloc->mGrallocConsumer;
+    mCurrentIdx = mGrallocConsumer->getNextAvailableIdx(this);
+    if (mCurrentIdx >= mGrallocConsumer->MAX_NUM_ALLOC) {
+        rsc->setError(RS_ERROR_DRIVER, "Maximum allocations attached to a BufferQueue");
+        return;
+    }
+
+    mGraphicBufferProducer = alloc->mGraphicBufferProducer;
+    mBufferListener = alloc->mBufferListener;
+    mBufferListener->alloc[mCurrentIdx] = this;
+    mBufferQueueInited = true;
+#endif
+}
+
 
 void Allocation::setSurface(const Context *rsc, RsNativeWindow sur) {
     ANativeWindow *nw = (ANativeWindow *)sur;
@@ -618,7 +658,7 @@ void Allocation::ioReceive(const Context *rsc) {
     size_t stride = 0;
 #ifndef RS_COMPATIBILITY_LIB
     if (mHal.state.usageFlags & RS_ALLOCATION_USAGE_SCRIPT) {
-        status_t ret = mGrallocConsumer->lockNextBuffer();
+        status_t ret = mGrallocConsumer->lockNextBuffer(mCurrentIdx);
 
         if (ret == OK) {
             rsc->mHal.funcs.allocation.ioReceive(rsc, this);
@@ -849,6 +889,12 @@ void * rsi_AllocationGetSurface(Context *rsc, RsAllocation valloc) {
     return s;
 }
 
+void rsi_AllocationShareBufferQueue(Context *rsc, RsAllocation valloc1, RsAllocation valloc2) {
+    Allocation *alloc1 = static_cast<Allocation *>(valloc1);
+    Allocation *alloc2 = static_cast<Allocation *>(valloc2);
+    alloc1->shareBufferQueue(rsc, alloc2);
+}
+
 void rsi_AllocationSetSurface(Context *rsc, RsAllocation valloc, RsNativeWindow sur) {
     Allocation *alloc = static_cast<Allocation *>(valloc);
     alloc->setSurface(rsc, sur);
@@ -859,9 +905,15 @@ void rsi_AllocationIoSend(Context *rsc, RsAllocation valloc) {
     alloc->ioSend(rsc);
 }
 
-void rsi_AllocationIoReceive(Context *rsc, RsAllocation valloc) {
+int64_t rsi_AllocationIoReceive(Context *rsc, RsAllocation valloc) {
     Allocation *alloc = static_cast<Allocation *>(valloc);
     alloc->ioReceive(rsc);
+    return alloc->getTimeStamp();
+}
+
+int64_t rsi_AllocationGetTimeStamp(Context *rsc, RsAllocation valloc) {
+    Allocation *alloc = static_cast<Allocation *>(valloc);
+    return alloc->getTimeStamp();
 }
 
 void *rsi_AllocationGetPointer(Context *rsc, RsAllocation valloc,
