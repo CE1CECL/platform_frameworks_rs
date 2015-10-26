@@ -42,17 +42,20 @@ class Allocation;
 class GrallocConsumer : public ConsumerBase
 {
   public:
+    const static int MAX_NUM_ALLOC = 16;
     typedef ConsumerBase::FrameAvailableListener FrameAvailableListener;
 
     GrallocConsumer(Allocation *, const sp<IGraphicBufferConsumer>& bq, int flags);
 
     virtual ~GrallocConsumer();
-    status_t lockNextBuffer();
-    status_t unlockBuffer();
+    status_t lockNextBuffer(uint32_t idx = 0);
+    status_t unlockBuffer(uint32_t idx = 0);
+    Allocation *mAlloc[MAX_NUM_ALLOC];
+    uint32_t mNumAlloc;
+
 
   private:
-    status_t releaseAcquiredBufferLocked();
-    Allocation *mAlloc;
+    status_t releaseAcquiredBufferLocked(uint32_t idx);
 
     // Tracking for buffers acquired by the user
     struct AcquiredBuffer {
@@ -68,7 +71,7 @@ class GrallocConsumer : public ConsumerBase
                 mBufferPointer(nullptr) {
         }
     };
-    AcquiredBuffer mAcquiredBuffer;
+    AcquiredBuffer mAcquiredBuffer[MAX_NUM_ALLOC];
 };
 
 } // namespace renderscript
