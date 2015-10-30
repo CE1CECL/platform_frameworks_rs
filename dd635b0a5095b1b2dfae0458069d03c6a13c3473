@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "96401a44_13a06ec1",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-10-30T08:22:39Z",
+      "side": 1,
+      "message": "Is this true for all x86 devices (both fugu/emulator and everything else going forward)?",
+      "revId": "dd635b0a5095b1b2dfae0458069d03c6a13c3473",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
