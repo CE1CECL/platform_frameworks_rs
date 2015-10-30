@@ -16,6 +16,24 @@
       "revId": "dd635b0a5095b1b2dfae0458069d03c6a13c3473",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96401a44_b38e4250",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1023415
+      },
+      "writtenOn": "2015-10-30T08:58:47Z",
+      "side": 1,
+      "message": "Yes, libclcore_x86.bc assumes all x86 platforms have SSE2/3 and it works well for a long time. \n\nThis patch has no impacts on libclcore_x86.bc, but adds missed functions for libclcore.bc and libclcore_debug.bc.\n\nAnd libclcore.bc built from arm/mips is not impacted.",
+      "parentUuid": "96401a44_13a06ec1",
+      "revId": "dd635b0a5095b1b2dfae0458069d03c6a13c3473",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
