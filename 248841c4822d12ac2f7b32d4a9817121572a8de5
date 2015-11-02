@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7643a650_8eaaeead",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-02T22:01:18Z",
+      "side": 1,
+      "message": "RsAllocationMipmapControl?",
+      "range": {
+        "startLine": 109,
+        "startChar": 51,
+        "endLine": 109,
+        "endChar": 62
+      },
+      "revId": "248841c4822d12ac2f7b32d4a9817121572a8de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d63612de_128741c8",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 255,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-02T22:01:18Z",
+      "side": 1,
+      "message": "RS_YUV_NONE?",
+      "range": {
+        "startLine": 253,
+        "startChar": 0,
+        "endLine": 255,
+        "endChar": 32
+      },
+      "revId": "248841c4822d12ac2f7b32d4a9817121572a8de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96401a44_6a757bd6",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-02T22:01:18Z",
+      "side": 1,
+      "message": "RS_YUV_NONE",
+      "range": {
+        "startLine": 282,
+        "startChar": 22,
+        "endLine": 282,
+        "endChar": 23
+      },
+      "revId": "248841c4822d12ac2f7b32d4a9817121572a8de5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
