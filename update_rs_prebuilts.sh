@@ -114,6 +114,11 @@ if [ $build_rs -eq 1 ]; then
     build_rs_libs aosp_${t}-userdebug
   done
 
+  # Generate MD5 checksums of runtime libs
+  python $MY_ANDROID_DIR/frameworks/rs/checksum_gen.py $PREBUILTS_DIR/renderscript/lib/ $MY_ANDROID_DIR/frameworks/support/v8/renderscript/java/src/android/support/v8/renderscript/MD5CheckSums.java
+  # Build the support lib java lib again after we generated the checksums.
+  build_rs_libs aosp_arm-userdebug
+
   echo DONE BUILDING RS PREBUILTS
 
 else
