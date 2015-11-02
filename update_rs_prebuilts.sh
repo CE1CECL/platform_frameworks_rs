@@ -160,6 +160,15 @@ if [ $DARWIN -eq 0 ]; then
 
   done
 
+  # Generate MD5 checksums of runtime libs
+  python $MY_ANDROID_DIR/frameworks/rs/checksum_gen.py $PREBUILTS_DIR/renderscript/lib/ $MY_ANDROID_DIR/frameworks/support/v8/renderscript/java/src/android/support/v8/renderscript/MD5CheckSums.java
+  # Build the support lib java library again after we generated the checksums.
+  # Note: to bypass JACK, we have to build the RSTestCompat again here.
+  cd $MY_ANDROID_DIR
+  source build/envsetup.sh
+  lunch aosp_arm-userdebug
+  cd $MY_ANDROID_DIR/frameworks/rs/java/tests/RSTest_CompatLib/ && mma -j$NUM_CORES && cd - || exit 2
+  cd $PREBUILTS_DIR || exit 3
   # javalib.jar
   cp $MY_ANDROID_DIR/out/target/common/obj/JAVA_LIBRARIES/android-support-v8-renderscript_intermediates/classes.jar renderscript/lib/javalib.jar
 
