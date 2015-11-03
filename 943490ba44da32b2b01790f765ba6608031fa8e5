@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "36aa0e54_e5d3b651",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:35:27Z",
+      "side": 1,
+      "message": "Allocations",
+      "range": {
+        "startLine": 20,
+        "startChar": 43,
+        "endLine": 20,
+        "endChar": 54
+      },
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6335e1f_e106069f",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:35:27Z",
+      "side": 1,
+      "message": "We might want to be more consistent with these docs before shipping. In many places, we refer to Element, but we really mean rs_element. I am not sure if it is better to use the Java names or the C99 names throughout, but it is something to think about. In any case, the docs read nicely for someone with a bit of knowledge, which is more important than settling on the exact wording right now.",
+      "range": {
+        "startLine": 86,
+        "startChar": 54,
+        "endLine": 86,
+        "endChar": 61
+      },
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16a98a5f_c798003b",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:35:27Z",
+      "side": 1,
+      "message": "cubemap - There are other uses above that have it as one word, so I think we should be consistent.",
+      "range": {
+        "startLine": 100,
+        "startChar": 35,
+        "endLine": 100,
+        "endChar": 43
+      },
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16a98a5f_87a20867",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:35:27Z",
+      "side": 1,
+      "message": "Allocations",
+      "range": {
+        "startLine": 143,
+        "startChar": 33,
+        "endLine": 143,
+        "endChar": 44
+      },
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36aa0e54_05a4d2de",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 144,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:35:27Z",
+      "side": 1,
+      "message": "Script",
+      "range": {
+        "startLine": 144,
+        "startChar": 2,
+        "endLine": 144,
+        "endChar": 8
+      },
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16a98a5f_47cc103f",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:35:27Z",
+      "side": 1,
+      "message": "Delete the dead commented out code?",
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
