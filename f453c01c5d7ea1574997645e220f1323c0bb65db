@@ -1,0 +1,118 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5625c29e_b6207d77",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:38:14Z",
+      "side": 1,
+      "message": "nit: this can be simply one line in C++, avoiding ifdefs.\n\nandroid::renderscript::rs_type obj \u003d {};",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 249,
+        "endChar": 6
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5625c29e_b6aabdd6",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:38:14Z",
+      "side": 1,
+      "message": "You also want to check faces and report a similar error.",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36204e91_8819dac9",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:38:14Z",
+      "side": 1,
+      "message": "s/Cube maps/mipmap control/",
+      "range": {
+        "startLine": 270,
+        "startChar": 42,
+        "endLine": 270,
+        "endChar": 52
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "161fca56_807d3302",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:38:14Z",
+      "side": 1,
+      "message": "you want to check mipmaps and report a similar error if applied to 1D allocation.",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5625c29e_7642e522",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:38:14Z",
+      "side": 1,
+      "message": "return obj;",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5625c29e_5647e930",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:38:14Z",
+      "side": 1,
+      "message": "return obj;",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
