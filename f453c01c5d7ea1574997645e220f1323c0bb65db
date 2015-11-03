@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "16d0aae3_2fd20552",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:42:03Z",
+      "side": 1,
+      "message": "this",
+      "range": {
+        "startLine": 223,
+        "startChar": 62,
+        "endLine": 223,
+        "endChar": 64
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16a98a5f_e7bc1c8a",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:42:03Z",
+      "side": 1,
+      "message": "any",
+      "range": {
+        "startLine": 224,
+        "startChar": 56,
+        "endLine": 224,
+        "endChar": 58
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5625c29e_b6207d77",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
@@ -110,6 +156,40 @@
       "writtenOn": "2015-11-03T22:38:14Z",
       "side": 1,
       "message": "return obj;",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6bb729e_2ad2ff51",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:42:03Z",
+      "side": 1,
+      "message": "We really need to validate this carefully.",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16a98a5f_c786c0ca",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-03T22:42:03Z",
+      "side": 1,
+      "message": "There should probably be a comment before/inside this block explaining why this is here. I know why it exists, but other maintainers might not (and/or we might forget).",
       "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
