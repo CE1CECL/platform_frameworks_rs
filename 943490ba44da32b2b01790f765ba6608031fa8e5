@@ -25,6 +25,69 @@
     },
     {
       "key": {
+        "uuid": "f6a3167e_83651e62",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:44:12Z",
+      "side": 1,
+      "message": "nit: s/dt/data_type/",
+      "range": {
+        "startLine": 68,
+        "startChar": 13,
+        "endLine": 68,
+        "endChar": 15
+      },
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6335e1f_819bba96",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:44:12Z",
+      "side": 1,
+      "message": "nit: s/dk/data_kind/",
+      "range": {
+        "startLine": 69,
+        "startChar": 13,
+        "endLine": 69,
+        "endChar": 15
+      },
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "56c6a231_31134aa7",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 9
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:44:12Z",
+      "side": 1,
+      "message": "remove or uncomment",
+      "revId": "943490ba44da32b2b01790f765ba6608031fa8e5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b6335e1f_e106069f",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 9
