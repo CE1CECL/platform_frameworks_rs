@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b6335e1f_e4b9f4ee",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 9
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:57:03Z",
+      "side": 1,
+      "message": "remove or uncomment.",
+      "revId": "c9290e081341182a7e23ca3add7190be7338098b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76df26f3_d2b3e256",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 9
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-03T22:57:03Z",
+      "side": 1,
+      "message": "RS_ALLOCATION_USAGE_SCRIPT",
+      "range": {
+        "startLine": 532,
+        "startChar": 63,
+        "endLine": 532,
+        "endChar": 64
+      },
+      "revId": "c9290e081341182a7e23ca3add7190be7338098b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
