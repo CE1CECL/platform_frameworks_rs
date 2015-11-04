@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "56c6a231_7421c02f",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 8
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-04T05:46:48Z",
+      "side": 1,
+      "message": "STORE_TO_ALLOC defines \u0027storeVal\u0027 of appropriate vector size based on \u0027val\u0027 computed here.\n\nI know this is pretty confusing, but I couldn\u0027t simplify it further, and still test all the scenarios I wanted, and avoid writing lots of boiler-plate code :(",
+      "parentUuid": "36c12e1a_d363ec1c",
+      "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d6bb729e_f04b78a8",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 8
@@ -64,6 +82,24 @@
       "writtenOn": "2015-11-04T01:58:00Z",
       "side": 1,
       "message": "Isn\u0027t it easier to just set gDimY/gDimZ differently from Java and remove the need for numDims entirely? I don\u0027t like the idea of having two ways to control what x/y/z dimensions are being used/valid.",
+      "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16a98a5f_4d8bd197",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 8
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-04T05:46:48Z",
+      "side": 1,
+      "message": "Yes, you are right.  I\u0027ll update this in next revision.",
+      "parentUuid": "d6bb729e_302110df",
       "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
