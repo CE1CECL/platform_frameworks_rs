@@ -179,6 +179,24 @@
     },
     {
       "key": {
+        "uuid": "f6a3167e_6cdecf92",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-04T05:29:11Z",
+      "side": 1,
+      "message": "Here\u0027s the crux of the ref-counting logic:\n1. Allocation (or Element or Type) objects are returned with their UserRefCount set to 1.\n2. When these objects are returned to the script as rs_element etc, or assigned within the script, the assignment itself creates an rsSetObject call that increments their SysRefCount.\n\nIncrements to SysRefCount in (2) are undone when these variables get out of scope (either during function return for local variables or during Script destruction for global variables).\n\nHowever, the UserRefCount is still 1 and the objects will not be deleted.  The commented-out code here will safely set the UserRefCount to 0 (incSysRef is needed to prevent object deletion when both RefCounts are zero).  Since there is no compensating decSysRef, this will still result in leaks.\n\nWhat we really need is to ensure that both SysRefCount and UserRefCount are zero for objects returned here.\n\nSome possible solutions:\n1. Use the two commented lines here, thereby transforming the problem to one where an additional decSysRef is needed.  Then, have calls to rsCreateAllocation and the like transformed as follows:\n    %1 \u003d rsCreateAllocation(...)  // SysRefCount \u003d 1\n    rsSetObject(%x, %1)           // inserted for all object assignments.  SysRefCount \u003d 2\n    rsClearObject(%x)             // inserted only for rsCreate{Allocation,Type,Element}.  SysRefCount \u003d 1\n\n2.  We have a proposal to add a mechanism for the driver to detect if a kernel launch is from an invokable.   We can extend/alter this flag to be whether the current call to a driver function (not just a kernel launch) is from an invoke.  If so, we can skip increment of UserRefCount, thereby sidestepping this issue altogether.\n\n3. Add zeroUserRefWithoutDelete that just zeroes out the UserRefCount without actually deleting the object.  I am afraid, though, that this might be used as a crutch elsewhere when we find unrelated ref-counting issues in the future.\n\nAny comments or ideas?",
+      "parentUuid": "d6bb729e_2ad2ff51",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16a98a5f_c786c0ca",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
