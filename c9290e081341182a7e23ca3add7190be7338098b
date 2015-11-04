@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "b6335e1f_871c6aa8",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 9
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-04T01:44:15Z",
+      "side": 1,
+      "message": "I think it would be safe to just keep the single 0 version for both 32-bit and 64-bit. C99 default initializes every other element in the structure (which would be 0 / NULL), so this should meet our needs.\n\nThese should also probably be marked const.",
+      "revId": "c9290e081341182a7e23ca3add7190be7338098b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b6335e1f_e4b9f4ee",
         "filename": "driver/runtime/rs_allocation.c",
         "patchSetId": 9
@@ -13,6 +30,41 @@
       "writtenOn": "2015-11-03T22:57:03Z",
       "side": 1,
       "message": "remove or uncomment.",
+      "revId": "c9290e081341182a7e23ca3add7190be7338098b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6a3167e_8cd30b2a",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 9
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-04T01:44:15Z",
+      "side": 1,
+      "message": "This should get removed. It is ok for libclcore to have more functions than is necessary, and we must always build it with the latest API level (RS_VERSION).",
+      "parentUuid": "b6335e1f_e4b9f4ee",
+      "revId": "c9290e081341182a7e23ca3add7190be7338098b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d6bb729e_7019c8c6",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 9
+      },
+      "lineNbr": 429,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-04T01:44:15Z",
+      "side": 1,
+      "message": "Any reason not to submit a separate CL for FP16 before this CL?",
       "revId": "c9290e081341182a7e23ca3add7190be7338098b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
