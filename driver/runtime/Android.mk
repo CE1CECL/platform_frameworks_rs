@@ -191,3 +191,14 @@ LOCAL_IS_HOST_MODULE := true
 LOCAL_CFLAGS += $(clcore_cflags)
 LOCAL_SRC_FILES := $(clcore_files) $(clcore_files_64)
 include $(LOCAL_PATH)/build_bc_lib.mk
+
+include $(CLEAR_VARS)
+LOCAL_32_BIT_ONLY := true
+
+BCC_RS_TRIPLE := armv7-none-linux-gnueabi
+RS_TRIPLE_CFLAGS :=
+LOCAL_MODULE := librsrt_patch.bc
+#LOCAL_IS_HOST_MODULE := true
+LOCAL_CFLAGS += $(clcore_cflags)
+LOCAL_SRC_FILES := rs_test_inc.c
+include $(LOCAL_PATH)/build_bc_lib.mk
