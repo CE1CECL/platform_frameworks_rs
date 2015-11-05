@@ -19,12 +19,16 @@
 
 #if !defined(RS_COMPATIBILITY_LIB) && !defined(ANDROID_RS_SERIALIZE)
 #include <bcinfo/BitcodeTranslator.h>
+#include <bcinfo/BitcodeMerger.h>
 #include <bcinfo/BitcodeWrapper.h>
 #endif
 
 #if !defined(RS_SERVER) && !defined(RS_COMPATIBILITY_LIB)
 #include "utils/Timers.h"
 #include "cutils/trace.h"
+#if defined(__ANDROID__)
+#include <cutils/properties.h>
+#endif
 #endif
 
 #include <sys/stat.h>
@@ -53,18 +57,9 @@ using namespace android::renderscript;
     ScriptC * sc = (ScriptC *) tls->mScript
 
 ScriptC::ScriptC(Context *rsc) : Script(rsc) {
-#if !defined(RS_COMPATIBILITY_LIB) && !defined(ANDROID_RS_SERIALIZE)
-    BT = nullptr;
-#endif
 }
 
 ScriptC::~ScriptC() {
-#if !defined(RS_COMPATIBILITY_LIB) && !defined(ANDROID_RS_SERIALIZE)
-    if (BT) {
-        delete BT;
-        BT = nullptr;
-    }
-#endif
     if (mInitialized) {
         mRSC->mHal.funcs.script.invokeFreeChildren(mRSC, this);
         mRSC->mHal.funcs.script.destroy(mRSC, this);
@@ -319,61 +314,66 @@ static bool dumpBitcodeFile(const char *cacheDir, const char *resName,
     return true;
 }
 
+static size_t readBitcode(std::string inFile, const uint8_t **bitcode) {
+  if (!inFile.length()) {
+    ALOGE("input file required.");
+    return 0;
+  }
+
+  struct stat statInFile;
+  if (stat(inFile.c_str(), &statInFile) < 0) {
+    ALOGE("Unable to stat input file: %s", strerror(errno));
+    return 0;
+  }
+
+  if (!S_ISREG(statInFile.st_mode)) {
+    ALOGE("Input file should be a regular file.");
+    return 0;
+  }
+
+  FILE *in = fopen(inFile.c_str(), "r");
+  if (!in) {
+    ALOGE("Could not open input file %s", inFile.c_str());
+    return 0;
+  }
+
+  size_t bitcodeSize = statInFile.st_size;
+
+  *bitcode = (const uint8_t*) malloc(bitcodeSize + 1);
+  size_t nread = fread((void*) *bitcode, 1, bitcodeSize, in);
+
+  if (nread != bitcodeSize) {
+      ALOGE("Could not read all of file %s", inFile.c_str());
+      return 0;
+  }
+
+  fclose(in);
+  return nread;
+}
+
 #endif  // !ANDROID_RS_SERIALIZE
 #endif  // !RS_COMPATIBILITY_LIB
 
 
+static void releaseBitcode(const uint8_t **bitcode) {
+  if (bitcode && *bitcode) {
+    free((void*) *bitcode);
+    *bitcode = nullptr;
+  }
+  return;
+}
+
 bool ScriptC::runCompiler(Context *rsc,
                           const char *resName,
                           const char *cacheDir,
-                          const uint8_t *bitcode,
-                          size_t bitcodeLen) {
+                          const uint8_t *bitcodeIn,
+                          size_t bitcodeInLen) {
     ATRACE_CALL();
     //ALOGE("runCompiler %p %p %p %p %p %i", rsc, this, resName, cacheDir, bitcode, bitcodeLen);
+    const uint8_t *bitcode = nullptr;
+    size_t bitcodeLen = 0;
+    bool cacheUsed = false;
 #ifndef RS_COMPATIBILITY_LIB
-#ifndef ANDROID_RS_SERIALIZE
-    uint32_t sdkVersion = 0;
-    bcinfo::BitcodeWrapper bcWrapper((const char *)bitcode, bitcodeLen);
-    if (!bcWrapper.unwrap()) {
-        ALOGE("Bitcode is not in proper container format (raw or wrapper)");
-        return false;
-    }
-
-    if (bcWrapper.getBCFileType() == bcinfo::BC_WRAPPER) {
-        sdkVersion = bcWrapper.getTargetAPI();
-    }
-
-    if (sdkVersion == 0) {
-        // This signals that we didn't have a wrapper containing information
-        // about the bitcode.
-        sdkVersion = rsc->getTargetSdkVersion();
-    }
-
-    // Save off the sdkVersion, so that we can handle broken cases later.
-    // Bug 19734267
-    mApiLevel = sdkVersion;
-
-    if (BT) {
-        delete BT;
-    }
-    BT = new bcinfo::BitcodeTranslator((const char *)bitcode, bitcodeLen,
-                                       sdkVersion);
-    if (!BT->translate()) {
-        ALOGE("Failed to translate bitcode from version: %u", sdkVersion);
-        delete BT;
-        BT = nullptr;
-        return false;
-    }
-    bitcode = (const uint8_t *) BT->getTranslatedBitcode();
-    bitcodeLen = BT->getTranslatedBitcodeSize();
-
-    if (kDebugBitcode) {
-        if (!dumpBitcodeFile(cacheDir, resName, "after", bitcode, bitcodeLen)) {
-            return false;
-        }
-    }
-
-#endif
     if (!cacheDir) {
         // MUST BE FIXED BEFORE ANYTHING USING C++ API IS RELEASED
         cacheDir = getenv("EXTERNAL_STORAGE");
@@ -382,14 +382,112 @@ bool ScriptC::runCompiler(Context *rsc,
 
     // ensure that cache dir exists
     if (cacheDir && !createCacheDir(cacheDir)) {
-      return false;
-    }
-#endif
-
-    if (!rsc->mHal.funcs.script.init(rsc, this, resName, cacheDir, bitcode, bitcodeLen, 0)) {
         return false;
     }
+#ifndef ANDROID_RS_SERIALIZE
+    // Check if we already have a cached bitcode file.
+    bool isDebugBuild = (rsc->getContextType() == RS_CONTEXT_TYPE_DEBUG);
+    if (!isDebugBuild) {
+        // Don't use the cached bitcode for debug builds.
+        std::string f(cacheDir);
+        f.append("/");
+        f.append(resName);
+        f.append("#patch.bc");
 
+        bitcodeLen = readBitcode(f, &bitcode);
+        if (bitcodeLen > 0) {
+            cacheUsed = true;
+        }
+    }
+    if (bitcodeLen == 0) {
+        // If we don't have a cached version, do the normal path and cache the result.
+        bitcode = bitcodeIn;
+        bitcodeLen = bitcodeInLen;
+
+        uint32_t sdkVersion = 0;
+        bcinfo::BitcodeWrapper bcWrapper((const char *)bitcode, bitcodeLen);
+        if (!bcWrapper.unwrap()) {
+            ALOGE("Bitcode is not in proper container format (raw or wrapper)");
+            return false;
+        }
+
+        if (bcWrapper.getBCFileType() == bcinfo::BC_WRAPPER) {
+            sdkVersion = bcWrapper.getTargetAPI();
+        }
+
+        if (sdkVersion == 0) {
+            // This signals that we didn't have a wrapper containing information
+            // about the bitcode.
+            sdkVersion = rsc->getTargetSdkVersion();
+        }
+
+        // Save off the sdkVersion, so that we can handle broken cases later.
+        // Bug 19734267
+        mApiLevel = sdkVersion;
+        if (RS_VERSION < sdkVersion) {
+            // Merge incremental runtime lib if needed.
+            // BitcodeMerger directly writes in 3.2 format, and hence translation is unnecessary here.
+            bcinfo::BitcodeMerger BM((const char *)bitcode, bitcodeLen);
+            for (uint32_t apiIter = RS_VERSION; apiIter < sdkVersion; apiIter++) {
+                // Here we assume incremental runtime lib only consists new APIs from API_X to API_X+1.
+                std::string rsLibPath(rsc->getNativeLibDir());
+                rsLibPath.append("/libclcore_");
+                rsLibPath.append(std::to_string(apiIter));
+                rsLibPath.append("_");
+                rsLibPath.append(std::to_string(apiIter+1));
+                rsLibPath.append(".bc");
+
+                const uint8_t *bitcodePatch = nullptr;
+                size_t bitcodePatchSize = readBitcode(rsLibPath, &bitcodePatch);
+                if (!bitcodePatchSize || !BM.merge((const char *)bitcodePatch, bitcodePatchSize, RS_VERSION)) {
+                    ALOGE("Failed to read/merge bitcodes, lib path: %s", rsLibPath.c_str());
+                    releaseBitcode(&bitcodePatch);
+                    return false;
+                }
+                releaseBitcode(&bitcodePatch);
+            }
+            mApiLevel = RS_VERSION;
+            if (BM.finalizeBitcode()) {
+                ALOGE("Failed to finalize merged bitcode");
+                return false;
+            }
+            bitcode = (const uint8_t *) BM.getMergedBitcode();
+            bitcodeLen = BM.getMergedBitcodeSize();
+        } else {
+            bcinfo::BitcodeTranslator BT((const char *)bitcode, bitcodeLen,
+                                         sdkVersion);
+            if (!BT.translate()) {
+                ALOGE("Failed to translate bitcode from version: %u", sdkVersion);
+                return false;
+            }
+            mApiLevel = sdkVersion;
+            bitcode = (const uint8_t *) BT.getTranslatedBitcode();
+            bitcodeLen = BT.getTranslatedBitcodeSize();
+        }
+        // Cache the translated or merged bitcode.
+        dumpBitcodeFile(cacheDir, resName, "patch", bitcode, bitcodeLen);
+
+        if (kDebugBitcode) {
+            if (!dumpBitcodeFile(cacheDir, resName, "after", bitcode, bitcodeLen)) {
+                return false;
+            }
+        }
+    }
+#endif // ANDROID_RS_SERIALIZE
+#endif // RS_COMPATIBILITY_LIB
+
+#ifdef RS_COMPATIBILITY_LIB
+    bitcode = bitcodeIn;
+    bitcodeLen = bitcodeInLen;
+#endif
+
+    bool rscInitSucceeded = rsc->mHal.funcs.script.init(rsc, this, resName, cacheDir, bitcode, bitcodeLen, 0);
+    if (cacheUsed) {
+        releaseBitcode(&bitcode);
+    }
+    if (!rscInitSucceeded) {
+        return false;
+    }
     mInitialized = true;
 #ifndef RS_COMPATIBILITY_LIB
     mEnviroment.mFragment.set(rsc->getDefaultProgramFragment());
