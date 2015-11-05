@@ -419,6 +419,14 @@ bool loadSymbols(void* handle, dispatchTable& dispatchTab, int device_api) {
             return false;
         }
     }
+    if (device_api >= 24) {
+        // Function to set the native lib path for incremental bitcode support.
+        dispatchTab.SetNativeLibDir = (SetNativeLibDirFnPtr)dlsym(handle, "rsaContextSetNativeLibDir");
+        if (dispatchTab.SetNativeLibDir == NULL) {
+            LOG_ERR("Couldn't initialize dispatchTab.SetNativeLibDir");
+            return false;
+        }
+    }
     // TODO: Update the API level when reduce is added.
     if (device_api >= REDUCE_API_LEVEL) {
         dispatchTab.ScriptReduce = (ScriptReduceFnPtr)dlsym(handle, "rsScriptReduce");
