@@ -3861,6 +3861,15 @@ extern float3 __attribute__((const, overloadable))
 extern float4 __attribute__((const, overloadable))
     sin(float4 v);
 
+
+/*
+ * Inc Bitcode Support
+ */
+ #if (defined(RS_VERSION) && (RS_VERSION >= 24))
+ extern float __attribute__((const, overloadable))
+     sin2x(float v);
+#endif
+
 /*
  * sincos: Sine and cosine
  *

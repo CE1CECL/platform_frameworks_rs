@@ -263,7 +263,6 @@ public:
 
     Device *mDev;
 
-#ifdef RS_COMPATIBILITY_LIB
     void setNativeLibDir(const char * libDir, uint32_t length) {
         if (!hasSetNativeLibDir) {
             if (length <= PATH_MAX) {
@@ -278,7 +277,6 @@ public:
     const char * getNativeLibDir() {
         return nativeLibDir;
     }
-#endif
 
     void setCacheDir(const char * cacheDir_arg, uint32_t length);
     const char * getCacheDir() {
@@ -373,10 +371,10 @@ private:
     uint32_t mAverageFPSFrameCount;
     uint64_t mAverageFPSStartTime;
     uint32_t mAverageFPS;
-#ifdef RS_COMPATIBILITY_LIB
+
     bool hasSetNativeLibDir = false;
     char nativeLibDir[PATH_MAX+1];
-#endif
+
     bool hasSetCacheDir = false;
     char mCacheDir[PATH_MAX+1];
 };
