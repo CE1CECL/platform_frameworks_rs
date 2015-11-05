@@ -259,6 +259,7 @@ void * Context::threadProc(void *vrsc) {
     rsc->props.mLogShadersAttr = getProp("debug.rs.shader.attributes") != 0;
     rsc->props.mLogShadersUniforms = getProp("debug.rs.shader.uniforms") != 0;
     rsc->props.mLogVisual = getProp("debug.rs.visual") != 0;
+    rsc->props.mRoDebuggable = getProp("ro.debuggable") != 0;
     rsc->props.mDebugMaxThreads = getProp("debug.rs.max-threads");
 
     if (getProp("debug.rs.debug") != 0) {
@@ -950,10 +951,8 @@ extern "C" RsContext rsContextCreate(RsDevice vdev, uint32_t version, uint32_t s
 }
 
 extern "C" void rsaContextSetNativeLibDir(RsContext con, char *libDir, size_t length) {
-#ifdef RS_COMPATIBILITY_LIB
     Context *rsc = static_cast<Context *>(con);
     rsc->setNativeLibDir(libDir, length);
-#endif
 }
 
 #ifndef RS_COMPATIBILITY_LIB
