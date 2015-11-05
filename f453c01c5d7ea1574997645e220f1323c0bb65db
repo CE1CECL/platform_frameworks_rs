@@ -197,6 +197,24 @@
     },
     {
       "key": {
+        "uuid": "d683721b_f37c2250",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-05T17:51:18Z",
+      "side": 1,
+      "message": "Solution 2 sounds reasonable to me. As it is now, it assumes the creation is requested from Java code. That assumption is no longer true with the extension of single-source RS. We need to fix the root of the issue here.",
+      "parentUuid": "f6a3167e_6cdecf92",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16a98a5f_c786c0ca",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
