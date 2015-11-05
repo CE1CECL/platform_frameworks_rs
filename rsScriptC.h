@@ -22,6 +22,7 @@
 
 #if !defined(RS_COMPATIBILITY_LIB) && !defined(ANDROID_RS_SERIALIZE)
 #include "bcinfo/BitcodeTranslator.h"
+#include "bcinfo/BitcodeMerger.h"
 #endif
 
 // ---------------------------------------------------------------------------
@@ -71,6 +72,7 @@ public:
 private:
 #if !defined(RS_COMPATIBILITY_LIB) && !defined(ANDROID_RS_SERIALIZE)
     bcinfo::BitcodeTranslator *BT;
+    bcinfo::BitcodeMerger *BM;
 #endif
 };
 
