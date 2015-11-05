@@ -215,6 +215,24 @@
     },
     {
       "key": {
+        "uuid": "76a726c0_c482fc6c",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-05T23:10:35Z",
+      "side": 1,
+      "message": "I talked to srhines@ about this and did some digging around on how the Java side handles this.\n\nThe correct fix is to delay incrementing UserRefCount and do it in Java or just before returning the objects to Java.  Since it\u0027d be a significant change, we decided to complete these CLs (and have the objects leak in the meantime) and fix the leaks as a followup.",
+      "parentUuid": "d683721b_f37c2250",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16a98a5f_c786c0ca",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
