@@ -19,6 +19,7 @@
 
 #if !defined(RS_COMPATIBILITY_LIB) && !defined(ANDROID_RS_SERIALIZE)
 #include <bcinfo/BitcodeTranslator.h>
+#include <bcinfo/BitcodeMerger.h>
 #include <bcinfo/BitcodeWrapper.h>
 #endif
 
@@ -366,6 +367,21 @@ bool ScriptC::runCompiler(Context *rsc,
     }
     bitcode = (const uint8_t *) BT->getTranslatedBitcode();
     bitcodeLen = BT->getTranslatedBitcodeSize();
+
+    // TODO: Should cache the merged bitcode.
+    // TODO: Need to patch it several times
+    if (RS_VERSION < sdkVersion) {
+        BM = new bcinfo::BitcodeMerger((const char *)bitcode, bitcodeLen);
+        if (!BM->merge((const char *)bitcode, bitcodeLen)) { // TODO: PLACEHOLDER: not the same name 
+            ALOGE("Failed to merge bitcodes");
+            delete BM;
+            BM = nullptr;
+            return false;
+        }
+    }
+    bitcode = (const uint8_t *) BM->getMergedBitcode();
+    bitcodeLen = BM->getMergedBitcodeSize();
+    // TODO: need to modify the bitcode API version so that the init function will not find a mismatch.
 
     if (kDebugBitcode) {
         if (!dumpBitcodeFile(cacheDir, resName, "after", bitcode, bitcodeLen)) {
