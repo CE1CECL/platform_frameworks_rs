@@ -18,6 +18,10 @@ ifeq ($(RS_FIND_OFFSETS), true)
   rs_base_CFLAGS += -DRS_FIND_OFFSETS
 endif
 
+# Grab the current value for $(RS_VERSION_DEFINE)
+include frameworks/compile/slang/rs_version.mk
+rs_base_CFLAGS += $(RS_VERSION_DEFINE)
+
 include $(CLEAR_VARS)
 LOCAL_CLANG := true
 LOCAL_MODULE := libRSDriver
