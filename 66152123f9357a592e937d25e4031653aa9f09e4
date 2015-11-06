@@ -142,6 +142,24 @@
     },
     {
       "key": {
+        "uuid": "d683721b_b1d61f43",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_script.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T23:35:47Z",
+      "side": 1,
+      "message": "Sure. It is an open question whether in/out sharing should be allowed. I just don\u0027t like code that demonstrates that kind of controversial topic (because we might have to change it later, which is ok).",
+      "parentUuid": "568ea242_84470f30",
+      "revId": "66152123f9357a592e937d25e4031653aa9f09e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f6923665_aa985a39",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_script.rs",
         "patchSetId": 3
