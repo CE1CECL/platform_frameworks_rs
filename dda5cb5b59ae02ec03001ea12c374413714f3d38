@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d683721b_11428beb",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T23:35:47Z",
+      "side": 1,
+      "message": "input",
+      "range": {
+        "startLine": 120,
+        "startChar": 1,
+        "endLine": 120,
+        "endChar": 7
+      },
+      "revId": "dda5cb5b59ae02ec03001ea12c374413714f3d38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36892e3b_39784a10",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 4
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T23:35:47Z",
+      "side": 1,
+      "message": "potentially return a value",
+      "range": {
+        "startLine": 201,
+        "startChar": 5,
+        "endLine": 201,
+        "endChar": 17
+      },
+      "revId": "dda5cb5b59ae02ec03001ea12c374413714f3d38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6923665_e3e52d3a",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 444,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T23:35:47Z",
+      "side": 1,
+      "message": "We don\u0027t generally check the results of any new in the driver.",
+      "revId": "dda5cb5b59ae02ec03001ea12c374413714f3d38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
