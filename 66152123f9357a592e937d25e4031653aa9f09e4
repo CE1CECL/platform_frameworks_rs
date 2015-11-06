@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b620be2e_b976df1f",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T10:24:43Z",
+      "side": 1,
+      "message": "Can you put a comment here to denote that this means the function is not overloadable?",
+      "revId": "66152123f9357a592e937d25e4031653aa9f09e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b620be2e_596c634e",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T10:24:43Z",
+      "side": 1,
+      "message": "Can you put a comment here to denote that this means the function is not overloadable?",
+      "revId": "66152123f9357a592e937d25e4031653aa9f09e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36892e3b_821b88fd",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T10:24:43Z",
+      "side": 1,
+      "message": "I am not really a fan of dynamic arrays, especially when 0 is a common/valid input.\n\nCould we use a unique_ptr and dynamically allocate instead? Any other opinions here? Even if we keep this, I think you need to ensure it is appropriately initialized. We have an upper limit on the number of input arguments to a kernel actually, so we could also just use that size here (and then validate that numIn isn\u0027t larger than that too).",
+      "revId": "66152123f9357a592e937d25e4031653aa9f09e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b620be2e_9ca8a99e",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_script.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T10:24:43Z",
+      "side": 1,
+      "message": "I didn\u0027t notice this in the original patch. I think that using the same input and output parameter for both is not something that we want to promote. I have always been opposed to this because it can limit compiler optimizations. We could enforce that the new rsForEach() cannot use an input parameter that is also an output parameter.",
+      "revId": "66152123f9357a592e937d25e4031653aa9f09e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6923665_aa985a39",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_script.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T10:24:43Z",
+      "side": 1,
+      "message": "I really like the new syntax here. This is starting to really make for a nice way to write sample code. :)",
+      "revId": "66152123f9357a592e937d25e4031653aa9f09e4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

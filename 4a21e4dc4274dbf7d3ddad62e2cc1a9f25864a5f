@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b69d1e72_26ed8ce7",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-06T10:24:43Z",
+      "side": 0,
+      "message": "Why drop this documentation? The new code has TBD, but should probably retain some of this info.",
+      "revId": "4a21e4dc4274dbf7d3ddad62e2cc1a9f25864a5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
