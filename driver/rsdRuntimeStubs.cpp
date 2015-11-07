@@ -450,11 +450,11 @@ void rsForEachInternal(int slot,
     va_start(argp, numIn);
     for (int i = 0; i < numIn; i++) {
         ::rs_allocation alloc = va_arg(argp, ::rs_allocation);
-        inputs.get()[i] = reinterpret_cast<Allocation*>(const_cast<int*>(alloc.p));
+        inputs.get()[i] = (Allocation*)alloc.p;
     }
     if (hasOutput) {
         ::rs_allocation outAlloc = va_arg(argp, ::rs_allocation);
-        out = reinterpret_cast<Allocation*>(const_cast<int*>(outAlloc.p));
+        out = (Allocation*)outAlloc.p;
     }
     va_end(argp);
     rsrForEach(rsc, s, slot, numIn, inputs.get(), out, nullptr, 0, (RsScriptCall*)call);
