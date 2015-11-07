@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5676a24b_31b74aa3",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16d0aae3_2fd20552",
+      "range": {
+        "startLine": 223,
+        "startChar": 62,
+        "endLine": 223,
+        "endChar": 64
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16a98a5f_e7bc1c8a",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
@@ -36,6 +60,30 @@
       "writtenOn": "2015-11-03T22:42:03Z",
       "side": 1,
       "message": "any",
+      "range": {
+        "startLine": 224,
+        "startChar": 56,
+        "endLine": 224,
+        "endChar": 58
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "568ea242_62edb0e6",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16a98a5f_e7bc1c8a",
       "range": {
         "startLine": 224,
         "startChar": 56,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "b686fe2b_814b855c",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5625c29e_b6207d77",
+      "range": {
+        "startLine": 245,
+        "startChar": 0,
+        "endLine": 249,
+        "endChar": 6
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5625c29e_b6aabdd6",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
@@ -82,6 +154,24 @@
       "writtenOn": "2015-11-03T22:38:14Z",
       "side": 1,
       "message": "You also want to check faces and report a similar error.",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6923665_b930b2c4",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5625c29e_b6aabdd6",
       "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -111,6 +201,30 @@
     },
     {
       "key": {
+        "uuid": "36712e54_50369229",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36204e91_8819dac9",
+      "range": {
+        "startLine": 270,
+        "startChar": 42,
+        "endLine": 270,
+        "endChar": 52
+      },
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "161fca56_807d3302",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
@@ -122,6 +236,24 @@
       "writtenOn": "2015-11-03T22:38:14Z",
       "side": 1,
       "message": "you want to check mipmaps and report a similar error if applied to 1D allocation.",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b686fe2b_c1349dda",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "161fca56_807d3302",
       "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -145,6 +277,24 @@
     },
     {
       "key": {
+        "uuid": "f6923665_d92d7e6b",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5625c29e_7642e522",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5625c29e_5647e930",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
@@ -156,6 +306,24 @@
       "writtenOn": "2015-11-03T22:38:14Z",
       "side": 1,
       "message": "return obj;",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6923665_f93a3aa2",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 286,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5625c29e_5647e930",
       "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -251,6 +419,24 @@
     },
     {
       "key": {
+        "uuid": "d683721b_a74eddb9",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "I\u0027ve included in the commit message that ref-counting is not handled correctly for the new entrypoints.\n\nFor reference, here are the steps to manually verify that reference counting works and that objects don\u0027t leak:\n1. Enable gDebugRefences flag in fw/rs/rsObjectBase.h.  This\u0027ll print ref-counting actions to logcat.\n2. Call ObjectBase::dumpAll() at the end of ScriptC::Invoke so we can inspect the state of the world after an invoke.\n3. To force GC from java, and to validate/inspect ref-counting on objects that return to Java, call Runtime.getRuntime().gc() after a test.",
+      "parentUuid": "b69d1e72_20c014a1",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16a98a5f_c786c0ca",
         "filename": "driver/rsdRuntimeStubs.cpp",
         "patchSetId": 9
@@ -262,6 +448,24 @@
       "writtenOn": "2015-11-03T22:42:03Z",
       "side": 1,
       "message": "There should probably be a comment before/inside this block explaining why this is here. I know why it exists, but other maintainers might not (and/or we might forget).",
+      "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5676a24b_d17286c8",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:53:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16a98a5f_c786c0ca",
       "revId": "f453c01c5d7ea1574997645e220f1323c0bb65db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
