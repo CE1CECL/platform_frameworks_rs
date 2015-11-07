@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b686fe2b_415a6d36",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 8
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:31:19Z",
+      "side": 1,
+      "message": "storeVal is defined within this set of macros, like I replied to another comment below.",
+      "parentUuid": "76df26f3_b855dd46",
+      "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36c12e1a_d363ec1c",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 8
@@ -71,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "5676a24b_11ba4e8c",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 8
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:31:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6bb729e_f04b78a8",
+      "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d6bb729e_302110df",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 8
@@ -106,6 +142,24 @@
     },
     {
       "key": {
+        "uuid": "d683721b_07ffa983",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 8
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:31:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16a98a5f_4d8bd197",
+      "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16a98a5f_4dc67170",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 8
@@ -117,6 +171,24 @@
       "writtenOn": "2015-11-04T01:58:00Z",
       "side": 1,
       "message": "This should probably be an error.",
+      "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b620be2e_8d0dd1bf",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 8
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:31:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16a98a5f_4dc67170",
       "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
