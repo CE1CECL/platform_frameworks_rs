@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "36712e54_504f72b7",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-07T05:31:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f935c6bb_d83fb99f",
+      "revId": "753d7b5cf928039899abfdb2b6d0a4049e47a7de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "59725292_28a1536c",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 5
