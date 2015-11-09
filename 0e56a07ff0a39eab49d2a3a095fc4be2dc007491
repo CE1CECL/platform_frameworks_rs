@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d683721b_a70fbdb6",
+        "filename": "cpp/Type.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-09T19:10:11Z",
+      "side": 0,
+      "message": "nit: This code looks better. Maybe we should have a similar RS_YUV_MAX defined as a sentinel value for easy check.",
+      "revId": "0e56a07ff0a39eab49d2a3a095fc4be2dc007491",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
