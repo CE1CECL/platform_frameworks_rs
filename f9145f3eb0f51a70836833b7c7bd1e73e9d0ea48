@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b620be2e_53a0bc5e",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_alloc.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-09T19:09:22Z",
+      "side": 1,
+      "message": "remove this TODO.",
+      "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36712e54_b3358086",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 10
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-09T19:09:22Z",
+      "side": 1,
+      "message": "nit: These lines are longer than recommended 100 characters.",
+      "range": {
+        "startLine": 337,
+        "startChar": 0,
+        "endLine": 339,
+        "endChar": 113
+      },
+      "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
