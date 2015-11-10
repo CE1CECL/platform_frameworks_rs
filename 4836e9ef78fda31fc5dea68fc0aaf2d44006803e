@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f6a6b626_fac57510",
+        "filename": "api/rs_for_each.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-10T23:49:32Z",
+      "side": 1,
+      "message": "\u0027hasOutput\u0027 - to match what\u0027s in the driver.  Perhaps, update the description too?",
+      "range": {
+        "startLine": 221,
+        "startChar": 9,
+        "endLine": 221,
+        "endChar": 19
+      },
+      "revId": "4836e9ef78fda31fc5dea68fc0aaf2d44006803e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
