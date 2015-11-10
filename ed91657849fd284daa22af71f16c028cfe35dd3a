@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b636fec5_09dae941",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 271,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-10T09:03:43Z",
+      "side": 1,
+      "message": "Cubemaps",
+      "range": {
+        "startLine": 271,
+        "startChar": 43,
+        "endLine": 271,
+        "endChar": 52
+      },
+      "revId": "ed91657849fd284daa22af71f16c028cfe35dd3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96d1fa8e_0e05af54",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-10T09:03:43Z",
+      "side": 1,
+      "message": "requires",
+      "range": {
+        "startLine": 281,
+        "startChar": 54,
+        "endLine": 281,
+        "endChar": 61
+      },
+      "revId": "ed91657849fd284daa22af71f16c028cfe35dd3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
