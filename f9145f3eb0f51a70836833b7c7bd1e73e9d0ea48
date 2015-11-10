@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "16ac2a06_95aec6c0",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_alloc.java",
+        "patchSetId": 10
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-10T19:21:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b620be2e_53a0bc5e",
+      "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36712e54_b3358086",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 10
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "16c50ace_6d16ed33",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 10
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-10T19:21:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36712e54_b3358086",
+      "range": {
+        "startLine": 337,
+        "startChar": 0,
+        "endLine": 339,
+        "endChar": 113
+      },
+      "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "16c50ace_ca26e7a6",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 10
@@ -53,6 +95,24 @@
       "writtenOn": "2015-11-10T09:10:10Z",
       "side": 1,
       "message": "You might want to say \"Single Source Alloc Test Failed\" (and Passed).",
+      "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96d1fa8e_f1447a9d",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 10
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-10T19:21:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "16c50ace_ca26e7a6",
       "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
