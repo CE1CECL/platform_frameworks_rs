@@ -16,6 +16,24 @@
       "revId": "0e56a07ff0a39eab49d2a3a095fc4be2dc007491",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16ac2a06_6f68adc9",
+        "filename": "cpp/Type.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-10T00:30:31Z",
+      "side": 0,
+      "message": "Note that the new enum has the HAL_PIXEL values unlike here where they were contiguous starting from 0.  I used the HAL_PIXEL values to match Java.  If you or someone in the team feels strongly about it, I can switch the enums in rsDefines.h to be 0-indexed.",
+      "parentUuid": "d683721b_a70fbdb6",
+      "revId": "0e56a07ff0a39eab49d2a3a095fc4be2dc007491",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
