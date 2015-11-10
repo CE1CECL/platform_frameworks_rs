@@ -34,6 +34,24 @@
       "revId": "0e56a07ff0a39eab49d2a3a095fc4be2dc007491",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "369daed4_30644625",
+        "filename": "cpp/Type.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-10T01:06:57Z",
+      "side": 0,
+      "message": "I see. I am fine leaving this as you did it.",
+      "parentUuid": "16ac2a06_6f68adc9",
+      "revId": "0e56a07ff0a39eab49d2a3a095fc4be2dc007491",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
