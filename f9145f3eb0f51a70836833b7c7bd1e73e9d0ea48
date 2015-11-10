@@ -39,6 +39,23 @@
       "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16c50ace_ca26e7a6",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 10
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-10T09:10:10Z",
+      "side": 1,
+      "message": "You might want to say \"Single Source Alloc Test Failed\" (and Passed).",
+      "revId": "f9145f3eb0f51a70836833b7c7bd1e73e9d0ea48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
