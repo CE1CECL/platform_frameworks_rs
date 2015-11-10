@@ -119,15 +119,15 @@ description:
  The kernel must be defined in the current script. In addition, more than one
  inputs can be used.
 
-E.g.<code><br/>
+ E.g.<code><br/>
  float __attribute__((kernel)) square(float a) {<br/>
  &nbsp;&nbsp;return a * a;<br/>
  }<br/>
-<br/>
+ <br/>
  void compute(rs_allocation ain, rs_allocation aout) {<br/>
  &nbsp;&nbsp;rsForEach(square, ain, aout);<br/>
  }<br/>
-<br/></code>
+ <br/></code>
 test: none
 end:
 
@@ -208,8 +208,7 @@ description:
     opts.yStart = 0;<br/>
     opts.yEnd = dimY / 2;<br/>
     rsForEachWithOptions(foo, &opts, out, out);<br/>
-</code>
-
+ </code>
 test: none
 end:
 
@@ -219,8 +218,9 @@ internal: true
 ret: void
 arg: int slot
 arg: rs_script_call_t* options
-arg: rs_allocation input
-arg: rs_allocation output
+arg: int numOutputs, "Number of output allocations (0 or 1)"
+arg: int numInputs, "Number of input allocations"
+arg: ..., "Input and output allocations"
 summary: (Internal API) Launch a kernel in the current Script (with the slot number)
 description:
 test: none
