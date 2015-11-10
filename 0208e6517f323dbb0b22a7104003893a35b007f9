@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "369daed4_93ca6471",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 8
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-10T09:10:10Z",
+      "side": 1,
+      "message": "I see. I agree that this code is more complex than we would like, but there isn\u0027t a better way to get as much coverage.",
+      "parentUuid": "b686fe2b_415a6d36",
+      "revId": "0208e6517f323dbb0b22a7104003893a35b007f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "36c12e1a_d363ec1c",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
         "patchSetId": 8
