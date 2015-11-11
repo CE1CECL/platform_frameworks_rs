@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "369daed4_e2582c3c",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-11T21:34:35Z",
+      "side": 1,
+      "message": "I uploaded this file mistakenly.  I\u0027ll upload a new patchset.  For some reason, I am unable to do a \u0027repo upload\u0027 rightaway.",
+      "revId": "ceb8fd64654dc7c8f9e532b3cc1368ae73a756f1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
