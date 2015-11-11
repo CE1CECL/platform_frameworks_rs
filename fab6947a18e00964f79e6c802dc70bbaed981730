@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "16c50ace_de03459a",
+        "filename": "scriptc/rs_for_each.rsh",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2015-11-11T16:11:38Z",
+      "side": 1,
+      "message": "Typo: should be \"input\"",
+      "range": {
+        "startLine": 121,
+        "startChar": 3,
+        "endLine": 121,
+        "endChar": 9
+      },
+      "revId": "fab6947a18e00964f79e6c802dc70bbaed981730",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
