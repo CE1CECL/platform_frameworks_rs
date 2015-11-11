@@ -87,9 +87,7 @@ public class RSTestCore {
         unitTests.add(new UT_noroot(this, mRes, mCtx));
         unitTests.add(new UT_single_source_alloc(this, mRes, mCtx));
         unitTests.add(new UT_single_source_script(this, mRes, mCtx));
-        unitTests.add(new UT_script_group2_pointwise(this, mRes, mCtx));
-        unitTests.add(new UT_script_group2_gatherscatter(this, mRes, mCtx));
-        unitTests.add(new UT_script_group2_nochain(this, mRes, mCtx));
+        unitTests.add(new UT_script_group2_float(this, mRes, mCtx));
         unitTests.add(new UT_atomic(this, mRes, mCtx));
         unitTests.add(new UT_struct(this, mRes, mCtx));
         unitTests.add(new UT_math(this, mRes, mCtx));
