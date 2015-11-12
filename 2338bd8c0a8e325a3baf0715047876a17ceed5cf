@@ -107,6 +107,24 @@
     },
     {
       "key": {
+        "uuid": "bb3987d2_a007049c",
+        "filename": "rs.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-12T23:01:16Z",
+      "side": 1,
+      "message": "valueSize is -1 for an Allocation. Using size_t was bug.",
+      "parentUuid": "bb3987d2_4023b899",
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1b3453db_92b57c0c",
         "filename": "rs.spec",
         "patchSetId": 3
@@ -118,6 +136,24 @@
       "writtenOn": "2015-11-12T21:54:42Z",
       "side": 1,
       "message": "Why go size_t to int?",
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16c50ace_5f874cc6",
+        "filename": "rs.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-12T23:01:16Z",
+      "side": 1,
+      "message": "Same here.",
+      "parentUuid": "1b3453db_92b57c0c",
       "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
