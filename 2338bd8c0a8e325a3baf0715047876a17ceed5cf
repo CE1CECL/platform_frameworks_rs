@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "5b25eb9e_05e01ce9",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-12T22:02:32Z",
+      "side": 1,
+      "message": "This is indeed weird.\nI will make a separate CL for these three tests. We had a CL for them long time ago, but some how they were not merged. So I was trying to add them.\nBut you are right, they ought to be in a separate CL.",
+      "parentUuid": "bb3987d2_000250e7",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 92,
+        "endChar": 70
+      },
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bb3987d2_4023b899",
         "filename": "rs.spec",
         "patchSetId": 3
