@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b25eb9e_85c1cca8",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/UT_script_group2_nochain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-12T23:43:35Z",
+      "side": 1,
+      "message": "the license part seems not consistent with addup.rs or other java files.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 3
+      },
+      "revId": "e6210f50588722bbc1ae9026b1cf02ef1b6383cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "76d4867d_3caffb56",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/UT_script_group2_pointwise.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-12T23:43:35Z",
+      "side": 1,
+      "message": "same here",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 3
+      },
+      "revId": "e6210f50588722bbc1ae9026b1cf02ef1b6383cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
