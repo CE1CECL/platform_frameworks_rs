@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b2a4b7b_747200cb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-12T21:54:42Z",
+      "side": 1,
+      "message": "Can there be more of a description for the underlying bug here? It takes a while to understand exactly what changed for each part here, and looking back through history is going to make this patch harder to understand.",
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb3987d2_000250e7",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-12T21:54:42Z",
+      "side": 1,
+      "message": "These all look like new tests too, but gerrit seems to think that they aren\u0027t. Something is peculiar about this patch.",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 92,
+        "endChar": 70
+      },
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb3987d2_4023b899",
+        "filename": "rs.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-12T21:54:42Z",
+      "side": 1,
+      "message": "Why did this change from size_t to int?",
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b3453db_92b57c0c",
+        "filename": "rs.spec",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-12T21:54:42Z",
+      "side": 1,
+      "message": "Why go size_t to int?",
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
