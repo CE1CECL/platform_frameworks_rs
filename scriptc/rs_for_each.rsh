@@ -168,8 +168,8 @@ extern void __attribute__((overloadable))
  *
  *  This is a synchronous function. A call to this function only returns after all
  *  the work has completed for all cells of the input allocations. If the kernel
- *  function returns any value, the call would also have to wait until all results
- *  have been written to the output allocation.
+ *  function returns any value, the call waits until all results have been written
+ *  to the output allocation.
  *
  * Parameters:
  *   kernel: Function designator to a function that is defined with the kernel attribute.
