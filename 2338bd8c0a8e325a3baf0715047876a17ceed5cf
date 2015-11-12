@@ -19,6 +19,29 @@
     },
     {
       "key": {
+        "uuid": "5b25eb9e_a53a88bf",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-12T23:04:45Z",
+      "side": 1,
+      "message": "I was trying to add the test to RSTest_CompatLib a long time ago (https://android-review.googlesource.com/#/c/144528/). But at that time, things didn\u0027t work well so I stopped. After that, Steve and I changed to RSTest_CompatLib to be able to build for 64bit, things should work well now.",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 86,
+        "endChar": 76
+      },
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bb3987d2_000250e7",
         "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
         "patchSetId": 3
