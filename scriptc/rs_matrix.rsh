@@ -53,7 +53,7 @@
 /*
  * rsExtractFrustumPlanes: Compute frustum planes
  *
- * Computes 6 frustum planes from the view projection matrix
+ *  Computes 6 frustum planes from the view projection matrix
  *
  * Parameters:
  *   viewProj: Matrix to extract planes from.
@@ -64,6 +64,7 @@
  *   near: Near plane.
  *   far: Far plane.
  */
+#if !defined(RS_VERSION) || (RS_VERSION <= 23)
 static inline void __attribute__((always_inline, overloadable))
     rsExtractFrustumPlanes(const rs_matrix4x4* viewProj, float4* left, float4* right, float4* top,
                            float4* bottom, float4* near, float4* far) {
@@ -111,11 +112,18 @@ static inline void __attribute__((always_inline, overloadable))
     len = length(far->xyz);
     *far /= len;
 }
+#endif
+
+#if (defined(RS_VERSION) && (RS_VERSION >= 24))
+extern void __attribute__((overloadable))
+    rsExtractFrustumPlanes(const rs_matrix4x4* viewProj, float4* left, float4* righ, float4* top,
+                           float4* bottom, float4* near, float4* far);
+#endif
 
 /*
  * rsIsSphereInFrustum: Checks if a sphere is within the frustum planes
  *
- * Returns true if the sphere is within the 6 frustum planes.
+ *  Returns true if the sphere is within the 6 frustum planes.
  *
  * Parameters:
  *   sphere: float4 representing the sphere.
@@ -126,6 +134,7 @@ static inline void __attribute__((always_inline, overloadable))
  *   near: Near plane.
  *   far: Far plane.
  */
+#if !defined(RS_VERSION) || (RS_VERSION <= 23)
 static inline bool __attribute__((always_inline, overloadable))
     rsIsSphereInFrustum(float4* sphere, float4* left, float4* right, float4* top, float4* bottom,
                         float4* near, float4* far) {
@@ -155,6 +164,13 @@ static inline bool __attribute__((always_inline, overloadable))
     }
     return true;
 }
+#endif
+
+#if (defined(RS_VERSION) && (RS_VERSION >= 24))
+extern bool __attribute__((overloadable))
+    rsIsSphereInFrustum(float4* sphere, float4* left, float4* right, float4* top, float4* bottom,
+                        float4* near, float4* far);
+#endif
 
 /*
  * rsMatrixGet: Get one element
