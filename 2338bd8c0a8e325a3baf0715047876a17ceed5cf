@@ -66,6 +66,30 @@
     },
     {
       "key": {
+        "uuid": "3b2597a9_b3d52069",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-12T22:04:51Z",
+      "side": 1,
+      "message": "Don\u0027t these tests already exist for RsTest?  This CL adds these tests only to RSTest_CompatLib, IIUC.",
+      "parentUuid": "5b25eb9e_05e01ce9",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 92,
+        "endChar": 70
+      },
+      "revId": "2338bd8c0a8e325a3baf0715047876a17ceed5cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bb3987d2_4023b899",
         "filename": "rs.spec",
         "patchSetId": 3
