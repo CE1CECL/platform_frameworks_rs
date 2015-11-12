@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "96865a95_a3c2e480",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1070978
+      },
+      "writtenOn": "2015-11-12T13:41:33Z",
+      "side": 1,
+      "message": "Unfortunately I have add to add more (ugly) code here, to handle the case where a vector expands more than once, e.g. uchar -\u003e uint8_t -\u003e uint. The code now only updates the vector length if it increases, and this assumes that it can never decrease.",
+      "range": {
+        "startLine": 118,
+        "startChar": 12,
+        "endLine": 127,
+        "endChar": 43
+      },
+      "revId": "f74bdc2fb66d70885fa60e75abe8197209d6993b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
