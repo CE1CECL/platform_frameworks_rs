@@ -46,7 +46,7 @@ rmdir scriptc
 rm -f ../../base/docs/html/guide/topics/renderscript/reference/*.jd
 mv docs/*.jd ../../base/docs/html/guide/topics/renderscript/reference/
 
-for i in {11..23}
+for i in {11..24}
   do
     mv slangtest/all$i.rs ../../compile/slang/tests/P_all_api_$i
 done
