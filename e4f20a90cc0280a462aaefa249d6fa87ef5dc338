@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b67fde4b_a4f4acf4",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1070978
+      },
+      "writtenOn": "2015-11-12T13:41:33Z",
+      "side": 1,
+      "message": "I agree, but the vector size information unfortunately gets lost in this method. It replaces for example float4 -\u003e float, dropping the size. So we would need to rewrite this function a lot if we want it to return a vector of subtokens, without losing information. Or duplicate code to iterate over the list again to extract the vector size. Alternatively, we could annotate all types with their vector sizes in the .spec files, but that seems too intrusive.",
+      "parentUuid": "56fce1c4_4d3811b5",
+      "range": {
+        "startLine": 114,
+        "startChar": 12,
+        "endLine": 114,
+        "endChar": 36
+      },
+      "revId": "e4f20a90cc0280a462aaefa249d6fa87ef5dc338",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "76fd65bf_2bd13ddd",
         "filename": "api/Specification.cpp",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "569062ca_21eb28a1",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1070978
+      },
+      "writtenOn": "2015-11-12T13:41:33Z",
+      "side": 1,
+      "message": "I have fixed this to always set baseType.",
+      "parentUuid": "76fd65bf_2bd13ddd",
+      "range": {
+        "startLine": 102,
+        "startChar": 5,
+        "endLine": 102,
+        "endChar": 29
+      },
+      "revId": "e4f20a90cc0280a462aaefa249d6fa87ef5dc338",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f636b56e_673bc6b3",
         "filename": "api/Specification.h",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2015-10-28T04:26:03Z",
       "side": 1,
       "message": "There should be a comment explaining this function and its arguments.",
+      "range": {
+        "startLine": 588,
+        "startChar": 30,
+        "endLine": 588,
+        "endChar": 35
+      },
+      "revId": "e4f20a90cc0280a462aaefa249d6fa87ef5dc338",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6bf9630_e6e20054",
+        "filename": "api/Specification.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 588,
+      "author": {
+        "id": 1070978
+      },
+      "writtenOn": "2015-11-12T13:41:33Z",
+      "side": 1,
+      "message": "I have added a comment.",
+      "parentUuid": "f636b56e_673bc6b3",
       "range": {
         "startLine": 588,
         "startChar": 30,
