@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bb3987d2_daf31496",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/UT_script_group2_nochain.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-13T01:30:46Z",
+      "side": 1,
+      "message": "Any reason for the weird line break here?",
+      "revId": "0c92b2ca31a43ddccdc76285184860813d70c1c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
