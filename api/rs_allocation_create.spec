@@ -161,3 +161,88 @@ arg: uint32_t usages
 arg: void* ptr
 test: none
 end:
+
+# Bug: 24862914: Add f16 to all functiosn below once the bug is fixed
+function: rsCreateAllocation_#2#1
+version: UNRELEASED
+w: 1
+t: u8, u16, u32, u64, i8, i16, i32, i64, f32, f64
+ret: rs_allocation
+arg: uint32_t dimX
+arg: uint32_t dimY
+arg: uint32_t dimZ
+inline:
+  rs_element e = rsCreateElement(RS_TYPE_#RST_2);
+  rs_type t = rsCreateType(e, dimX, dimY, dimZ);
+  return rsCreateAllocation(t);
+test: none
+end:
+
+function: rsCreateAllocation_#2#1
+version: UNRELEASED
+w: 2, 3, 4
+t: u8, u16, u32, u64, i8, i16, i32, i64, f32, f64
+ret: rs_allocation
+arg: uint32_t dimX
+arg: uint32_t dimY
+arg: uint32_t dimZ
+inline:
+  rs_element e = rsCreateVectorElement(RS_TYPE_#RST_2, #1);
+  rs_type t = rsCreateType(e, dimX, dimY, dimZ);
+  return rsCreateAllocation(t);
+test: none
+end:
+
+function: rsCreateAllocation_#2#1
+version: UNRELEASED
+w: 1
+t: u8, u16, u32, u64, i8, i16, i32, i64, f32, f64
+ret: rs_allocation
+arg: uint32_t dimX
+arg: uint32_t dimY
+inline:
+  rs_element e = rsCreateElement(RS_TYPE_#RST_2);
+  rs_type t = rsCreateType(e, dimX, dimY);
+  return rsCreateAllocation(t);
+test: none
+end:
+
+function: rsCreateAllocation_#2#1
+version: UNRELEASED
+w: 2, 3, 4
+t: u8, u16, u32, u64, i8, i16, i32, i64, f32, f64
+ret: rs_allocation
+arg: uint32_t dimX
+arg: uint32_t dimY
+inline:
+  rs_element e = rsCreateVectorElement(RS_TYPE_#RST_2, #1);
+  rs_type t = rsCreateType(e, dimX, dimY);
+  return rsCreateAllocation(t);
+test: none
+end:
+
+function: rsCreateAllocation_#2#1
+version: UNRELEASED
+w: 1
+t: u8, u16, u32, u64, i8, i16, i32, i64, f32, f64
+ret: rs_allocation
+arg: uint32_t dimX
+inline:
+  rs_element e = rsCreateElement(RS_TYPE_#RST_2);
+  rs_type t = rsCreateType(e, dimX);
+  return rsCreateAllocation(t);
+test: none
+end:
+
+function: rsCreateAllocation_#2#1
+version: UNRELEASED
+w: 2, 3, 4
+t: u8, u16, u32, u64, i8, i16, i32, i64, f32, f64
+ret: rs_allocation
+arg: uint32_t dimX
+inline:
+  rs_element e = rsCreateVectorElement(RS_TYPE_#RST_2, #1);
+  rs_type t = rsCreateType(e, dimX);
+  return rsCreateAllocation(t);
+test: none
+end:

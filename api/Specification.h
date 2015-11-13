@@ -372,10 +372,17 @@ private:
     std::vector<ParameterEntry*> mParameters;  // The parameters.  Owned.
     std::vector<std::string> mInline;          // The inline code to be included in the header
 
-    /* Substitute the placeholders in the strings (e.g. #1, #2, ...) by the corresponding
-     * entries in mReplaceables.  indexOfReplaceable1 selects with value to use for #1,
-     * same for 2, 3, and 4.
+    /* Substitute the placeholders in the strings (e.g. #1, #2, ...) by the
+     * corresponding entries in mReplaceables.  Substitute placeholders for RS
+     * types (#RST_1, #RST_2, ...) by the RS Data type strings (UNSIGNED_8,
+     * FLOAT_32 etc.) of the corresponding types in mRepaceables.
+     * indexOfReplaceable1 selects with value to use for #1, same for 2, 3, and
+     * 4.
+     *
+     * #RST_* substitution uses the helper function expandRSTypeInString.
      */
+    std::string expandRSTypeInString(std::string s, std::string pattern,
+                                     std::string cTypeStr) const;
     std::string expandString(std::string s, int indexOfReplaceable[MAX_REPLACEABLES]) const;
     void expandStringVector(const std::vector<std::string>& in,
                             int replacementIndexes[MAX_REPLACEABLES],
