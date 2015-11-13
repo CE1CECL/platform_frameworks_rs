@@ -52,6 +52,24 @@
       "revId": "0c92b2ca31a43ddccdc76285184860813d70c1c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b2a4b7b_2822d7e4",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/UT_script_group2_nochain.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-13T19:16:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b532b27_ac5ee750",
+      "revId": "0c92b2ca31a43ddccdc76285184860813d70c1c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
