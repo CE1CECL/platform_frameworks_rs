@@ -16,6 +16,24 @@
       "revId": "0c92b2ca31a43ddccdc76285184860813d70c1c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b532b27_ecda9f3f",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/UT_script_group2_nochain.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-13T18:10:02Z",
+      "side": 1,
+      "message": "Don\u0027t know. I guess I copied them from different sources. They did look identical except for the line breakings.",
+      "parentUuid": "bb3987d2_daf31496",
+      "revId": "0c92b2ca31a43ddccdc76285184860813d70c1c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
