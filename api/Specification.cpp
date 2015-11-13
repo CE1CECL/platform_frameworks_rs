@@ -431,20 +431,36 @@ FunctionSpecification::~FunctionSpecification() {
     }
 }
 
+string FunctionSpecification::expandRSTypeInString(string s, string pattern,
+                                                   string cTypeStr) const {
+    int typeIdx = findCType(cTypeStr);
+    if (typeIdx == -1) {
+        if (s.find(pattern) != string::npos) {
+            cout << "Warning: Found RSType pattern " << pattern <<
+                    " but replacement string \"" << cTypeStr << "\" does not"
+                    " have an equivalent RS type\n";
+        }
+        return s;
+    }
+    return stringReplace(s, pattern, TYPES[typeIdx].rsDataType);
+}
+
 string FunctionSpecification::expandString(string s,
                                            int replacementIndexes[MAX_REPLACEABLES]) const {
-    if (mReplaceables.size() > 0) {
-        s = stringReplace(s, "#1", mReplaceables[0][replacementIndexes[0]]);
+
+    string cTypePatterns[] = {"#1", "#2", "#3", "#4"};
+    string rsTypePatterns[] = {"#RST_1", "#RST_2", "#RST_3", "#RST_4"};
+
+    for (unsigned idx = 0; idx < mReplaceables.size(); idx ++) {
+        string toString = mReplaceables[idx][replacementIndexes[idx]];
+
+        // replace #RST_i pattersn with RS type equivialent to "toString"
+        s = expandRSTypeInString(s, rsTypePatterns[idx], toString);
+
+        // replace #i patterns with "toString"
+        s = stringReplace(s, cTypePatterns[idx], toString);
     }
-    if (mReplaceables.size() > 1) {
-        s = stringReplace(s, "#2", mReplaceables[1][replacementIndexes[1]]);
-    }
-    if (mReplaceables.size() > 2) {
-        s = stringReplace(s, "#3", mReplaceables[2][replacementIndexes[2]]);
-    }
-    if (mReplaceables.size() > 3) {
-        s = stringReplace(s, "#4", mReplaceables[3][replacementIndexes[3]]);
-    }
+
     return s;
 }
 
