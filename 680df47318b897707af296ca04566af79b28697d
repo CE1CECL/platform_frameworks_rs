@@ -1,0 +1,124 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb2e9f8f_fa1015da",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-16T18:46:46Z",
+      "side": 1,
+      "message": "Remove the vector width suffix?\nIt probably works either way. But it is a bit confusing to define it with a suffix here.",
+      "range": {
+        "startLine": 166,
+        "startChar": 31,
+        "endLine": 166,
+        "endChar": 33
+      },
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb3987d2_2e1d3e50",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-16T18:46:46Z",
+      "side": 1,
+      "message": "remove.",
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6da7ea7_064d8217",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-16T18:46:46Z",
+      "side": 1,
+      "message": "remove vector width suffix",
+      "range": {
+        "startLine": 196,
+        "startChar": 31,
+        "endLine": 196,
+        "endChar": 33
+      },
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b2597a9_a27dc44a",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-16T18:46:46Z",
+      "side": 1,
+      "message": "remove",
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b532b27_6fc7c16c",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-16T18:46:46Z",
+      "side": 1,
+      "message": "remove the vector width suffix",
+      "range": {
+        "startLine": 224,
+        "startChar": 31,
+        "endLine": 224,
+        "endChar": 33
+      },
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb3987d2_ee161633",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-16T18:46:46Z",
+      "side": 1,
+      "message": "remove",
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
