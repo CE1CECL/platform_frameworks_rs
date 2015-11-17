@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "5b25eb9e_42fddf23",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-17T05:47:42Z",
+      "side": 1,
+      "message": "Can we use the error reporting code used elsewhere in the generator?\nThis should not be a warning but an error.",
+      "range": {
+        "startLine": 439,
+        "startChar": 12,
+        "endLine": 439,
+        "endChar": 16
+      },
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b25eb9e_c2132f41",
+        "filename": "api/Specification.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-17T05:47:42Z",
+      "side": 1,
+      "message": "This makes it look like the long comment above is for expandRSTypeInString, not expandString.  I suggest moving expandRSTypeInsString after expandString and adding short documentation about that function.",
+      "range": {
+        "startLine": 386,
+        "startChar": 16,
+        "endLine": 386,
+        "endChar": 28
+      },
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fb2e9f8f_fa1015da",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 1
@@ -36,6 +82,52 @@
       "writtenOn": "2015-11-16T18:46:46Z",
       "side": 1,
       "message": "remove.",
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b816bc7_d62f6461",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-17T05:47:42Z",
+      "side": 1,
+      "message": "We need documentation.",
+      "range": {
+        "startLine": 173,
+        "startChar": 0,
+        "endLine": 173,
+        "endChar": 3
+      },
+      "revId": "680df47318b897707af296ca04566af79b28697d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b2597a9_1b34fd1e",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-17T05:47:42Z",
+      "side": 1,
+      "message": "We could merge the two by having the inline be:\n  \nrs_element e \u003d \nif (#1 \u003d\u003d 1) {\n  e \u003d rsCreateElement(RS_TYPE_#RST_2);\n} else {\n  e \u003d rsCreateVectorElement(RS_TYPE_#RST_2, #1);\n}\nrs_type t \u003d rsCreateType(e, dimX, dimY, dimZ);\nreturn rsCreateAllocation(t);",
+      "range": {
+        "startLine": 189,
+        "startChar": 0,
+        "endLine": 192,
+        "endChar": 31
+      },
       "revId": "680df47318b897707af296ca04566af79b28697d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
