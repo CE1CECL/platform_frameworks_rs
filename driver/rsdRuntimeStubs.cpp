@@ -628,26 +628,18 @@ void rsForEachInternal(int slot,
                        rs_script_call *call,
                        int hasOutput,
                        int numIn,
-                       ...) {
+                       ::rs_allocation* allocs) {
     Context *rsc = RsdCpuReference::getTlsContext();
     Script *s = const_cast<Script*>(RsdCpuReference::getTlsScript());
-    if (numIn > 100) {
+    if (numIn > RS_KERNEL_MAX_ARGUMENTS) {
         ALOGE("rsForEachInternal: too many inputs to a kernel.");
         return;
     }
-    Allocation* inputs[100];
-    Allocation* out = nullptr;
-    va_list argp;
-    va_start(argp, numIn);
+    Allocation* inputs[RS_KERNEL_MAX_ARGUMENTS];
     for (int i = 0; i < numIn; i++) {
-        ::rs_allocation alloc = va_arg(argp, ::rs_allocation);
-        inputs[i] = (Allocation*)alloc.p;
+        inputs[i] = (Allocation*)allocs[i].p;
     }
-    if (hasOutput) {
-        ::rs_allocation outAlloc = va_arg(argp, ::rs_allocation);
-        out = (Allocation*)outAlloc.p;
-    }
-    va_end(argp);
+    Allocation* out = hasOutput ? (Allocation*)allocs[numIn].p : nullptr;
     rsrForEach(rsc, s, slot, numIn, numIn > 0 ? inputs : nullptr, out, nullptr, 0, (RsScriptCall*)call);
 }
 
