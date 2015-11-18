@@ -222,7 +222,7 @@ arg: int slot
 arg: rs_script_call_t* options
 arg: int hasOutput, "Indicates whether the kernel generates output"
 arg: int numInputs, "Number of input allocations"
-arg: ..., "Input and output allocations"
+arg: rs_allocation* allocs, "Input and output allocations"
 summary: (Internal API) Launch a kernel in the current Script (with the slot number)
 description:
  Internal API to launch a kernel.
