@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7b6aafda_54a57ddb",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-19T04:31:13Z",
+      "side": 1,
+      "message": "It\u0027d be good to name this parameter \"options\" to match the spec and .rsh files.  But let\u0027s do this in a separate CL.",
+      "range": {
+        "startLine": 628,
+        "startChar": 39,
+        "endLine": 628,
+        "endChar": 43
+      },
+      "revId": "45cd108607b3e0d9901cc9e48c409f87fcd7f25f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b3453db_a8235698",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 630,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-19T04:31:13Z",
+      "side": 1,
+      "message": "Likewise, this should be named \"numInputs\".",
+      "range": {
+        "startLine": 630,
+        "startChar": 27,
+        "endLine": 630,
+        "endChar": 32
+      },
+      "revId": "45cd108607b3e0d9901cc9e48c409f87fcd7f25f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "96d1fa8e_a65bcd61",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 636,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-19T04:31:13Z",
+      "side": 1,
+      "message": "Should we destroy the context here (rsc-\u003esetError), rather than just an ALOGE?  This brings me memories of the lensblur bug where we silently skipped launch of kernels.  Unlike that bug, we do print an error message here, so it is probably OK.\n\nPS: Sorry for reviewing beyond the scope of this CL.  My bad that I didn\u0027t pay attention when you originally made this change.",
+      "revId": "45cd108607b3e0d9901cc9e48c409f87fcd7f25f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
