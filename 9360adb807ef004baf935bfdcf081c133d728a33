@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b25eb9e_045c8957",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-19T23:35:35Z",
+      "side": 1,
+      "message": "All these string parameters should be constant references to avoid copying.",
+      "range": {
+        "startLine": 448,
+        "startChar": 57,
+        "endLine": 448,
+        "endChar": 63
+      },
+      "revId": "9360adb807ef004baf935bfdcf081c133d728a33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
