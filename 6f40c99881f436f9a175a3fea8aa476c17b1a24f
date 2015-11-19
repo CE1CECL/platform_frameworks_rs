@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b816bc7_96f9e1ec",
+        "filename": "scriptc/rs_allocation_create.rsh",
+        "patchSetId": 5
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-19T21:36:01Z",
+      "side": 1,
+      "message": "type",
+      "range": {
+        "startLine": 140,
+        "startChar": 75,
+        "endLine": 140,
+        "endChar": 80
+      },
+      "revId": "6f40c99881f436f9a175a3fea8aa476c17b1a24f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b816bc7_76f445f5",
+        "filename": "scriptc/rs_allocation_create.rsh",
+        "patchSetId": 5
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-19T21:36:01Z",
+      "side": 1,
+      "message": "E.g.,",
+      "range": {
+        "startLine": 140,
+        "startChar": 4,
+        "endLine": 140,
+        "endChar": 13
+      },
+      "revId": "6f40c99881f436f9a175a3fea8aa476c17b1a24f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
