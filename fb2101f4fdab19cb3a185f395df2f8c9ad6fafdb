@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "76d4867d_a02e0764",
+        "filename": "scriptc/rs_allocation_create.rsh",
+        "patchSetId": 6
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-19T23:34:56Z",
+      "side": 1,
+      "message": "Remove \"For\".",
+      "range": {
+        "startLine": 140,
+        "startChar": 4,
+        "endLine": 140,
+        "endChar": 7
+      },
+      "revId": "fb2101f4fdab19cb3a185f395df2f8c9ad6fafdb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
