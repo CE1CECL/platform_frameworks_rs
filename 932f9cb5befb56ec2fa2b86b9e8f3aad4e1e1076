@@ -16,6 +16,24 @@
       "revId": "932f9cb5befb56ec2fa2b86b9e8f3aad4e1e1076",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b2a4b7b_19675e6b",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-19T18:06:36Z",
+      "side": 1,
+      "message": "No we don\u0027t have a test for single-source.  I don\u0027t know if we have a test for this on the Java side, but will be good to add.\n\nIn case of OOM, we\u0027d set a fatal error and corrupt the context.  See Allocation::createAllocationStrided in rsAllocation.c.  We might still be able to test just that in a context by itself.",
+      "parentUuid": "5b25eb9e_91a34bc2",
+      "revId": "932f9cb5befb56ec2fa2b86b9e8f3aad4e1e1076",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
