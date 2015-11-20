@@ -1,0 +1,170 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b1b2bb8_6c6b0ff9",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "Remove this line.",
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb2a67bd_ac9d0bda",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 655,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "Comments should start with a capital letter.",
+      "range": {
+        "startLine": 655,
+        "startChar": 7,
+        "endLine": 655,
+        "endChar": 8
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b246ff3_2a261f64",
+        "filename": "api/Specification.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "\"report\". We are not throwing C++ exceptions.",
+      "range": {
+        "startLine": 438,
+        "startChar": 44,
+        "endLine": 438,
+        "endChar": 49
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b153384_4778b00c",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "You can also use rsC... functions to directly create...",
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b2123e5_ee57fb4d",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "nor",
+      "range": {
+        "startLine": 147,
+        "startChar": 26,
+        "endLine": 147,
+        "endChar": 27
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b167790_e8b88b03",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "Remove the comma.  I would also join this into the previous paragraph.",
+      "range": {
+        "startLine": 149,
+        "startChar": 6,
+        "endLine": 149,
+        "endChar": 7
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b246ff3_4a1c33f5",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "int4 of the specified dimensions.",
+      "range": {
+        "startLine": 149,
+        "startChar": 59,
+        "endLine": 150,
+        "endChar": 27
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbf69f9c_d1b8e4ea",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-20T23:54:06Z",
+      "side": 1,
+      "message": "This parameter should be documented. (and others below)",
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
