@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b2123e5_6844a39d",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T19:20:04Z",
+      "side": 1,
+      "message": "0.f",
+      "range": {
+        "startLine": 122,
+        "startChar": 14,
+        "endLine": 122,
+        "endChar": 15
+      },
+      "revId": "47d0c8d443608119f4fb03a85cfd8073d8cd99d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
