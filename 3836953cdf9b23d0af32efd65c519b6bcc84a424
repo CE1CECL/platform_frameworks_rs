@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1ba9b35f_845e8651",
+        "filename": "scriptc/rs_allocation_create.rsh",
+        "patchSetId": 8
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-20T17:39:00Z",
+      "side": 1,
+      "message": "This part of the header always seems like it makes this harder to read. I wonder if we can do anything to simplify this for experimental work (in the future).",
+      "range": {
+        "startLine": 157,
+        "startChar": 67,
+        "endLine": 157,
+        "endChar": 90
+      },
+      "revId": "3836953cdf9b23d0af32efd65c519b6bcc84a424",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
