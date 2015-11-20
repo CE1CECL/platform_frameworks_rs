@@ -1,0 +1,209 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7b3d4fed_bf641728",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/find_region.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "nit: These two lines can be combined into one\nreturn (float4){min_xy.x,...};",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b3d4fed_ff5e9f51",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/find_region.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "same here.",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ba9b35f_0455b602",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/find_region.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "As I mentioned offline, we can put these shared utility functions into a shared .rsh file, and include them in both .rs files.",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b4e13ac_bc01c1e4",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/find_region.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "0.f",
+      "range": {
+        "startLine": 93,
+        "startChar": 14,
+        "endLine": 93,
+        "endChar": 15
+      },
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b3d4fed_7fe0cfbc",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/find_region.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "Dead code to remove.",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ba9b35f_e4789ad4",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "Redundant.",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1ba9b35f_c47b1ecf",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "Redundant.",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7bb8efa6_c7e9dea6",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "0.f",
+      "range": {
+        "startLine": 124,
+        "startChar": 14,
+        "endLine": 124,
+        "endChar": 15
+      },
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b4e13ac_5c707de5",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "Add a blank line above.",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b3d4fed_1f28a3c3",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "A redundant space here.",
+      "range": {
+        "startLine": 147,
+        "startChar": 6,
+        "endLine": 147,
+        "endChar": 8
+      },
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b4e13ac_1ca9d550",
+        "filename": "java/tests/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-11-20T18:12:47Z",
+      "side": 1,
+      "message": "Why not directly assign to toFLoat3(src_image) to src here and get rid of src_f3?",
+      "revId": "d94312131076ef3a29ff5dd7510f299b2674afa2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
