@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fba3ff7d_e3941206",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-20T17:37:04Z",
+      "side": 1,
+      "message": "pattern",
+      "range": {
+        "startLine": 646,
+        "startChar": 17,
+        "endLine": 646,
+        "endChar": 23
+      },
+      "revId": "41f4625691baacc6e58f3659985a0066024ddcbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7bb8efa6_67db5210",
+        "filename": "api/Specification.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-20T17:37:04Z",
+      "side": 1,
+      "message": "mReplaceables.",
+      "range": {
+        "startLine": 382,
+        "startChar": 52,
+        "endLine": 382,
+        "endChar": 64
+      },
+      "revId": "41f4625691baacc6e58f3659985a0066024ddcbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb33471f_218d8e19",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 7
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-11-20T17:37:04Z",
+      "side": 1,
+      "message": "functions",
+      "range": {
+        "startLine": 172,
+        "startChar": 32,
+        "endLine": 172,
+        "endChar": 41
+      },
+      "revId": "41f4625691baacc6e58f3659985a0066024ddcbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
