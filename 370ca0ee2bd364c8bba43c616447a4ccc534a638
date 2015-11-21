@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "3b167790_cbb829eb",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b1b2bb8_6c6b0ff9",
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bb2a67bd_ac9d0bda",
         "filename": "api/Specification.cpp",
         "patchSetId": 8
@@ -30,6 +48,30 @@
       "writtenOn": "2015-11-20T23:54:06Z",
       "side": 1,
       "message": "Comments should start with a capital letter.",
+      "range": {
+        "startLine": 655,
+        "startChar": 7,
+        "endLine": 655,
+        "endChar": 8
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bb2a67bd_6c303397",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 655,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb2a67bd_ac9d0bda",
       "range": {
         "startLine": 655,
         "startChar": 7,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "1b153384_2a157b8d",
+        "filename": "api/Specification.h",
+        "patchSetId": 8
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b246ff3_2a261f64",
+      "range": {
+        "startLine": 438,
+        "startChar": 44,
+        "endLine": 438,
+        "endChar": 49
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1b153384_4778b00c",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 8
@@ -82,6 +148,24 @@
     },
     {
       "key": {
+        "uuid": "7b246ff3_2a79ff13",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b153384_4778b00c",
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9b2123e5_ee57fb4d",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 8
@@ -93,6 +177,30 @@
       "writtenOn": "2015-11-20T23:54:06Z",
       "side": 1,
       "message": "nor",
+      "range": {
+        "startLine": 147,
+        "startChar": 26,
+        "endLine": 147,
+        "endChar": 27
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b153384_8a78efd3",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "Left as-is based on offline discussion.",
+      "parentUuid": "9b2123e5_ee57fb4d",
       "range": {
         "startLine": 147,
         "startChar": 26,
@@ -128,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "7b246ff3_2aabbfb3",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b167790_e8b88b03",
+      "range": {
+        "startLine": 149,
+        "startChar": 6,
+        "endLine": 149,
+        "endChar": 7
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7b246ff3_4a1c33f5",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 8
@@ -151,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "1b153384_aadfab27",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b246ff3_4a1c33f5",
+      "range": {
+        "startLine": 149,
+        "startChar": 59,
+        "endLine": 150,
+        "endChar": 27
+      },
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fbf69f9c_d1b8e4ea",
         "filename": "api/rs_allocation_create.spec",
         "patchSetId": 8
@@ -162,6 +318,24 @@
       "writtenOn": "2015-11-20T23:54:06Z",
       "side": 1,
       "message": "This parameter should be documented. (and others below)",
+      "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7b246ff3_cadca363",
+        "filename": "api/rs_allocation_create.spec",
+        "patchSetId": 8
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-21T00:12:23Z",
+      "side": 1,
+      "message": "This is an internal function.  We are adding the fully functional API to the driver but, based on the discussions in the spec, we decided not to expose the pointer and mipmap in the API right now.\n\nThe reason to add the full version to the driver is that we can enable mipmap in the future using Miao\u0027s incremental libclcore.",
+      "parentUuid": "fbf69f9c_d1b8e4ea",
       "revId": "370ca0ee2bd364c8bba43c616447a4ccc534a638",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
