@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9b2123e5_2828e0c3",
+        "filename": "Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "it is used in rsScriptC.cpp",
+      "parentUuid": "1b153384_7e6d719b",
+      "range": {
+        "startLine": 23,
+        "startChar": 20,
+        "endLine": 23,
+        "endChar": 37
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3bed97ca_e2542c4c",
         "filename": "driver/runtime/Android.mk",
         "patchSetId": 4
@@ -36,6 +60,30 @@
       "writtenOn": "2015-11-24T05:56:46Z",
       "side": 1,
       "message": "File missing from CL?",
+      "range": {
+        "startLine": 203,
+        "startChar": 19,
+        "endLine": 203,
+        "endChar": 32
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbb05f0b_cf2f6d33",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "this should be a part of test, will upload a separate CL.",
+      "parentUuid": "3bed97ca_e2542c4c",
       "range": {
         "startLine": 203,
         "startChar": 19,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "db271bf3_f1ffd77f",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbc4277e_3f316f2f",
+      "range": {
+        "startLine": 325,
+        "startChar": 4,
+        "endLine": 325,
+        "endChar": 11
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3bed97ca_223f5409",
         "filename": "rsScriptC.cpp",
         "patchSetId": 4
@@ -82,6 +154,30 @@
       "writtenOn": "2015-11-24T05:56:46Z",
       "side": 1,
       "message": "We shouldn\u0027t use the cached bitcode on debug builds.  See isChecksumNeeded in cpu_ref/rsCpuScript.cpp.",
+      "range": {
+        "startLine": 382,
+        "startChar": 4,
+        "endLine": 382,
+        "endChar": 49
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b1b2bb8_431d39f3",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3bed97ca_223f5409",
       "range": {
         "startLine": 382,
         "startChar": 4,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "5b1b2bb8_2322bd36",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b167790_7f30cf96",
+      "range": {
+        "startLine": 386,
+        "startChar": 4,
+        "endLine": 388,
+        "endChar": 20
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "db271bf3_df657ff1",
         "filename": "rsScriptC.cpp",
         "patchSetId": 4
@@ -128,6 +248,30 @@
       "writtenOn": "2015-11-24T05:56:46Z",
       "side": 1,
       "message": "Remove stale TODO",
+      "range": {
+        "startLine": 418,
+        "startChar": 8,
+        "endLine": 418,
+        "endChar": 49
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbf69f9c_d410cdda",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 418,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db271bf3_df657ff1",
       "range": {
         "startLine": 418,
         "startChar": 8,
@@ -157,6 +301,24 @@
     },
     {
       "key": {
+        "uuid": "3b167790_5a16c127",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b153384_5e9995eb",
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "db271bf3_5f4fcf67",
         "filename": "rsScriptC.cpp",
         "patchSetId": 4
@@ -168,6 +330,30 @@
       "writtenOn": "2015-11-24T05:56:46Z",
       "side": 1,
       "message": "Why delete BT here?",
+      "range": {
+        "startLine": 435,
+        "startChar": 12,
+        "endLine": 437,
+        "endChar": 13
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3b167790_ba2a5558",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "moved",
+      "parentUuid": "db271bf3_5f4fcf67",
       "range": {
         "startLine": 435,
         "startChar": 12,
@@ -203,6 +389,30 @@
     },
     {
       "key": {
+        "uuid": "3bed97ca_c21010db",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db271bf3_ff3de3ba",
+      "range": {
+        "startLine": 453,
+        "startChar": 8,
+        "endLine": 453,
+        "endChar": 10
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "db839b1b_ca6843ca",
         "filename": "rsScriptC.cpp",
         "patchSetId": 4
@@ -214,6 +424,30 @@
       "writtenOn": "2015-11-24T05:56:46Z",
       "side": 1,
       "message": "This cleanup appears in enough places that moving it to the end and using \u0027goto error\u0027 statements seems better.",
+      "range": {
+        "startLine": 506,
+        "startChar": 12,
+        "endLine": 508,
+        "endChar": 13
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbc4277e_ffaad7ad",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-11-24T18:19:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db839b1b_ca6843ca",
       "range": {
         "startLine": 506,
         "startChar": 12,
