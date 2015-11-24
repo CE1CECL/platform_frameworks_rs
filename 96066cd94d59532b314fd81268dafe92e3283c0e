@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "9b2123e5_43c7f592",
+        "filename": "Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-24T22:43:52Z",
+      "side": 1,
+      "message": "Aah, didn\u0027t notice it.  Sorry about that.",
+      "parentUuid": "9b2123e5_2828e0c3",
+      "range": {
+        "startLine": 23,
+        "startChar": 20,
+        "endLine": 23,
+        "endChar": 37
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3bed97ca_e2542c4c",
         "filename": "driver/runtime/Android.mk",
         "patchSetId": 4
@@ -225,6 +249,30 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "3b167790_7f30cf96",
+      "range": {
+        "startLine": 386,
+        "startChar": 4,
+        "endLine": 388,
+        "endChar": 20
+      },
+      "revId": "96066cd94d59532b314fd81268dafe92e3283c0e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b1b2bb8_d7972308",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-24T22:43:52Z",
+      "side": 1,
+      "message": "Oops, I wasn\u0027t clear.  I meant you can use a single statement \u0027f.append(\"#patch.bc\")\u0027 :)\n\nThe two prior append statements can be separate.",
+      "parentUuid": "5b1b2bb8_2322bd36",
       "range": {
         "startLine": 386,
         "startChar": 4,
