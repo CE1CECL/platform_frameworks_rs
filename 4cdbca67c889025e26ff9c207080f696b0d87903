@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9bbbe3f1_1b147f28",
+        "filename": "rsContext.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 952,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-24T22:43:52Z",
+      "side": 1,
+      "message": "Remember to call this function during RenderScript object creation in frameworks/base.",
+      "range": {
+        "startLine": 952,
+        "startChar": 16,
+        "endLine": 952,
+        "endChar": 41
+      },
+      "revId": "4cdbca67c889025e26ff9c207080f696b0d87903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db271bf3_f45985d9",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 386,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-24T22:43:52Z",
+      "side": 1,
+      "message": "isDebugBuild is a better name for it.  \u0027debugMode\u0027 may be confused with a debug context or the presence of a debugger.\n\nisChecksumNeeded can be refactored out to rsCppUtils.h, but I couldn\u0027t think of a sensible name for this function that captures both its uses.  Let\u0027s leave it like this for now.",
+      "range": {
+        "startLine": 386,
+        "startChar": 9,
+        "endLine": 386,
+        "endChar": 18
+      },
+      "revId": "4cdbca67c889025e26ff9c207080f696b0d87903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b1b2bb8_f78cdfe8",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-24T22:43:52Z",
+      "side": 1,
+      "message": "Call releaseBitcode before the return?",
+      "range": {
+        "startLine": 448,
+        "startChar": 20,
+        "endLine": 448,
+        "endChar": 26
+      },
+      "revId": "4cdbca67c889025e26ff9c207080f696b0d87903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
