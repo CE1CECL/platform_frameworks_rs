@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5b1b2bb8_3ba4ab7a",
+        "filename": "api/Specification.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 663,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-11-24T00:41:24Z",
+      "side": 1,
+      "message": "This comment too (and below).",
+      "range": {
+        "startLine": 663,
+        "startChar": 8,
+        "endLine": 663,
+        "endChar": 10
+      },
+      "revId": "2ac5caff13accc0e066b69fc750ec3df996f550d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
