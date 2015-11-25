@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3bed97ca_6caaeeac",
+        "filename": "java/tests/ImageProcessing_jb/src/com/android/rs/image/Blur25G.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-11-25T19:03:35Z",
+      "side": 1,
+      "message": "Using line #77 causes SEGV_ACCERR and replacing it with line #78 fixes it.",
+      "revId": "cc52219b48f9a6c9283c33ed671a82dd60d85590",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
