@@ -124,6 +124,7 @@ public:
     SamplerState mStateSampler;
 
     bool isSynchronous() {return mSynchronous;}
+    bool isSingleThreaded() {return mSingleThreaded;}
     bool setupCheck();
 
 #ifndef RS_COMPATIBILITY_LIB
@@ -342,6 +343,7 @@ private:
     bool initContext(Device *, const RsSurfaceConfig *sc);
     void waitForDebugger();
     bool mSynchronous;
+    bool mSingleThreaded;
     bool initGLThread();
     void deinitEGL();
 

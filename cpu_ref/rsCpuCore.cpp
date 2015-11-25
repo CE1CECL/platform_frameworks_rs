@@ -242,7 +242,9 @@ bool RsdCpuReferenceImpl::init(uint32_t version_major, uint32_t version_minor,
     GetCpuInfo();
 
     int cpu = sysconf(_SC_NPROCESSORS_CONF);
-    if(mRSC->props.mDebugMaxThreads) {
+    if (mRSC->isSingleThreaded()) {
+        cpu = 1;
+    } else if (mRSC->props.mDebugMaxThreads) {
         cpu = mRSC->props.mDebugMaxThreads;
     }
     if (cpu < 2) {
