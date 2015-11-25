@@ -19,6 +19,7 @@ package com.android.rs.imagejb;
 import java.lang.Math;
 
 import android.graphics.Bitmap;
+import android.os.Parcel;
 import android.renderscript.Allocation;
 import android.renderscript.Element;
 import android.renderscript.RenderScript;
@@ -30,7 +31,10 @@ import android.util.Log;
 import android.widget.SeekBar;
 import android.widget.TextView;
 
+import android.graphics.BitmapFactory;
+
 public class Blur25G extends TestBase {
+    private final String TAG = "Blur25G";
     private final int MAX_RADIUS = 25;
     private float mRadius = MAX_RADIUS;
 
@@ -59,28 +63,59 @@ public class Blur25G extends TestBase {
         mIntrinsic.setRadius(mRadius);
     }
 
+    private Bitmap createBlurredBackground(Bitmap originalBitmap, int radius, int scaledToHeight) {
+        float ratio = (float) originalBitmap.getWidth() / originalBitmap.getHeight();
+
+        int scaledToWidth = Math.round(ratio * scaledToHeight);
+
+        // sizedBitmap is used both as the input and output of the renderscript operation;
+        // renderscript reads it, renders into its own buffer, then when the render is complete, we
+        // copy it from renderscript's output buffer back into sizedBitmap and return it. this
+        // prevents an extra bitmap allocation.
+        Bitmap sizedBitmap;
+        if (scaledToWidth == originalBitmap.getWidth()) {
+            // sizedBitmap = Bitmap.createBitmap(originalBitmap); // crashes
+            sizedBitmap = originalBitmap.copy(originalBitmap.getConfig(), true); // no crash
+        } else {
+            sizedBitmap = Bitmap.createScaledBitmap(originalBitmap, scaledToWidth,
+                scaledToHeight, true);
+        }
+
+        if (radius > 0) {
+            // TODO(yulingliang): Re-visit whether we have to user other ways (such as BlurMaskFilter)
+            // to blur images besides renderscript when we have real hardware.
+            Allocation input = Allocation.createFromBitmap(mRS, sizedBitmap,
+                    Allocation.MipmapControl.MIPMAP_NONE, Allocation.USAGE_SCRIPT);
+            Allocation output = Allocation.createTyped(mRS, input.getType());
+
+            ScriptIntrinsicBlur script = ScriptIntrinsicBlur.create(mRS, Element.U8_4(mRS));
+            script.setInput(input);
+            script.setRadius(radius);
+            script.forEach(output);
+
+            output.copyTo(sizedBitmap);
+        }
+        return sizedBitmap;
+    }
+
 
     public void createTest(android.content.res.Resources res) {
-        int width = mInPixelsAllocation.getType().getX();
-        int height = mInPixelsAllocation.getType().getY();
+    }
 
-        Type.Builder tb = new Type.Builder(mRS, Element.U8(mRS));
-        tb.setX(width);
-        tb.setY(height);
-        mScratchPixelsAllocation1 = Allocation.createTyped(mRS, tb.create());
-        mScratchPixelsAllocation2 = Allocation.createTyped(mRS, tb.create());
+    static Bitmap passThroughParcel(Bitmap in) {
+        Parcel p = Parcel.obtain();
+        in.writeToParcel(p, 0);
+        p.setDataPosition(0);
+        return Bitmap.CREATOR.createFromParcel(p);
 
-        mScript = new ScriptC_greyscale(mRS);
-        mScript.forEach_toU8(mInPixelsAllocation, mScratchPixelsAllocation1);
-
-        mIntrinsic = ScriptIntrinsicBlur.create(mRS, Element.U8(mRS));
-        mIntrinsic.setRadius(MAX_RADIUS);
-        mIntrinsic.setInput(mScratchPixelsAllocation1);
     }
 
     public void runTest() {
-        mIntrinsic.forEach(mScratchPixelsAllocation2);
-        mScript.forEach_toU8_4(mScratchPixelsAllocation2, mOutPixelsAllocation);
+        Bitmap b = BitmapFactory.decodeResource(mRS.getApplicationContext().getResources(),
+                                                R.drawable.img1920x1080b);
+        Log.v(TAG, "Input bitmap mutable? " + Boolean.toString(b.isMutable()));
+        Bitmap c = passThroughParcel(b);
+        Bitmap sized = createBlurredBackground(c, 25, b.getHeight());
     }
 
     public void updateBitmap(Bitmap b) {

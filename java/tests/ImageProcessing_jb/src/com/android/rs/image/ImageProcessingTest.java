@@ -126,6 +126,7 @@ public class ImageProcessingTest extends ActivityInstrumentationTestCase2<ImageP
         getInstrumentation().sendStatus(INSTRUMENTATION_IN_PROGRESS, results);
     }
 
+    /*
     // Test case 0: Levels Vec3 Relaxed
     @LargeTest
     public void testLevelsVec3Relaxed() {
@@ -160,6 +161,7 @@ public class ImageProcessingTest extends ActivityInstrumentationTestCase2<ImageP
         TestAction ta = new TestAction(TestName.BLUR_RADIUS_25);
         runTest(ta, TestName.BLUR_RADIUS_25.name());
     }
+    */
 
     // Test case 5: Intrinsic Blur Radius 25
     @LargeTest
@@ -168,6 +170,7 @@ public class ImageProcessingTest extends ActivityInstrumentationTestCase2<ImageP
         runTest(ta, TestName.INTRINSIC_BLUR_RADIUS_25.name());
     }
 
+    /*
     // Test case 6: Greyscale
     @LargeTest
     public void testGreyscale() {
@@ -391,6 +394,7 @@ public class ImageProcessingTest extends ActivityInstrumentationTestCase2<ImageP
         TestAction ta = new TestAction(TestName.COLOR_CUBE_3D_INTRINSIC);
         runTest(ta, TestName.COLOR_CUBE_3D_INTRINSIC.name());
     }
+    */
 /*
     // Test case 38: Usage io
     @LargeTest
