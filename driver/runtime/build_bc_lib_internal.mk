@@ -47,7 +47,6 @@ bc_cflags := -MD \
              $(bc_RS_VERSION) \
              -std=c99 \
              -c \
-             -O3 \
              -fno-builtin \
              -emit-llvm \
              -target $(BCC_RS_TRIPLE) \
@@ -59,6 +58,12 @@ bc_cflags := -MD \
 
 ifeq ($(rs_debug_runtime),1)
     bc_cflags += -DRS_DEBUG_RUNTIME
+endif
+
+ifeq ($(rs_g_runtime),1)
+    bc_cflags += -DRS_G_RUNTIME
+else
+    bc_cflags += -O3
 endif
 
 bc_src_files := $(LOCAL_SRC_FILES)

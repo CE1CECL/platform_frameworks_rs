@@ -3,6 +3,11 @@
 
 #include "rsCpuCoreRuntime.h"
 
+extern float __attribute__((overloadable)) rsFrac(float v) {
+    int i = (int)floor(v);
+    return fmin(v - i, 0x1.fffffep-1f);
+}
+
 /* Definition of constants */
 const float M_1_PI = 0.318309886183790671537767526745028724f;
 
