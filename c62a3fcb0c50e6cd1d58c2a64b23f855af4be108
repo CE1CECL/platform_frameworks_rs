@@ -1,0 +1,192 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1be45325_358e3251",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "Delete \"the\".",
+      "range": {
+        "startLine": 11,
+        "startChar": 49,
+        "endLine": 11,
+        "endChar": 52
+      },
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3bd59733_96b292bd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "are",
+      "range": {
+        "startLine": 13,
+        "startChar": 57,
+        "endLine": 13,
+        "endChar": 59
+      },
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbde9f59_1fb8f38f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "are",
+      "range": {
+        "startLine": 15,
+        "startChar": 15,
+        "endLine": 15,
+        "endChar": 17
+      },
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b0923b2_113b4ec7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "Don\u0027t use go links in commit messages. If you want to refer to the fix, please use the actual gerrit page link that everyone can click on (and also works directly from this gerrit review).",
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9bf043de_642d3268",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_single_source_ref_count.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "This seems unnecessary. If you indeed want to force a GC, there should be a comment here as well.",
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbe987fc_c5c05a53",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "It is better to just declare an empty rs_allocation as a local variable, and return that (i.e. rs_allocation empty; return empty;). Alternately, you can move retValue up to the top of the function with no default construction. Then just assign to it below from rsCreateAllocation(). That might make it even nicer.",
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db0f1bb0_d9039f25",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "return empty;",
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbde9f59_ff71a7c5",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "return empty;",
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3bd59733_76984638",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "return empty;",
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1be45325_158b3641",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T10:16:36Z",
+      "side": 1,
+      "message": "return empty;",
+      "revId": "c62a3fcb0c50e6cd1d58c2a64b23f855af4be108",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
