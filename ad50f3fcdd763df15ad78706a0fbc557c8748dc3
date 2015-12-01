@@ -107,6 +107,24 @@
     },
     {
       "key": {
+        "uuid": "db0f1bb0_44a2226b",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-01T18:43:54Z",
+      "side": 1,
+      "message": "Ugh. That is really problematic. We indeed have an issue where our zeroinitializer comes in only after the clang diagnostics have been queued up. We should probably file a bug about this, since we have -Wall on by default, and it is going to flag many of these instances.",
+      "parentUuid": "db0f1bb0_6462c61c",
+      "revId": "ad50f3fcdd763df15ad78706a0fbc557c8748dc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3bd59733_16ac62f1",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
         "patchSetId": 2
