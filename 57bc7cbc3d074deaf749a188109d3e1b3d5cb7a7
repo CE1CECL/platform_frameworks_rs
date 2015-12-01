@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dbae3bf9_52559444",
+        "filename": "driver/runtime/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-01T19:36:43Z",
+      "side": 0,
+      "message": "Discard this whitespace-only change.",
+      "range": {
+        "startLine": 193,
+        "startChar": 35,
+        "endLine": 193,
+        "endChar": 37
+      },
+      "revId": "57bc7cbc3d074deaf749a188109d3e1b3d5cb7a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
