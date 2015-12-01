@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1bac5306_2f7ce5c6",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-01T22:32:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b17f3fd_f4547808",
+      "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3b18372c_d5e4dcd1",
         "filename": "rsScriptC.cpp",
         "patchSetId": 7
@@ -30,6 +48,30 @@
       "writtenOn": "2015-12-01T19:36:43Z",
       "side": 1,
       "message": "Remove cacheUsed initialization here and just change the branch to \u0027if (bitcodeLen \u003d\u003d 0)\u0027",
+      "range": {
+        "startLine": 400,
+        "startChar": 4,
+        "endLine": 402,
+        "endChar": 12
+      },
+      "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ba24b12_14d81c46",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-01T22:32:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b18372c_d5e4dcd1",
       "range": {
         "startLine": 400,
         "startChar": 4,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "bbb18759_546622fd",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 450,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-01T22:32:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b18372c_15e774d3",
+      "range": {
+        "startLine": 450,
+        "startChar": 51,
+        "endLine": 450,
+        "endChar": 52
+      },
+      "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3b18372c_b5fe805a",
         "filename": "rsScriptC.cpp",
         "patchSetId": 7
@@ -76,6 +142,24 @@
       "writtenOn": "2015-12-01T19:36:43Z",
       "side": 1,
       "message": "Initialize mApiLevel in this branch as well.",
+      "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fba69f26_ae2297e5",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 470,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-01T22:32:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b18372c_b5fe805a",
       "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -99,6 +183,24 @@
     },
     {
       "key": {
+        "uuid": "dbae3bf9_f56ab2f3",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 483,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-01T22:32:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b1deb19_560a9434",
+      "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbb18759_515c7458",
         "filename": "rsScriptC.cpp",
         "patchSetId": 7
@@ -110,6 +212,24 @@
       "writtenOn": "2015-12-01T19:36:43Z",
       "side": 1,
       "message": "Looking at this code further, I don\u0027t think bitcode is used after here.  You can manually call releaseBitcode() here and remove the \u0027goto Error\u0027 after here.  There is just one failure paths above this point - the call to mHal...init() (assuming the cacheDir creation gets moved ahead).  The \u0027if (cacheUsed)\u0027 checks can be used there.",
+      "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ba24b12_d4fa149d",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-01T22:32:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbb18759_515c7458",
       "revId": "ce27a9ee6a8024967e59624341017f6247ab68f9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
