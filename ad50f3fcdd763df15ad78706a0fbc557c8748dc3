@@ -89,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "db0f1bb0_6462c61c",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-12-01T18:38:09Z",
+      "side": 1,
+      "message": "got a compiler without it, saying retValue is unitialized.",
+      "parentUuid": "3bd59733_56b2ea55",
+      "revId": "ad50f3fcdd763df15ad78706a0fbc557c8748dc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3bd59733_16ac62f1",
         "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_ref_count.rs",
         "patchSetId": 2
