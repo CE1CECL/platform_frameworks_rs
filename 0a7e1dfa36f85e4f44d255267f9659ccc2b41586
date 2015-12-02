@@ -1,0 +1,147 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fba69f26_34e0b6ea",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 10
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-02T04:42:34Z",
+      "side": 1,
+      "message": "Need a bug number for the two separate issues addressed by this CL:\n1. Merging the incremental libraries using BitcodeMerger file.\n2. Cache translated or merged bitcode file.",
+      "revId": "0a7e1dfa36f85e4f44d255267f9659ccc2b41586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbb18759_1affa11c",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-02T04:42:34Z",
+      "side": 1,
+      "message": "Check and delete BM here.",
+      "revId": "0a7e1dfa36f85e4f44d255267f9659ccc2b41586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbb18759_9a40b11b",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-02T04:42:34Z",
+      "side": 1,
+      "message": "Not related to this CL, but I\u0027m curious as to the reason behind this comment.  Probably just a stale comment, as C++ API is already released :)",
+      "range": {
+        "startLine": 385,
+        "startChar": 8,
+        "endLine": 385,
+        "endChar": 66
+      },
+      "revId": "0a7e1dfa36f85e4f44d255267f9659ccc2b41586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fba69f26_31372827",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-02T04:42:34Z",
+      "side": 1,
+      "message": "delete",
+      "range": {
+        "startLine": 402,
+        "startChar": 32,
+        "endLine": 402,
+        "endChar": 35
+      },
+      "revId": "0a7e1dfa36f85e4f44d255267f9659ccc2b41586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbb18759_5a3769ba",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 455,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-02T04:42:34Z",
+      "side": 1,
+      "message": "We are assuming here that (a) API levels always bump by 1 and (b) there\u0027ll be a libclcore_\u003cn-1\u003e_\u003cn\u003e.bc for each n \u003e NEXT_API_LEVEL.  I think both are reasonable assumptions, but just wanted to point it out.",
+      "range": {
+        "startLine": 455,
+        "startChar": 48,
+        "endLine": 455,
+        "endChar": 57
+      },
+      "revId": "0a7e1dfa36f85e4f44d255267f9659ccc2b41586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1bac5306_1262ec1a",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 500,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-02T04:42:34Z",
+      "side": 1,
+      "message": "Change to rscInitSucceeded?  \u0027InitiSucceed\u0027 seems odd.",
+      "range": {
+        "startLine": 500,
+        "startChar": 9,
+        "endLine": 500,
+        "endChar": 25
+      },
+      "revId": "0a7e1dfa36f85e4f44d255267f9659ccc2b41586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ba24b12_57ef4617",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-02T04:42:34Z",
+      "side": 1,
+      "message": "Remove whitespace change unrelated to this CL.",
+      "revId": "0a7e1dfa36f85e4f44d255267f9659ccc2b41586",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
