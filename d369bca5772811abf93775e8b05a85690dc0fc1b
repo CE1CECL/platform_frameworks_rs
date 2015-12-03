@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "e0842cce_224d2e73",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 13
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9bb8433f_ba2ace23",
+      "range": {
+        "startLine": 9,
+        "startChar": 5,
+        "endLine": 9,
+        "endChar": 12
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8091b00f_5f3feb97",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 13
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bbb18759_da8fd450",
+      "range": {
+        "startLine": 9,
+        "startChar": 58,
+        "endLine": 9,
+        "endChar": 63
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1b17f3fd_1be03cbc",
         "filename": "Android.mk",
         "patchSetId": 13
@@ -82,6 +130,24 @@
     },
     {
       "key": {
+        "uuid": "009dc025_3bcd573a",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b17f3fd_bb75c8d9",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1bac5306_66b61218",
         "filename": "rsScriptC.cpp",
         "patchSetId": 13
@@ -99,6 +165,24 @@
     },
     {
       "key": {
+        "uuid": "8091b00f_1f496346",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "I am wondering what is the real concern behind this comment? I will try to find it out.",
+      "parentUuid": "1bac5306_66b61218",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1bac5306_868e9e4e",
         "filename": "rsScriptC.cpp",
         "patchSetId": 13
@@ -110,6 +194,24 @@
       "writtenOn": "2015-12-03T08:01:02Z",
       "side": 1,
       "message": "This also really needs to disappear in a cleanup. I don\u0027t think we need support for the non-SERIALIZE case today.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "009dc025_bbb88790",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "This will be in a separate CL",
+      "parentUuid": "1bac5306_868e9e4e",
       "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -139,6 +241,30 @@
     },
     {
       "key": {
+        "uuid": "8091b00f_3f4ea74f",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ba24b12_ee02d497",
+      "range": {
+        "startLine": 399,
+        "startChar": 48,
+        "endLine": 399,
+        "endChar": 49
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5b1deb19_d0ed0477",
         "filename": "rsScriptC.cpp",
         "patchSetId": 13
@@ -150,6 +276,24 @@
       "writtenOn": "2015-12-03T08:01:02Z",
       "side": 1,
       "message": "We shouldn\u0027t be doing property_get inside of compilation. In rsContext.cpp, we have multiple calls to getProp() and save off the value of the property. We should do exactly the same thing here (and stash the value in the context).",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "404ed883_455d0a29",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b1deb19_d0ed0477",
       "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -173,6 +317,24 @@
     },
     {
       "key": {
+        "uuid": "404ed883_25520e19",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 466,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9bb8433f_3ab25e55",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fba69f26_9469a5ce",
         "filename": "rsScriptC.cpp",
         "patchSetId": 13
@@ -184,6 +346,24 @@
       "writtenOn": "2015-12-03T08:01:02Z",
       "side": 1,
       "message": "Can we do something better here? Since we aren\u0027t retaining BT or BM between compiles, why not make them local to this function, and remove them from the class itself. This is a mistake that I made long ago, but we shouldn\u0027t create a new instance of it.\n\nI think the same thing can be done for the translated code as well, but maybe that should be done separately.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "40933818_7d5197b3",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fba69f26_9469a5ce",
       "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -207,6 +387,24 @@
     },
     {
       "key": {
+        "uuid": "c08728d0_c139e2ac",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "This is just to release each incremental runtime lib after we successfully merged it.",
+      "parentUuid": "dbae3bf9_c7225ce7",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fb113f0a_1f302696",
         "filename": "rsScriptC.cpp",
         "patchSetId": 13
@@ -218,6 +416,24 @@
       "writtenOn": "2015-12-03T08:01:02Z",
       "side": 1,
       "message": "These #endif\u0027s need comments saying what they were from. This function is very long, and it is hard to recognize what they signify. Actually the second #endif here (when followed by the #ifdef for RS_COMPATIBILITY_LIB) could actually be converted to a #else instead. This is why the comments matter.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8091b00f_df321bca",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fb113f0a_1f302696",
       "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -241,6 +457,24 @@
     },
     {
       "key": {
+        "uuid": "e0842cce_c23d62b9",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fb113f0a_bf2ad223",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1bac5306_e6e68267",
         "filename": "rsScriptC.cpp",
         "patchSetId": 13
@@ -252,6 +486,30 @@
       "writtenOn": "2015-12-03T02:45:01Z",
       "side": 1,
       "message": "Remove this \u0027i\u0027?",
+      "range": {
+        "startLine": 507,
+        "startChar": 16,
+        "endLine": 507,
+        "endChar": 17
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "40933818_1d4653ff",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T19:45:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1bac5306_e6e68267",
       "range": {
         "startLine": 507,
         "startChar": 16,
