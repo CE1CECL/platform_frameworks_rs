@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "40933818_2310ce96",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T22:45:39Z",
+      "side": 1,
+      "message": "Pirama and I were just discussing this. There will be times where API and API+1 have no differences (and thus no library). In such a case, we don\u0027t think it should be an error to not merge/link with that missing code. The !bitcodePatchSize conditional below will break that particular case, so you probably need merge() to accept the possibility of having no bitcode input (and not have that be an explicit error).\n\nAs far as potentially missing a link step here, remember that you will finally be saved by the linker. If a function goes missing permanently, we will notice it when we fail to link (and issue a proper error back to the developer/us).",
+      "revId": "bae7e806d56a13428c0cebe814d042cbdd15a4f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
