@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e0842cce_a5de2858",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 18
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-03T23:11:21Z",
+      "side": 1,
+      "message": "!BM.finalizeBitcode()?",
+      "range": {
+        "startLine": 453,
+        "startChar": 16,
+        "endLine": 453,
+        "endChar": 36
+      },
+      "revId": "d24dc6813fe854ff0e4c10d43ddc6920f3baf4e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
