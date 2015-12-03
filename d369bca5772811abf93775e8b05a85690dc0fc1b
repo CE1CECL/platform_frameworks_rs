@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1bac5306_e6e68267",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 507,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-03T02:45:01Z",
+      "side": 1,
+      "message": "Remove this \u0027i\u0027?",
+      "range": {
+        "startLine": 507,
+        "startChar": 16,
+        "endLine": 507,
+        "endChar": 17
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
