@@ -2,6 +2,245 @@
   "comments": [
     {
       "key": {
+        "uuid": "9bb8433f_ba2ace23",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 13
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "Merge",
+      "range": {
+        "startLine": 9,
+        "startChar": 5,
+        "endLine": 9,
+        "endChar": 12
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbb18759_da8fd450",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 13
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "Remove \"file\".",
+      "range": {
+        "startLine": 9,
+        "startChar": 58,
+        "endLine": 9,
+        "endChar": 63
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b17f3fd_1be03cbc",
+        "filename": "Android.mk",
+        "patchSetId": 13
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "By doing this, you can probably remove the other includes of rs_version.mk in cpp/ and driver/runtime/.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1b17f3fd_bb75c8d9",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "Need {} to wrap this block. I also think that you are forgetting to free bitcode in this case.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1bac5306_66b61218",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": ":(\n\nThis is further promoting a real problem for us today. I don\u0027t think this can be checked in as-is.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1bac5306_868e9e4e",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "This also really needs to disappear in a cleanup. I don\u0027t think we need support for the non-SERIALIZE case today.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ba24b12_ee02d497",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "Add \" file.\" to this line.",
+      "range": {
+        "startLine": 399,
+        "startChar": 48,
+        "endLine": 399,
+        "endChar": 49
+      },
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5b1deb19_d0ed0477",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 402,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "We shouldn\u0027t be doing property_get inside of compilation. In rsContext.cpp, we have multiple calls to getProp() and save off the value of the property. We should do exactly the same thing here (and stash the value in the context).",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9bb8433f_3ab25e55",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 466,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "There is no check here that bitcodePatchSize is \u003e 0. What happens if we fail to read it in?",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fba69f26_9469a5ce",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "Can we do something better here? Since we aren\u0027t retaining BT or BM between compiles, why not make them local to this function, and remove them from the class itself. This is a mistake that I made long ago, but we shouldn\u0027t create a new instance of it.\n\nI think the same thing can be done for the translated code as well, but maybe that should be done separately.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dbae3bf9_c7225ce7",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "I guess this is cleaning up the failed case as well, but it is a bit scary to me.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fb113f0a_1f302696",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 501,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "These #endif\u0027s need comments saying what they were from. This function is very long, and it is hard to recognize what they signify. Actually the second #endif here (when followed by the #ifdef for RS_COMPATIBILITY_LIB) could actually be converted to a #else instead. This is why the comments matter.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fb113f0a_bf2ad223",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 504,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T08:01:02Z",
+      "side": 1,
+      "message": "Is this indentation correct? Also, let\u0027s add whitespace between any #endif followed by another #if immediately. Actually, I think that there should also be a blank line after the #endif in this block too.",
+      "revId": "d369bca5772811abf93775e8b05a85690dc0fc1b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1bac5306_e6e68267",
         "filename": "rsScriptC.cpp",
         "patchSetId": 13
