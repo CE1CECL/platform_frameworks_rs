@@ -16,6 +16,24 @@
       "revId": "bae7e806d56a13428c0cebe814d042cbdd15a4f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "404ed883_880797f5",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2015-12-03T22:57:12Z",
+      "side": 1,
+      "message": "good catch, just added a check for the existence of the incremental runtime lib.",
+      "parentUuid": "40933818_2310ce96",
+      "revId": "bae7e806d56a13428c0cebe814d042cbdd15a4f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
