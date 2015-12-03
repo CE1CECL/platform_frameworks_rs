@@ -19,6 +19,29 @@
     },
     {
       "key": {
+        "uuid": "204d6487_4701901d",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T21:57:38Z",
+      "side": 1,
+      "message": "Let\u0027s switch to the librsrt_ naming convention, since it really is the RenderScript Runtime. ;)",
+      "range": {
+        "startLine": 434,
+        "startChar": 35,
+        "endLine": 434,
+        "endChar": 45
+      },
+      "revId": "8f5323c905792f8c0bfea3ab5c5ad27bdd5680ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e06d0cee_fd1a8355",
         "filename": "rsScriptC.cpp",
         "patchSetId": 14
@@ -30,6 +53,24 @@
       "writtenOn": "2015-12-03T21:47:45Z",
       "side": 1,
       "message": "Did you intend for me to submit https://android-review.googlesource.com/#/c/184932/1 before your CL, or should I just abandon it (and leave your CL) to clean this up as well? I don\u0027t have a big preference here.",
+      "revId": "8f5323c905792f8c0bfea3ab5c5ad27bdd5680ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "009dc025_fe06fd62",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 457,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-03T21:57:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e06d0cee_fd1a8355",
       "revId": "8f5323c905792f8c0bfea3ab5c5ad27bdd5680ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
