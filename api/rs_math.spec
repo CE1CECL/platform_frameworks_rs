@@ -176,6 +176,16 @@ description:
  See also @native_acos().
 end:
 
+function: acos
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: acosh
 version: 9
 attrib: const
@@ -188,6 +198,16 @@ description:
  Returns the inverse hyperbolic cosine, in radians.
 
  See also @native_acosh().
+end:
+
+function: acosh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: acospi
@@ -206,6 +226,16 @@ description:
  See also @native_acospi().
 end:
 
+function: acospi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: asin
 version: 9
 attrib: const
@@ -220,6 +250,16 @@ description:
  See also @native_asin().
 end:
 
+function: asin
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: asinh
 version: 9
 attrib: const
@@ -232,6 +272,16 @@ description:
  Returns the inverse hyperbolic sine, in radians.
 
  See also @native_asinh().
+end:
+
+function: asinh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: asinpi
@@ -250,6 +300,16 @@ description:
  See also @native_asinpi().
 end:
 
+function: asinpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: atan
 version: 9
 attrib: const
@@ -262,6 +322,16 @@ description:
  Returns the inverse tangent, in radians.
 
  See also @native_atan().
+end:
+
+function: atan
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: atan2
@@ -277,6 +347,17 @@ description:
  Returns the inverse tangent of <code>(numerator / denominator)</code>, in radians.
 
  See also @native_atan2().
+end:
+
+function: atan2
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 numerator
+arg: #2#1 denominator
+test: none
 end:
 
 function: atan2pi
@@ -296,6 +377,17 @@ description:
  See also @native_atan2pi().
 end:
 
+function: atan2pi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 numerator
+arg: #2#1 denominator
+test: none
+end:
+
 function: atanh
 version: 9
 attrib: const
@@ -308,6 +400,16 @@ description:
  Returns the inverse hyperbolic tangent, in radians.
 
  See also @native_atanh().
+end:
+
+function: atanh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: atanpi
@@ -326,6 +428,16 @@ description:
  See also @native_atanpi().
 end:
 
+function: atanpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: cbrt
 version: 9
 attrib: const
@@ -338,6 +450,16 @@ description:
  Returns the cube root.
 
  See also @native_cbrt().
+end:
+
+function: cbrt
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: ceil
@@ -354,6 +476,16 @@ description:
  For example, <code>ceil(1.2f)</code> returns 2.f, and <code>ceil(-1.2f)</code> returns -1.f.
 
  See also @floor().
+end:
+
+function: ceil
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: clamp
@@ -440,6 +572,17 @@ description:
  For example, <code>copysign(4.0f, -2.7f)</code> returns -4.0f and <code>copysign(-4.0f, 2.7f)</code> returns 4.0f.
 end:
 
+function: copysign
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 magnitude_value
+arg: #2#1 sign_value
+test: none
+end:
+
 function: cos
 version: 9
 attrib: const
@@ -454,6 +597,16 @@ description:
  See also @native_cos().
 end:
 
+function: cos
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: cosh
 version: 9
 attrib: const
@@ -466,6 +619,16 @@ description:
  Returns the hypebolic cosine of v, where v is measured in radians.
 
  See also @native_cosh().
+end:
+
+function: cosh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: cospi
@@ -484,6 +647,16 @@ description:
  See also @native_cospi().
 end:
 
+function: cospi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: degrees
 version: 9
 attrib: const
@@ -494,6 +667,16 @@ arg: #2#1 v
 summary: Converts radians into degrees
 description:
  Converts from radians to degrees.
+end:
+
+function: degrees
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: erf
@@ -508,6 +691,16 @@ description:
  Returns the error function.
 end:
 
+function: erf
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: erfc
 version: 9
 attrib: const
@@ -518,6 +711,16 @@ arg: #2#1 v
 summary: Mathematical complementary error function
 description:
  Returns the complementary error function.
+end:
+
+function: erfc
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: exp
@@ -534,6 +737,16 @@ description:
  See also @native_exp().
 end:
 
+function: exp
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: exp10
 version: 9
 attrib: const
@@ -546,6 +759,16 @@ description:
  Returns 10 raised to v, i.e. 10.f ^ v.
 
  See also @native_exp10().
+end:
+
+function: exp10
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: exp2
@@ -562,6 +785,16 @@ description:
  See also @native_exp2().
 end:
 
+function: exp2
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: expm1
 version: 9
 attrib: const
@@ -576,6 +809,16 @@ description:
  See also @native_expm1().
 end:
 
+function: expm1
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: fabs
 version: 9
 attrib: const
@@ -588,6 +831,16 @@ description:
  Returns the absolute value of the float v.
 
  For integers, use @abs().
+end:
+
+function: fabs
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: fdim
@@ -605,6 +858,17 @@ description:
  If a &gt; b, returns (a - b) otherwise returns 0f.
 end:
 
+function: fdim
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2#1 b
+test: none
+end:
+
 function: floor
 version: 9
 attrib: const
@@ -619,6 +883,16 @@ description:
  For example, <code>floor(1.2f)</code> returns 1.f, and <code>floor(-1.2f)</code> returns -2.f.
 
  See also @ceil().
+end:
+
+function: floor
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: fma
@@ -639,6 +913,18 @@ description:
  This extra precision is not guaranteed in rs_fp_relaxed mode.
 end:
 
+function: fma
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 multiplicand1
+arg: #2#1 multiplicand2
+arg: #2#1 offset
+test: none
+end:
+
 function: fmax
 version: 9
 attrib: const
@@ -655,6 +941,17 @@ description:
 end:
 
 function: fmax
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2#1 b
+test: none
+end:
+
+function: fmax
 version: 9
 attrib: const
 w: 2, 3, 4
@@ -662,6 +959,17 @@ t: f32
 ret: #2#1
 arg: #2#1 a
 arg: #2 b
+end:
+
+function: fmax
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2 b
+test: none
 end:
 
 function: fmin
@@ -680,6 +988,17 @@ description:
 end:
 
 function: fmin
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2#1 b
+test: none
+end:
+
+function: fmin
 version: 9
 attrib: const
 w: 2, 3, 4
@@ -687,6 +1006,17 @@ t: f32
 ret: #2#1
 arg: #2#1 a
 arg: #2 b
+end:
+
+function: fmin
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2 b
+test: none
 end:
 
 function: fmod
@@ -704,6 +1034,17 @@ description:
  The function @remainder() is similar but rounds toward the closest interger.
  For example, <code>fmod(-3.8f, 2.f)</code> returns -1.8f (-3.8f - -1.f * 2.f)
  while <code>@remainder(-3.8f, 2.f)</code> returns 0.2f (-3.8f - -2.f * 2.f).
+end:
+
+function: fmod
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 numerator
+arg: #2#1 denominator
+test: none
 end:
 
 function: fract
@@ -812,6 +1153,17 @@ description:
  See also @native_hypot().
 end:
 
+function: hypot
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2#1 b
+test: none
+end:
+
 function: ilogb
 version: 9
 attrib: const
@@ -832,6 +1184,16 @@ description:
 test: custom
 end:
 
+function: ilogb
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: int#1
+arg: half#1 v
+test: none
+end:
+
 function: ldexp
 version: 9
 attrib: const
@@ -848,12 +1210,32 @@ description:
 end:
 
 function: ldexp
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+ret: half#1
+arg: half#1 mantissa
+arg: int#1 exponent
+test: none
+end:
+
+function: ldexp
 version: 9
 attrib: const
 w: 2, 3, 4
 ret: float#1
 arg: float#1 mantissa
 arg: int exponent
+end:
+
+function: ldexp
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+ret: half#1
+arg: half#1 mantissa
+arg: int exponent
+test: none
 end:
 
 function: lgamma
@@ -872,6 +1254,16 @@ description:
 end:
 
 function: lgamma
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
+function: lgamma
 version: 9
 w: 1, 2, 3, 4
 t: f32
@@ -880,6 +1272,16 @@ arg: #2#1 v
 arg: int#1* sign_of_gamma, "If sign_of_gamma is not null, *sign_of_gamma will be set to -1.f if the gamma of v is negative, otherwise to 1.f."
 test: custom
 #TODO Temporary until bionic & associated drivers are fixed
+end:
+
+function: lgamma
+version: UNRELEASED
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+arg: int#1* sign_of_gamma
+test: none
 end:
 
 function: log
@@ -896,6 +1298,16 @@ description:
  See also @native_log().
 end:
 
+function: log
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: log10
 version: 9
 attrib: const
@@ -908,6 +1320,16 @@ description:
  Returns the base 10 logarithm.
 
  See also @native_log10().
+end:
+
+function: log10
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: log1p
@@ -924,6 +1346,16 @@ description:
  See also @native_log1p().
 end:
 
+function: log1p
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: log2
 version: 9
 attrib: const
@@ -936,6 +1368,16 @@ description:
  Returns the base 2 logarithm.
 
  See also @native_log2().
+end:
+
+function: log2
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: logb
@@ -957,6 +1399,16 @@ description:
  @ilogb() is similar but returns an integer.
 end:
 
+function: logb
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: mad
 version: 9
 attrib: const
@@ -975,6 +1427,18 @@ description:
  In rs_fp_relaxed mode, mad() may not do the rounding after multiplicaiton.
 end:
 
+function: mad
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 multiplicand1
+arg: #2#1 multiplicand2
+arg: #2#1 offset
+test: none
+end:
+
 function: max
 version: 9
 attrib: const
@@ -989,10 +1453,31 @@ description:
 end:
 
 function: max
+version:UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2#1 b
+test: none
+end:
+
+function: max
 version: 9
 attrib: const
 w: 2, 3, 4
 t: f32
+ret: #2#1
+arg: #2#1 a
+arg: #2 b
+end:
+
+function: max
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+t: f16
 ret: #2#1
 arg: #2#1 a
 arg: #2 b
@@ -1082,6 +1567,17 @@ description:
 end:
 
 function: min
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2#1 b
+test: none
+end:
+
+function: min
 version: 9
 attrib: const
 w: 2, 3, 4
@@ -1089,6 +1585,17 @@ t: f32
 ret: #2#1
 arg: #2#1 a
 arg: #2 b
+end:
+
+function: min
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2 b
+test: none
 end:
 
 function: min
@@ -1179,6 +1686,18 @@ description:
 end:
 
 function: mix
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 start
+arg: #2#1 stop
+arg: #2#1 fraction
+test: none
+end:
+
+function: mix
 version: 9
 attrib: const
 w: 2, 3, 4
@@ -1187,6 +1706,18 @@ ret: #2#1
 arg: #2#1 start
 arg: #2#1 stop
 arg: #2 fraction
+end:
+
+function: mix
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 start
+arg: #2#1 stop
+arg: #2 fraction
+test: none
 end:
 
 function: modf
@@ -1218,6 +1749,17 @@ description:
  Returns a NaN value (Not a Number).
 end:
 
+function: nan_half
+version: UNRELEASED
+attrib: const
+t: f16
+ret: #1
+summary: Not a Number
+description:
+  Returns a half-precision floating point NaN value (Not a Number).
+test: none
+end:
+
 function: native_acos
 version: 21
 attrib: const
@@ -1236,6 +1778,17 @@ description:
 test: limited(0.0005)
 end:
 
+function: native_acos
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-1,1) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_acosh
 version: 21
 attrib: const
@@ -1250,6 +1803,16 @@ description:
  See also @acosh().
 # TODO Temporary
 test: limited(0.0005)
+end:
+
+function: native_acosh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_acospi
@@ -1272,6 +1835,17 @@ description:
 test: limited(0.0005)
 end:
 
+function: native_acospi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-1,1) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_asin
 version: 21
 attrib: const
@@ -1290,6 +1864,17 @@ description:
 test: limited(0.0005)
 end:
 
+function: native_asin
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-1,1) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_asinh
 version: 21
 attrib: const
@@ -1304,6 +1889,16 @@ description:
  See also @asinh().
 # TODO Temporary
 test: limited(0.0005)
+end:
+
+function: native_asinh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_asinpi
@@ -1326,6 +1921,17 @@ description:
 test: limited(0.0005)
 end:
 
+function: native_asinpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-1,1) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_atan
 version: 21
 attrib: const
@@ -1340,6 +1946,17 @@ description:
  See also @atan().
 # TODO Temporary
 test: limited(0.0005)
+end:
+
+function: native_atan
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-1,1) here similar to the float version?
+arg: #2#1 v
+test: none
 end:
 
 function: native_atan2
@@ -1357,6 +1974,17 @@ description:
  See also @atan2().
 # TODO Temporary
 test: limited(0.0005)
+end:
+
+function: native_atan2
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 numerator
+arg: #2#1 denominator
+test: none
 end:
 
 function: native_atan2pi
@@ -1379,6 +2007,17 @@ description:
 test: limited(0.0005)
 end:
 
+function: native_atan2pi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 numerator
+arg: #2#1 denominator
+test: none
+end:
+
 function: native_atanh
 version: 21
 attrib: const
@@ -1393,6 +2032,17 @@ description:
  See also @atanh().
 # TODO Temporary
 test: limited(0.0005)
+end:
+
+function: native_atanh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-1,1) here similar to the float version?
+arg: #2#1 v
+test: none
 end:
 
 function: native_atanpi
@@ -1413,6 +2063,17 @@ description:
 test: limited(0.0005)
 end:
 
+function: native_atanpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-1,1) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_cbrt
 version: 21
 attrib: const
@@ -1425,6 +2086,16 @@ description:
  Returns the approximate cubic root.
 
  See also @cbrt().
+end:
+
+function: native_cbrt
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_cos
@@ -1441,6 +2112,16 @@ description:
  See also @cos().
 end:
 
+function: native_cos
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: native_cosh
 version: 21
 attrib: const
@@ -1453,6 +2134,16 @@ description:
  Returns the approximate hypebolic cosine.
 
  See also @cosh().
+end:
+
+function: native_cosh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_cospi
@@ -1471,6 +2162,16 @@ description:
  See also @cospi().
 end:
 
+function: native_cospi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: native_divide
 version: 21
 attrib: const
@@ -1482,6 +2183,17 @@ arg: #2#1 right_vector
 summary: Approximate division
 description:
  Computes the approximate division of two values.
+end:
+
+function: native_divide
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 left_vector
+arg: #2#1 right_vector
+test: none
 end:
 
 function: native_exp
@@ -1502,6 +2214,17 @@ description:
 test: limited
 end:
 
+function: native_exp
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-86, 86) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_exp10
 version: 18
 attrib: const
@@ -1518,6 +2241,17 @@ description:
 
  See also @exp10().
 test: limited
+end:
+
+function: native_exp10
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-37, 37) here similar to the float version?
+arg: #2#1 v
+test: none
 end:
 
 function: native_exp2
@@ -1538,6 +2272,17 @@ description:
 test: limited
 end:
 
+function: native_exp2
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(-125, 125) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_expm1
 version: 21
 attrib: const
@@ -1550,6 +2295,16 @@ description:
  Returns the approximate (e ^ v) - 1.
 
  See also @expm1().
+end:
+
+function: native_expm1
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_hypot
@@ -1565,6 +2320,17 @@ description:
  Returns the approximate native_sqrt(a * a + b * b)
 
  See also @hypot().
+end:
+
+function: native_hypot
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 a
+arg: #2#1 b
+test: none
 end:
 
 function: native_log
@@ -1584,6 +2350,17 @@ description:
 test: limited
 end:
 
+function: native_log
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(10e-10,10e10) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_log10
 version: 18
 attrib: const
@@ -1601,6 +2378,17 @@ description:
 test: limited
 end:
 
+function: native_log10
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(10e-10,10e10) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_log1p
 version: 21
 attrib: const
@@ -1613,6 +2401,16 @@ description:
  Returns the approximate natural logarithm of (v + 1.0f)
 
  See also @log1p().
+end:
+
+function: native_log1p
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_log2
@@ -1632,6 +2430,17 @@ description:
 test: limited
 end:
 
+function: native_log2
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(10e-10,10e10) here similar to the float version?
+arg: #2#1 v
+test: none
+end:
+
 function: native_powr
 version: 18
 attrib: const
@@ -1648,6 +2457,19 @@ description:
 test: limited
 end:
 
+function: native_powr
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(0, 256) here similar to the float version?
+arg: #2#1 base
+# TODO Need range(-15,15) here similar to the float version?
+arg: #2#1 exponent
+test: none
+end:
+
 function: native_recip
 version: 21
 attrib: const
@@ -1660,6 +2482,16 @@ description:
  Returns the approximate approximate reciprocal of a value.
 
  See also @half_recip().
+end:
+
+function: native_recip
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_rootn
@@ -1677,6 +2509,17 @@ description:
  See also @rootn().
 end:
 
+function: native_rootn
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+arg: int#1 n
+test: none
+end:
+
 function: native_rsqrt
 version: 21
 attrib: const
@@ -1691,6 +2534,16 @@ description:
  See also @rsqrt(), @half_rsqrt().
 end:
 
+function: native_rsqrt
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: native_sin
 version: 21
 attrib: const
@@ -1703,6 +2556,16 @@ description:
  Returns the approximate sine of an angle measured in radians.
 
  See also @sin().
+end:
+
+function: native_sin
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_sincos
@@ -1721,6 +2584,16 @@ description:
 test: limited(0.0005)
 end:
 
+function: native_sincos
+version: UNRELEASED
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+arg: #2#1* cos
+test: none
+end:
+
 function: native_sinh
 version: 21
 attrib: const
@@ -1733,6 +2606,16 @@ description:
  Returns the approximate hyperbolic sine of a value specified in radians.
 
  See also @sinh().
+end:
+
+function: native_sinh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_sinpi
@@ -1751,6 +2634,16 @@ description:
  See also @sinpi().
 end:
 
+function: native_sinpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: native_sqrt
 version: 21
 attrib: const
@@ -1765,6 +2658,16 @@ description:
  See also @sqrt(), @half_sqrt().
 end:
 
+function: native_sqrt
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: native_tan
 version: 21
 attrib: const
@@ -1775,6 +2678,16 @@ arg: #2#1 v
 summary: Approximate tangent
 description:
  Returns the approximate tangent of an angle measured in radians.
+end:
+
+function: native_tan
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_tanh
@@ -1789,6 +2702,16 @@ description:
  Returns the approximate hyperbolic tangent of a value.
 
  See also @tanh().
+end:
+
+function: native_tanh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: native_tanpi
@@ -1807,6 +2730,16 @@ description:
  See also @tanpi().
 end:
 
+function: native_tanpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: nextafter
 version: 9
 attrib: const
@@ -1821,6 +2754,17 @@ description:
 
  In rs_fp_relaxed mode, a denormalized input value may not yield the next denormalized
  value, as support of denormalized values is optional in relaxed mode.
+end:
+
+function: nextafter
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+arg: #2#1 target
+test: none
 end:
 
 function: pow
@@ -1839,6 +2783,17 @@ description:
  base to be non-negative.
 end:
 
+function: pow
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 base
+arg: #2#1 exponent
+test: none
+end:
+
 function: pown
 version: 9
 attrib: const
@@ -1853,6 +2808,17 @@ description:
 
  @pow() and @powr() are similar.  The both take a float exponent. @powr() also assumes the
  base to be non-negative.
+end:
+
+function: pown
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 base
+arg: int#1 exponent
+test: none
 end:
 
 function: powr
@@ -1873,6 +2839,18 @@ description:
  See also @native_powr().
 end:
 
+function: powr
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+# TODO Need range(0,3000) here similar to the float version?
+arg: #2#1 base
+arg: #2#1 exponent
+test: none
+end:
+
 function: radians
 version: 9
 attrib: const
@@ -1883,6 +2861,16 @@ arg: #2#1 v
 summary: Converts degrees into radians
 description:
  Converts from degrees to radians.
+end:
+
+function: radians
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: remainder
@@ -1901,6 +2889,17 @@ description:
  The function @fmod() is similar but rounds toward the closest interger.
  For example, <code>@fmod(-3.8f, 2.f)</code> returns -1.8f (-3.8f - -1.f * 2.f)
  while <code>remainder(-3.8f, 2.f)</code> returns 0.2f (-3.8f - -2.f * 2.f).
+end:
+
+function: remainder
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 numerator
+arg: #2#1 denominator
+test: none
 end:
 
 function: remquo
@@ -1927,6 +2926,17 @@ description:
 test: custom
 end:
 
+function: remquo
+version: UNRELEASED
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 numerator
+arg: #2#1 denominator
+arg: int#1* quotient
+test: none
+end:
+
 function: rint
 version: 9
 attrib: const
@@ -1945,6 +2955,16 @@ description:
  @round() is similar but rounds away from zero.  @trunc() truncates the decimal fraction.
 end:
 
+function: rint
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: rootn
 version: 9
 attrib: const
@@ -1958,6 +2978,17 @@ description:
  Compute the Nth root of a value.
 
  See also @native_rootn().
+end:
+
+function: rootn
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+arg: int#1 n
+test: none
 end:
 
 function: round
@@ -1978,6 +3009,16 @@ description:
  @rint() is similar but rounds half values toward even.  @trunc() truncates the decimal fraction.
 end:
 
+function: round
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: rsqrt
 version: 9
 attrib: const
@@ -1990,6 +3031,16 @@ description:
  Returns (1 / sqrt(v)).
 
  See also @half_rsqrt(), @native_rsqrt().
+end:
+
+function: rsqrt
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: sign
@@ -2008,6 +3059,16 @@ description:
  else return 0.f;
 end:
 
+function: sign
+version:UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: sin
 version: 9
 attrib: const
@@ -2020,6 +3081,16 @@ description:
  Returns the sine of an angle measured in radians.
 
  See also @native_sin().
+end:
+
+function: sin
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: sincos
@@ -2036,6 +3107,16 @@ description:
  See also @native_sincos().
 end:
 
+function: sincos
+version: UNRELEASED
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+arg: #2#1* cos
+test: none
+end:
+
 function: sinh
 version: 9
 attrib: const
@@ -2048,6 +3129,16 @@ description:
  Returns the hyperbolic sine of v, where v is measured in radians.
 
  See also @native_sinh().
+end:
+
+function: sinh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: sinpi
@@ -2066,6 +3157,16 @@ description:
  See also @native_sinpi().
 end:
 
+function: sinpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: sqrt
 version: 9
 attrib: const
@@ -2078,6 +3179,16 @@ description:
  Returns the square root of a value.
 
  See also @half_sqrt(), @native_sqrt().
+end:
+
+function: sqrt
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: step
@@ -2098,6 +3209,17 @@ description:
 end:
 
 function: step
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 edge
+arg: #2#1 v
+test: none
+end:
+
+function: step
 version: 9
 attrib: const
 w: 2, 3, 4
@@ -2108,10 +3230,30 @@ arg: #2 v
 end:
 
 function: step
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 edge
+arg: #2 v
+end:
+
+function: step
 version: 21
 attrib: const
 w: 2, 3, 4
 t: f32
+ret: #2#1
+arg: #2 edge
+arg: #2#1 v
+end:
+
+function: step
+version: UNRELEASED
+attrib: const
+w: 2, 3, 4
+t: f16
 ret: #2#1
 arg: #2 edge
 arg: #2#1 v
@@ -2131,6 +3273,16 @@ description:
  See also @native_tan().
 end:
 
+function: tan
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
+end:
+
 function: tanh
 version: 9
 attrib: const
@@ -2143,6 +3295,16 @@ description:
  Returns the hyperbolic tangent of a value.
 
  See also @native_tanh().
+end:
+
+function: tanh
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: tanpi
@@ -2161,6 +3323,15 @@ description:
  See also @native_tanpi().
 end:
 
+function: tanpi
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+end:
+
 function: tgamma
 version: 9
 attrib: const
@@ -2173,6 +3344,16 @@ description:
  Returns the gamma function of a value.
 
  See also @lgamma().
+end:
+
+function: tgamma
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: trunc
@@ -2189,6 +3370,16 @@ description:
  For example, <code>trunc(1.7f)</code> returns 1.f and <code>trunc(-1.7f)</code> returns -1.f.
 
  See @rint() and @round() for other rounding options.
+end:
+
+function: trunc
+version: UNRELEASED
+attrib: const
+w: 1, 2, 3, 4
+t: f16
+ret: #2#1
+arg: #2#1 v
+test: none
 end:
 
 function: rsClamp
