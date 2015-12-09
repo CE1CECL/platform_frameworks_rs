@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e55fde25_1ec4fd64",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/RSTestCore.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-09T23:59:43Z",
+      "side": 1,
+      "message": "This is just for testing purposes.  I\u0027ll be sure to uncomment them once I am done testing.",
+      "revId": "5f3dff872c2044ae7810369fdb4a282f457cf44f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
