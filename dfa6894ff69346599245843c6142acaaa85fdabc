@@ -1,0 +1,221 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e55fde25_59c84fca",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "We should define 16 bit version of these constants.  We could do it in a second CL and just add a TODO here.  Probably something like M_1_PI_HALF.",
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a5596647_3cf7c97f",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "We should have an fp16 too.",
+      "range": {
+        "startLine": 495,
+        "startChar": 3,
+        "endLine": 495,
+        "endChar": 6
+      },
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "65984e34_f2663031",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 1053,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "We should have an fp16 too.",
+      "range": {
+        "startLine": 1053,
+        "startChar": 3,
+        "endLine": 1053,
+        "endChar": 6
+      },
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "454eea83_ce6917d0",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 1080,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "We should have an fp16 too.",
+      "range": {
+        "startLine": 1080,
+        "startChar": 3,
+        "endLine": 1080,
+        "endChar": 6
+      },
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "254d7687_184c151c",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 1172,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "short maybe?",
+      "range": {
+        "startLine": 1172,
+        "startChar": 5,
+        "endLine": 1172,
+        "endChar": 8
+      },
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a567a60d_417f088c",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 1218,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "Also here, maybe short",
+      "range": {
+        "startLine": 1218,
+        "startChar": 5,
+        "endLine": 1218,
+        "endChar": 8
+      },
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a5596647_1cfc055e",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 1723,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "We should have an fp16 too.",
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "254d7687_f8601986",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 2439,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "Yes, that\u0027s for testing.",
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "253496db_c03faeaf",
+        "filename": "api/rs_vector_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "I would do\n\n#TODO: Implement the CTS test then change this to \"test:vector\"\ntest: none",
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "253496db_802be673",
+        "filename": "api/rs_vector_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "I would add one for length()",
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "05487277_7715581a",
+        "filename": "api/rs_vector_math.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:22:12Z",
+      "side": 1,
+      "message": "And one for normalize()",
+      "revId": "dfa6894ff69346599245843c6142acaaa85fdabc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
