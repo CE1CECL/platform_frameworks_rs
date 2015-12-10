@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "855c6237_b0dd1e5e",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1516,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:39:39Z",
+      "side": 1,
+      "message": "We could copy that below for HN_* too.",
+      "range": {
+        "startLine": 1516,
+        "startChar": 7,
+        "endLine": 1516,
+        "endChar": 17
+      },
+      "revId": "1d90624b3acef0418ef0aa4b01bcf9b75b8e8bf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "253496db_80ec067d",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1553,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:39:39Z",
+      "side": 1,
+      "message": "half_positive_infinity (can\u0027t remember if that\u0027s the way to name constants or kHalfPositiveInfinity).",
+      "range": {
+        "startLine": 1553,
+        "startChar": 28,
+        "endLine": 1553,
+        "endChar": 40
+      },
+      "revId": "1d90624b3acef0418ef0aa4b01bcf9b75b8e8bf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "855c6237_f0d39651",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1597,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:39:39Z",
+      "side": 1,
+      "message": "It would be nice to have some comments.  I know the rest does not have (yet).",
+      "revId": "1d90624b3acef0418ef0aa4b01bcf9b75b8e8bf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "254d7687_3800f191",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1912,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-10T05:39:39Z",
+      "side": 1,
+      "message": "???",
+      "range": {
+        "startLine": 1912,
+        "startChar": 2,
+        "endLine": 1912,
+        "endChar": 6
+      },
+      "revId": "1d90624b3acef0418ef0aa4b01bcf9b75b8e8bf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
