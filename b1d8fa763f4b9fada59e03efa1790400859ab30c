@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "454eea83_3a6b458c",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_fp16.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-11T03:36:28Z",
+      "side": 1,
+      "message": "Maybe make this a nice link as well.",
+      "range": {
+        "startLine": 117,
+        "startChar": 20,
+        "endLine": 117,
+        "endChar": 30
+      },
+      "revId": "b1d8fa763f4b9fada59e03efa1790400859ab30c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "65984e34_252f6d65",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/fp16.rs",
+        "patchSetId": 7
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-11T03:36:28Z",
+      "side": 1,
+      "message": "\"Different\" reads better than inequal to me.",
+      "range": {
+        "startLine": 37,
+        "startChar": 17,
+        "endLine": 37,
+        "endChar": 24
+      },
+      "revId": "b1d8fa763f4b9fada59e03efa1790400859ab30c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
