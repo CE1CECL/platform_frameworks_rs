@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a567a60d_cdb6e9fc",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_fp16.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-11T03:47:45Z",
+      "side": 1,
+      "message": "Does \"Bug: 25819476\" hyperlink in this view as well?  Or do you mean the link must be expanded?",
+      "parentUuid": "454eea83_3a6b458c",
+      "range": {
+        "startLine": 117,
+        "startChar": 20,
+        "endLine": 117,
+        "endChar": 30
+      },
+      "revId": "b1d8fa763f4b9fada59e03efa1790400859ab30c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "65984e34_252f6d65",
         "filename": "java/tests/RsTest/src/com/android/rs/test/fp16.rs",
         "patchSetId": 7
