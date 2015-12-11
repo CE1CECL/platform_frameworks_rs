@@ -139,7 +139,8 @@ Element *Element::createFromStream(Context *rsc, IStream *stream) {
                                           component.getType(),
                                           component.getKind(),
                                           component.getIsNormalized(),
-                                          component.getVectorSize());
+                                          component.getVectorSize(),
+                                          true  /* Java only */);
     }
 
     const Element **subElems = new const Element *[fieldCount];
@@ -155,7 +156,8 @@ Element *Element::createFromStream(Context *rsc, IStream *stream) {
     }
 
     const Element *elem = Element::create(rsc, fieldCount, subElems, subElemNames,
-                                          subElemNamesLengths, arraySizes);
+                                          subElemNamesLengths, arraySizes,
+                                          true /* Java only */);
     for (uint32_t ct = 0; ct < fieldCount; ct ++) {
         delete [] subElemNames[ct];
         subElems[ct]->decUserRef();
@@ -240,6 +242,11 @@ ObjectBaseRef<const Element> Element::createRef(Context *rsc, RsDataType dt, RsD
             // Match
             returnRef.set(ee);
             ObjectBase::asyncUnlock();
+/*
+            ALOGV("Element::createRef (%s:%d) found an exisiting Element %p. userRef=%i, sysRef=%i",
+                  __FILE__, __LINE__, ee, ee->mUserRefCount, ee->mSysRefCount);
+            ee->mDH->dump();
+*/
             return ee;
         }
     }
@@ -253,6 +260,10 @@ ObjectBaseRef<const Element> Element::createRef(Context *rsc, RsDataType dt, RsD
     }
 
     Element *e = new (allocMem) Element(rsc);
+/*
+    ALOGV("Element::createRef (%s:%d) created a new Element %p. userRef=%i, sysRef=%i",
+          __FILE__, __LINE__, e, e->mUserRefCount, e->mSysRefCount);
+*/
     returnRef.set(e);
     e->mComponent.set(dt, dk, isNorm, vecSize);
     e->compute();
@@ -273,6 +284,7 @@ ObjectBaseRef<const Element> Element::createRef(Context *rsc, RsDataType dt, RsD
 ObjectBaseRef<const Element> Element::createRef(Context *rsc, size_t count, const Element **ein,
                             const char **nin, const size_t * lengths, const uint32_t *asin) {
 
+    // ALOGV("Inside Element::createRef");
     ObjectBaseRef<const Element> returnRef;
     // Look for an existing match.
     ObjectBase::asyncLock();
@@ -318,6 +330,7 @@ ObjectBaseRef<const Element> Element::createRef(Context *rsc, size_t count, cons
 
     Element *e = new (allocMem) Element(rsc);
     returnRef.set(e);
+    ALOGV("Element::createRef has set the local var returnRef");
     e->mFields = new ElementField_t [count];
     e->mFieldCount = count;
     for (size_t ct=0; ct < count; ct++) {
@@ -342,6 +355,7 @@ ObjectBaseRef<const Element> Element::createRef(Context *rsc, size_t count, cons
     rsc->mStateElement.mElements.push(e);
     ObjectBase::asyncUnlock();
 
+    // ALOGV("Element::createRef about to return");
     return returnRef;
 }
 
@@ -414,8 +428,15 @@ RsElement rsi_ElementCreate(Context *rsc,
                             RsDataType dt,
                             RsDataKind dk,
                             bool norm,
-                            uint32_t vecSize) {
-    return (RsElement)Element::create(rsc, dt, dk, norm, vecSize);
+                            uint32_t vecSize,
+                            bool fromJava) {
+    // ALOGV("Inside rsi_ElementCreate: calling Element::create");
+    const Element* ret = Element::create(rsc, dt, dk, norm, vecSize, fromJava);
+/*
+    ALOGV("rsi_ElementCreate about to return %p. userRef=%i, sysRef=%i",
+          ret, ret->mUserRefCount, ret->mSysRefCount);
+*/
+    return (RsElement) ret;
 }
 
 
@@ -428,9 +449,10 @@ RsElement rsi_ElementCreate2(Context *rsc,
                              const size_t * nameLengths,
 
                              const uint32_t * arraySizes,
-                             size_t arraySizes_length) {
+                             size_t arraySizes_length,
+                             bool fromJava) {
     return (RsElement)Element::create(rsc, ein_length, (const Element **)ein,
-                                      names, nameLengths, arraySizes);
+                                      names, nameLengths, arraySizes, fromJava);
 }
 
 }
