@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "05487277_ecd05a47",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_fp16.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-11T03:53:20Z",
+      "side": 1,
+      "message": "Dan convinced me of the benefit of making it a full http link because it usually ends up clickable then on all screens in gerrit. I don\u0027t think it works for source (the below link doesn\u0027t work), but it does make it nicer for people to copy/paste, knowing exactly what will happen (rather than hoping that just b/XXXXXX ends up as a redirect and not a search).",
+      "parentUuid": "a567a60d_cdb6e9fc",
+      "range": {
+        "startLine": 117,
+        "startChar": 20,
+        "endLine": 117,
+        "endChar": 30
+      },
+      "revId": "b1d8fa763f4b9fada59e03efa1790400859ab30c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "65984e34_252f6d65",
         "filename": "java/tests/RsTest/src/com/android/rs/test/fp16.rs",
         "patchSetId": 7
