@@ -59,6 +59,48 @@
     },
     {
       "key": {
+        "uuid": "45db4a39_40027025",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45db4a39_4078b0cc",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "05e5d2f2_fea07d63",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45db4a39_a066d42f",
+      "range": {
+        "startLine": 38,
+        "startChar": 29,
+        "endLine": 38,
+        "endChar": 41
+      },
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c5b81ad7_9cd86947",
         "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
         "patchSetId": 5
@@ -99,6 +141,48 @@
     },
     {
       "key": {
+        "uuid": "05e5d2f2_fe631dec",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25ead6c4_7ffc6b5f",
+      "range": {
+        "startLine": 240,
+        "startChar": 12,
+        "endLine": 240,
+        "endChar": 25
+      },
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "05e5d2f2_de6661ff",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Thanks!",
+      "parentUuid": "c5b81ad7_9cd86947",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "05e5d2f2_de0ae135",
         "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
         "patchSetId": 5
@@ -116,6 +200,24 @@
     },
     {
       "key": {
+        "uuid": "05107294_49160596",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05e5d2f2_de0ae135",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "25157684_6725ec9e",
         "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
         "patchSetId": 5
@@ -127,6 +229,24 @@
       "writtenOn": "2015-12-12T00:14:55Z",
       "side": 1,
       "message": "const",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "05e5d2f2_3e474556",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "25157684_6725ec9e",
       "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -156,6 +276,30 @@
     },
     {
       "key": {
+        "uuid": "05e5d2f2_5e4c1176",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05107294_2692d87b",
+      "range": {
+        "startLine": 284,
+        "startChar": 12,
+        "endLine": 284,
+        "endChar": 21
+      },
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "25ead6c4_5fb08fb4",
         "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
         "patchSetId": 5
@@ -167,6 +311,30 @@
       "writtenOn": "2015-12-12T00:16:38Z",
       "side": 1,
       "message": "I\u0027m a little confused by the comment.   Is this the smallest subnormal number?  We don\u0027t require subnormal handling for fp16.",
+      "range": {
+        "startLine": 296,
+        "startChar": 34,
+        "endLine": 296,
+        "endChar": 45
+      },
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c5cf3a71_a428ac64",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2015-12-12T00:31:00Z",
+      "side": 1,
+      "message": "Commented out for now.  I\u0027ll add a test with min normal when we add ilogb.",
+      "parentUuid": "25ead6c4_5fb08fb4",
       "range": {
         "startLine": 296,
         "startChar": 34,
