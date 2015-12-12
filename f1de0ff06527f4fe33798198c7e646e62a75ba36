@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "45db4a39_4078b0cc",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-12T00:14:55Z",
+      "side": 1,
+      "message": "Some whitespace issues for the alignment of line continuation throughout this block.",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c5b81ad7_9cd86947",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-12T00:14:55Z",
+      "side": 1,
+      "message": "This is a pretty neat test.",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "05e5d2f2_de0ae135",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-12T00:14:55Z",
+      "side": 1,
+      "message": "const",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "25157684_6725ec9e",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-12T00:14:55Z",
+      "side": 1,
+      "message": "const",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
