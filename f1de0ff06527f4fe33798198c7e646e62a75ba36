@@ -183,6 +183,23 @@
     },
     {
       "key": {
+        "uuid": "e5cc3e7f_e518f05d",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-12T00:33:02Z",
+      "side": 1,
+      "message": "I suggest removing the leading \"-\" and:\n   2 * (2^10 - 1) \u003d 2046 different NaNs (10 mantissa bits, minus one for zero, multiplied by two for the signs).",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "05e5d2f2_de0ae135",
         "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
         "patchSetId": 5
@@ -247,6 +264,23 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "25157684_6725ec9e",
+      "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c5b81ad7_dc2e61ce",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-12T00:33:02Z",
+      "side": 1,
+      "message": "This test assumes that we are handling subnormals, which is not correct.  Clever though.",
       "revId": "f1de0ff06527f4fe33798198c7e646e62a75ba36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
