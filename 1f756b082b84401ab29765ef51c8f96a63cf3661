@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25ead6c4_7f4d4b50",
+        "filename": "driver/runtime/arch/clamp.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-12T00:47:58Z",
+      "side": 1,
+      "message": "Wow, this is a typo. It should be V_CLAMP, but that should be fixed in a different CL.",
+      "revId": "1f756b082b84401ab29765ef51c8f96a63cf3661",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
