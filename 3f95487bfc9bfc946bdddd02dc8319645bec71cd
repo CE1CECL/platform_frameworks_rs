@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c5cf3a71_c42e9067",
+        "filename": "api/rs_math.spec",
+        "patchSetId": 4
+      },
+      "lineNbr": 1220,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2015-12-12T00:40:56Z",
+      "side": 1,
+      "message": "This comment seems out of place, since the return on other ldexp is always a floating point value (which corresponds to the half you use here).",
+      "revId": "3f95487bfc9bfc946bdddd02dc8319645bec71cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
