@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "2a3463db_e0e3cabf",
+        "filename": "api/rs_quaternion.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-18T22:38:34Z",
+      "side": 1,
+      "message": "Confirmed, it\u0027s a bug.",
+      "parentUuid": "6a53bb27_4f31a5dd",
+      "range": {
+        "startLine": 32,
+        "startChar": 6,
+        "endLine": 32,
+        "endChar": 8
+      },
+      "revId": "67c729f9b4af04fa47c61529110e16ad25d81b11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2a3463db_d5d9ae48",
         "filename": "driver/runtime/rs_quaternion.c",
         "patchSetId": 1
