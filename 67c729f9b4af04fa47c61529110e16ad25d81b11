@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "6a53bb27_4f31a5dd",
+        "filename": "api/rs_quaternion.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-18T21:31:50Z",
+      "side": 1,
+      "message": "Yes, that does look fishy from what I know from quaternions.  I\u0027m verifying with Jason.  Thanks for spotting.  \n\nCan you add tests?  I wish I had added them when I did all the work on matrix.",
+      "parentUuid": "6a53bb27_ac42673e",
+      "range": {
+        "startLine": 32,
+        "startChar": 6,
+        "endLine": 32,
+        "endChar": 8
+      },
+      "revId": "67c729f9b4af04fa47c61529110e16ad25d81b11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2a3463db_d5d9ae48",
         "filename": "driver/runtime/rs_quaternion.c",
         "patchSetId": 1
