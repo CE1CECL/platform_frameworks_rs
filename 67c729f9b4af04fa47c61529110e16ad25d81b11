@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6a53bb27_ac42673e",
+        "filename": "api/rs_quaternion.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-12-18T18:28:28Z",
+      "side": 1,
+      "message": "This looks wrong, and inconsistent with the description above. The same code was copied to the UNRELEASED implementation.\njeanluc@, can you confirm?",
+      "range": {
+        "startLine": 32,
+        "startChar": 6,
+        "endLine": 32,
+        "endChar": 8
+      },
+      "revId": "67c729f9b4af04fa47c61529110e16ad25d81b11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2a3463db_d5d9ae48",
+        "filename": "driver/runtime/rs_quaternion.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2015-12-18T18:28:28Z",
+      "side": 1,
+      "message": "The original version of the code seems wrong, and got copied here.",
+      "revId": "67c729f9b4af04fa47c61529110e16ad25d81b11",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
