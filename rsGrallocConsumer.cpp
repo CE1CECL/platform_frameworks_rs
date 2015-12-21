@@ -146,7 +146,8 @@ status_t GrallocConsumer::lockNextBuffer() {
     //mAlloc->scalingMode = b.mScalingMode;
     //mAlloc->frameNumber = b.mFrameNumber;
 
-    if (mAlloc->mHal.state.yuv == HAL_PIXEL_FORMAT_YCbCr_420_888) {
+    if (mSlots[buf].mGraphicBuffer->getPixelFormat() ==
+            HAL_PIXEL_FORMAT_YCbCr_420_888) {
         mAlloc->mHal.drvState.lod[1].mallocPtr = ycbcr.cb;
         mAlloc->mHal.drvState.lod[2].mallocPtr = ycbcr.cr;
 
@@ -156,6 +157,29 @@ status_t GrallocConsumer::lockNextBuffer() {
 
         mAlloc->mHal.drvState.yuv.shift = 1;
         mAlloc->mHal.drvState.yuv.step = ycbcr.chroma_step;
+    } else if (mSlots[buf].mGraphicBuffer->getPixelFormat() ==
+                   HAL_PIXEL_FORMAT_YV12) {
+        // Derive the data layout for YV12.
+        size_t yStride = rsRound(mAlloc->mHal.drvState.lod[0].dimX *
+                                 mAlloc->mHal.state.type->getElementSizeBytes(),
+                                 16);
+        mAlloc->mHal.drvState.lod[0].stride = yStride;
+        mAlloc->mHal.drvState.lod[1].stride = rsRound(yStride >> 1, 16);
+        mAlloc->mHal.drvState.lod[2].stride = rsRound(yStride >> 1, 16);
+
+        mAlloc->mHal.drvState.lod[1].dimX = mAlloc->mHal.drvState.lod[0].dimX / 2;
+        mAlloc->mHal.drvState.lod[1].dimY = mAlloc->mHal.drvState.lod[0].dimY / 2;
+        mAlloc->mHal.drvState.lod[2].dimX = mAlloc->mHal.drvState.lod[0].dimX / 2;
+        mAlloc->mHal.drvState.lod[2].dimY = mAlloc->mHal.drvState.lod[0].dimY / 2;
+
+        mAlloc->mHal.drvState.lod[2].mallocPtr = ((uint8_t *)mAlloc->mHal.drvState.lod[0].mallocPtr) +
+                (yStride * mAlloc->mHal.drvState.lod[0].dimY);
+        mAlloc->mHal.drvState.lod[1].mallocPtr = ((uint8_t *)mAlloc->mHal.drvState.lod[2].mallocPtr) +
+                (mAlloc->mHal.drvState.lod[2].stride * mAlloc->mHal.drvState.lod[2].dimY);
+
+        mAlloc->mHal.drvState.yuv.shift = 1;
+        mAlloc->mHal.drvState.yuv.step = 1;
+        mAlloc->mHal.drvState.lodCount = 3;
     }
 
     return OK;
