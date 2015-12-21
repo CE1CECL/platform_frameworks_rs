@@ -162,16 +162,52 @@ status_t GrallocConsumer::lockNextBuffer(uint32_t idx) {
     //mAlloc->scalingMode = b.mScalingMode;
     //mAlloc->frameNumber = b.mFrameNumber;
 
+    // The requested buffer format for RenderScript is YCbCr_420_888.
+    // Upon the request, the Camera HAL can return a buffer of YCbCr_420_888 or
+    // YV12, regardless of the requested format.
     if (mAlloc[idx]->mHal.state.yuv == HAL_PIXEL_FORMAT_YCbCr_420_888) {
-        mAlloc[idx]->mHal.drvState.lod[1].mallocPtr = ycbcr.cb;
-        mAlloc[idx]->mHal.drvState.lod[2].mallocPtr = ycbcr.cr;
+        if (mSlots[buf].mGraphicBuffer->getPixelFormat() ==
+                HAL_PIXEL_FORMAT_YCbCr_420_888) {
+            mAlloc[idx]->mHal.drvState.lod[1].mallocPtr = ycbcr.y;
+            mAlloc[idx]->mHal.drvState.lod[1].mallocPtr = ycbcr.cb;
+            mAlloc[idx]->mHal.drvState.lod[2].mallocPtr = ycbcr.cr;
 
-        mAlloc[idx]->mHal.drvState.lod[0].stride = ycbcr.ystride;
-        mAlloc[idx]->mHal.drvState.lod[1].stride = ycbcr.cstride;
-        mAlloc[idx]->mHal.drvState.lod[2].stride = ycbcr.cstride;
+            mAlloc[idx]->mHal.drvState.lod[0].stride = ycbcr.ystride;
+            mAlloc[idx]->mHal.drvState.lod[1].stride = ycbcr.cstride;
+            mAlloc[idx]->mHal.drvState.lod[2].stride = ycbcr.cstride;
 
-        mAlloc[idx]->mHal.drvState.yuv.shift = 1;
-        mAlloc[idx]->mHal.drvState.yuv.step = ycbcr.chroma_step;
+            mAlloc[idx]->mHal.drvState.yuv.shift = 1;
+            mAlloc[idx]->mHal.drvState.yuv.step = ycbcr.chroma_step;
+            mAlloc[idx]->mHal.drvState.lodCount = 3;
+        } else if (mSlots[buf].mGraphicBuffer->getPixelFormat() ==
+                       HAL_PIXEL_FORMAT_YV12) {
+            // Derive the data layout for YV12.
+            const int width = mAlloc[idx]->mHal.drvState.lod[0].dimX;
+            const int height = mAlloc[idx]->mHal.drvState.lod[0].dimY;
+            size_t yStride = rsRound(width * mAlloc[idx]->mHal.state.type->getElementSizeBytes(), 16);
+
+            mAlloc[idx]->mHal.drvState.lod[0].stride = yStride;
+            mAlloc[idx]->mHal.drvState.lod[1].stride = rsRound(yStride >> 1, 16);
+            mAlloc[idx]->mHal.drvState.lod[2].stride = rsRound(yStride >> 1, 16);
+
+            mAlloc[idx]->mHal.drvState.lod[1].dimX = width / 2;
+            mAlloc[idx]->mHal.drvState.lod[1].dimY = height / 2;
+            mAlloc[idx]->mHal.drvState.lod[2].dimX = width / 2;
+            mAlloc[idx]->mHal.drvState.lod[2].dimY = height / 2;
+
+            // For YV12, the data layout is Y, followed by Cr, followed by Cb;
+            // for YCbCr_420_888, it's Y, followed by Cb, followed by Cr.
+            // Since RenderScript are always treating the buffer as YCbCr_420_888,
+            // we need to derive Y, Cb, Cr from YV12 buffer in this case.
+            mAlloc[idx]->mHal.drvState.lod[2].mallocPtr = ((uint8_t *)mAlloc[idx]->mHal.drvState.lod[0].mallocPtr) +
+                                                          yStride * height;
+            mAlloc[idx]->mHal.drvState.lod[1].mallocPtr = ((uint8_t *)mAlloc[idx]->mHal.drvState.lod[2].mallocPtr) +
+                    (mAlloc[idx]->mHal.drvState.lod[2].stride * mAlloc[idx]->mHal.drvState.lod[2].dimY);
+
+            mAlloc[idx]->mHal.drvState.yuv.shift = 1;
+            mAlloc[idx]->mHal.drvState.yuv.step = 1;
+            mAlloc[idx]->mHal.drvState.lodCount = 3;
+        }
     }
 
     return OK;
