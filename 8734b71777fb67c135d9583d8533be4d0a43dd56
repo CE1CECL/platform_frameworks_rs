@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4a2517a8_82ae48be",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2015-12-21T23:23:28Z",
+      "side": 1,
+      "message": "lodCount is not set for 420_888.  Why?",
+      "range": {
+        "startLine": 182,
+        "startChar": 30,
+        "endLine": 182,
+        "endChar": 38
+      },
+      "revId": "8734b71777fb67c135d9583d8533be4d0a43dd56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
