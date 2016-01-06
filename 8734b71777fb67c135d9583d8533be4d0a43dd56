@@ -22,6 +22,30 @@
       "revId": "8734b71777fb67c135d9583d8533be4d0a43dd56",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ca85875a_d175a464",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-01-06T10:50:11Z",
+      "side": 1,
+      "message": "that might be a bug, and it should only affect AllocationGetPointer.\nAFAIK, for all other YUV format, the lodCount is set to 3 in rsdAllocation.cpp. And if the default value set to 0 for 420_888 (which is only used for USAGE_IO_INPUT), we cannot use the getPointer API to get the pointer to CbCr components.\nLet me double check if we intentionally did this.",
+      "parentUuid": "4a2517a8_82ae48be",
+      "range": {
+        "startLine": 182,
+        "startChar": 30,
+        "endLine": 182,
+        "endChar": 38
+      },
+      "revId": "8734b71777fb67c135d9583d8533be4d0a43dd56",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
