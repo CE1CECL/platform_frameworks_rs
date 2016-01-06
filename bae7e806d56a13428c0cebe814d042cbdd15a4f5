@@ -34,6 +34,24 @@
       "revId": "bae7e806d56a13428c0cebe814d042cbdd15a4f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e0842cce_4b488db1",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 440,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-01-06T10:55:17Z",
+      "side": 1,
+      "message": "Just moved the RS_VERSION up to the constructor, since if all the incremental libs are empty, we still need to patch the bitcode back",
+      "parentUuid": "404ed883_880797f5",
+      "revId": "bae7e806d56a13428c0cebe814d042cbdd15a4f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
