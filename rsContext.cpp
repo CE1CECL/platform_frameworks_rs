@@ -494,6 +494,9 @@ Context * Context::createContext(Device *dev, const RsSurfaceConfig *sc,
     if (flags & RS_CONTEXT_LOW_LATENCY) {
         rsc->mForceCpu = true;
     }
+    if (flags & RS_CONTEXT_FORCE_CPU) {
+        rsc->mForceCpu = true;
+    }
     if (flags & RS_CONTEXT_SYNCHRONOUS) {
         rsc->mSynchronous = true;
     }
