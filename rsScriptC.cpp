@@ -121,16 +121,6 @@ void ScriptC::setupScript(Context *rsc) {
     mEnviroment.mStartTimeMillis
                 = nanoseconds_to_milliseconds(systemTime(SYSTEM_TIME_MONOTONIC));
 #endif
-
-    for (uint32_t ct=0; ct < mHal.info.exportedVariableCount; ct++) {
-        if (mSlots[ct].get() && !mTypes[ct].get()) {
-            mTypes[ct].set(mSlots[ct]->getType());
-        }
-
-        if (!mTypes[ct].get())
-            continue;
-        rsc->mHal.funcs.script.setGlobalBind(rsc, this, ct, mSlots[ct].get());
-    }
 }
 
 void ScriptC::setupGLState(Context *rsc) {
@@ -449,9 +439,6 @@ bool ScriptC::runCompiler(Context *rsc,
 #endif
 
     }
-
-    mSlots = new ObjectBaseRef<Allocation>[mHal.info.exportedVariableCount];
-    mTypes = new ObjectBaseRef<const Type>[mHal.info.exportedVariableCount];
 
     return true;
 }

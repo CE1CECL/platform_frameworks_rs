@@ -153,8 +153,6 @@ protected:
     bool mInitialized;
     bool mHasObjectSlots;
     uint32_t mApiLevel;
-    ObjectBaseRef<Allocation> *mSlots;
-    ObjectBaseRef<const Type> *mTypes;
 
 };
 
