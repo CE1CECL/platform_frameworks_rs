@@ -24,22 +24,12 @@ Script::Script(Context *rsc) : ObjectBase(rsc) {
     memset(&mEnviroment, 0, sizeof(mEnviroment));
     memset(&mHal, 0, sizeof(mHal));
 
-    mSlots = nullptr;
-    mTypes = nullptr;
     mInitialized = false;
     mHasObjectSlots = false;
     mApiLevel = 0;
 }
 
 Script::~Script() {
-    if (mSlots) {
-        delete [] mSlots;
-        mSlots = nullptr;
-    }
-    if (mTypes) {
-        delete [] mTypes;
-        mTypes = nullptr;
-    }
 }
 
 void Script::setSlot(uint32_t slot, Allocation *a) {
@@ -51,7 +41,6 @@ void Script::setSlot(uint32_t slot, Allocation *a) {
 
     if (mRSC->hadFatalError()) return;
 
-    mSlots[slot].set(a);
     mHasObjectSlots = true;
     mRSC->mHal.funcs.script.setGlobalBind(mRSC, this, slot, a);
 }
