@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87562a44_bde547c9",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1041673
+      },
+      "writtenOn": "2016-01-12T01:30:39Z",
+      "side": 1,
+      "message": "maybe add something like: deprecated - use the other init instead; and a todo to remove this after vendor blobs stop using this?",
+      "revId": "fda559674cb1bd16b885f97951bda775cdc3af5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
