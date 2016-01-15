@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "07623a24_a5eb602a",
+        "filename": "java/tests/RsNbody/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-01-15T21:03:56Z",
+      "side": 1,
+      "message": "actually, since we are targeting M+, do we really need the appcompat support lib?",
+      "range": {
+        "startLine": 25,
+        "startChar": 63,
+        "endLine": 25,
+        "endChar": 91
+      },
+      "revId": "ae38d02df3404dc4f57878ad8f113a5de23efb5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c75ca266_2d3d7765",
+        "filename": "java/tests/RsNbody/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-01-15T21:03:56Z",
+      "side": 1,
+      "message": "remove, since it is not using rs support lib.",
+      "range": {
+        "startLine": 25,
+        "startChar": 31,
+        "endLine": 25,
+        "endChar": 62
+      },
+      "revId": "ae38d02df3404dc4f57878ad8f113a5de23efb5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4768b202_3235d017",
+        "filename": "java/tests/RsNbody/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-01-15T21:03:56Z",
+      "side": 1,
+      "message": "we can delete this line and let it use the current sdk version.",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 23
+      },
+      "revId": "ae38d02df3404dc4f57878ad8f113a5de23efb5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2752dead_10ed54e0",
+        "filename": "java/tests/RsNbody/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-01-15T21:03:56Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 38
+      },
+      "revId": "ae38d02df3404dc4f57878ad8f113a5de23efb5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "676db610_381bf35f",
+        "filename": "java/tests/RsNbody/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-01-15T21:03:56Z",
+      "side": 1,
+      "message": "should be 23 or higher for use with getByteBuffer() API.",
+      "range": {
+        "startLine": 7,
+        "startChar": 34,
+        "endLine": 7,
+        "endChar": 36
+      },
+      "revId": "ae38d02df3404dc4f57878ad8f113a5de23efb5b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
