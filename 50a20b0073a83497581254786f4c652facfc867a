@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "27673e34_2f8f2b51",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-01-19T17:43:22Z",
+      "side": 1,
+      "message": "Thanks.",
+      "parentUuid": "27673e34_098b4f8f",
+      "range": {
+        "startLine": 348,
+        "startChar": 5,
+        "endLine": 348,
+        "endChar": 8
+      },
+      "revId": "50a20b0073a83497581254786f4c652facfc867a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "07495aa4_36e3fcf1",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 1
@@ -36,6 +60,24 @@
       "writtenOn": "2016-01-16T00:18:11Z",
       "side": 1,
       "message": "You may want to remove this today. In the future, it would be nice if you could specify a halter even on older devices (where it would be a nop).",
+      "revId": "50a20b0073a83497581254786f4c652facfc867a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2752dead_2691373c",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-01-19T17:43:22Z",
+      "side": 1,
+      "message": "The halter is outside the current specification.  I will be turning off slang support for it.  My current plan is to leave the code around in case we decide to revive it later.",
+      "parentUuid": "07495aa4_36e3fcf1",
       "revId": "50a20b0073a83497581254786f4c652facfc867a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
