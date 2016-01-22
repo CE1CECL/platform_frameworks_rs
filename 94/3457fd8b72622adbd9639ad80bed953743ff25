@@ -1,0 +1,8 @@
+Presubmit-Ready+1: Treehugger Robot <android-build-prod@system.gserviceaccount.com>
+Code-Review+2: Dan Albert <danalbert@google.com>
+Verified+1: Stephen Hines <srhines@google.com>
+Submitted-by: Stephen Hines <srhines@google.com>
+Submitted-at: Fri, 22 Jan 2016 23:23:20 +0000
+Reviewed-on: https://android-review.googlesource.com/198046
+Project: platform/frameworks/rs
+Branch: refs/heads/master
