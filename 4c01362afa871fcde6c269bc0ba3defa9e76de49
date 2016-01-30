@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f465d6c4_01ad495a",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-01-30T21:40:07Z",
+      "side": 1,
+      "message": "src_c should also have remained const, which wasn\u0027t in PS1.",
+      "revId": "4c01362afa871fcde6c269bc0ba3defa9e76de49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
