@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5422228b_d9a503db",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-01-30T23:41:32Z",
+      "side": 1,
+      "message": "Doh, this also is unnecessary. We always build at max level for the runtime libraries.",
+      "revId": "20d3e81fa161247c8918ae27851ff5f5248c0191",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
