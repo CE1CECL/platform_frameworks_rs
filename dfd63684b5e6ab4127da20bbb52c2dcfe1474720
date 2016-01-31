@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9489faaa_999e2b23",
+        "filename": "api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-01-31T05:55:39Z",
+      "side": 1,
+      "message": "4? I will clean this up and re-upload the CL.",
+      "range": {
+        "startLine": 111,
+        "startChar": 78,
+        "endLine": 111,
+        "endChar": 80
+      },
+      "revId": "dfd63684b5e6ab4127da20bbb52c2dcfe1474720",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "548b02a3_e69b0f99",
+        "filename": "api/Specification.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 603,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-01-31T05:55:39Z",
+      "side": 1,
+      "message": "This is weird indentation, but ok.",
+      "range": {
+        "startLine": 603,
+        "startChar": 30,
+        "endLine": 603,
+        "endChar": 44
+      },
+      "revId": "dfd63684b5e6ab4127da20bbb52c2dcfe1474720",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
