@@ -16,6 +16,29 @@
       "revId": "4c01362afa871fcde6c269bc0ba3defa9e76de49",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5422228b_b4820e26",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-02-01T19:00:51Z",
+      "side": 1,
+      "message": "This typecast is redundant, right?  And hence confusing.",
+      "range": {
+        "startLine": 51,
+        "startChar": 24,
+        "endLine": 51,
+        "endChar": 37
+      },
+      "revId": "4c01362afa871fcde6c269bc0ba3defa9e76de49",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
