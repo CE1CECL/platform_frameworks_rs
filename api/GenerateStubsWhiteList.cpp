@@ -435,6 +435,8 @@ static void generateTestCall(GeneratedFile* file, ostringstream* calls,
         // Special case for the kernel context, as it has a special existence.
         if (p->rsType == "rs_kernel_context") {
             *calls << "context";
+        } else if (p->rsType == "...") {
+            *calls << addVariable(file, variableNumber);
         } else if (p->isOutParameter) {
             *calls << "(" << p->rsType << "*) " << addVariable(file, variableNumber);
         } else {
