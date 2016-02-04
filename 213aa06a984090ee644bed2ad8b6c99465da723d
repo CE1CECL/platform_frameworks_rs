@@ -1,0 +1,130 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5116b490_b80b78ae",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T23:36:21Z",
+      "side": 1,
+      "message": "Merge with above?  Why the difference?",
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31fce07c_3dfe5056",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T23:36:21Z",
+      "side": 1,
+      "message": "Have the same \"based on...\" comment.",
+      "range": {
+        "startLine": 53,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 6
+      },
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31c3005d_91b12bb6",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T23:36:21Z",
+      "side": 1,
+      "message": "Not sure why \"TODO\".  I think the code below sets the flag.",
+      "range": {
+        "startLine": 69,
+        "startChar": 7,
+        "endLine": 69,
+        "endChar": 11
+      },
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31fce07c_fd88480a",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T23:36:21Z",
+      "side": 1,
+      "message": "This is redundant with the else above.",
+      "range": {
+        "startLine": 72,
+        "startChar": 4,
+        "endLine": 72,
+        "endChar": 10
+      },
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "71c9f878_31621717",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T23:36:21Z",
+      "side": 1,
+      "message": "The original had code to handle overflow just about here.",
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "11f7dc9a_3934a2cd",
+        "filename": "driver/runtime/rs_f16_util.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T23:36:21Z",
+      "side": 1,
+      "message": "Not sure why that\u0027s inside a _f16_ file.",
+      "range": {
+        "startLine": 41,
+        "startChar": 3,
+        "endLine": 41,
+        "endChar": 13
+      },
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
