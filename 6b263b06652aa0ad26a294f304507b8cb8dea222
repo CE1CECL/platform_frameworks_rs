@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5116b490_9815dccf",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 5
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T23:17:01Z",
+      "side": 1,
+      "message": "Can we test NaN and +/- infinity, 0, -0?",
+      "revId": "6b263b06652aa0ad26a294f304507b8cb8dea222",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
