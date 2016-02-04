@@ -16,6 +16,24 @@
       "revId": "1de7abb42923e2e6e552332d95e98dc60f2dcef1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "71c9f878_f637b5b3",
+        "filename": "driver/runtime/rs_f16_util.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-04T21:58:03Z",
+      "side": 1,
+      "message": "Yes, it is unfortunate that we are proliferating this idiom. We should consider a cleaner way in the future. FWIW, bionic and compiler_rt both do the same to inspect bits in a floating-point value.",
+      "parentUuid": "f127a8f2_27c64d75",
+      "revId": "1de7abb42923e2e6e552332d95e98dc60f2dcef1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
