@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3115c084_c1be457a",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T22:10:22Z",
+      "side": 1,
+      "message": "Please separate with a white line.",
+      "revId": "5ba2bd78084a0d3c1b5a2dd3d3a8a7f10cdc97d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "711bb8b8_5cea3acd",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T22:10:22Z",
+      "side": 1,
+      "message": "neg -\u003e negative, inf -\u003e infinity\n\nCoding style asks to avoid abbreviations.",
+      "range": {
+        "startLine": 247,
+        "startChar": 9,
+        "endLine": 247,
+        "endChar": 16
+      },
+      "revId": "5ba2bd78084a0d3c1b5a2dd3d3a8a7f10cdc97d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b121b0e4_c5e5ad3a",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T22:10:22Z",
+      "side": 1,
+      "message": "We really ought to have constants for some of these.  I don\u0027t think we want our users to have to write a macro like SET_HALF_WORD.  It could be a TODO for another CL.  Can you use hexadecimal floating point constants with half?",
+      "revId": "5ba2bd78084a0d3c1b5a2dd3d3a8a7f10cdc97d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "11f7dc9a_3eb2c822",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T22:10:22Z",
+      "side": 1,
+      "message": "Cool test!  Comments are very useful.",
+      "revId": "5ba2bd78084a0d3c1b5a2dd3d3a8a7f10cdc97d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31fce07c_e2fb8728",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T22:10:22Z",
+      "side": 1,
+      "message": "\"RS doesn\u0027t expect vendors\" -\u003e RenderScript does not require implementations to ...\n\nWe want to talk about code rather than organizations.",
+      "range": {
+        "startLine": 308,
+        "startChar": 67,
+        "endLine": 309,
+        "endChar": 22
+      },
+      "revId": "5ba2bd78084a0d3c1b5a2dd3d3a8a7f10cdc97d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
