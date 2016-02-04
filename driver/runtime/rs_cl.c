@@ -1,4 +1,5 @@
 #include "rs_core.rsh"
+#include "rs_f16_util.h"
 
 extern float2 __attribute__((overloadable)) convert_float2(int2 c);
 extern float3 __attribute__((overloadable)) convert_float3(int3 c);
@@ -1660,19 +1661,6 @@ float4 __attribute__((overloadable)) native_recip(float4 v) { return ((float4)1.
 #undef XN_FUNC_XN_XN_BODY
 #undef IN_FUNC_IN_IN_BODY
 
-typedef union {
-  half hval;
-  short sval;
-} fp16_shape_type;
-
-/* half h = unsigned short s; */
-#define SET_HALF_WORD(h, s) \
-do {                        \
-  fp16_shape_type fp16_u;   \
-  fp16_u.sval = (s);        \
-  (h) = fp16_u.hval;        \
-} while (0)
-
 static const unsigned short kHalfPositiveInfinity = 0x7c00;
 
 /* Define f16 functions of the form
@@ -1807,34 +1795,6 @@ extern half __attribute__((overloadable)) fn(half3 v1, half3 v2) {        \
 extern half __attribute__((overloadable)) fn(half4 v1, half4 v2) {        \
   return fn(convert_float4(v1), convert_float4(v2));                      \
 }
-
-/* Define f16 functions of the form
- *     HN output = fn(HN input1, HN input2)
- * where HN is a vector half type.  The functions are defined to call the
- * scalar function of the same name.
- */
-#define SCALARIZE_HN_FUNC_HN_HN(fn)                                       \
-extern half2 __attribute__((overloadable)) fn(half2 v1, half2 v2) {       \
-  half2 ret;                                                              \
-  ret.x = fn(v1.x, v2.x);                                                 \
-  ret.y = fn(v1.y, v2.y);                                                 \
-  return ret;                                                             \
-}                                                                         \
-extern half3 __attribute__((overloadable)) fn(half3 v1, half3 v2) {       \
-  half3 ret;                                                              \
-  ret.x = fn(v1.x, v2.x);                                                 \
-  ret.y = fn(v1.y, v2.y);                                                 \
-  ret.z = fn(v1.z, v2.z);                                                 \
-  return ret;                                                             \
-}                                                                         \
-extern half4 __attribute__((overloadable)) fn(half4 v1, half4 v2) {       \
-  half4 ret;                                                              \
-  ret.x = fn(v1.x, v2.x);                                                 \
-  ret.y = fn(v1.y, v2.y);                                                 \
-  ret.z = fn(v1.z, v2.z);                                                 \
-  ret.w = fn(v1.w, v2.w);                                                 \
-  return ret;                                                             \
-}                                                                         \
 
 HN_FUNC_HN(acos);
 HN_FUNC_HN(acosh);
@@ -1971,8 +1931,6 @@ half __attribute__((overloadable)) nan_half() {
   SET_HALF_WORD(nan, nan_short);
   return nan;
 }
-
-// TODO Add nextafter
 
 HN_FUNC_HN(normalize);
 
@@ -2195,7 +2153,6 @@ HN_FUNC_HN(native_tanpi);
 #undef HN_FUNC_HN_IN
 #undef H_FUNC_HN
 #undef H_FUNC_HN_HN
-#undef SCALARIZE_HN_FUNC_HN_HN
 
 // exports unavailable mathlib functions to compat lib
 
