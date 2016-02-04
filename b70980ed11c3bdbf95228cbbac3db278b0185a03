@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b121b0e4_2818e0c3",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-04T22:40:28Z",
+      "side": 1,
+      "message": "Don\u0027t use the word \"vendors\"",
+      "range": {
+        "startLine": 324,
+        "startChar": 22,
+        "endLine": 324,
+        "endChar": 29
+      },
+      "revId": "b70980ed11c3bdbf95228cbbac3db278b0185a03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
