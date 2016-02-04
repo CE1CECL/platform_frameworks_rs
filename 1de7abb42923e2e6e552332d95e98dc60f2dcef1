@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f127a8f2_27c64d75",
+        "filename": "driver/runtime/rs_f16_util.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-04T21:52:36Z",
+      "side": 1,
+      "message": "I hate that we have to do it this way, but it is what it is. We could possibly explore calling memcpy() and expecting LLVM to translate it into something that isn\u0027t a call that we can whitelist (i.e. do the union trick, but in a way that doesn\u0027t technically count as UB). LLVM should optimize out the memcpy() before code generation, since it is always small, resulting in correct code without a memcpy() call.",
+      "revId": "1de7abb42923e2e6e552332d95e98dc60f2dcef1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
