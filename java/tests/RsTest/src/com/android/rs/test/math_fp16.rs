@@ -99,7 +99,7 @@ static bool testAPI() {
 
     TEST_HN_FUNC_HN(cbrt);
     TEST_HN_FUNC_HN(ceil);
-    // TODO add copysign test once function is added
+    TEST_HN_FUNC_HN_HN(copysign);
 
     TEST_HN_FUNC_HN(cos);
     TEST_HN_FUNC_HN(cosh);
@@ -125,7 +125,7 @@ static bool testAPI() {
     TEST_HN_FUNC_HN_HN(fmod);
 
     TEST_HN_FUNC_HN_HN(hypot);
-    // TODO add ilogb test once function is added
+    TEST_IN_FUNC_HN(ilogb);
     TEST_HN_FUNC_HN_IN(ldexp);
     TEST_HN_FUNC_HN_I(ldexp);
     TEST_HN_FUNC_HN(lgamma);
@@ -196,6 +196,10 @@ static bool testAPI() {
     // The vector variant of nextafter causes an LLVM crash due to a known
     // issue that has since been fixed upstream.  Enable the test after the fix
     // is pulled into AOSP.
+    //
+    // PS: It is the vector variant of nextafter that fail.  testNextAfter()
+    // below is fine as it only calls the scalar variant.
+    //
     // TEST_HN_FUNC_HN_HN(nextafter);
     TEST_HN_FUNC_HN_HN(pow);
     TEST_HN_FUNC_HN_IN(pown);
@@ -237,53 +241,90 @@ static bool testAPI() {
     return true;
 }
 
-// TODO enable nextafter and ilogb tests once added to API
-/*
+#define SET_HALF_WORD(var, val) (*(short *) &(var)) = (val)
 static bool testNextAfter() {
-    // Number of non-NaN fp16 values:
-    //     2^11 - 2 (= 2046) different NaNs (10 mantisa bits, minus 1 for all
-    //     zero, times two for the signs.
-    //
-    //     +0 and -0 are equivalent (i.e. nextafter(-0, +inf) skips +0 and
-    //     returns the minium positive subnormal.
-    //
-    // So, number of distinct values when calling nextafter in a loop is
-    //     2^16 - 2046 - 1 = 63489
-    //
+    half zero, minSubNormal, maxSubNormal, minNormal, inf;
+    half negZero, negMinSubNormal, negMaxSubNormal, negMinNormal, negInf;
 
-    const unsigned int numDistinctExpected = 63489;
-    const unsigned int maxSteps = 65536;
+    SET_HALF_WORD(zero, 0x0000);
+    SET_HALF_WORD(minSubNormal, 0x0001);
+    SET_HALF_WORD(maxSubNormal, 0x03ff);
+    SET_HALF_WORD(minNormal, 0x0400);
+    SET_HALF_WORD(inf, 0x7c00);
 
-    half posinf, neginf;
-    (*(short *) &posinf) = 0x7c00;
-    (*(short *) &neginf) = 0xfc00;
+    SET_HALF_WORD(negZero, 0x7000);
+    SET_HALF_WORD(negMinSubNormal, 0x8001);
+    SET_HALF_WORD(negMaxSubNormal, 0x83ff);
+    SET_HALF_WORD(negMinNormal, 0x8400);
+    SET_HALF_WORD(negInf, 0xfc00);
+
+    // Number of normal fp16 values:
+    //   All-zero exponent is for zero and subnormals.  All-one exponent is for
+    //   Infinity and NaN.  Hence number of possible values for exponent = 30
+    //
+    //   No. of possible values for mantissa = 2 ^ 10 = 1024
+    //
+    //   Number of positive, non-zero and normal fp16 values = 30 * 1024 = 30720
+    //   Number of negative, non-zero and normal fp16 values = 30 * 1024 = 30720
+    //
+    //   The following tests call nextafter in a loop starting at infinity
+    //   towards the smallest normal and vice versa (for +ve and -ve) and verify
+    //   that the number of loop iterations is 30720.
+
+    const unsigned int numDistinctExpected = 30720;
+    const unsigned int maxSteps = 31000;
 
     unsigned int numDistinct;
     half h, toward;
 
-    h = neginf;
-    toward = posinf;
-    numDistinct = 1; // h is the first distinct value
-    while (numDistinct < maxSteps && h != toward) {
+    for (h = minNormal, toward = inf, numDistinct = 0;
+            numDistinct < maxSteps && h != toward; numDistinct ++) {
         h = nextafter(h, toward);
-        numDistinct ++;
     }
-    // TODO we are not expected to handle subnormals.  This test needs to be
-    // revised to test only the normal values in f16.
-    if (numDistinct != numDistinctExpected) {
+    if (numDistinct != numDistinctExpected)
         return false;
-    }
 
-    h = posinf;
-    toward = neginf;
-    numDistinct = 1; // h is the first distinct value
-    while (numDistinct < maxSteps && h != toward) {
+    for (h = inf, toward = minNormal, numDistinct = 0;
+            numDistinct < maxSteps && h != toward; numDistinct ++) {
         h = nextafter(h, toward);
-        numDistinct ++;
     }
-    if (numDistinct != numDistinctExpected) {
+    if (numDistinct != numDistinctExpected)
         return false;
+
+    for (h = negMinNormal, toward = negInf, numDistinct = 0;
+            numDistinct < maxSteps && h != toward; numDistinct ++) {
+        h = nextafter(h, toward);
     }
+    if (numDistinct != numDistinctExpected)
+        return false;
+
+    for (h = negInf, toward = negMinNormal, numDistinct = 0;
+            numDistinct < maxSteps && h != toward; numDistinct ++) {
+        h = nextafter(h, toward);
+    }
+    if (numDistinct != numDistinctExpected)
+        return false;
+
+    // Test nextafter at the boundary of subnormal numbers.  Since RS doesn't
+    // expect vendors to handle FP16 subnormals correctly, allow nextafter to
+    // return a valid normal number that satisfies the constraints of nextafter.
+
+    // nextafter(0, inf) = minnormal or minsubnormal
+    h = nextafter(zero, inf);
+    if (h != minSubNormal && h != minNormal)
+        return false;
+    h = nextafter(zero, negInf);
+    if (h != negMinSubNormal && h != negMinNormal)
+        return false;
+
+    // nextafter(minNormal, negInf) = maxSubNormal or zero
+    h = nextafter(minNormal, negInf);
+    if (h != maxSubNormal && h != zero)
+        return false;
+    h = nextafter(negMinNormal, inf);
+    if (h != negMaxSubNormal && h != negZero)
+        return false;
+
     return true;
 }
 
@@ -291,6 +332,7 @@ static bool testIlogb() {
     bool failed = false;
 
     // ilogb(2^n) = n.  Test at the boundary on either side of 2^n.
+    // Don't test subnormal numbers as vendors are not expected to handle them.
     _RS_ASSERT_EQU(ilogb((half) 0.24), -3);
     _RS_ASSERT_EQU(ilogb((half) 0.26), -2);
     _RS_ASSERT_EQU(ilogb((half) 0.49), -2);
@@ -299,7 +341,8 @@ static bool testIlogb() {
     _RS_ASSERT_EQU(ilogb((half) 1.01), 0);
     _RS_ASSERT_EQU(ilogb((half) 1.99), 0);
     _RS_ASSERT_EQU(ilogb((half) 2.01), 1);
-    // _RS_ASSERT_EQU(ilogb((half) 0.00000005960), -24); // min subnormal = 2^-24
+    _RS_ASSERT_EQU(ilogb((half) 1023), 9);
+    _RS_ASSERT_EQU(ilogb((half) 1025), 10);
 
     // Result is same irrespective of sign.
     _RS_ASSERT_EQU(ilogb((half) -0.24), -3);
@@ -310,21 +353,18 @@ static bool testIlogb() {
     _RS_ASSERT_EQU(ilogb((half) -1.01), 0);
     _RS_ASSERT_EQU(ilogb((half) -1.99), 0);
     _RS_ASSERT_EQU(ilogb((half) -2.01), 1);
-    // _RS_ASSERT_EQU(ilogb((half) -0.00000005960), -24);
+    _RS_ASSERT_EQU(ilogb((half) -1023), 9);
+    _RS_ASSERT_EQU(ilogb((half) -1025), 10);
 
     return !failed;
 }
-*/
 
 void testFp16Math() {
     bool success = true;
 
     success &= testAPI();
-    // TODO enable nextafter and ilogb tests once added to API
-    /*
     success &= testNextAfter();
     success &= testIlogb();
-    */
 
     if (success) {
         rsDebug("PASSED", 0);
