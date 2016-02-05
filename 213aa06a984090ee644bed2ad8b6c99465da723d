@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "51d0743b_f5a1d869",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-05T00:48:05Z",
+      "side": 1,
+      "message": "Merged.",
+      "parentUuid": "5116b490_b80b78ae",
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "31fce07c_3dfe5056",
         "filename": "driver/runtime/rs_f16_math.c",
         "patchSetId": 3
@@ -30,6 +48,30 @@
       "writtenOn": "2016-02-04T23:36:21Z",
       "side": 1,
       "message": "Have the same \"based on...\" comment.",
+      "range": {
+        "startLine": 53,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 6
+      },
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d1e9c4fb_51a9d499",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-05T00:48:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "31fce07c_3dfe5056",
       "range": {
         "startLine": 53,
         "startChar": 0,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "b1f0d0dd_30e888cd",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-05T00:48:05Z",
+      "side": 1,
+      "message": "Removed code that sets FP exception flags.  They are not relevant for RenderScript.",
+      "parentUuid": "31c3005d_91b12bb6",
+      "range": {
+        "startLine": 69,
+        "startChar": 7,
+        "endLine": 69,
+        "endChar": 11
+      },
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "31fce07c_fd88480a",
         "filename": "driver/runtime/rs_f16_math.c",
         "patchSetId": 3
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "d1e9c4fb_31b650fa",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-05T00:48:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "31fce07c_fd88480a",
+      "range": {
+        "startLine": 72,
+        "startChar": 4,
+        "endLine": 72,
+        "endChar": 10
+      },
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "71c9f878_31621717",
         "filename": "driver/runtime/rs_f16_math.c",
         "patchSetId": 3
@@ -99,6 +189,24 @@
       "writtenOn": "2016-02-04T23:36:21Z",
       "side": 1,
       "message": "The original had code to handle overflow just about here.",
+      "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f10fa8af_aabacfd6",
+        "filename": "driver/runtime/rs_f16_math.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-05T00:48:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71c9f878_31621717",
       "revId": "213aa06a984090ee644bed2ad8b6c99465da723d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
