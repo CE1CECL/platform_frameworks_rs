@@ -16,6 +16,46 @@
       "revId": "3d6ad5afe0ce3536444709ff44650e2c7ea72997",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d53d428_06f6fa41",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T19:31:41Z",
+      "side": 1,
+      "message": "Please add a comment that says why we\u0027re doing this/",
+      "revId": "3d6ad5afe0ce3536444709ff44650e2c7ea72997",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d8760d1_81675af5",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T19:31:41Z",
+      "side": 1,
+      "message": "Is this integer -0?  That would be 0, which is different than \"-0.\"",
+      "range": {
+        "startLine": 307,
+        "startChar": 35,
+        "endLine": 307,
+        "endChar": 37
+      },
+      "revId": "3d6ad5afe0ce3536444709ff44650e2c7ea72997",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
