@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3d53d428_86430a37",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 1923,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T19:27:03Z",
+      "side": 1,
+      "message": "Please avoid abbreviations.  That\u0027s part of our C++ coding standard.",
+      "range": {
+        "startLine": 1923,
+        "startChar": 15,
+        "endLine": 1923,
+        "endChar": 23
+      },
+      "revId": "52d59b06db87bd16c09388beec46eb53713b0d60",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
