@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "dd471866_a36f1ac9",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1802,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-08T19:24:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b15ff0f8_3b04435f",
+      "revId": "d331c6c70c1bbd0afe62f4d3a83585743b3e0b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "91890cab_e256a810",
         "filename": "driver/runtime/rs_cl.c",
         "patchSetId": 1
@@ -30,6 +48,30 @@
       "writtenOn": "2016-02-06T02:44:33Z",
       "side": 1,
       "message": "Is \u0026ret.x legal?",
+      "range": {
+        "startLine": 1803,
+        "startChar": 22,
+        "endLine": 1803,
+        "endChar": 28
+      },
+      "revId": "d331c6c70c1bbd0afe62f4d3a83585743b3e0b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d53d428_265c5626",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1803,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-08T19:24:27Z",
+      "side": 1,
+      "message": "No, \u0026ret.x is not legal in Clang.",
+      "parentUuid": "91890cab_e256a810",
       "range": {
         "startLine": 1803,
         "startChar": 22,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "5d91680c_5f684bf6",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1925,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-08T19:24:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "11951cbd_be24b558",
+      "range": {
+        "startLine": 1925,
+        "startChar": 13,
+        "endLine": 1925,
+        "endChar": 14
+      },
+      "revId": "d331c6c70c1bbd0afe62f4d3a83585743b3e0b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9162ecbe_daab4145",
         "filename": "driver/runtime/rs_cl.c",
         "patchSetId": 1
@@ -76,6 +142,30 @@
       "writtenOn": "2016-02-06T02:44:33Z",
       "side": 1,
       "message": "I\u0027m not sure what this conversion gives (rounding?).  It would be better to set the hex value directly.",
+      "range": {
+        "startLine": 1927,
+        "startChar": 22,
+        "endLine": 1927,
+        "endChar": 45
+      },
+      "revId": "d331c6c70c1bbd0afe62f4d3a83585743b3e0b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d53d428_a66f26c9",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 1927,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-08T19:24:27Z",
+      "side": 1,
+      "message": "My bad.  This constant is supposed to be nextafter(1.0, 0).  Fixed.",
+      "parentUuid": "9162ecbe_daab4145",
       "range": {
         "startLine": 1927,
         "startChar": 22,
