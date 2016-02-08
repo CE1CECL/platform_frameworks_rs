@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7d59cc44_08d3a7d6",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/math_fp16.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-08T19:27:22Z",
+      "side": 1,
+      "message": "Had to disable this test as it fails on AArch64.  This will be fixed once we update RS prebuilts to the rebased LLVM.",
+      "revId": "3d6ad5afe0ce3536444709ff44650e2c7ea72997",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
