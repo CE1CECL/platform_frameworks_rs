@@ -1,0 +1,205 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "71c9f878_0c1d0050",
+        "filename": "rs.spec",
+        "patchSetId": 12
+      },
+      "lineNbr": 542,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "You\u0027re introducing a return value where there were none before.  Can this create any forward/backward incompatibilities, or are we always upgrading all the components that depend on this at the same time?",
+      "range": {
+        "startLine": 542,
+        "startChar": 8,
+        "endLine": 542,
+        "endChar": 15
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7d3aacf7_e04d62b5",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "What happens to each allocation?  What are the expectations?",
+      "range": {
+        "startLine": 589,
+        "startChar": 4,
+        "endLine": 589,
+        "endChar": 10
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1d3ff0e9_7def37d6",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 597,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "We do this for each of the allocations, not just one?  So if we have 5 allocs, we send 5 messages?",
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d33e01f_e17ba6c4",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 606,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "The error message is not what I expect.",
+      "range": {
+        "startLine": 606,
+        "startChar": 46,
+        "endLine": 606,
+        "endChar": 54
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5d3de8ec_3f33e74d",
+        "filename": "rsAllocation.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 646,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "This does not return false.  mGrallocConsumer and mCurrentIdx have already been set.  How will this behave?",
+      "range": {
+        "startLine": 646,
+        "startChar": 8,
+        "endLine": 646,
+        "endChar": 14
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d33e01f_c1d1421d",
+        "filename": "rsAllocation.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 233,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "Documentation on what this represents would be good.",
+      "range": {
+        "startLine": 233,
+        "startChar": 17,
+        "endLine": 233,
+        "endChar": 26
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7d3aacf7_c0aade9a",
+        "filename": "rsAllocation.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "Inited -\u003e Initialized",
+      "range": {
+        "startLine": 239,
+        "startChar": 9,
+        "endLine": 239,
+        "endChar": 27
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d33e01f_21c3ce56",
+        "filename": "rsAllocation.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "Can you explain what this does?",
+      "range": {
+        "startLine": 240,
+        "startChar": 13,
+        "endLine": 240,
+        "endChar": 24
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd4dbcaf_7c00d91f",
+        "filename": "rsGrallocConsumer.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-08T21:41:23Z",
+      "side": 1,
+      "message": "Please document.",
+      "range": {
+        "startLine": 54,
+        "startChar": 13,
+        "endLine": 54,
+        "endChar": 22
+      },
+      "revId": "754746883bd46ec2fbdd23572cb6c90ab589346c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
