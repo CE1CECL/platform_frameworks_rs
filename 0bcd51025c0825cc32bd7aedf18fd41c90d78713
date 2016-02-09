@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dda3987e_065cdc25",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-09T01:05:46Z",
+      "side": 1,
+      "message": "Should we have:\n  mAlloc[idx]-\u003emHal.drvState.lod[0].mallocPtr \u003d ycbcr.y;\nWe\u0027re making assumption that the buffer starts with y, which is probably true.  Still...",
+      "range": {
+        "startLine": 168,
+        "startChar": 58,
+        "endLine": 168,
+        "endChar": 63
+      },
+      "revId": "0bcd51025c0825cc32bd7aedf18fd41c90d78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd4dbcaf_c27dc646",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-09T01:05:46Z",
+      "side": 1,
+      "message": "Code would be more readable if we had:\n  const width \u003d mAlloc[idx]-\u003emHal.drvState.lod[0].dimX;\n  const height \u003d mAlloc[idx]-\u003emHal.drvState.lod[0].dimY; \nAnd re-used elsewhere.",
+      "range": {
+        "startLine": 187,
+        "startChar": 53,
+        "endLine": 187,
+        "endChar": 92
+      },
+      "revId": "0bcd51025c0825cc32bd7aedf18fd41c90d78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fda85c5d_edef1da1",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-09T01:05:46Z",
+      "side": 1,
+      "message": "You may want to state that:\nlod[0] \u003d Y\nlod[1] \u003d Cb\nlod[2] \u003d Cr\nbut that in the YV12 format, Cr comes after Y and before Cr.",
+      "range": {
+        "startLine": 192,
+        "startChar": 46,
+        "endLine": 192,
+        "endChar": 55
+      },
+      "revId": "0bcd51025c0825cc32bd7aedf18fd41c90d78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d44b487_216108b1",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-09T01:05:46Z",
+      "side": 1,
+      "message": "We should set the lodCount in the if part too, at line 176",
+      "range": {
+        "startLine": 199,
+        "startChar": 39,
+        "endLine": 199,
+        "endChar": 47
+      },
+      "revId": "0bcd51025c0825cc32bd7aedf18fd41c90d78713",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
