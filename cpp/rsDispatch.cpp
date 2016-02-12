@@ -22,6 +22,7 @@
 
 #define LOG_ERR(...) __android_log_print(ANDROID_LOG_ERROR, "RS Dispatch", __VA_ARGS__);
 #define REDUCE_API_LEVEL INT_MAX
+#define REDUCE_NEW_API_LEVEL 23
 
 bool loadSymbols(void* handle, dispatchTable& dispatchTab, int device_api) {
 #ifdef __LP64__
@@ -424,6 +425,14 @@ bool loadSymbols(void* handle, dispatchTable& dispatchTab, int device_api) {
         dispatchTab.ScriptReduce = (ScriptReduceFnPtr)dlsym(handle, "rsScriptReduce");
         if (dispatchTab.ScriptReduce == nullptr) {
             LOG_ERR("Couldn't initialize dispatchTab.ScriptReduce");
+            return false;
+        }
+    }
+
+    if (device_api >= REDUCE_NEW_API_LEVEL) {
+        dispatchTab.ScriptReduceNew = (ScriptReduceNewFnPtr)dlsym(handle, "rsScriptReduceNew");
+        if (dispatchTab.ScriptReduceNew == nullptr) {
+            LOG_ERR("Couldn't initialize dispatchTab.ScriptReduceNew");
             return false;
         }
     }
