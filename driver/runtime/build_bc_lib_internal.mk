@@ -21,6 +21,7 @@ endif
 # Set these values always by default
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_SKIP_TOC := true
 
 include $(BUILD_SYSTEM)/base_rules.mk
 
