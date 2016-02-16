@@ -34,6 +34,24 @@
       "revId": "38c0d7c35eaf2174438e5c67ea1e3b4581fc5f6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fd2a1c13_fab1a1c3",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-02-16T20:34:26Z",
+      "side": 1,
+      "message": "What about the question regarding bash-specificity?\n\nWhat\u0027s the effect of the \"-o\" option?  I played with \"grep -o -v\" and couldn\u0027t figure out what effect this has in practice -- it seems to suppress all output.\n\nFinally, I think if we put \u003e\u00262 within the \u003e(...) then we can keep stdout and stderr properly segregated.",
+      "parentUuid": "5d8fa87c_f2e9c6d2",
+      "revId": "38c0d7c35eaf2174438e5c67ea1e3b4581fc5f6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
