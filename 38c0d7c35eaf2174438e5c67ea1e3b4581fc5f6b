@@ -16,6 +16,24 @@
       "revId": "38c0d7c35eaf2174438e5c67ea1e3b4581fc5f6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5d8fa87c_f2e9c6d2",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-16T07:53:25Z",
+      "side": 1,
+      "message": "This is actually redirecting stderr to stdout. These tools don\u0027t generate anything on stdout. It is important to note that I am not masking return value or anything like that. I am just suppressing the existing warnings that have no flags (because this is really meant to be a development tool, and not an actual build system component). I don\u0027t this impacts either of the build systems Android cares about (Android.mk and the new blueprint stuff).\n\nIf you want to write a different wrapper for this (i.e. a separate tool linked against LLVM), that might be the most appropriate path forward. This is the most practical solution I see, however, and I am not sure of the value proposition of maintaining a distinct LLVM tool for something that only RenderScript uses.",
+      "parentUuid": "3d76744b_8e137b9e",
+      "revId": "38c0d7c35eaf2174438e5c67ea1e3b4581fc5f6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
