@@ -52,6 +52,24 @@
       "revId": "38c0d7c35eaf2174438e5c67ea1e3b4581fc5f6b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d85a05b_85c59206",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-17T22:01:10Z",
+      "side": 1,
+      "message": "-o is for \"only-matching\". With the inversion due to -v, this means it won\u0027t just print blank lines for the ones it is actually skipping (since they also clutter the build log).\n\nUgh, I misspoke earlier about the redirect. I initially hacked it together with stdout and stderr together, but then made this do the right thing. Putting the \u003e\u00262 is the right idea though. Thanks for pointing out my mistake.",
+      "parentUuid": "fd2a1c13_fab1a1c3",
+      "revId": "38c0d7c35eaf2174438e5c67ea1e3b4581fc5f6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
