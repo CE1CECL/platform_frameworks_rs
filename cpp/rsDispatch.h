@@ -78,6 +78,7 @@ typedef void (*ScriptInvokeVFnPtr) (RsContext, RsScript, uint32_t, const void*, 
 typedef void (*ScriptForEachFnPtr) (RsContext, RsScript, uint32_t, RsAllocation, RsAllocation, const void*, size_t, const RsScriptCall*, size_t);
 typedef void (*ScriptForEachMultiFnPtr) (RsContext, RsScript, uint32_t, RsAllocation*, size_t, RsAllocation, const void*, size_t, const RsScriptCall*, size_t);
 typedef void (*ScriptReduceFnPtr) (RsContext, RsScript, uint32_t, RsAllocation, RsAllocation, const RsScriptCall*, size_t);
+typedef void (*ScriptReduceNewFnPtr) (RsContext, RsScript, uint32_t, RsAllocation*, size_t, RsAllocation, const RsScriptCall*, size_t);
 typedef void (*ScriptSetVarIFnPtr) (RsContext, RsScript, uint32_t, int);
 typedef void (*ScriptSetVarObjFnPtr) (RsContext, RsScript, uint32_t, RsObjectBase);
 typedef void (*ScriptSetVarJFnPtr) (RsContext, RsScript, uint32_t, int64_t);
@@ -115,7 +116,7 @@ struct dispatchTable {
     ContextCreateFnPtr ContextCreate;
     GetNameFnPtr GetName;
 
-    // generated from rs.spec
+    // Correspond to functions generated from rs.spec
     ContextDestroyFnPtr ContextDestroy;
     ContextGetMessageFnPtr ContextGetMessage;
     ContextPeekMessageFnPtr ContextPeekMessage;
@@ -163,6 +164,7 @@ struct dispatchTable {
     ScriptForEachFnPtr ScriptForEach;
     ScriptForEachMultiFnPtr ScriptForEachMulti;
     ScriptReduceFnPtr ScriptReduce;
+    ScriptReduceNewFnPtr ScriptReduceNew;
     ScriptSetVarIFnPtr ScriptSetVarI;
     ScriptSetVarObjFnPtr ScriptSetVarObj;
     ScriptSetVarJFnPtr ScriptSetVarJ;
