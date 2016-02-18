@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9d7f604c_874a4afb",
+        "filename": "api/docs/guide_toc.cs",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-18T05:10:07Z",
+      "side": 1,
+      "message": "This file should not get checked in directly to frameworks/rs. We copy it into frameworks/base when necessary.",
+      "revId": "4b119ca2757ed9fd7a1d7296d0c52300bce6cd01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
