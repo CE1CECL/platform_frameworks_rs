@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bd7c2458_c57fec86",
+        "filename": "tests/cppf16/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-18T01:35:50Z",
+      "side": 1,
+      "message": "This confused me at first, but now I realize that the types are always shipping as part of the compatibility layer here. I understand why it works, but maybe a comment is needed somewhere.",
+      "revId": "36f6f410f30c7899816ac646e8f53dc12b69dec4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
