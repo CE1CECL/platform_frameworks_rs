@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c23655de_f24168e3",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-02-18T18:33:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dd9478c3_c11e06a8",
+      "range": {
+        "startLine": 175,
+        "startChar": 25,
+        "endLine": 175,
+        "endChar": 26
+      },
+      "revId": "1e2dd354fb95618e5f1c25021704d34b7174a996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9d7f604c_87f88adb",
         "filename": "rsGrallocConsumer.cpp",
         "patchSetId": 7
@@ -59,6 +83,30 @@
       "writtenOn": "2016-02-18T05:21:18Z",
       "side": 1,
       "message": "} else {\n   Verbose or debug log about unrecognized format?\n}",
+      "range": {
+        "startLine": 219,
+        "startChar": 8,
+        "endLine": 219,
+        "endChar": 9
+      },
+      "revId": "1e2dd354fb95618e5f1c25021704d34b7174a996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c23655de_d23e646f",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-02-18T18:33:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9d7f604c_47ee8217",
       "range": {
         "startLine": 219,
         "startChar": 8,
