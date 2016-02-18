@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dd9478c3_c11e06a8",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-18T05:21:18Z",
+      "side": 1,
+      "message": "The calculations for cWidth and cHeight are true for YV12 and 420_888, but what if 422_888 was returned?  Even though they are common for the two types we have, I would but those inside of each block.",
+      "range": {
+        "startLine": 175,
+        "startChar": 25,
+        "endLine": 175,
+        "endChar": 26
+      },
+      "revId": "1e2dd354fb95618e5f1c25021704d34b7174a996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d7f604c_87f88adb",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-18T05:21:18Z",
+      "side": 1,
+      "message": "Nice catch!",
+      "range": {
+        "startLine": 185,
+        "startChar": 44,
+        "endLine": 185,
+        "endChar": 46
+      },
+      "revId": "1e2dd354fb95618e5f1c25021704d34b7174a996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9d7f604c_47ee8217",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-18T05:21:18Z",
+      "side": 1,
+      "message": "} else {\n   Verbose or debug log about unrecognized format?\n}",
+      "range": {
+        "startLine": 219,
+        "startChar": 8,
+        "endLine": 219,
+        "endChar": 9
+      },
+      "revId": "1e2dd354fb95618e5f1c25021704d34b7174a996",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
