@@ -373,7 +373,7 @@ void TestAllCases() {
     _RS_ASSERT(!rsIsObject(rsCreateAllocation(I32_3_2D,
                     (uint32_t) RS_ALLOCATION_USAGE_SHARED)));
 
-    // Bug: 24862914: Add half once the bug is fixed
+    TEST_HELPER(half);
     TEST_HELPERS(float);
     TEST_HELPERS(double);
     TEST_HELPERS(char);
