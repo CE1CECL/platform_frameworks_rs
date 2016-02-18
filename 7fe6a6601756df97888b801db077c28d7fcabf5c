@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dd1b9859_a3857afa",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/single_source_alloc.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-02-18T17:50:27Z",
+      "side": 1,
+      "message": "For the curious, the verify_half3 kernel and associated test passes despite b/25819476 still pending.  The bug there causes half3 values returned from kernels to be clobbered.  In this case, even though we return the input value, the kernel itself does the validation.",
+      "revId": "7fe6a6601756df97888b801db077c28d7fcabf5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
