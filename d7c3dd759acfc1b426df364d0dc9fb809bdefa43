@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "c2d2d5e6_db3bffce",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-19T06:20:29Z",
+      "side": 1,
+      "message": "24, right?",
+      "revId": "d7c3dd759acfc1b426df364d0dc9fb809bdefa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "82dc5dfe_73e9dacf",
         "filename": "java/tests/RSTest_CompatLib/Android.mk",
         "patchSetId": 1
@@ -43,6 +60,47 @@
         "endLine": 29,
         "endChar": 34
       },
+      "revId": "d7c3dd759acfc1b426df364d0dc9fb809bdefa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "02a94d5f_879f68d6",
+        "filename": "java/tests/RSTest_CompatLib/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-19T06:20:29Z",
+      "side": 1,
+      "message": "If you make it 24, it will fail to run on AOSP TOT, because everything will claim it is not supported yet. I think that 0 is the best we can do here right now.",
+      "parentUuid": "22aad153_6b0c755d",
+      "range": {
+        "startLine": 29,
+        "startChar": 33,
+        "endLine": 29,
+        "endChar": 34
+      },
+      "revId": "d7c3dd759acfc1b426df364d0dc9fb809bdefa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "82dc5dfe_934a3e23",
+        "filename": "java/tests/RSTest_CompatLib/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-19T06:20:29Z",
+      "side": 1,
+      "message": "I don\u0027t know if this has to change as well. It is really tricky these days to know which options control all of the sub-components of the build.",
       "revId": "d7c3dd759acfc1b426df364d0dc9fb809bdefa43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
