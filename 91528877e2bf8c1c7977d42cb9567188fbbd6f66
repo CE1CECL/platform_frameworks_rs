@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2c1f56d_fdb8a341",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-02-19T23:05:06Z",
+      "side": 1,
+      "message": "In my experiments this does not strip any blank lines.  If I remove one \"$\", then it strips all blank lines, regardless of whether or not they\u0027re associated with a stripped warning.\n\nUsing awk, I can strip the warning along with any single immediately following blank line:\n\n awk \u0027BEGIN { found\u003d0; } /modules of different/ { found\u003d1; next; } { if (!(found \u0026\u0026 /^$/)) { print $0; } found\u003d0; }\u0027\n\nPerhaps there\u0027s a cleaner way to do this.",
+      "range": {
+        "startLine": 108,
+        "startChar": 88,
+        "endLine": 108,
+        "endChar": 122
+      },
+      "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
