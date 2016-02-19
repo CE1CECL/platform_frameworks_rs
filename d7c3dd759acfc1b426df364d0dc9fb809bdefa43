@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82dc5dfe_73e9dacf",
+        "filename": "java/tests/RSTest_CompatLib/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-02-19T02:04:23Z",
+      "side": 1,
+      "message": "shall we make it 24 or we keep it 0?",
+      "range": {
+        "startLine": 29,
+        "startChar": 33,
+        "endLine": 29,
+        "endChar": 34
+      },
+      "revId": "d7c3dd759acfc1b426df364d0dc9fb809bdefa43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
