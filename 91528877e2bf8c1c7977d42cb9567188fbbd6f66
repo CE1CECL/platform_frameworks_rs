@@ -70,6 +70,30 @@
       "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a29b218c_3b129777",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-02-21T19:58:35Z",
+      "side": 1,
+      "message": "\"This greps away either the \"modules of different\" lines or any line that is blank (i.e. ^$)\".  Yes.  This doesn\u0027t conform to the described behavior\n\n\t# Strip useless known warning about combining mismatched modules, as well as\n\t# the blank lines it inserts.\n\nbecause it strips ALL blank lines, not just those from useless warnings.  I believe my earlier awk example is one way to conform to that behavior, assuming each stripped warning contributes at most one blank line (it wouldn\u0027t be hard to fix it to handle an arbitrary number of blank lines).",
+      "parentUuid": "e2def959_ee1a1fb4",
+      "range": {
+        "startLine": 108,
+        "startChar": 88,
+        "endLine": 108,
+        "endChar": 122
+      },
+      "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
