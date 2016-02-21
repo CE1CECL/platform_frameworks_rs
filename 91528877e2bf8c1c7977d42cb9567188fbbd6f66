@@ -46,6 +46,30 @@
       "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e2def959_ee1a1fb4",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-21T02:26:38Z",
+      "side": 1,
+      "message": "This greps away either the \"modules of different\" lines or any line that is blank (i.e. ^$). Feel free to cherry-pick and try this out (run mma in drivers/runtime). I also verified it works just fine in bash by replacing $$ with $ (it was indeed duplicated by me because of Make syntax).",
+      "parentUuid": "22d0113b_e961fdb2",
+      "range": {
+        "startLine": 108,
+        "startChar": 88,
+        "endLine": 108,
+        "endChar": 122
+      },
+      "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
