@@ -118,6 +118,30 @@
       "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "02e4ed24_3bb4e3fd",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-02-22T22:03:03Z",
+      "side": 1,
+      "message": "IMO, it\u0027s a peculiar choice to change the output format of a \"standard\" tool (llvm-link) in a makefile -- it\u0027s emitting blank lines to separate blocks of output, correct?\n\nAlso, I would claim there\u0027s nothing wrong with awk -- it\u0027s a completely standard unix/linux tool, and it\u0027s not being used in a weird way; using awk is no worse than using grep or sed.  You could also use perl (which probably faces even stricter objections) or python (although this might require a separately-written script, which seems overly complex).\n\nHowever, if this is really the way you want to go -- stripping ALL blank lines from the output of llvm-link -- then please update the code comment to make it clear that this is what\u0027s being done (I read \"it inserts\" as referring to the specified warning, not as referring to all warnings or to llvm-link).  The commit comment already expresses this satisfactorily.",
+      "parentUuid": "e2def959_df6dcb05",
+      "range": {
+        "startLine": 108,
+        "startChar": 88,
+        "endLine": 108,
+        "endChar": 122
+      },
+      "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
