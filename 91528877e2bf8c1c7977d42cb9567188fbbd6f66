@@ -94,6 +94,30 @@
       "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e2def959_df6dcb05",
+        "filename": "driver/runtime/build_bc_lib_internal.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-22T21:41:22Z",
+      "side": 1,
+      "message": "In my opinion, the blank lines being spewed by llvm-link are just bad form (because the tool isn\u0027t really intended as anything other than a debugging/testing tool). I would rather not use awk, because far fewer people in RenderScript/Android can read it.",
+      "parentUuid": "a29b218c_3b129777",
+      "range": {
+        "startLine": 108,
+        "startChar": 88,
+        "endLine": 108,
+        "endChar": 122
+      },
+      "revId": "91528877e2bf8c1c7977d42cb9567188fbbd6f66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
