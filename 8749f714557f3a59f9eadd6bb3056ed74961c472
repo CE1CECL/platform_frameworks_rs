@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2981592_e22a3b74",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-24T04:29:09Z",
+      "side": 1,
+      "message": "As I mentioned on the other review, this should really have a call to dlerror() in order to clear the error message. You don\u0027t want to pollute that with an unrelated message.",
+      "revId": "8749f714557f3a59f9eadd6bb3056ed74961c472",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
