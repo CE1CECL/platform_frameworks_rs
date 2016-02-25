@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e2b0b90b_4ecb56c0",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 755,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-02-25T22:23:28Z",
+      "side": 1,
+      "message": "When I look at the code above this line, it seems like we assume that if inLen is greater than 0,\nthen ains must not be nullptr.  I would expect a lot of errors above if that\u0027s not the case.\n\nIt seems like Klockwork does not check for ains[0].  We could do one validation at the start\n  if (ains \u003d\u003d nullptr) {\n    if (inLen !\u003d 0) {\n       Log error and return\n   }\n}",
+      "range": {
+        "startLine": 755,
+        "startChar": 22,
+        "endLine": 755,
+        "endChar": 26
+      },
+      "revId": "134ba1bf23526446200e9d3b3c0fbd7776f770aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
