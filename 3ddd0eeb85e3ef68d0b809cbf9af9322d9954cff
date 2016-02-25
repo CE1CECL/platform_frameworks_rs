@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "02e4ed24_24da78ec",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-25T00:59:06Z",
+      "side": 1,
+      "message": "I still think this should be a 24.",
+      "range": {
+        "startLine": 25,
+        "startChar": 29,
+        "endLine": 25,
+        "endChar": 31
+      },
+      "revId": "3ddd0eeb85e3ef68d0b809cbf9af9322d9954cff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
