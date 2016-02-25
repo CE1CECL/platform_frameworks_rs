@@ -752,7 +752,7 @@ bool RsdCpuScriptImpl::forEachMtlsSetup(const Allocation ** ains,
 
     mtls->isThreadable  = mIsThreadable;
 
-    if (inLen > 0) {
+    if (inLen > 0 &&  ains != nullptr) {
         mtls->fep.inLen = inLen;
         for (int index = inLen; --index >= 0;) {
             mtls->fep.inPtr[index] = (const uint8_t*)ains[index]->mHal.drvState.lod[0].mallocPtr;
