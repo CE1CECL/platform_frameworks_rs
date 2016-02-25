@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "02e4ed24_877eceb4",
+        "filename": "rsElement.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 245,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-25T05:49:06Z",
+      "side": 1,
+      "message": "Same comment goes for this file. Assuming the constant lives in the .h file, you can use it to control these blocks as well.",
+      "revId": "ec0bba4d53dbaf10ec6128cbaebb721da709794e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "62a5a9c6_6b103fde",
+        "filename": "rsElement.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-25T05:49:06Z",
+      "side": 1,
+      "message": "This one is probably not as useful, but if it is, please wrap it with the constant.",
+      "revId": "ec0bba4d53dbaf10ec6128cbaebb721da709794e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a29b218c_7d76bc67",
+        "filename": "rsElement.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 333,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-25T05:49:06Z",
+      "side": 1,
+      "message": "Stray ALOGV",
+      "revId": "ec0bba4d53dbaf10ec6128cbaebb721da709794e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c2c1f56d_73b93b43",
+        "filename": "rsElement.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-25T05:49:06Z",
+      "side": 1,
+      "message": "If you want to retain debugging code, please use something like \"static constexpr bool kDebugRefCount \u003d false;\" at the top of the file, and just guard these calls. It prevents bitrot, and makes it easier to switch this on when you need to.",
+      "revId": "ec0bba4d53dbaf10ec6128cbaebb721da709794e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "62a5a9c6_4bca1b94",
+        "filename": "rsType.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-02-25T05:49:06Z",
+      "side": 1,
+      "message": "This API should probably be deprecated/removed. A3D is graphics-related. For now, though, your code looks ok here.",
+      "revId": "ec0bba4d53dbaf10ec6128cbaebb721da709794e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
