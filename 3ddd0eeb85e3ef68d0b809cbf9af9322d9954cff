@@ -22,6 +22,30 @@
       "revId": "3ddd0eeb85e3ef68d0b809cbf9af9322d9954cff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e2b0b90b_b05a3456",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-02-26T18:44:53Z",
+      "side": 1,
+      "message": "Now that miaowang has changed the dispatch table setup so that API level influences error rather than initialization, API level 24 will still allow this to work in AOSP (where platform level has not yet rolled to 24).",
+      "parentUuid": "02e4ed24_24da78ec",
+      "range": {
+        "startLine": 25,
+        "startChar": 29,
+        "endLine": 25,
+        "endChar": 31
+      },
+      "revId": "3ddd0eeb85e3ef68d0b809cbf9af9322d9954cff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
