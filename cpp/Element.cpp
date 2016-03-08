@@ -317,7 +317,7 @@ void Element::updateFromNative() {
 }
 
 android::RSC::sp<const Element> Element::createUser(android::RSC::sp<RS> rs, RsDataType dt) {
-    void * id = RS::dispatch->ElementCreate(rs->getContext(), dt, RS_KIND_USER, false, 1);
+    void * id = RS::dispatch->ElementCreate(rs->getContext(), dt, RS_KIND_USER, false, 1, true);
     return new Element(id, rs, dt, RS_KIND_USER, false, 1);
 }
 
@@ -326,7 +326,7 @@ android::RSC::sp<const Element> Element::createVector(android::RSC::sp<RS> rs, R
         rs->throwError(RS_ERROR_INVALID_PARAMETER, "Vector size out of range 2-4.");
         return nullptr;
     }
-    void *id = RS::dispatch->ElementCreate(rs->getContext(), dt, RS_KIND_USER, false, size);
+    void *id = RS::dispatch->ElementCreate(rs->getContext(), dt, RS_KIND_USER, false, size, true);
     return new Element(id, rs, dt, RS_KIND_USER, false, size);
 }
 
@@ -384,7 +384,7 @@ android::RSC::sp<const Element> Element::createPixel(android::RSC::sp<RS> rs, Rs
         break;
     }
 
-    void * id = RS::dispatch->ElementCreate(rs->getContext(), dt, dk, true, size);
+    void * id = RS::dispatch->ElementCreate(rs->getContext(), dt, dk, true, size, true);
     return new Element(id, rs, dt, dk, true, size);
 }
 
@@ -497,7 +497,7 @@ android::RSC::sp<const Element> Element::Builder::create() {
     void *id = RS::dispatch->ElementCreate2(mRS->getContext(),
                                             (RsElement *)elementArray, fieldCount,
                                             (const char **)mElementNames, fieldCount, mElementNameLengths,
-                                            mArraySizes, fieldCount);
+                                            mArraySizes, fieldCount, true);
     free(elementArray);
     return new Element(id, mRS, mElements, mElementsCount, (const char **)mElementNames, mElementNameLengths, mArraySizes);
 }
