@@ -53,6 +53,9 @@ description:
 
  This function should only be called between 1D allocations.  Calling it
  on other allocations is undefined.
+
+ This function should only be called from inside an invokable function, but not
+ a kernel. Calling it from inside a kernel would cause a runtime error.
 test: none
 end:
 
@@ -84,6 +87,9 @@ description:
 
  This function should only be called between 2D allocations.  Calling it
  on other allocations is undefined.
+
+ This function should only be called from inside an invokable function, but not
+ a kernel. Calling it from inside a kernel would cause a runtime error.
 test: none
 end:
 

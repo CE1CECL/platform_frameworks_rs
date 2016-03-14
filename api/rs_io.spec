@@ -31,6 +31,9 @@ summary: Receive new content from the queue
 description:
  Receive a new set of contents from the queue.
 #TODO We need better documentation.
+
+ This function should only be called from inside an invokable function, but not
+ a kernel. Calling it from inside a kernel would cause a runtime error.
 test: none
 end:
 
@@ -42,6 +45,9 @@ summary: Send new content to the queue
 description:
  Send the contents of the Allocation to the queue.
 #TODO We need better documentation.
+
+ This function should only be called from inside an invokable function, but not
+ a kernel. Calling it from inside a kernel would cause a runtime error.
 test: none
 end:
 
