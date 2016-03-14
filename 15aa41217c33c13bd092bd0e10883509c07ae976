@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d7a61927_f2674cb6",
+        "filename": "api/rs_allocation_data.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-03-14T23:07:51Z",
+      "side": 1,
+      "message": "\"may be\"",
+      "range": {
+        "startLine": 58,
+        "startChar": 6,
+        "endLine": 58,
+        "endChar": 11
+      },
+      "revId": "15aa41217c33c13bd092bd0e10883509c07ae976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7a61927_d26cd09d",
+        "filename": "api/rs_allocation_data.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-03-14T23:07:51Z",
+      "side": 1,
+      "message": "\"may be\"",
+      "range": {
+        "startLine": 93,
+        "startChar": 6,
+        "endLine": 93,
+        "endChar": 11
+      },
+      "revId": "15aa41217c33c13bd092bd0e10883509c07ae976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7a61927_126778b6",
+        "filename": "api/rs_io.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-03-14T23:07:51Z",
+      "side": 1,
+      "message": "\"may be\"",
+      "range": {
+        "startLine": 36,
+        "startChar": 6,
+        "endLine": 36,
+        "endChar": 11
+      },
+      "revId": "15aa41217c33c13bd092bd0e10883509c07ae976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7a61927_52790055",
+        "filename": "api/rs_io.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-03-14T23:07:51Z",
+      "side": 1,
+      "message": "\"may be\"",
+      "range": {
+        "startLine": 51,
+        "startChar": 6,
+        "endLine": 51,
+        "endChar": 11
+      },
+      "revId": "15aa41217c33c13bd092bd0e10883509c07ae976",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
