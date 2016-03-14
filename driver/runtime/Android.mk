@@ -152,6 +152,7 @@ LOCAL_CFLAGS += $(clcore_cflags)
 LOCAL_CFLAGS += -g -O0
 LOCAL_SRC_FILES := $(clcore_base_files) $(clcore_g_files)
 LOCAL_SRC_FILES_x86 := arch/x86_trunc.ll
+LOCAL_SRC_FILES_x86_64 := arch/x86_trunc.ll
 LOCAL_SRC_FILES_32 := arch/generic.c
 
 ifeq ($(TARGET_ARCH),$(filter $(TARGET_ARCH),arm64))
