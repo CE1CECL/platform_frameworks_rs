@@ -32,6 +32,9 @@
  *
  * Receive a new set of contents from the queue.
  *
+ * This function should only be called from inside an invokable function, but not
+ * a kernel. Calling it from inside a kernel would cause a runtime error.
+ *
  * Parameters:
  *   a: Allocation to work on.
  */
@@ -44,6 +47,9 @@ extern void __attribute__((overloadable))
  * rsAllocationIoSend: Send new content to the queue
  *
  * Send the contents of the Allocation to the queue.
+ *
+ * This function should only be called from inside an invokable function, but not
+ * a kernel. Calling it from inside a kernel would cause a runtime error.
  *
  * Parameters:
  *   a: Allocation to work on.
