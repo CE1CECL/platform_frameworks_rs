@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d7a61927_d1b4d21a",
+        "filename": "api/rs_allocation_data.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-03-14T20:18:33Z",
+      "side": 1,
+      "message": "\"function, or a function only called by other invokable functions.\". Remember that people don\u0027t have to code only invokable/kernel functions, and can instead rely on many static functions inside their source files too. I think this comment applies below as well.",
+      "range": {
+        "startLine": 57,
+        "startChar": 62,
+        "endLine": 57,
+        "endChar": 70
+      },
+      "revId": "c91b46845f098d3d5a8f1ac0b49dbd0e351d4a3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7a61927_b1e78629",
+        "filename": "api/rs_allocation_data.spec",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-03-14T20:18:33Z",
+      "side": 1,
+      "message": "running",
+      "range": {
+        "startLine": 58,
+        "startChar": 35,
+        "endLine": 58,
+        "endChar": 36
+      },
+      "revId": "c91b46845f098d3d5a8f1ac0b49dbd0e351d4a3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
