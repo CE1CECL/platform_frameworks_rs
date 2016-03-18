@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "fc14e289_f0f865d8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-03-18T23:36:44Z",
+      "side": 1,
+      "message": "Nit: \"An RS intrinsic\"",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 16
+      },
+      "revId": "294c5b5833bae53508f8a6d5b59503850ca4d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc14e289_309f9d8b",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-03-18T23:36:44Z",
+      "side": 1,
+      "message": "Nit: Parenthesizing case expressions seems like nonstandard style.",
+      "range": {
+        "startLine": 292,
+        "startChar": 9,
+        "endLine": 292,
+        "endChar": 12
+      },
+      "revId": "294c5b5833bae53508f8a6d5b59503850ca4d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc14e289_56997293",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-03-18T23:36:44Z",
+      "side": 1,
+      "message": "Might be better to be conservative and use \"0\" instead?\n\nIs it really true that the only  optimization levels we should see are 0 and 3?  It would be easy enough to handle \"1\" and \"2\".",
+      "range": {
+        "startLine": 300,
+        "startChar": 25,
+        "endLine": 300,
+        "endChar": 26
+      },
+      "revId": "294c5b5833bae53508f8a6d5b59503850ca4d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc14e289_84ff3b4c",
         "filename": "java/tests/ImageProcessing/src/com/android/rs/image/GroupTest.java",
         "patchSetId": 2
