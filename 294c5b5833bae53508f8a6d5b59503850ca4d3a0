@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fc14e289_96ebea98",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-03-18T23:45:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc14e289_f0f865d8",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 16
+      },
+      "revId": "294c5b5833bae53508f8a6d5b59503850ca4d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc14e289_309f9d8b",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "fc14e289_16f7fa79",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-03-18T23:45:53Z",
+      "side": 1,
+      "message": "copy-and-pasted from rsCpuScript.cpp\nFxied.",
+      "parentUuid": "fc14e289_309f9d8b",
+      "range": {
+        "startLine": 292,
+        "startChar": 9,
+        "endLine": 292,
+        "endChar": 12
+      },
+      "revId": "294c5b5833bae53508f8a6d5b59503850ca4d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fc14e289_56997293",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 2
@@ -59,6 +107,30 @@
       "writtenOn": "2016-03-18T23:36:44Z",
       "side": 1,
       "message": "Might be better to be conservative and use \"0\" instead?\n\nIs it really true that the only  optimization levels we should see are 0 and 3?  It would be easy enough to handle \"1\" and \"2\".",
+      "range": {
+        "startLine": 300,
+        "startChar": 25,
+        "endLine": 300,
+        "endChar": 26
+      },
+      "revId": "294c5b5833bae53508f8a6d5b59503850ca4d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc14e289_d615625f",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-03-18T23:45:53Z",
+      "side": 1,
+      "message": "This is passed in from the RS context.\n0 for debugging. 3 for production. no other choices.\n3 should be the default.",
+      "parentUuid": "fc14e289_56997293",
       "range": {
         "startLine": 300,
         "startChar": 25,
