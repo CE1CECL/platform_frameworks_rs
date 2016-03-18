@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fc14e289_84ff3b4c",
+        "filename": "java/tests/ImageProcessing/src/com/android/rs/image/GroupTest.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-03-18T18:43:54Z",
+      "side": 1,
+      "message": "The test was testing the old ScriptGroup. It might be better to add a test of new ScriptGroup, without deleting the old one?\n\nHaving both might also show us and our developers the advantage of new ScriptGroup. Also, do we have the same test in ImageProcessing_jb?",
+      "range": {
+        "startLine": 72,
+        "startChar": 12,
+        "endLine": 72,
+        "endChar": 32
+      },
+      "revId": "294c5b5833bae53508f8a6d5b59503850ca4d3a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
