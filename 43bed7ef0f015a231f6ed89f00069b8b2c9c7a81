@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "fc14e289_d1e43a8f",
+        "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 764,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-03-22T21:55:32Z",
+      "side": 1,
+      "message": "rsdIntrinsicBlendSrcOver_K was also modified.",
+      "revId": "43bed7ef0f015a231f6ed89f00069b8b2c9c7a81",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f6b795e1_ff8eb7bc",
         "filename": "cpu_ref/rsCpuIntrinsics_x86.cpp",
         "patchSetId": 6
