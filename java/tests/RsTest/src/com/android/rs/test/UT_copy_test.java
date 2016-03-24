@@ -50,6 +50,8 @@ public class UT_copy_test extends UnitTest {
                 Log.v("RS Test", "Compare failed at " + ct + ", " + f1[ct] + ", " + f2[ct]);
             }
         }
+        a1.getType().destroy();
+        a2.getType().destroy();
         a1.destroy();
         a2.destroy();
     }
@@ -74,6 +76,8 @@ public class UT_copy_test extends UnitTest {
                 Log.v("RS Test", "Compare failed at " + ct + ", " + f1[ct] + ", " + f2[ct]);
             }
         }
+        a1.getType().destroy();
+        a2.getType().destroy();
         a1.destroy();
         a2.destroy();
     }
@@ -98,6 +102,8 @@ public class UT_copy_test extends UnitTest {
                 Log.v("RS Test", "Compare failed at " + ct + ", " + f1[ct] + ", " + f2[ct]);
             }
         }
+        a1.getType().destroy();
+        a2.getType().destroy();
         a1.destroy();
         a2.destroy();
     }
@@ -114,6 +120,7 @@ public class UT_copy_test extends UnitTest {
 
         pRS.finish();
         waitForMessage();
+        s.destroy();
         pRS.destroy();
     }
 }

@@ -101,6 +101,11 @@ public class UT_script_group2_gatherscatter extends UnitTest {
         ((Allocation)group.execute(input)[0]).copyTo(a);
 
         pRS.finish();
+
+        group.destroy();
+        input.getType().destroy();
+        input.destroy();
+        s.destroy();
         pRS.destroy();
 
         boolean failed = false;
