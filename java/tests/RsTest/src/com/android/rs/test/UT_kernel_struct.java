@@ -56,6 +56,9 @@ public class UT_kernel_struct extends UnitTest {
         s.invoke_kernel_struct_test();
         pRS.finish();
         waitForMessage();
+        A.destroy();
+        B.destroy();
+        s.destroy();
         pRS.destroy();
     }
 }

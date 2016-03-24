@@ -50,6 +50,9 @@ public class UT_struct extends UnitTest {
         s.invoke_struct_test(val);
         pRS.finish();
         waitForMessage();
+        p.getAllocation().getType().destroy();
+        p.getAllocation().destroy();
+        s.destroy();
         pRS.destroy();
     }
 }
