@@ -36,7 +36,7 @@ FifoSocket::~FifoSocket() {
 }
 
 bool FifoSocket::init(bool supportNonBlocking, bool supportReturnValues, size_t maxDataSize) {
-    int ret = socketpair(AF_UNIX, SOCK_STREAM, 0, sv);
+    socketpair(AF_UNIX, SOCK_STREAM, 0, sv);
     return false;
 }
 
@@ -99,10 +99,7 @@ bool FifoSocket::isEmpty() {
 
 
 void FifoSocket::readReturn(const void *data, size_t bytes) {
-    //ALOGE("readReturn %p %Zu", data, bytes);
-    size_t ret = ::send(sv[1], data, bytes, 0);
-    //ALOGE("readReturn %Zu", ret);
-    //rsAssert(ret == bytes);
+    ::send(sv[1], data, bytes, 0);
 }
 
 
