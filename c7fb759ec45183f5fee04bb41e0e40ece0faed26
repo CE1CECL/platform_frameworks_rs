@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "71d9fd3d_df457b19",
+        "filename": "rsFifoSocket.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-03-25T22:57:15Z",
+      "side": 1,
+      "message": "just curious, why it\u0027s always returning \u0027false\u0027 here?",
+      "range": {
+        "startLine": 40,
+        "startChar": 11,
+        "endLine": 40,
+        "endChar": 16
+      },
+      "revId": "c7fb759ec45183f5fee04bb41e0e40ece0faed26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
