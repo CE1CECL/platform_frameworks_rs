@@ -22,6 +22,30 @@
       "revId": "c7fb759ec45183f5fee04bb41e0e40ece0faed26",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "71d9fd3d_1ff9a3e0",
+        "filename": "rsFifoSocket.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-03-25T23:35:28Z",
+      "side": 1,
+      "message": "seems unused. removed.",
+      "parentUuid": "71d9fd3d_df457b19",
+      "range": {
+        "startLine": 40,
+        "startChar": 11,
+        "endLine": 40,
+        "endChar": 16
+      },
+      "revId": "c7fb759ec45183f5fee04bb41e0e40ece0faed26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
