@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "71d9fd3d_a59a6aeb",
+        "filename": "rsFifoSocket.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-03-26T01:25:23Z",
+      "side": 1,
+      "message": "Wouldn\u0027t it be better to actually handle error situations rather than ignoring them?",
+      "range": {
+        "startLine": 39,
+        "startChar": 4,
+        "endLine": 39,
+        "endChar": 14
+      },
+      "revId": "71e3f39abc96bfa21b4d30c289ebff196ec71e8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
