@@ -22,6 +22,30 @@
       "revId": "71e3f39abc96bfa21b4d30c289ebff196ec71e8b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "91f031de_b6ea30c0",
+        "filename": "rsFifoSocket.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-03-28T17:17:01Z",
+      "side": 1,
+      "message": "Yes, that would be better. I filed a separate bug for that.\nLet\u0027s keep this CL focus on compiler warning cleanup.",
+      "parentUuid": "71d9fd3d_a59a6aeb",
+      "range": {
+        "startLine": 39,
+        "startChar": 4,
+        "endLine": 39,
+        "endChar": 14
+      },
+      "revId": "71e3f39abc96bfa21b4d30c289ebff196ec71e8b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
