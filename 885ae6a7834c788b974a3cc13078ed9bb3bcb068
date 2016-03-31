@@ -34,6 +34,23 @@
       "revId": "885ae6a7834c788b974a3cc13078ed9bb3bcb068",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae14f033_b9819fee",
+        "filename": "rsContext.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1078363
+      },
+      "writtenOn": "2016-03-31T08:20:05Z",
+      "side": 1,
+      "message": "I dont think this condition is quite right.\nIt rather sleep if its a nullptr or its valid but dereferenced it \u003d\u003d 0.\n\nwhile ((!gInternalDebuggerPresent) || (gInternalDebuggerPresent \u0026\u0026 !*gInternalDebuggerPresent))",
+      "revId": "885ae6a7834c788b974a3cc13078ed9bb3bcb068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
