@@ -51,6 +51,24 @@
       "revId": "885ae6a7834c788b974a3cc13078ed9bb3bcb068",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3174e57a_d24c0575",
+        "filename": "rsContext.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-03-31T15:19:33Z",
+      "side": 1,
+      "message": "Oh, thank you so much. You got my intent right, and I unfortunately was just too tired yesterday to notice what I had done wrong. In any case, the test suite (at least the few that have run so far) is passing. I will let you know how it goes on the regular thread. Thanks for spotting this!",
+      "parentUuid": "ae14f033_b9819fee",
+      "revId": "885ae6a7834c788b974a3cc13078ed9bb3bcb068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
