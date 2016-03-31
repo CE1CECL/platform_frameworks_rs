@@ -69,6 +69,24 @@
       "revId": "885ae6a7834c788b974a3cc13078ed9bb3bcb068",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3174e57a_cd92a478",
+        "filename": "rsContext.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-03-31T16:18:43Z",
+      "side": 1,
+      "message": "That \u0026\u0026 should be ||. I missed that too.",
+      "parentUuid": "3174e57a_d24c0575",
+      "revId": "885ae6a7834c788b974a3cc13078ed9bb3bcb068",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
