@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2ea720d3_8bc26c01",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-04-06T19:00:54Z",
+      "side": 1,
+      "message": "Can we include the AOSP SHAs of the CLs being undone, even if we revert them all together?",
+      "revId": "d5abf6d77b4bde540c2f83a2bee07b41cdf06545",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
