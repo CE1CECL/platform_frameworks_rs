@@ -87,8 +87,7 @@ public:
         mPragmaCount(pragmaCount), mGlobalNames(globalNames),
         mGlobalAddresses(globalAddresses), mGlobalSizes(globalSizes),
         mGlobalProperties(globalProperties), mGlobalEntries(globalEntries),
-        mIsThreadable(isThreadable), mBuildChecksum(buildChecksum),
-        mRS(RSContext) {
+        mIsThreadable(isThreadable), mBuildChecksum(buildChecksum) {
     }
 
     ~ScriptExecutable() {
@@ -97,7 +96,7 @@ public:
                 if (mFieldAddress[i] != nullptr) {
                     rs_object_base *obj_addr =
                             reinterpret_cast<rs_object_base *>(mFieldAddress[i]);
-                    rsrClearObject(mRS, obj_addr);
+                    rsrClearObject(obj_addr);
                 }
             }
         }
@@ -227,8 +226,6 @@ private:
 
     bool mIsThreadable;
     uint32_t mBuildChecksum;
-
-    Context* mRS;
 };
 
 }  // namespace renderscript
