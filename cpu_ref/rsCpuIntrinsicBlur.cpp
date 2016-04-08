@@ -297,7 +297,10 @@ void RsdCpuScriptIntrinsicBlur::kernelU4(const RsExpandKernelDriverInfo *info,
     uint32_t x2 = xend;
 
 #if defined(ARCH_ARM_USE_INTRINSICS)
-    if (gArchUseSIMD) {
+    // Bug: 28076184
+    // We need to fix NEON/ASIMD code before re-enabling the optimization for
+    // dim.x in {14, 15, 16}.
+    if (gArchUseSIMD && (info->dim.x > 16 ||  info->dim.x < 14)) {
       rsdIntrinsicBlurU4_K(out, (uchar4 const *)(pin + stride * info->current.y),
                  info->dim.x, info->dim.y,
                  stride, x1, info->current.y, x2 - x1, cp->mIradius, cp->mIp + cp->mIradius);
