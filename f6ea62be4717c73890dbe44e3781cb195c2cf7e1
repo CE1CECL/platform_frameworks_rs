@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2bc632da_6e2ede6b",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_small_struct.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-04-13T23:30:50Z",
+      "side": 1,
+      "message": "Nit: Filename and class name are singular, string is plural.",
+      "range": {
+        "startLine": 30,
+        "startChar": 33,
+        "endLine": 30,
+        "endChar": 34
+      },
+      "revId": "f6ea62be4717c73890dbe44e3781cb195c2cf7e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bc632da_514907b0",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/small_struct.rs",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-04-13T23:30:50Z",
+      "side": 1,
+      "message": "Rather than having test() and set*() contain independent calculations for field values, I recommend two utility functions (one per structure type) to do the calculation.  E.g.,\n\n  void small_struct_val(int *i, long *l, int x, int y) {\n    *i \u003d gIntStart + y * gDimX + x;\n    *l \u003d gLongStart + y * gDimX + x;\n  }",
+      "revId": "f6ea62be4717c73890dbe44e3781cb195c2cf7e1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
