@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2bc632da_5f5bd3cc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-04-13T22:05:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2bc632da_59981330",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 16
+      },
+      "revId": "4fc8a82a1801b5df3821be2c292acb9fc476027f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2bc632da_3978b78e",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2016-04-13T20:11:26Z",
       "side": 1,
       "message": "Missing \"Bug: \". :)",
+      "revId": "4fc8a82a1801b5df3821be2c292acb9fc476027f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bc632da_7ff96fd8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-04-13T22:05:05Z",
+      "side": 1,
+      "message": "Done.  Although updates to buganizer happen even without the \"Bug:\" prefix.",
+      "parentUuid": "2bc632da_3978b78e",
       "revId": "4fc8a82a1801b5df3821be2c292acb9fc476027f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
