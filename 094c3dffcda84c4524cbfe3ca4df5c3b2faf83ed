@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2bc632da_da087180",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_small_struct.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-04-13T22:17:40Z",
+      "side": 1,
+      "message": "Unused",
+      "revId": "094c3dffcda84c4524cbfe3ca4df5c3b2faf83ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bc632da_fa3e0d0c",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_small_struct.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-04-13T22:17:40Z",
+      "side": 1,
+      "message": "This seems unused as well.",
+      "revId": "094c3dffcda84c4524cbfe3ca4df5c3b2faf83ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
