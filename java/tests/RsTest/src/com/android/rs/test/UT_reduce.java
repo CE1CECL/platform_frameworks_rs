@@ -121,11 +121,24 @@ public class UT_reduce extends UnitTest {
         return array;
     }
 
-    private float[] createInputArrayFloat(int len, int seed) {
-        Random rand = new Random(seed);
+    private float[] createInputArrayFloat(int len, Random rand) {
         float[] array = new float[len];
-        for (int i = 0; i < len; ++i)
-            array[i] = rand.nextFloat();
+        for (int i = 0; i < len; ++i) {
+            final float val = rand.nextFloat();
+            array[i] = rand.nextBoolean() ? val : -val;
+        }
+        return array;
+    }
+
+    private float[] createInputArrayFloat(int len, int seed) {
+        return createInputArrayFloat(len, new Random(seed));
+    }
+
+    private float[] createInputArrayFloatWithInfs(int len, int infs, int seed) {
+        Random rand = new Random(seed);
+        float[] array = createInputArrayFloat(len, rand);
+        for (int i = 0; i < infs; ++i)
+            array[rand.nextInt(len)] = (rand.nextBoolean() ? Float.POSITIVE_INFINITY : Float.NEGATIVE_INFINITY);
         return array;
     }
 
@@ -416,6 +429,72 @@ public class UT_reduce extends UnitTest {
                 javaRsltInc, rsRsltInc);
 
         return pass;
+    }
+
+    ///////////////////////////////////////////////////////////////////
+
+    private float findMinAbs(float[] input) {
+        float accum = input[0];
+        for (int idx = 1; idx < input.length; ++idx) {
+            final float val = input[idx];
+            if (Math.abs(val) < Math.abs(accum))
+                accum = val;
+        }
+        return accum;
+    }
+
+    static interface ReduceFindMinAbs {
+        float run(Allocation input);
+    };
+
+    private boolean findMinAbs(RenderScript RS, float[] inputArray, String testName, ReduceFindMinAbs reduction) {
+        final long javaTimeStart = java.lang.System.currentTimeMillis();
+        final float javaRslt = findMinAbs(inputArray);
+        final long javaTimeEnd = java.lang.System.currentTimeMillis();
+
+        final long rsTimeStart = java.lang.System.currentTimeMillis();
+
+        Allocation inputAllocation = Allocation.createSized(RS, Element.F32(RS), inputArray.length);
+
+        final long copyTimeStart = java.lang.System.currentTimeMillis();
+
+        inputAllocation.copyFrom(inputArray);
+
+        final long kernelTimeStart = java.lang.System.currentTimeMillis();
+        final float rsRslt = reduction.run(inputAllocation);
+        final long rsTimeEnd = java.lang.System.currentTimeMillis();
+
+        // Note that the Java and RenderScript algorithms are not
+        // guaranteed to find the same results -- but the results
+        // should have the same absolute value.
+
+        final boolean success =
+                result(testName,
+                        new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
+                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
+                        Math.abs(javaRslt), Math.abs(rsRslt));
+        inputAllocation.destroy();
+        return success;
+    }
+
+    private boolean findMinAbsBool(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
+        return findMinAbs(RS, createInputArrayFloat(size[0], seed), "findMinAbsBool",
+                (Allocation input) -> s.reduce_findMinAbsBool(input).get());
+    }
+
+    private boolean findMinAbsBoolInf(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
+        return findMinAbs(RS, createInputArrayFloatWithInfs(size[0], 1 + size[0]/1000, seed), "findMinAbsBoolInf",
+                (Allocation input) -> s.reduce_findMinAbsBool(input).get());
+    }
+
+    private boolean findMinAbsNaN(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
+        return findMinAbs(RS, createInputArrayFloat(size[0], seed), "findMinAbsNaN",
+                (Allocation input) -> s.reduce_findMinAbsNaN(input).get());
+    }
+
+    private boolean findMinAbsNaNInf(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
+        return findMinAbs(RS, createInputArrayFloatWithInfs(size[0], 1 + size[0]/1000, seed), "findMinAbsNaNInf",
+                (Allocation input) -> s.reduce_findMinAbsNaN(input).get());
     }
 
     ///////////////////////////////////////////////////////////////////
@@ -991,19 +1070,27 @@ public class UT_reduce extends UnitTest {
         new TestDescription("addint1D_array", this::addint1D_array, 0, new int[]{100000}, 20),
         new TestDescription("addint2D", this::addint2D, 1, new int[]{450, 225}, 20, 5),
         new TestDescription("addint3D", this::addint3D, 2, new int[]{37, 48, 49}, 20, 7),
-        new TestDescription("findMinAndMax", this::findMinAndMax, 3, new int[]{100000}, 20),
-        new TestDescription("findMinAndMax_array", this::findMinAndMax_array, 3, new int[]{100000}, 20),
-        new TestDescription("findMinMat2", this::findMinMat2, 4, new int[]{25000}, 17),
-        new TestDescription("findMinMat4", this::findMinMat4, 5, new int[]{10000}, 15),
-        new TestDescription("fz", this::fz, 6, new int[]{100000}, 20),
-        new TestDescription("fz_array", this::fz_array, 6, new int[]{100000}, 20),
-        new TestDescription("fz2", this::fz2, 7, new int[]{225, 450}, 20, 5),
-        new TestDescription("fz3", this::fz3, 8, new int[]{59, 48, 37}, 20, 7),
-        new TestDescription("histogram", this::histogram, 9, new int[]{100000}, 20),
-        new TestDescription("histogram_array", this::histogram_array, 9, new int[]{100000}, 20),
-        // might want to add: new TestDescription("mode", this::mode, 10, new int[]{100000}, 20),
-        new TestDescription("mode_array", this::mode_array, 10, new int[]{100000}, 20),
-        new TestDescription("sumgcd", this::sumgcd, 11, new int[]{1 << 16}, 20)
+
+        // Bool and NaN variants of the same test will use the same
+        // seed, in case results need to be compared.
+        new TestDescription("findMinAbsBool", this::findMinAbsBool, 3, new int[]{100000}, 20),
+        new TestDescription("findMinAbsNaN", this::findMinAbsNaN, 3, new int[]{100000}, 20),
+        new TestDescription("findMinAbsBoolInf", this::findMinAbsBoolInf, 4, new int[]{100000}, 20),
+        new TestDescription("findMinAbsNaNInf", this::findMinAbsNaNInf, 4, new int[]{100000}, 20),
+
+        new TestDescription("findMinAndMax", this::findMinAndMax, 5, new int[]{100000}, 20),
+        new TestDescription("findMinAndMax_array", this::findMinAndMax_array, 5, new int[]{100000}, 20),
+        new TestDescription("findMinMat2", this::findMinMat2, 6, new int[]{25000}, 17),
+        new TestDescription("findMinMat4", this::findMinMat4, 7, new int[]{10000}, 15),
+        new TestDescription("fz", this::fz, 8, new int[]{100000}, 20),
+        new TestDescription("fz_array", this::fz_array, 8, new int[]{100000}, 20),
+        new TestDescription("fz2", this::fz2, 9, new int[]{225, 450}, 20, 5),
+        new TestDescription("fz3", this::fz3, 10, new int[]{59, 48, 37}, 20, 7),
+        new TestDescription("histogram", this::histogram, 11, new int[]{100000}, 20),
+        new TestDescription("histogram_array", this::histogram_array, 11, new int[]{100000}, 20),
+        // might want to add: new TestDescription("mode", this::mode, 12, new int[]{100000}, 20),
+        new TestDescription("mode_array", this::mode_array, 12, new int[]{100000}, 20),
+        new TestDescription("sumgcd", this::sumgcd, 13, new int[]{1 << 16}, 20)
     };
 
     private boolean runCorrectnessQuick(RenderScript RS, ScriptC_reduce s) {
