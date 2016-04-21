@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e85340c8_b1dfb383",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-04-21T06:43:47Z",
+      "side": 1,
+      "message": "Generally we don\u0027t abbreviate short words like \"Result\". It might be better to change this to javaResult.",
+      "range": {
+        "startLine": 452,
+        "startChar": 20,
+        "endLine": 452,
+        "endChar": 28
+      },
+      "revId": "15bdcd2d05c21a1754e654c3fd81ac8bdbc7bf0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e85340c8_d1e4af57",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 464,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-04-21T06:43:47Z",
+      "side": 1,
+      "message": "rsResult",
+      "range": {
+        "startLine": 464,
+        "startChar": 20,
+        "endLine": 464,
+        "endChar": 26
+      },
+      "revId": "15bdcd2d05c21a1754e654c3fd81ac8bdbc7bf0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
