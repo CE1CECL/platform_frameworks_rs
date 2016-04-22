@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e85340c8_4d725674",
+        "filename": "cpu_ref/rsCpuIntrinsics_advsimd_Blur.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 1233,
+      "author": {
+        "id": 1034264
+      },
+      "writtenOn": "2016-04-22T02:34:53Z",
+      "side": 0,
+      "message": "Read beyond end of input was here.  The last read is done at the regular offset and reads a 16-byte column just like every other read.  If that read extended beyond the end of the image then it would update the data in the registers here.  Unfortunately, the original staggered loops, where data is clamped in a different iteration from where it\u0027s loaded (allowing simultaneous left-and-right clamping within the same chunk) didn\u0027t lend itself to a trivial fix.\n\nThe new code rewinds the pointer when it reaches the right edge, so the read is safe as long as the left edge is at least 16 bytes away.",
+      "revId": "18ca8ae8797d9b948a5bda0f1974e24ffdb2c339",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
