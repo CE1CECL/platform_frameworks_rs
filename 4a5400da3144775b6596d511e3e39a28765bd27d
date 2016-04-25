@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e85340c8_df6015ae",
+        "filename": "rsSignal.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-04-25T19:57:00Z",
+      "side": 0,
+      "message": "all i wanted to do was remove this, but i noticed that your log messages had the wrong function names, you were outputting integer errors where there are strings available, and the whole \u0027timeout\u0027 functionality is unused. (if you ever need it in future, pthread_cond_timedwait is the posix alternative.)",
+      "range": {
+        "startLine": 86,
+        "startChar": 0,
+        "endLine": 88,
+        "endChar": 5
+      },
+      "revId": "4a5400da3144775b6596d511e3e39a28765bd27d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e85340c8_7f5561cb",
+        "filename": "rsSignal.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-04-25T19:57:00Z",
+      "side": 0,
+      "message": "this can\u0027t happen with pthread_cond_wait, so i simplified this.",
+      "range": {
+        "startLine": 100,
+        "startChar": 0,
+        "endLine": 100,
+        "endChar": 34
+      },
+      "revId": "4a5400da3144775b6596d511e3e39a28765bd27d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e85340c8_ff495136",
+        "filename": "rsSignal.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2016-04-25T19:57:00Z",
+      "side": 0,
+      "message": "the only real question here is where you wanted to return failures. you don\u0027t for Signal::set, even though they\u0027re the same failures. if anything, you probably want to abort if any of these calls fail. there\u0027s no useful recovery (which is probably why the only caller doesn\u0027t check the return value).",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 111,
+        "endChar": 15
+      },
+      "revId": "4a5400da3144775b6596d511e3e39a28765bd27d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
