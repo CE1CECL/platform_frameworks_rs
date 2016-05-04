@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cd6bef2f_e618e066",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 188,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-05-04T18:06:34Z",
+      "side": 0,
+      "message": "Deleting this code is fine despite the memory pointed-to by *sc being smaller than sizeof(RsScriptCall).  The extra fields are never accessed, in particular, never written-to.",
+      "revId": "7f9621d3d8a16cea1020b0eee40538b217c06475",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
