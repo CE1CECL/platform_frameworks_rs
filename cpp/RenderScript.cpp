@@ -83,7 +83,7 @@ static bool loadSO(const char* filename, int targetApi) {
         return false;
     }
 
-    if (loadSymbols(handle, *RS::dispatch, targetApi) == false) {
+    if (loadSymbols(handle, *RS::dispatch, usingNative, targetApi) == false) {
         ALOGV("%s init failed!", filename);
         return false;
     }

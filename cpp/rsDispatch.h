@@ -186,7 +186,7 @@ struct dispatchTable {
     TypeGetNativeDataFnPtr TypeGetNativeData;
 };
 
-bool loadSymbols(void* handle, dispatchTable& dispatchTab, int device_api = 0);
+bool loadSymbols(void* handle, dispatchTable& dispatchTab, bool useNative, int device_api = 0);
 
 // USAGE_IO for RS Support lib
 typedef void (*sAllocationSetSurfaceFnPtr) (JNIEnv *, jobject, RsContext, RsAllocation, RsNativeWindow, dispatchTable);

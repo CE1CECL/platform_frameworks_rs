@@ -24,11 +24,11 @@
 #define REDUCE_API_LEVEL INT_MAX
 #define REDUCE_NEW_API_LEVEL 24
 
-bool loadSymbols(void* handle, dispatchTable& dispatchTab, int targetApiLevel) {
+bool loadSymbols(void* handle, dispatchTable& dispatchTab, bool useNative, int targetApiLevel) {
 #ifdef __LP64__
-    // Function to set the native lib path for 64bit compat lib.
+    // Function to set the native lib path, ONLY for 64bit compat lib.
     dispatchTab.SetNativeLibDir = (SetNativeLibDirFnPtr)dlsym(handle, "rsaContextSetNativeLibDir");
-    if (dispatchTab.SetNativeLibDir == nullptr) {
+    if (!useNative && dispatchTab.SetNativeLibDir == nullptr) {
         LOG_ERR("Couldn't initialize dispatchTab.SetNativeLibDir");
         return false;
     }
