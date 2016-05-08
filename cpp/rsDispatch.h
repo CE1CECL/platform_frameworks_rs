@@ -186,7 +186,17 @@ struct dispatchTable {
     TypeGetNativeDataFnPtr TypeGetNativeData;
 };
 
-bool loadSymbols(void* handle, dispatchTable& dispatchTab, int device_api = 0);
+/*
+ * Assign addresses of the symbols of the dispatchTable from the given handle.
+ * Return true if all symbols under the desired API level are assigned.
+ *
+ * handle          The handle to a dlopened lib.
+ * dispatchTab     Dispatch table to be loaded.
+ * useNative       Whether the handle is from native RenderScript runtime
+ *                 or the compat lib runtime.
+ * targetApiLevel  The desired API level for RenderScript Java/C++ API.
+ */
+bool loadSymbols(void* handle, dispatchTable& dispatchTab, bool useNative, int targetApiLevel = 0);
 
 // USAGE_IO for RS Support lib
 typedef void (*sAllocationSetSurfaceFnPtr) (JNIEnv *, jobject, RsContext, RsAllocation, RsNativeWindow, dispatchTable);
