@@ -76,15 +76,20 @@ bool RS::init(const char * name, uint32_t flags) {
 
 // This will only open API 19+ libRS, because that's when
 // we changed libRS to extern "C" entry points.
-static bool loadSO(const char* filename, int targetApi) {
-    void* handle = dlopen(filename, RTLD_LAZY | RTLD_LOCAL);
+static bool loadSO(bool useNative, int targetApi) {
+    void* handle = nullptr;
+    if (useNative) {
+        handle = dlopen("libRS.so", RTLD_LAZY | RTLD_LOCAL);
+    } else {
+        handle = dlopen("libRSSupport.so", RTLD_LAZY | RTLD_LOCAL);
+    }
     if (handle == nullptr) {
-        ALOGV("couldn't dlopen %s, %s", filename, dlerror());
+        ALOGE("couldn't dlopen %s", dlerror());
         return false;
     }
 
-    if (loadSymbols(handle, *RS::dispatch, targetApi) == false) {
-        ALOGV("%s init failed!", filename);
+    if (loadSymbols(handle, *RS::dispatch, useNative, targetApi) == false) {
+        ALOGE("Dispatch table init failed!");
         return false;
     }
     return true;
@@ -114,10 +119,10 @@ bool RS::initDispatch(int targetApi) {
     // Attempt to load libRS, load libRSSupport on failure.
     // If property is set, proceed directly to libRSSupport.
     if (getProp("debug.rs.forcecompat") == 0) {
-        usingNative = loadSO("libRS.so", targetApi);
+        usingNative = loadSO(true, targetApi);
     }
     if (usingNative == false) {
-        if (loadSO("libRSSupport.so", targetApi) == false) {
+        if (loadSO(false, targetApi) == false) {
             ALOGE("Failed to load libRS.so and libRSSupport.so");
             goto error;
         }
