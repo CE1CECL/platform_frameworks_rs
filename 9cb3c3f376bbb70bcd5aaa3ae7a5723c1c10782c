@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "92e3d849_8fc6b3aa",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-05-11T18:40:21Z",
+      "side": 1,
+      "message": "It would be better to have\n\nconst char* name \u003d useNative ? \"...\" : \" ...\"\n\nand just one dlopen() call.",
+      "range": {
+        "startLine": 82,
+        "startChar": 15,
+        "endLine": 82,
+        "endChar": 16
+      },
+      "revId": "9cb3c3f376bbb70bcd5aaa3ae7a5723c1c10782c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "92e3d849_af0297a3",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-05-11T18:40:21Z",
+      "side": 1,
+      "message": "The comment and the name are confusing.  We\u0027re doing the test for !useNative irrelevant of whether it\u0027s 64 bit or not.",
+      "range": {
+        "startLine": 29,
+        "startChar": 44,
+        "endLine": 29,
+        "endChar": 70
+      },
+      "revId": "9cb3c3f376bbb70bcd5aaa3ae7a5723c1c10782c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "92e3d849_4f566bbd",
+        "filename": "cpp/rsDispatch.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-05-11T18:40:21Z",
+      "side": 1,
+      "message": "We should add a comment to explain what this function does and what the parameters mean.",
+      "revId": "9cb3c3f376bbb70bcd5aaa3ae7a5723c1c10782c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
