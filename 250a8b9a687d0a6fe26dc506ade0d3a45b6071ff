@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f247b43c_75da5a26",
+        "filename": "driver/rsdRuntimeStubs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-05-11T23:06:35Z",
+      "side": 1,
+      "message": "Do we also need to add /*NOLINT*/ here?",
+      "range": {
+        "startLine": 530,
+        "startChar": 98,
+        "endLine": 530,
+        "endChar": 99
+      },
+      "revId": "250a8b9a687d0a6fe26dc506ade0d3a45b6071ff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
