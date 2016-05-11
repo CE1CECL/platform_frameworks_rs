@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "92e3d849_b27cc0a4",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-05-11T19:11:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92e3d849_8fc6b3aa",
+      "range": {
+        "startLine": 82,
+        "startChar": 15,
+        "endLine": 82,
+        "endChar": 16
+      },
+      "revId": "9cb3c3f376bbb70bcd5aaa3ae7a5723c1c10782c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "92e3d849_af0297a3",
         "filename": "cpp/rsDispatch.cpp",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "92e3d849_723a3824",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-05-11T19:11:34Z",
+      "side": 1,
+      "message": "The test for !useNative is not just for 64bit, but the whole block is under \"#ifdef __LP64__\".",
+      "parentUuid": "92e3d849_af0297a3",
+      "range": {
+        "startLine": 29,
+        "startChar": 44,
+        "endLine": 29,
+        "endChar": 70
+      },
+      "revId": "9cb3c3f376bbb70bcd5aaa3ae7a5723c1c10782c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "92e3d849_4f566bbd",
         "filename": "cpp/rsDispatch.h",
         "patchSetId": 3
@@ -59,6 +107,24 @@
       "writtenOn": "2016-05-11T18:40:21Z",
       "side": 1,
       "message": "We should add a comment to explain what this function does and what the parameters mean.",
+      "revId": "9cb3c3f376bbb70bcd5aaa3ae7a5723c1c10782c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "92e3d849_12480c7c",
+        "filename": "cpp/rsDispatch.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-05-11T19:11:34Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92e3d849_4f566bbd",
       "revId": "9cb3c3f376bbb70bcd5aaa3ae7a5723c1c10782c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
