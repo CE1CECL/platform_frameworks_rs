@@ -22,6 +22,30 @@
       "revId": "b9b6366fd0188be38161a54d4e8ead0161dbb008",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f247b43c_18eea2d2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-05-12T21:37:08Z",
+      "side": 1,
+      "message": "Correction - we need the \u0027half\u0027 CPU feature for hardware conversion.  This feature is an extension to NEON and/or VFP.  So, NEON in itself doesn\u0027t guarantee hardware conversion.",
+      "parentUuid": "f247b43c_3d6fd01e",
+      "range": {
+        "startLine": 10,
+        "startChar": 1,
+        "endLine": 10,
+        "endChar": 33
+      },
+      "revId": "b9b6366fd0188be38161a54d4e8ead0161dbb008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
