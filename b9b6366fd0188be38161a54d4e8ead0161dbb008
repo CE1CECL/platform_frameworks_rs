@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f247b43c_3d6fd01e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-05-12T20:57:10Z",
+      "side": 1,
+      "message": "To expand further, f16 in compat mode will be slower than native.  bcc_compat should not enable ARM NEON flags because not all devices targeted by the support library have NEON.  Without NEON, f16 conversions will use the (extremely slow) software implementations in compiler-rt.\n\nConsidering the bad performance, we should not expose f16 in the support lib (by adding Element.{F16,F16_2,...}.",
+      "range": {
+        "startLine": 10,
+        "startChar": 1,
+        "endLine": 10,
+        "endChar": 33
+      },
+      "revId": "b9b6366fd0188be38161a54d4e8ead0161dbb008",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
