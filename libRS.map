@@ -84,7 +84,6 @@ libRS {
     rsScriptForEachMulti;
     rsScriptGetVarV;
     rsScriptGroup2Create;
-    rsScriptGroup2Create;
     rsScriptGroupCreate;
     rsScriptGroupExecute;
     rsScriptGroupSetInput;
@@ -94,7 +93,6 @@ libRS {
     rsScriptInvokeIDCreate;
     rsScriptInvokeV;
     rsScriptKernelIDCreate;
-    rsScriptReduce;
     rsScriptReduceNew;
     rsScriptSetTimeZone;
     rsScriptSetVarD;
