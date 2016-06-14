@@ -34,6 +34,24 @@
       "revId": "428dda4946cc904ab44933c8404e1a8b929a03d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "34f301ec_4f07ed0e",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1010334
+      },
+      "writtenOn": "2016-06-14T23:38:04Z",
+      "side": 1,
+      "message": "ATRACE_NAME creates a local that starts tracing immediately, and stops in its destructor. Pulling it into the conditional\u0027s scope would prevent it from tracing the rest of this method.",
+      "parentUuid": "34f301ec_ef20e1a8",
+      "revId": "428dda4946cc904ab44933c8404e1a8b929a03d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
