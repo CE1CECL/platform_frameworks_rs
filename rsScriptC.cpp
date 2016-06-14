@@ -192,12 +192,11 @@ void ScriptC::runForEach(Context *rsc,
     // Trace this function call.
     // To avoid overhead we only build the string if tracing is actually
     // enabled.
-    String8 *AString = NULL;
+    String8 AString;
     const char *String = "";
     if (ATRACE_ENABLED()) {
-        AString = new String8("runForEach_");
-        AString->append(mHal.info.exportedForeachFuncList[slot].first);
-        String = AString->string();
+        AString = String8::format("runForEach slot[%u]", slot);
+        String = AString.string();
     }
     ATRACE_NAME(String);
     (void)String;
@@ -223,10 +222,6 @@ void ScriptC::runForEach(Context *rsc,
     } else {
         rsc->setError(RS_ERROR_FATAL_DRIVER,
                       "Driver support for multi-input not present");
-    }
-
-    if (AString) {
-        delete AString;
     }
 }
 
