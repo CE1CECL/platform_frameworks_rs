@@ -52,6 +52,24 @@
       "revId": "428dda4946cc904ab44933c8404e1a8b929a03d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "34f301ec_af4d3959",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-06-14T23:39:27Z",
+      "side": 1,
+      "message": "Doh, I should have recognized the pattern. Thanks for confirming that this is the proper idiomatic version of the code.",
+      "parentUuid": "34f301ec_4f07ed0e",
+      "revId": "428dda4946cc904ab44933c8404e1a8b929a03d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
