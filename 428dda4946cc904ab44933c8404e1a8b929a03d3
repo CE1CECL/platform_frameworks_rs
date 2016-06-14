@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "34f301ec_0fb0c5a0",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-06-14T23:31:41Z",
+      "side": 1,
+      "message": "nit: this can go inside the conditional.",
+      "revId": "428dda4946cc904ab44933c8404e1a8b929a03d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
