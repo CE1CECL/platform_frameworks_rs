@@ -16,6 +16,24 @@
       "revId": "428dda4946cc904ab44933c8404e1a8b929a03d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "34f301ec_ef20e1a8",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-06-14T23:36:02Z",
+      "side": 1,
+      "message": "I asked in the bug, but I am not sure why ATRACE_NAME() is outside the conditional. In the current code, I need AString to outlive the conditional block because String is just a pointer into the AString object.",
+      "parentUuid": "34f301ec_0fb0c5a0",
+      "revId": "428dda4946cc904ab44933c8404e1a8b929a03d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
