@@ -17,7 +17,7 @@ LOCAL_RENDERSCRIPT_FLAGS := -g -O0 -target-api 0
 LOCAL_CPP_FEATURES += exceptions
 
 LOCAL_SHARED_LIBRARIES := libdl liblog
-LOCAL_STATIC_LIBRARIES := libRScpp_static libcompiler_rt
+LOCAL_STATIC_LIBRARIES := libRScpp_static
 
 LOCAL_SDK_VERSION := 23
 LOCAL_NDK_STL_VARIANT := c++_static
