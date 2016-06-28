@@ -16,6 +16,24 @@
       "revId": "3e647a63cb9b9a70d967643d86c711b530fb4e73",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "205c9f35_d68f6a90",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-06-28T00:05:12Z",
+      "side": 0,
+      "message": "The problem is that after being pushed into the vector, the c string will be used later in line 401.",
+      "parentUuid": "205c9f35_36a00608",
+      "revId": "3e647a63cb9b9a70d967643d86c711b530fb4e73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
