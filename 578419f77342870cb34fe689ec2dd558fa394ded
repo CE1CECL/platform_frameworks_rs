@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "205c9f35_81408e27",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-06-28T00:36:55Z",
+      "side": 1,
+      "message": "This was a safe usage here.  I can\u0027t help but wonder why Batch does not use std::string and accept a const \u0026 for input.",
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "205c9f35_2168c29d",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-06-28T00:36:55Z",
+      "side": 1,
+      "message": "This was a safe usage here.",
+      "range": {
+        "startLine": 201,
+        "startChar": 16,
+        "endLine": 201,
+        "endChar": 22
+      },
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
