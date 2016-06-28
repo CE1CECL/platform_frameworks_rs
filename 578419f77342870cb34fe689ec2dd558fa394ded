@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "80bb8b9f_10fc0c0d",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-06-28T19:22:55Z",
+      "side": 1,
+      "message": "Why avoid STL in headers?",
+      "parentUuid": "80bb8b9f_4ad09308",
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "205c9f35_2168c29d",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -72,6 +90,30 @@
       "side": 1,
       "message": "I have not checked ATRACE implementation, so I am not sure if the callee saves the pointer at all.",
       "parentUuid": "205c9f35_2168c29d",
+      "range": {
+        "startLine": 201,
+        "startChar": 16,
+        "endLine": 201,
+        "endChar": 22
+      },
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "80bb8b9f_f0029801",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2016-06-28T19:22:55Z",
+      "side": 1,
+      "message": "I\u0027m certain it does not.  No macros should capture a pointer.",
+      "parentUuid": "80bb8b9f_4af97386",
       "range": {
         "startLine": 201,
         "startChar": 16,
