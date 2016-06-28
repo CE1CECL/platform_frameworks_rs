@@ -45,6 +45,23 @@
       "revId": "5bf2b229ad144abe25f97157c90a83add6ca18bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "80bb8b9f_5168439e",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-06-28T23:29:11Z",
+      "side": 1,
+      "message": "Never mind my previous question. \nIf these are initialized to be one of the input values, the issue would not exist.",
+      "revId": "5bf2b229ad144abe25f97157c90a83add6ca18bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
