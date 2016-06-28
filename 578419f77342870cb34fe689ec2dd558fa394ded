@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "80bb8b9f_4ad09308",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-06-28T17:09:57Z",
+      "side": 1,
+      "message": "This one was since we were making a dup of the string in the callee.\nWe are avoiding STL references in header files, therefore no string.",
+      "parentUuid": "205c9f35_81408e27",
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "205c9f35_2168c29d",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -30,6 +48,30 @@
       "writtenOn": "2016-06-28T00:36:55Z",
       "side": 1,
       "message": "This was a safe usage here.",
+      "range": {
+        "startLine": 201,
+        "startChar": 16,
+        "endLine": 201,
+        "endChar": 22
+      },
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "80bb8b9f_4af97386",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-06-28T17:09:57Z",
+      "side": 1,
+      "message": "I have not checked ATRACE implementation, so I am not sure if the callee saves the pointer at all.",
+      "parentUuid": "205c9f35_2168c29d",
       "range": {
         "startLine": 201,
         "startChar": 16,
