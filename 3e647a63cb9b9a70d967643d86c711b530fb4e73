@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "205c9f35_36a00608",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1096713
+      },
+      "writtenOn": "2016-06-28T00:01:38Z",
+      "side": 0,
+      "message": "I believe this is actually safe.  The temporary object will retain its lifetime throughout this entire statement.\n\nHaving said that, I don\u0027t oppose a change like this.",
+      "revId": "3e647a63cb9b9a70d967643d86c711b530fb4e73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
