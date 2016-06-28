@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "80bb8b9f_9028fc74",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-06-28T19:25:39Z",
+      "side": 1,
+      "message": "Because different versions of STL used by vendors have caused issues while bringing up drivers in the past.",
+      "parentUuid": "80bb8b9f_10fc0c0d",
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "205c9f35_2168c29d",
         "filename": "rsScriptC.cpp",
         "patchSetId": 2
@@ -114,6 +132,30 @@
       "side": 1,
       "message": "I\u0027m certain it does not.  No macros should capture a pointer.",
       "parentUuid": "80bb8b9f_4af97386",
+      "range": {
+        "startLine": 201,
+        "startChar": 16,
+        "endLine": 201,
+        "endChar": 22
+      },
+      "revId": "578419f77342870cb34fe689ec2dd558fa394ded",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "80bb8b9f_304fd055",
+        "filename": "rsScriptC.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-06-28T19:25:39Z",
+      "side": 1,
+      "message": "It probably does not. It does call a function. I haven\u0027t dug deeper.",
+      "parentUuid": "80bb8b9f_f0029801",
       "range": {
         "startLine": 201,
         "startChar": 16,
