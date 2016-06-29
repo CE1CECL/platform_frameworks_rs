@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "00c95b79_fcca414e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-06-29T17:21:39Z",
+      "side": 1,
+      "message": "Thanks.",
+      "parentUuid": "80bb8b9f_31510f23",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 2
+      },
+      "revId": "5bf2b229ad144abe25f97157c90a83add6ca18bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "80bb8b9f_b112df59",
         "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/reduce.rs",
         "patchSetId": 2
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "00c95b79_7c355139",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/reduce.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-06-29T17:21:39Z",
+      "side": 1,
+      "message": "I prefer them for readability.",
+      "parentUuid": "80bb8b9f_b112df59",
+      "range": {
+        "startLine": 52,
+        "startChar": 6,
+        "endLine": 52,
+        "endChar": 7
+      },
+      "revId": "5bf2b229ad144abe25f97157c90a83add6ca18bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "80bb8b9f_5168439e",
         "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
         "patchSetId": 2
@@ -59,6 +107,24 @@
       "writtenOn": "2016-06-28T23:29:11Z",
       "side": 1,
       "message": "Never mind my previous question. \nIf these are initialized to be one of the input values, the issue would not exist.",
+      "revId": "5bf2b229ad144abe25f97157c90a83add6ca18bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "00c95b79_1c261d18",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-06-29T17:21:39Z",
+      "side": 1,
+      "message": "Correct.  Unfortunately, that\u0027s not possible in the general reduction model -- for example, input and accumulator need not have the same type, or there might be multiple inputs.",
+      "parentUuid": "80bb8b9f_5168439e",
       "revId": "5bf2b229ad144abe25f97157c90a83add6ca18bb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
