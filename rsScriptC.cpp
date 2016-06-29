@@ -197,8 +197,7 @@ void ScriptC::runForEach(Context *rsc,
     if (ATRACE_ENABLED()) {
         ss << "runForEach slot[" << slot << "]";
     }
-    std::string msgStr(ss.str());
-    ATRACE_NAME(msgStr.c_str());
+    ATRACE_NAME(ss.str().c_str());
 
     if (mRSC->hadFatalError()) return;
 
