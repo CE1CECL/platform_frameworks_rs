@@ -168,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "bde99ad1_5937c489",
+        "filename": "java/tests/RSTest_CompatLib/src/com/android/rs/test/reduce.rs",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-07-06T16:43:08Z",
+      "side": 1,
+      "message": "Sure, but this is a one-liner. If you remove the parens here, I expect the lines to wrap for clarity (i.e. break after the ||).",
+      "parentUuid": "bde99ad1_d9491421",
+      "range": {
+        "startLine": 52,
+        "startChar": 6,
+        "endLine": 52,
+        "endChar": 7
+      },
+      "revId": "5bf2b229ad144abe25f97157c90a83add6ca18bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "80bb8b9f_5168439e",
         "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
         "patchSetId": 2
