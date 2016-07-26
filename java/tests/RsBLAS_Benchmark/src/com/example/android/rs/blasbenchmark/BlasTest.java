@@ -24,13 +24,13 @@ import com.example.android.rs.blasbenchmark.BlasTestList.TestName;
 import com.example.android.rs.blasbenchmark.BlasTestRunner;
 
 import android.test.ActivityInstrumentationTestCase2;
-import android.test.suitebuilder.annotation.LargeTest;
+import android.test.suitebuilder.annotation.MediumTest;
 
 /**
  * BLAS benchmark test.
  * To run the test, please use command
  *
- * adb shell am instrument -e iteration <n> -w com.example.android.rs.blasbenchmark/.BlasTestRunner
+ * adb shell am instrument -w com.example.android.rs.blasbenchmark/android.support.test.runner.AndroidJUnitRunner
  *
  */
 public class BlasTest extends ActivityInstrumentationTestCase2<BlasBenchmark> {
@@ -152,5 +152,33 @@ public class BlasTest extends ActivityInstrumentationTestCase2<BlasBenchmark> {
     public void testBNNMLarge() {
         TestAction ta = new TestAction(TestName.BNNM_LARGE);
         runTest(ta, TestName.BNNM_LARGE.name());
+    }
+
+    // Test case 6: SGEMM GoogLeNet Test
+    @LargeTest
+    public void testSGEMMGoogLeNet() {
+        TestAction ta = new TestAction(TestName.SGEMM_GoogLeNet);
+        runTest(ta, TestName.SGEMM_GoogLeNet.name());
+    }
+
+    // Test case 7: 8Bit GEMM GoogLeNet Test
+    @LargeTest
+    public void testBNNMGoogLeNet() {
+        TestAction ta = new TestAction(TestName.BNNM_GoogLeNet);
+        runTest(ta, TestName.BNNM_GoogLeNet.name());
+    }
+
+    // Test case 8: SGEMM GoogLeNet Test Padded
+    @LargeTest
+    public void testSGEMMGoogLeNetPadded() {
+        TestAction ta = new TestAction(TestName.SGEMM_GoogLeNet_Padded);
+        runTest(ta, TestName.SGEMM_GoogLeNet_Padded.name());
+    }
+
+    // Test case 9: 8Bit GEMM GoogLeNet Test Padded
+    @LargeTest
+    public void testBNNMGoogLeNetPadded() {
+        TestAction ta = new TestAction(TestName.BNNM_GoogLeNet_Padded);
+        runTest(ta, TestName.BNNM_GoogLeNet_Padded.name());
     }
 }
