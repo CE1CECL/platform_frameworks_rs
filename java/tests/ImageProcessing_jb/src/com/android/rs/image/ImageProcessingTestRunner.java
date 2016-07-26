@@ -16,7 +16,6 @@
 
 package com.android.rs.imagejb;
 
-import com.android.rs.imagejb.ImageProcessingTest;
 import android.os.Bundle;
 import android.test.InstrumentationTestRunner;
 import android.test.InstrumentationTestSuite;
