@@ -111,7 +111,7 @@ public class ImageProcessingTest extends ActivityInstrumentationTestCase2<ImageP
         // post result to INSTRUMENTATION_STATUS
         Bundle results = new Bundle();
         results.putString(TEST_NAME, testName);
-        results.putFloat(BENCHMARK, avgResult);
+        results.putFloat(testName + "_avg", avgResult);
         getInstrumentation().sendStatus(Activity.RESULT_OK, results);
     }
 
