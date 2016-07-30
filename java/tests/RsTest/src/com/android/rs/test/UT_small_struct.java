@@ -17,8 +17,9 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
-import android.renderscript.*;
+import android.renderscript.Allocation;
+import android.renderscript.RenderScript;
+import android.renderscript.Type;
 
 public class UT_small_struct extends UnitTest {
     private Allocation A;
@@ -26,7 +27,7 @@ public class UT_small_struct extends UnitTest {
     private static final int dimX = 3;
     private static final int dimY = 2;
 
-    protected UT_small_struct(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_small_struct(RSTestCore rstc, Context ctx) {
         super(rstc, "Small Structs", ctx);
     }
 
