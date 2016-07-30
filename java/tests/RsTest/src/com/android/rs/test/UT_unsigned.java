@@ -17,15 +17,12 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
-import android.renderscript.*;
+import android.renderscript.RenderScript;
 
 public class UT_unsigned extends UnitTest {
-    private Resources mRes;
 
-    protected UT_unsigned(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_unsigned(RSTestCore rstc, Context ctx) {
         super(rstc, "Unsigned", ctx);
-        mRes = res;
     }
 
     private boolean initializeGlobals(ScriptC_unsigned s) {
@@ -33,7 +30,7 @@ public class UT_unsigned extends UnitTest {
         if (pUC != 5) {
             return false;
         }
-        s.set_uc((short)129);
+        s.set_uc((short) 129);
 
         long pUI = s.get_ui();
         if (pUI != 37) {

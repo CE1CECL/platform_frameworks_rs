@@ -17,15 +17,15 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
-import android.renderscript.*;
+import android.renderscript.Allocation;
+import android.renderscript.Element;
+import android.renderscript.RenderScript;
+import android.renderscript.Type;
 
 public class UT_alloc extends UnitTest {
-    private Resources mRes;
 
-    protected UT_alloc(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_alloc(RSTestCore rstc, Context ctx) {
         super(rstc, "Alloc", ctx);
-        mRes = res;
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_alloc s) {
