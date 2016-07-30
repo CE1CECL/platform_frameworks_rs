@@ -17,17 +17,15 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
 import android.renderscript.*;
 import android.util.Log;
+
 import java.util.Arrays;
 
 public class UT_bug_char extends UnitTest {
-    private Resources mRes;
 
-    protected UT_bug_char(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_bug_char(RSTestCore rstc, Context ctx) {
         super(rstc, "Bug Char", ctx);
-        mRes = res;
     }
 
     // packing functions
@@ -49,12 +47,12 @@ public class UT_bug_char extends UnitTest {
     }
 
     private void initializeValues(ScriptC_bug_char s) {
-        byte rand_sc1_0 = (byte)7;
+        byte rand_sc1_0 = (byte) 7;
         byte[] rand_sc2_0 = new byte[2];
         rand_sc2_0[0] = 11;
         rand_sc2_0[1] = 21;
         Log.i("bug_char", "Generated sc2_0 to " + Arrays.toString(rand_sc2_0));
-        byte rand_sc1_1 = (byte)10;
+        byte rand_sc1_1 = (byte) 10;
         byte[] rand_sc2_1 = new byte[2];
         rand_sc2_1[0] = 13;
         rand_sc2_1[1] = 15;
