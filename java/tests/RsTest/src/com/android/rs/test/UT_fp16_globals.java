@@ -17,8 +17,10 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
-import android.renderscript.*;
+import android.renderscript.RenderScript;
+import android.renderscript.Short2;
+import android.renderscript.Short3;
+import android.renderscript.Short4;
 
 public class UT_fp16_globals extends UnitTest {
     private static final short mHalfConst0 = (short) 0x4900; // 10.f
@@ -26,7 +28,7 @@ public class UT_fp16_globals extends UnitTest {
     private static final short mHalfConst2 = (short) 0xca00; // -12.f
     private static final short mHalfConst3 = (short) 0xca80; // -13.f
 
-    protected UT_fp16_globals(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_fp16_globals(RSTestCore rstc, Context ctx) {
         super(rstc, "Fp16 Globals", ctx);
     }
 
