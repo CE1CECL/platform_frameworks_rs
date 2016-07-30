@@ -17,13 +17,9 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
-import android.renderscript.*;
-
-import java.lang.reflect.Method;
+import android.renderscript.RenderScript;
 
 public class UT_single_source_alloc extends UnitTest {
-    private Resources mRes;
     private int dimX = 3;
     private int dimY = 4;
     private int dimZ = 5;
@@ -33,15 +29,14 @@ public class UT_single_source_alloc extends UnitTest {
     // order
     private int rsDataTypes[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11};
 
-    protected UT_single_source_alloc(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_single_source_alloc(RSTestCore rstc, Context ctx) {
         super(rstc, "SingleSourceAllocation", ctx);
-        mRes = res;
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_single_source_alloc s, int nDims) {
         s.set_gDimX(dimX);
-        s.set_gDimY(nDims > 1? dimY: 0);
-        s.set_gDimZ(nDims > 2? dimZ: 0);
+        s.set_gDimY(nDims > 1 ? dimY : 0);
+        s.set_gDimZ(nDims > 2 ? dimZ : 0);
         s.set_gStart(start);
 
         return;
@@ -54,9 +49,9 @@ public class UT_single_source_alloc extends UnitTest {
 
         // Test 1-D, 2-D and 3-D Allocations of basic RenderScript types by creating Allocations and
         // invoking a kernel on them.
-        for (int dataType: rsDataTypes) {
-            for (int vecSize = 1; vecSize <= 4; vecSize ++) {
-                for (int nDims = 1; nDims <= 3; nDims ++) {
+        for (int dataType : rsDataTypes) {
+            for (int vecSize = 1; vecSize <= 4; vecSize++) {
+                for (int nDims = 1; nDims <= 3; nDims++) {
                     initializeGlobals(pRS, s, nDims);
                     s.invoke_CreateAndTestAlloc(dataType, vecSize);
                 }

@@ -23,20 +23,27 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
-import android.renderscript.*;
+import android.renderscript.Allocation;
+import android.renderscript.Element;
+import android.renderscript.Float2;
+import android.renderscript.Int2;
+import android.renderscript.Int3;
+import android.renderscript.RenderScript;
+import android.renderscript.ScriptIntrinsicHistogram;
+import android.renderscript.Type;
 import android.util.Log;
-import java.lang.Float;
-import java.lang.Math;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Random;
-import static junit.framework.Assert.*;
+
+import static junit.framework.Assert.assertEquals;
+import static junit.framework.Assert.assertTrue;
 
 public class UT_reduce extends UnitTest {
     private static final String TAG = "reduce";
 
-    protected UT_reduce(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_reduce(RSTestCore rstc, Context ctx) {
         super(rstc, "reduce", ctx);
     }
 
@@ -71,18 +78,35 @@ public class UT_reduce extends UnitTest {
         private long inputBytes = -1;
         private long inputCells = -1;
 
-        public long javaTime() { return javaEnd - javaStart; }
-        public long rsTime() { return rsEnd - rsStart; }
-        public long kernelTime() { return rsEnd - kernelStart; }
-        public long overheadTime() { return kernelStart - rsStart; }
-        public long allocationTime() { return copyStart - rsStart; }
-        public long copyTime() { return kernelStart - copyStart; }
+        public long javaTime() {
+            return javaEnd - javaStart;
+        }
+
+        public long rsTime() {
+            return rsEnd - rsStart;
+        }
+
+        public long kernelTime() {
+            return rsEnd - kernelStart;
+        }
+
+        public long overheadTime() {
+            return kernelStart - rsStart;
+        }
+
+        public long allocationTime() {
+            return copyStart - rsStart;
+        }
+
+        public long copyTime() {
+            return kernelStart - copyStart;
+        }
 
         public static String string(long myJavaStart, long myJavaEnd, long myRsStart,
                                     long myCopyStart, long myKernelStart, long myRsEnd,
                                     Allocation... myInputs) {
             return (new timing(myJavaStart, myJavaEnd, myRsStart,
-                               myCopyStart, myKernelStart, myRsEnd, myInputs)).string();
+                    myCopyStart, myKernelStart, myRsEnd, myInputs)).string();
         }
 
         public static String string(long myInputCells) {
@@ -93,8 +117,8 @@ public class UT_reduce extends UnitTest {
             String result;
             if (javaStart >= 0) {
                 result = "(java " + javaTime() + "ms, rs " + rsTime() + "ms = overhead " +
-                         overheadTime() + "ms (alloc " + allocationTime() + "ms + copy " +
-                         copyTime() + "ms) + kernel+get() " + kernelTime() + "ms)";
+                        overheadTime() + "ms (alloc " + allocationTime() + "ms + copy " +
+                        copyTime() + "ms) + kernel+get() " + kernelTime() + "ms)";
                 if (inputCells > 0)
                     result += " ";
             } else {
@@ -110,10 +134,13 @@ public class UT_reduce extends UnitTest {
         }
 
         private static java.text.DecimalFormat fmt;
+
         static {
             fmt = new java.text.DecimalFormat("###,###");
         }
-    };
+    }
+
+    ;
 
     private byte[] createInputArrayByte(int len, int seed) {
         byte[] array = new byte[len];
@@ -121,24 +148,11 @@ public class UT_reduce extends UnitTest {
         return array;
     }
 
-    private float[] createInputArrayFloat(int len, Random rand) {
-        float[] array = new float[len];
-        for (int i = 0; i < len; ++i) {
-            final float val = rand.nextFloat();
-            array[i] = rand.nextBoolean() ? val : -val;
-        }
-        return array;
-    }
-
     private float[] createInputArrayFloat(int len, int seed) {
-        return createInputArrayFloat(len, new Random(seed));
-    }
-
-    private float[] createInputArrayFloatWithInfs(int len, int infs, int seed) {
         Random rand = new Random(seed);
-        float[] array = createInputArrayFloat(len, rand);
-        for (int i = 0; i < infs; ++i)
-            array[rand.nextInt(len)] = (rand.nextBoolean() ? Float.POSITIVE_INFINITY : Float.NEGATIVE_INFINITY);
+        float[] array = new float[len];
+        for (int i = 0; i < len; ++i)
+            array[i] = rand.nextFloat();
         return array;
     }
 
@@ -168,26 +182,26 @@ public class UT_reduce extends UnitTest {
     }
 
     private <T extends Number> boolean result(String testName, final timing t,
-                                              T javaResult, T rsResult) {
-        final boolean success = javaResult.equals(rsResult);
+                                              T javaRslt, T rsRslt) {
+        final boolean success = javaRslt.equals(rsRslt);
         String status = (success ? "PASSED" : "FAILED");
         if (success && (t != null))
             status += " " + t.string();
-        Log.i(TAG, testName + ": java " + javaResult + ", rs " + rsResult + ": " + status);
+        Log.i(TAG, testName + ": java " + javaRslt + ", rs " + rsRslt + ": " + status);
         return success;
     }
 
     private boolean result(String testName, final timing t,
-                           final float[] javaResult, final float[] rsResult) {
-        if (javaResult.length != rsResult.length) {
-            Log.i(TAG, testName + ": java length " + javaResult.length +
-                       ", rs length " + rsResult.length + ": FAILED");
+                           final float[] javaRslt, final float[] rsRslt) {
+        if (javaRslt.length != rsRslt.length) {
+            Log.i(TAG, testName + ": java length " + javaRslt.length +
+                    ", rs length " + rsRslt.length + ": FAILED");
             return false;
         }
-        for (int i = 0; i < javaResult.length; ++i) {
-            if (javaResult[i] != rsResult[i]) {
-                Log.i(TAG, testName + "[" + i + "]: java " + javaResult[i] +
-                           ", rs " + rsResult[i] + ": FAILED");
+        for (int i = 0; i < javaRslt.length; ++i) {
+            if (javaRslt[i] != rsRslt[i]) {
+                Log.i(TAG, testName + "[" + i + "]: java " + javaRslt[i] +
+                        ", rs " + rsRslt[i] + ": FAILED");
                 return false;
             }
         }
@@ -199,16 +213,16 @@ public class UT_reduce extends UnitTest {
     }
 
     private boolean result(String testName, final timing t,
-                           final long[] javaResult, final long[] rsResult) {
-        if (javaResult.length != rsResult.length) {
-            Log.i(TAG, testName + ": java length " + javaResult.length +
-                       ", rs length " + rsResult.length + ": FAILED");
+                           final long[] javaRslt, final long[] rsRslt) {
+        if (javaRslt.length != rsRslt.length) {
+            Log.i(TAG, testName + ": java length " + javaRslt.length +
+                    ", rs length " + rsRslt.length + ": FAILED");
             return false;
         }
-        for (int i = 0; i < javaResult.length; ++i) {
-            if (javaResult[i] != rsResult[i]) {
-                Log.i(TAG, testName + "[" + i + "]: java " + javaResult[i] +
-                           ", rs " + rsResult[i] + ": FAILED");
+        for (int i = 0; i < javaRslt.length; ++i) {
+            if (javaRslt[i] != rsRslt[i]) {
+                Log.i(TAG, testName + "[" + i + "]: java " + javaRslt[i] +
+                        ", rs " + rsRslt[i] + ": FAILED");
                 return false;
             }
         }
@@ -220,59 +234,59 @@ public class UT_reduce extends UnitTest {
     }
 
     private boolean result(String testName, final timing t,
-                           final int[] javaResult, final int[] rsResult) {
-        return result(testName, t, intArrayToLong(javaResult), intArrayToLong(rsResult));
+                           final int[] javaRslt, final int[] rsRslt) {
+        return result(testName, t, intArrayToLong(javaRslt), intArrayToLong(rsRslt));
     }
 
-    private boolean result(String testName, final timing t, Int2 javaResult, Int2 rsResult) {
-        final boolean success = (javaResult.x == rsResult.x) && (javaResult.y == rsResult.y);
+    private boolean result(String testName, final timing t, Int2 javaRslt, Int2 rsRslt) {
+        final boolean success = (javaRslt.x == rsRslt.x) && (javaRslt.y == rsRslt.y);
         String status = (success ? "PASSED" : "FAILED");
         if (success && (t != null))
             status += " " + t.string();
         Log.i(TAG,
                 testName +
-                ": java (" + javaResult.x + ", " + javaResult.y + ")" +
-                ", rs (" + rsResult.x + ", " + rsResult.y + ")" +
-                ": " + status);
+                        ": java (" + javaRslt.x + ", " + javaRslt.y + ")" +
+                        ", rs (" + rsRslt.x + ", " + rsRslt.y + ")" +
+                        ": " + status);
         return success;
     }
 
-    private boolean result(String testName, final timing t, Float2 javaResult, Float2 rsResult) {
-        final boolean success = (javaResult.x == rsResult.x) && (javaResult.y == rsResult.y);
+    private boolean result(String testName, final timing t, Float2 javaRslt, Float2 rsRslt) {
+        final boolean success = (javaRslt.x == rsRslt.x) && (javaRslt.y == rsRslt.y);
         String status = (success ? "PASSED" : "FAILED");
         if (success && (t != null))
             status += " " + t.string();
         Log.i(TAG,
                 testName +
-                ": java (" + javaResult.x + ", " + javaResult.y + ")" +
-                ", rs (" + rsResult.x + ", " + rsResult.y + ")" +
-                ": " + status);
+                        ": java (" + javaRslt.x + ", " + javaRslt.y + ")" +
+                        ", rs (" + rsRslt.x + ", " + rsRslt.y + ")" +
+                        ": " + status);
         return success;
     }
 
     ///////////////////////////////////////////////////////////////////
 
     private int addint(int[] input) {
-        int result = 0;
+        int rslt = 0;
         for (int idx = 0; idx < input.length; ++idx)
-            result += input[idx];
-        return result;
+            rslt += input[idx];
+        return rslt;
     }
 
     private boolean addint1D_array(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
         final int[] input = createInputArrayInt(size[0], seed, Integer.MAX_VALUE / size[0]);
 
-        final int javaResult = addint(input);
-        final int rsResult = s.reduce_addint(input).get();
+        final int javaRslt = addint(input);
+        final int rsRslt = s.reduce_addint(input).get();
 
-        return result("addint1D_array", new timing(size[0]), javaResult, rsResult);
+        return result("addint1D_array", new timing(size[0]), javaRslt, rsRslt);
     }
 
     private boolean addint1D(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
         final int[] inputArray = createInputArrayInt(size[0], seed, Integer.MAX_VALUE / size[0]);
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final int javaResult = addint(inputArray);
+        final int javaRslt = addint(inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
@@ -284,14 +298,14 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copyFrom(inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final int rsResult = s.reduce_addint(inputAllocation).get();
+        final int rsRslt = s.reduce_addint(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
         final boolean success =
                 result("addint1D",
                         new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
-                        javaResult, rsResult);
+                                copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
+                        javaRslt, rsRslt);
         inputAllocation.destroy();
         return success;
     }
@@ -303,7 +317,7 @@ public class UT_reduce extends UnitTest {
         final int[] inputArray = createInputArrayInt(dimX * dimY, seed, Integer.MAX_VALUE / (dimX * dimY));
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final int javaResult = addint(inputArray);
+        final int javaRslt = addint(inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
@@ -317,14 +331,14 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copy2DRangeFrom(0, 0, dimX, dimY, inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final int rsResult = s.reduce_addint(inputAllocation).get();
+        final int rsRslt = s.reduce_addint(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
         final boolean success =
                 result("addint2D",
                         new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
-                        javaResult, rsResult);
+                                copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
+                        javaRslt, rsRslt);
         inputAllocation.destroy();
         return success;
     }
@@ -337,7 +351,7 @@ public class UT_reduce extends UnitTest {
         final int[] inputArray = createInputArrayInt(dimX * dimY * dimZ, seed, Integer.MAX_VALUE / (dimX * dimY * dimZ));
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final int javaResult = addint(inputArray);
+        final int javaRslt = addint(inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
@@ -351,14 +365,14 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copy3DRangeFrom(0, 0, 0, dimX, dimY, dimZ, inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final int rsResult = s.reduce_addint(inputAllocation).get();
+        final int rsRslt = s.reduce_addint(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
         final boolean success =
                 result("addint3D",
                         new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
-                        javaResult, rsResult);
+                                copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
+                        javaRslt, rsRslt);
         inputAllocation.destroy();
         return success;
     }
@@ -378,16 +392,16 @@ public class UT_reduce extends UnitTest {
         final int[] input1 = createInputArrayInt(123, Integer.MAX_VALUE / inputSize);
         final int[] input2 = createInputArrayInt(456, Integer.MAX_VALUE / inputSize);
 
-        final int javaResult1 = addint(input1);
-        final int javaResult2 = addint(input2);
+        final int javaRslt1 = addint(input1);
+        final int javaRslt2 = addint(input2);
 
-        final ScriptC_reduce.result_int rsResultFuture1 = s.reduce_addint(input1);
-        final ScriptC_reduce.result_int rsResultFuture2 = s.reduce_addint(input2);
+        final ScriptC_reduce.result_int rsRsltFuture1 = s.reduce_addint(input1);
+        final ScriptC_reduce.result_int rsRsltFuture2 = s.reduce_addint(input2);
 
         pass &= result("patternInterleavedReduce (1)", new timing(inputSize),
-                javaResult1, rsResultFuture1.get());
+                javaRslt1, rsRsltFuture1.get());
         pass &= result("patternInterleavedReduce (2)", new timing(inputSize),
-                javaResult2, rsResultFuture2.get());
+                javaRslt2, rsRsltFuture2.get());
 
         return pass;
     }
@@ -398,7 +412,7 @@ public class UT_reduce extends UnitTest {
         final int resultScalar = addint(input);
         final int[] result = new int[4];
         for (int i = 0; i < 4; ++i)
-            result[i] = resultScalar/(i+1);
+            result[i] = resultScalar / (i + 1);
         return result;
     }
 
@@ -406,7 +420,7 @@ public class UT_reduce extends UnitTest {
         final int resultScalar = addint(input);
         final int[] result = new int[4];
         for (int i = 0; i < 4; ++i)
-            result[i] = resultScalar/(4-i);
+            result[i] = resultScalar / (4 - i);
         return result;
     }
 
@@ -418,83 +432,17 @@ public class UT_reduce extends UnitTest {
         final int inputSize = 1000;
         final int[] input = createInputArrayInt(149, Integer.MAX_VALUE / inputSize);
 
-        final int[] javaResultDec = sillySumIntoDecArray(input);
-        final int[] rsResultDec = s.reduce_sillySumIntoDecArray(input).get();
+        final int[] javaRsltDec = sillySumIntoDecArray(input);
+        final int[] rsRsltDec = s.reduce_sillySumIntoDecArray(input).get();
         pass &= result("patternDuplicateAnonymousResult (Dec)", new timing(inputSize),
-                javaResultDec, rsResultDec);
+                javaRsltDec, rsRsltDec);
 
-        final int[] javaResultInc = sillySumIntoIncArray(input);
-        final int[] rsResultInc = s.reduce_sillySumIntoIncArray(input).get();
+        final int[] javaRsltInc = sillySumIntoIncArray(input);
+        final int[] rsRsltInc = s.reduce_sillySumIntoIncArray(input).get();
         pass &= result("patternDuplicateAnonymousResult (Inc)", new timing(inputSize),
-                javaResultInc, rsResultInc);
+                javaRsltInc, rsRsltInc);
 
         return pass;
-    }
-
-    ///////////////////////////////////////////////////////////////////
-
-    private float findMinAbs(float[] input) {
-        float accum = input[0];
-        for (int idx = 1; idx < input.length; ++idx) {
-            final float val = input[idx];
-            if (Math.abs(val) < Math.abs(accum))
-                accum = val;
-        }
-        return accum;
-    }
-
-    static interface ReduceFindMinAbs {
-        float run(Allocation input);
-    };
-
-    private boolean findMinAbs(RenderScript RS, float[] inputArray, String testName, ReduceFindMinAbs reduction) {
-        final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final float javaResult = findMinAbs(inputArray);
-        final long javaTimeEnd = java.lang.System.currentTimeMillis();
-
-        final long rsTimeStart = java.lang.System.currentTimeMillis();
-
-        Allocation inputAllocation = Allocation.createSized(RS, Element.F32(RS), inputArray.length);
-
-        final long copyTimeStart = java.lang.System.currentTimeMillis();
-
-        inputAllocation.copyFrom(inputArray);
-
-        final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final float rsResult = reduction.run(inputAllocation);
-        final long rsTimeEnd = java.lang.System.currentTimeMillis();
-
-        // Note that the Java and RenderScript algorithms are not
-        // guaranteed to find the same results -- but the results
-        // should have the same absolute value.
-
-        final boolean success =
-                result(testName,
-                        new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
-                        Math.abs(javaResult), Math.abs(rsResult));
-        inputAllocation.destroy();
-        return success;
-    }
-
-    private boolean findMinAbsBool(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
-        return findMinAbs(RS, createInputArrayFloat(size[0], seed), "findMinAbsBool",
-                (Allocation input) -> s.reduce_findMinAbsBool(input).get());
-    }
-
-    private boolean findMinAbsBoolInf(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
-        return findMinAbs(RS, createInputArrayFloatWithInfs(size[0], 1 + size[0]/1000, seed), "findMinAbsBoolInf",
-                (Allocation input) -> s.reduce_findMinAbsBool(input).get());
-    }
-
-    private boolean findMinAbsNaN(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
-        return findMinAbs(RS, createInputArrayFloat(size[0], seed), "findMinAbsNaN",
-                (Allocation input) -> s.reduce_findMinAbsNaN(input).get());
-    }
-
-    private boolean findMinAbsNaNInf(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
-        return findMinAbs(RS, createInputArrayFloatWithInfs(size[0], 1 + size[0]/1000, seed), "findMinAbsNaNInf",
-                (Allocation input) -> s.reduce_findMinAbsNaN(input).get());
     }
 
     ///////////////////////////////////////////////////////////////////
@@ -506,11 +454,11 @@ public class UT_reduce extends UnitTest {
         int maxIdx = -1;
 
         for (int idx = 0; idx < input.length; ++idx) {
-            if ((minIdx < 0) || (input[idx] < minVal)) {
+            if (input[idx] < minVal) {
                 minVal = input[idx];
                 minIdx = idx;
             }
-            if ((maxIdx < 0) || (input[idx] > maxVal)) {
+            if (input[idx] > maxVal) {
                 maxVal = input[idx];
                 maxIdx = idx;
             }
@@ -522,14 +470,14 @@ public class UT_reduce extends UnitTest {
     private boolean findMinAndMax_array(RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
         final float[] input = createInputArrayFloat(size[0], seed);
 
-        final Int2 javaResult = findMinAndMax(input);
-        final Int2 rsResult = s.reduce_findMinAndMax(input).get();
+        final Int2 javaRslt = findMinAndMax(input);
+        final Int2 rsRslt = s.reduce_findMinAndMax(input).get();
 
         // Note that the Java and RenderScript algorithms are not
         // guaranteed to find the same cells -- but they should
         // find cells of the same value.
-        final Float2 javaVal = new Float2(input[javaResult.x], input[javaResult.y]);
-        final Float2 rsVal = new Float2(input[rsResult.x], input[rsResult.y]);
+        final Float2 javaVal = new Float2(input[javaRslt.x], input[javaRslt.y]);
+        final Float2 rsVal = new Float2(input[rsRslt.x], input[rsRslt.y]);
 
         return result("findMinAndMax_array", new timing(size[0]), javaVal, rsVal);
     }
@@ -538,7 +486,7 @@ public class UT_reduce extends UnitTest {
         final float[] inputArray = createInputArrayFloat(size[0], seed);
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final Int2 javaResult = findMinAndMax(inputArray);
+        final Int2 javaRslt = findMinAndMax(inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
@@ -550,49 +498,29 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copyFrom(inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final Int2 rsResult = s.reduce_findMinAndMax(inputAllocation).get();
+        final Int2 rsRslt = s.reduce_findMinAndMax(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
         // Note that the Java and RenderScript algorithms are not
         // guaranteed to find the same cells -- but they should
         // find cells of the same value.
-        final Float2 javaVal = new Float2(inputArray[javaResult.x], inputArray[javaResult.y]);
-        final Float2 rsVal = new Float2(inputArray[rsResult.x], inputArray[rsResult.y]);
+        final Float2 javaVal = new Float2(inputArray[javaRslt.x], inputArray[javaRslt.y]);
+        final Float2 rsVal = new Float2(inputArray[rsRslt.x], inputArray[rsRslt.y]);
 
         final boolean success =
                 result("findMinAndMax",
                         new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
+                                copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
                         javaVal, rsVal);
         inputAllocation.destroy();
         return success;
-    }
-
-    //-----------------------------------------------------------------
-
-    private boolean patternFindMinAndMaxInf(RenderScript RS, ScriptC_reduce s) {
-        // Run this kernel on an input consisting solely of a single infinity.
-
-        final float[] input = new float[1];
-        input[0] = Float.POSITIVE_INFINITY;
-
-        final Int2 javaResult = findMinAndMax(input);
-        final Int2 rsResult = s.reduce_findMinAndMax(input).get();
-
-        // Note that the Java and RenderScript algorithms are not
-        // guaranteed to find the same cells -- but they should
-        // find cells of the same value.
-        final Float2 javaVal = new Float2(input[javaResult.x], input[javaResult.y]);
-        final Float2 rsVal = new Float2(input[rsResult.x], input[rsResult.y]);
-
-        return result("patternFindMinAndMaxInf", new timing(1), javaVal, rsVal);
     }
 
     ///////////////////////////////////////////////////////////////////
 
     // Both the input and the result are linearized representations of matSize*matSize matrices.
     private float[] findMinMat(final float[] inputArray, final int matSize) {
-        final int matSizeSquared = matSize*matSize;
+        final int matSizeSquared = matSize * matSize;
 
         float[] result = new float[matSizeSquared];
         for (int i = 0; i < matSizeSquared; ++i)
@@ -606,17 +534,19 @@ public class UT_reduce extends UnitTest {
 
     static interface ReduceFindMinMat {
         float[] run(Allocation input);
-    };
+    }
+
+    ;
 
     private boolean findMinMat(RenderScript RS, int seed, int[] inputSize,
-            int matSize, Element matElement, ReduceFindMinMat reduction) {
+                               int matSize, Element matElement, ReduceFindMinMat reduction) {
         final int length = inputSize[0];
-        final int matSizeSquared = matSize*matSize;
+        final int matSizeSquared = matSize * matSize;
 
         final float[] inputArray = createInputArrayFloat(matSizeSquared * length, seed);
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final float[] javaResult = findMinMat(inputArray, matSize);
+        final float[] javaRslt = findMinMat(inputArray, matSize);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
@@ -628,14 +558,14 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copyFromUnchecked(inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final float[] rsResult = reduction.run(inputAllocation);
+        final float[] rsRslt = reduction.run(inputAllocation);
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
         final boolean success =
                 result("findMinMat" + matSize,
                         new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
-                        javaResult, rsResult);
+                                copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
+                        javaRslt, rsRslt);
         inputAllocation.destroy();
         return success;
     }
@@ -661,27 +591,27 @@ public class UT_reduce extends UnitTest {
 
     private boolean fz_array(RenderScript RS, ScriptC_reduce s, int seed, int size[]) {
         final int inputLen = size[0];
-        int[] input = createInputArrayInt(inputLen, seed+0);
+        int[] input = createInputArrayInt(inputLen, seed + 0);
         // just in case we got unlucky
-        input[(new Random(seed+1)).nextInt(inputLen)] = 0;
+        input[(new Random(seed + 1)).nextInt(inputLen)] = 0;
 
-        final int rsResult = s.reduce_fz(input).get();
+        final int rsRslt = s.reduce_fz(input).get();
 
-        final boolean success = (input[rsResult] == 0);
+        final boolean success = (input[rsRslt] == 0);
         Log.i(TAG,
-                "fz_array: input[" + rsResult + "] == " + input[rsResult] + ": " +
-                (success ? "PASSED " + timing.string(size[0]) : "FAILED"));
+                "fz_array: input[" + rsRslt + "] == " + input[rsRslt] + ": " +
+                        (success ? "PASSED " + timing.string(size[0]) : "FAILED"));
         return success;
     }
 
     private boolean fz(RenderScript RS, ScriptC_reduce s, int seed, int size[]) {
         final int inputLen = size[0];
-        int[] inputArray = createInputArrayInt(inputLen, seed+0);
+        int[] inputArray = createInputArrayInt(inputLen, seed + 0);
         // just in case we got unlucky
-        inputArray[(new Random(seed+1)).nextInt(inputLen)] = 0;
+        inputArray[(new Random(seed + 1)).nextInt(inputLen)] = 0;
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final int javaResult = fz(inputArray);
+        final int javaRslt = fz(inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
@@ -693,17 +623,17 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copyFrom(inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final int rsResult = s.reduce_fz(inputAllocation).get();
+        final int rsRslt = s.reduce_fz(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
-        final boolean success = (inputArray[rsResult] == 0);
+        final boolean success = (inputArray[rsRslt] == 0);
         String status = (success ? "PASSED" : "FAILED");
         if (success)
             status += " " + timing.string(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                          copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation);
+                    copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation);
         Log.i(TAG,
-                "fz: java input[" + javaResult + "] == " + inputArray[javaResult] +
-                ", rs input[" + rsResult + "] == " + inputArray[javaResult] + ": " + status);
+                "fz: java input[" + javaRslt + "] == " + inputArray[javaRslt] +
+                        ", rs input[" + rsRslt + "] == " + inputArray[javaRslt] + ": " + status);
         inputAllocation.destroy();
         return success;
     }
@@ -714,16 +644,16 @@ public class UT_reduce extends UnitTest {
         final int dimX = size[0], dimY = size[1];
         final int inputLen = dimX * dimY;
 
-        int[] inputArray = createInputArrayInt(inputLen, seed+0);
+        int[] inputArray = createInputArrayInt(inputLen, seed + 0);
         // just in case we got unlucky
-        inputArray[(new Random(seed+1)).nextInt(inputLen)] = 0;
+        inputArray[(new Random(seed + 1)).nextInt(inputLen)] = 0;
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final int javaResultLinear = fz(inputArray);
+        final int javaRsltLinear = fz(inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
-        final Int2 javaResult = new Int2(javaResultLinear % dimX, javaResultLinear / dimX);
-        final int javaCellVal = inputArray[javaResult.x + dimX * javaResult.y];
+        final Int2 javaRslt = new Int2(javaRsltLinear % dimX, javaRsltLinear / dimX);
+        final int javaCellVal = inputArray[javaRslt.x + dimX * javaRslt.y];
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
 
@@ -736,18 +666,18 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copy2DRangeFrom(0, 0, dimX, dimY, inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final Int2 rsResult = s.reduce_fz2(inputAllocation).get();
+        final Int2 rsRslt = s.reduce_fz2(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
-        final int rsCellVal = inputArray[rsResult.x + dimX * rsResult.y];
+        final int rsCellVal = inputArray[rsRslt.x + dimX * rsRslt.y];
         final boolean success = (rsCellVal == 0);
         String status = (success ? "PASSED" : "FAILED");
         if (success)
             status += " " + timing.string(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                          copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation);
+                    copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation);
         Log.i(TAG,
-                "fz2: java input[" + javaResult.x + ", " + javaResult.y + "] == " + javaCellVal +
-                ", rs input[" + rsResult.x + ", " + rsResult.y + "] == " + rsCellVal + ": " + status);
+                "fz2: java input[" + javaRslt.x + ", " + javaRslt.y + "] == " + javaCellVal +
+                        ", rs input[" + rsRslt.x + ", " + rsRslt.y + "] == " + rsCellVal + ": " + status);
         inputAllocation.destroy();
         return success;
     }
@@ -758,19 +688,19 @@ public class UT_reduce extends UnitTest {
         final int dimX = size[0], dimY = size[1], dimZ = size[2];
         final int inputLen = dimX * dimY * dimZ;
 
-        int[] inputArray = createInputArrayInt(inputLen, seed+0);
+        int[] inputArray = createInputArrayInt(inputLen, seed + 0);
         // just in case we got unlucky
-        inputArray[(new Random(seed+1)).nextInt(inputLen)] = 0;
+        inputArray[(new Random(seed + 1)).nextInt(inputLen)] = 0;
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final int javaResultLinear = fz(inputArray);
+        final int javaRsltLinear = fz(inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
-        final Int3 javaResult = new Int3(
-            javaResultLinear % dimX,
-            (javaResultLinear / dimX) % dimY,
-            javaResultLinear / (dimX * dimY));
-        final int javaCellVal = inputArray[javaResult.x + dimX * javaResult.y + dimX * dimY * javaResult.z];
+        final Int3 javaRslt = new Int3(
+                javaRsltLinear % dimX,
+                (javaRsltLinear / dimX) % dimY,
+                javaRsltLinear / (dimX * dimY));
+        final int javaCellVal = inputArray[javaRslt.x + dimX * javaRslt.y + dimX * dimY * javaRslt.z];
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
 
@@ -783,18 +713,18 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copy3DRangeFrom(0, 0, 0, dimX, dimY, dimZ, inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final Int3 rsResult = s.reduce_fz3(inputAllocation).get();
+        final Int3 rsRslt = s.reduce_fz3(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
-        final int rsCellVal = inputArray[rsResult.x + dimX * rsResult.y + dimX * dimY * rsResult.z];
+        final int rsCellVal = inputArray[rsRslt.x + dimX * rsRslt.y + dimX * dimY * rsRslt.z];
         final boolean success = (rsCellVal == 0);
         String status = (success ? "PASSED" : "FAILED");
         if (success)
             status += " " + timing.string(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                          copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation);
+                    copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation);
         Log.i(TAG,
-                "fz3: java input[" + javaResult.x + ", " + javaResult.y + ", " + javaResult.z + "] == " + javaCellVal +
-                ", rs input[" + rsResult.x + ", " + rsResult.y + ", " + rsResult.z + "] == " + rsCellVal + ": " + status);
+                "fz3: java input[" + javaRslt.x + ", " + javaRslt.y + ", " + javaRslt.z + "] == " + javaCellVal +
+                        ", rs input[" + rsRslt.x + ", " + rsRslt.y + ", " + rsRslt.z + "] == " + rsCellVal + ": " + status);
         inputAllocation.destroy();
         return success;
     }
@@ -818,7 +748,7 @@ public class UT_reduce extends UnitTest {
 
         long[] outputArray = new long[histogramBucketCount];
         for (int i = 0; i < histogramBucketCount; ++i)
-            outputArray[i] = outputArrayMistyped[i] & (long)0xffffffff;
+            outputArray[i] = outputArrayMistyped[i] & (long) 0xffffffff;
 
         inputAllocation.destroy();
         outputAllocation.destroy();
@@ -829,21 +759,21 @@ public class UT_reduce extends UnitTest {
     private boolean histogram_array(RenderScript RS, ScriptC_reduce s, int seed, int size[]) {
         final byte[] inputArray = createInputArrayByte(size[0], seed);
 
-        final long[] javaResult = histogram(RS, inputArray);
-        assertEquals("javaResult length", histogramBucketCount, javaResult.length);
-        final long[] rsResult = s.reduce_histogram(inputArray).get();
-        assertEquals("rsResult length", histogramBucketCount, rsResult.length);
+        final long[] javaRslt = histogram(RS, inputArray);
+        assertEquals("javaRslt length", histogramBucketCount, javaRslt.length);
+        final long[] rsRslt = s.reduce_histogram(inputArray).get();
+        assertEquals("rsRslt length", histogramBucketCount, rsRslt.length);
 
-        return result("histogram_array", new timing(size[0]), javaResult, rsResult);
+        return result("histogram_array", new timing(size[0]), javaRslt, rsRslt);
     }
 
     private boolean histogram(RenderScript RS, ScriptC_reduce s, int seed, int size[]) {
         final byte[] inputArray = createInputArrayByte(size[0], seed);
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final long[] javaResult = histogram(RS, inputArray);
+        final long[] javaRslt = histogram(RS, inputArray);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
-        assertEquals("javaResult length", histogramBucketCount, javaResult.length);
+        assertEquals("javaRslt length", histogramBucketCount, javaRslt.length);
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
 
@@ -854,16 +784,16 @@ public class UT_reduce extends UnitTest {
         inputAllocation.copyFrom(inputArray);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final long[] rsResult = s.reduce_histogram(inputAllocation).get();
+        final long[] rsRslt = s.reduce_histogram(inputAllocation).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
-        assertEquals("rsResult length", histogramBucketCount, rsResult.length);
+        assertEquals("rsRslt length", histogramBucketCount, rsRslt.length);
 
         // NOTE: The "java time" is actually for the RenderScript histogram intrinsic
         final boolean success =
                 result("histogram",
                         new timing(javaTimeStart, javaTimeEnd, rsTimeStart,
-                                   copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
-                        javaResult, rsResult);
+                                copyTimeStart, kernelTimeStart, rsTimeEnd, inputAllocation),
+                        javaRslt, rsRslt);
         inputAllocation.destroy();
         return success;
     }
@@ -879,18 +809,18 @@ public class UT_reduce extends UnitTest {
         final int inputLength = 1 << 18;
         final byte[] inputArray = createInputArrayByte(inputLength, 789);
 
-        final long[] javaResult = histogram(RS, inputArray);
-        assertEquals("javaResult length", histogramBucketCount, javaResult.length);
+        final long[] javaRslt = histogram(RS, inputArray);
+        assertEquals("javaRslt length", histogramBucketCount, javaRslt.length);
 
-        final ScriptC_reduce.resultArray256_uint rsResultFuture = s.reduce_histogram(inputArray);
-        final long[] rsResult1 = rsResultFuture.get();
-        assertEquals("rsResult1 length", histogramBucketCount, rsResult1.length);
-        pass &= result("patternRedundantGet (1)", new timing(inputLength), javaResult, rsResult1);
+        final ScriptC_reduce.resultArray256_uint rsRsltFuture = s.reduce_histogram(inputArray);
+        final long[] rsRslt1 = rsRsltFuture.get();
+        assertEquals("rsRslt1 length", histogramBucketCount, rsRslt1.length);
+        pass &= result("patternRedundantGet (1)", new timing(inputLength), javaRslt, rsRslt1);
 
-        final long[] rsResult2 = rsResultFuture.get();
-        pass &= result("patternRedundantGet (2)", new timing(inputLength), javaResult, rsResult2);
+        final long[] rsRslt2 = rsRsltFuture.get();
+        pass &= result("patternRedundantGet (2)", new timing(inputLength), javaRslt, rsRslt2);
 
-        final boolean success = (rsResult1 == rsResult2);
+        final boolean success = (rsRslt1 == rsRslt2);
         Log.i(TAG, "patternRedundantGet (object equality): " + (success ? "PASSED" : "FAILED"));
         pass &= success;
 
@@ -904,17 +834,17 @@ public class UT_reduce extends UnitTest {
 
         int modeIdx = 0;
         for (int i = 1; i < hsg.length; ++i)
-            if (hsg[i] > hsg[modeIdx]) modeIdx =i;
-        return new Int2(modeIdx, (int)hsg[modeIdx]);
+            if (hsg[i] > hsg[modeIdx]) modeIdx = i;
+        return new Int2(modeIdx, (int) hsg[modeIdx]);
     }
 
     private boolean mode_array(RenderScript RS, ScriptC_reduce s, int seed, int size[]) {
         final byte[] inputArray = createInputArrayByte(size[0], seed);
 
-        final Int2 javaResult = mode(RS, inputArray);
-        final Int2 rsResult = s.reduce_mode(inputArray).get();
+        final Int2 javaRslt = mode(RS, inputArray);
+        final Int2 rsRslt = s.reduce_mode(inputArray).get();
 
-        return result("mode", new timing(size[0]), javaResult, rsResult);
+        return result("mode", new timing(size[0]), javaRslt, rsRslt);
     }
 
     ///////////////////////////////////////////////////////////////////
@@ -942,11 +872,11 @@ public class UT_reduce extends UnitTest {
     private boolean sumgcd(RenderScript RS, ScriptC_reduce s, int seed, int size[]) {
         final int len = size[0];
 
-        final int[] inputArrayA = createInputArrayInt(len, seed+0);
-        final int[] inputArrayB = createInputArrayInt(len, seed+1);
+        final int[] inputArrayA = createInputArrayInt(len, seed + 0);
+        final int[] inputArrayB = createInputArrayInt(len, seed + 1);
 
         final long javaTimeStart = java.lang.System.currentTimeMillis();
-        final long javaResult = sumgcd(inputArrayA, inputArrayB);
+        final long javaRslt = sumgcd(inputArrayA, inputArrayB);
         final long javaTimeEnd = java.lang.System.currentTimeMillis();
 
         final long rsTimeStart = java.lang.System.currentTimeMillis();
@@ -960,14 +890,14 @@ public class UT_reduce extends UnitTest {
         inputAllocationB.copyFrom(inputArrayB);
 
         final long kernelTimeStart = java.lang.System.currentTimeMillis();
-        final long rsResult = s.reduce_sumgcd(inputAllocationA, inputAllocationB).get();
+        final long rsRslt = s.reduce_sumgcd(inputAllocationA, inputAllocationB).get();
         final long rsTimeEnd = java.lang.System.currentTimeMillis();
 
         final boolean success =
                 result("sumgcd",
                         new timing(javaTimeStart, javaTimeEnd, rsTimeStart, copyTimeStart, kernelTimeStart, rsTimeEnd,
-                                   inputAllocationA, inputAllocationB),
-                        javaResult, rsResult);
+                                inputAllocationA, inputAllocationB),
+                        javaRslt, rsRslt);
         inputAllocationA.destroy();
         inputAllocationB.destroy();
         return success;
@@ -989,7 +919,7 @@ public class UT_reduce extends UnitTest {
         assertTrue((maxVal >= 0) && (sparseness > 0));
 
         final boolean maxValIsExtra = ((maxVal % sparseness) != 0);
-        int[] result = new int[1 + maxVal/sparseness + (maxValIsExtra ? 1 : 0)];
+        int[] result = new int[1 + maxVal / sparseness + (maxValIsExtra ? 1 : 0)];
 
         for (int i = 0; i * sparseness <= maxVal; ++i)
             result[i] = i * sparseness;
@@ -1015,36 +945,44 @@ public class UT_reduce extends UnitTest {
         // The size indicates the amount of input data.  It is the number
         // of cells in a particular dimension of the iteration space.
         boolean run(RenderScript RS, ScriptC_reduce s, int seed, int[] size);
-    };
+    }
+
+    ;
 
     static class TestDescription {
         public TestDescription(String myTestName, Test myTest, int mySeed, int[] myDefSize,
                                int myLog2MaxSize, int mySparseness) {
-            testName     = myTestName;
-            test         = myTest;
-            seed         = mySeed;
-            defSize      = myDefSize;
-            log2MaxSize  = myLog2MaxSize;
-            sparseness   = mySparseness;
-        };
+            testName = myTestName;
+            test = myTest;
+            seed = mySeed;
+            defSize = myDefSize;
+            log2MaxSize = myLog2MaxSize;
+            sparseness = mySparseness;
+        }
+
+        ;
 
         public TestDescription(String myTestName, Test myTest, int mySeed, int[] myDefSize, int myLog2MaxSize) {
-            testName    = myTestName;
-            test        = myTest;
-            seed        = mySeed;
-            defSize     = myDefSize;
+            testName = myTestName;
+            test = myTest;
+            seed = mySeed;
+            defSize = myDefSize;
             log2MaxSize = myLog2MaxSize;
-            sparseness  = 1;
-        };
+            sparseness = 1;
+        }
+
+        ;
 
         public TestDescription(String myTestName, Test myTest, int mySeed, int[] myDefSize) {
-            testName    = myTestName;
-            test        = myTest;
-            seed        = mySeed;
-            defSize     = myDefSize;
+            testName = myTestName;
+            test = myTest;
+            seed = mySeed;
+            defSize = myDefSize;
             log2MaxSize = -1;
-            sparseness  = 1;
-        };
+            sparseness = 1;
+        }
+
+        ;
 
         public final String testName;
 
@@ -1069,7 +1007,9 @@ public class UT_reduce extends UnitTest {
         //
         // For 1D, must be 1.
         public final int sparseness;
-    };
+    }
+
+    ;
 
     private boolean run(TestDescription td, RenderScript RS, ScriptC_reduce s, int seed, int[] size) {
         String arrayContent = "";
@@ -1083,34 +1023,26 @@ public class UT_reduce extends UnitTest {
     }
 
     private final TestDescription[] correctnessTests = {
-        // alloc and array variants of the same test will use the same
-        // seed, in case results need to be compared.
+            // alloc and array variants of the same test will use the same
+            // seed, in case results need to be compared.
 
-        new TestDescription("addint1D", this::addint1D, 0, new int[]{100000}, 20),
-        new TestDescription("addint1D_array", this::addint1D_array, 0, new int[]{100000}, 20),
-        new TestDescription("addint2D", this::addint2D, 1, new int[]{450, 225}, 20, 5),
-        new TestDescription("addint3D", this::addint3D, 2, new int[]{37, 48, 49}, 20, 7),
-
-        // Bool and NaN variants of the same test will use the same
-        // seed, in case results need to be compared.
-        new TestDescription("findMinAbsBool", this::findMinAbsBool, 3, new int[]{100000}, 20),
-        new TestDescription("findMinAbsNaN", this::findMinAbsNaN, 3, new int[]{100000}, 20),
-        new TestDescription("findMinAbsBoolInf", this::findMinAbsBoolInf, 4, new int[]{100000}, 20),
-        new TestDescription("findMinAbsNaNInf", this::findMinAbsNaNInf, 4, new int[]{100000}, 20),
-
-        new TestDescription("findMinAndMax", this::findMinAndMax, 5, new int[]{100000}, 20),
-        new TestDescription("findMinAndMax_array", this::findMinAndMax_array, 5, new int[]{100000}, 20),
-        new TestDescription("findMinMat2", this::findMinMat2, 6, new int[]{25000}, 17),
-        new TestDescription("findMinMat4", this::findMinMat4, 7, new int[]{10000}, 15),
-        new TestDescription("fz", this::fz, 8, new int[]{100000}, 20),
-        new TestDescription("fz_array", this::fz_array, 8, new int[]{100000}, 20),
-        new TestDescription("fz2", this::fz2, 9, new int[]{225, 450}, 20, 5),
-        new TestDescription("fz3", this::fz3, 10, new int[]{59, 48, 37}, 20, 7),
-        new TestDescription("histogram", this::histogram, 11, new int[]{100000}, 20),
-        new TestDescription("histogram_array", this::histogram_array, 11, new int[]{100000}, 20),
-        // might want to add: new TestDescription("mode", this::mode, 12, new int[]{100000}, 20),
-        new TestDescription("mode_array", this::mode_array, 12, new int[]{100000}, 20),
-        new TestDescription("sumgcd", this::sumgcd, 13, new int[]{1 << 16}, 20)
+            new TestDescription("addint1D", this::addint1D, 0, new int[]{100000}, 20),
+            new TestDescription("addint1D_array", this::addint1D_array, 0, new int[]{100000}, 20),
+            new TestDescription("addint2D", this::addint2D, 1, new int[]{450, 225}, 20, 5),
+            new TestDescription("addint3D", this::addint3D, 2, new int[]{37, 48, 49}, 20, 7),
+            new TestDescription("findMinAndMax", this::findMinAndMax, 3, new int[]{100000}, 20),
+            new TestDescription("findMinAndMax_array", this::findMinAndMax_array, 3, new int[]{100000}, 20),
+            new TestDescription("findMinMat2", this::findMinMat2, 4, new int[]{25000}, 17),
+            new TestDescription("findMinMat4", this::findMinMat4, 5, new int[]{10000}, 15),
+            new TestDescription("fz", this::fz, 6, new int[]{100000}, 20),
+            new TestDescription("fz_array", this::fz_array, 6, new int[]{100000}, 20),
+            new TestDescription("fz2", this::fz2, 7, new int[]{225, 450}, 20, 5),
+            new TestDescription("fz3", this::fz3, 8, new int[]{59, 48, 37}, 20, 7),
+            new TestDescription("histogram", this::histogram, 9, new int[]{100000}, 20),
+            new TestDescription("histogram_array", this::histogram_array, 9, new int[]{100000}, 20),
+            // might want to add: new TestDescription("mode", this::mode, 10, new int[]{100000}, 20),
+            new TestDescription("mode_array", this::mode_array, 10, new int[]{100000}, 20),
+            new TestDescription("sumgcd", this::sumgcd, 11, new int[]{1 << 16}, 20)
     };
 
     private boolean runCorrectnessQuick(RenderScript RS, ScriptC_reduce s) {
@@ -1132,7 +1064,7 @@ public class UT_reduce extends UnitTest {
     // TestDescription.
     //
     // See runCorrectness1D().
-    private static final int seedsPerTestDescriptionCorrectness1D = 1 + (3+5*32)*maxSeedsPerTest;
+    private static final int seedsPerTestDescriptionCorrectness1D = 1 + (3 + 5 * 32) * maxSeedsPerTest;
 
     // NOTE: Each test execution gets maxSeedsPerTest, and there are
     // about 11*((log2MaxSize+1)**2) test executions in the full (as
@@ -1143,7 +1075,7 @@ public class UT_reduce extends UnitTest {
     // seeds per TestDescription.
     //
     // See runCorrectness2D().
-    private static final int seedsPerTestDescriptionCorrectness2D = 1 + (11*1089)*maxSeedsPerTest;
+    private static final int seedsPerTestDescriptionCorrectness2D = 1 + (11 * 1089) * maxSeedsPerTest;
 
     // NOTE: Each test execution gets maxSeedsPerTest, and there are
     // about 27*((log2MaxSize+1)**3) + 6*((log2MaxSize+1)**2) test
@@ -1153,7 +1085,7 @@ public class UT_reduce extends UnitTest {
     // be sufficient to reserve 1 + (27*(33**3) + 6*(33**2))*maxSeedsPerTest
     // seeds per TestDescription, which can be simplified upwards to
     // 1 + (28*(33**3))*maxSeedsPerTest seeds per TestDescription.
-    private static final int seedsPerTestDescriptionCorrectness3D = 1 + (28*35937)*maxSeedsPerTest;
+    private static final int seedsPerTestDescriptionCorrectness3D = 1 + (28 * 35937) * maxSeedsPerTest;
 
     // Each test execution gets a certain number of seeds, and a full
     // (as opposed to quick) correctness run of a particular
@@ -1162,8 +1094,8 @@ public class UT_reduce extends UnitTest {
     // additional seeds.
     private static final int seedsPerTestDescriptionCorrectness =
             Math.max(seedsPerTestDescriptionCorrectness1D,
-                     Math.max(seedsPerTestDescriptionCorrectness2D,
-                              seedsPerTestDescriptionCorrectness3D));
+                    Math.max(seedsPerTestDescriptionCorrectness2D,
+                            seedsPerTestDescriptionCorrectness3D));
 
     private boolean runCorrectness(RenderScript RS, ScriptC_reduce s) {
         boolean pass = true;
@@ -1202,8 +1134,8 @@ public class UT_reduce extends UnitTest {
         // (c) 2 random sizes between each pair of adjacent points in (a)
         int[] testSizes = new int[
             /* a */ (1 + log2MaxSize) +
-            /* b */ 2*(1 + log2MaxSize) +
-            /* c */ 2*log2MaxSize];
+            /* b */ 2 * (1 + log2MaxSize) +
+            /* c */ 2 * log2MaxSize];
         // See seedsPerTestDescriptionCorrectness1D
 
         final int seedForPickingTestSizes = td.seed * seedsPerTestDescriptionCorrectness;
@@ -1237,7 +1169,7 @@ public class UT_reduce extends UnitTest {
         for (int i = 0; i < testSizes.length; ++i) {
             if ((testSizes[i] > 0) && (testSizes[i] != lastTestSizeArg[0])) {
                 lastTestSizeArg[0] = testSizes[i];
-                final int seedForTestExecution = seedForPickingTestSizes + 1 + i*maxSeedsPerTest;
+                final int seedForTestExecution = seedForPickingTestSizes + 1 + i * maxSeedsPerTest;
                 pass &= run(td, RS, s, seedForTestExecution, lastTestSizeArg);
             }
         }
@@ -1274,7 +1206,7 @@ public class UT_reduce extends UnitTest {
                     final int jPwrOf2 = 1 << j;
                     for (int jDelta = -1; jDelta <= 1; ++jDelta) {
                         final int jSize = jPwrOf2 + jDelta;
-                        if ((long)iSize * (long)jSize <= maxSize)
+                        if ((long) iSize * (long) jSize <= maxSize)
                             testSizesList.add(new int[]{iSize, jSize});
                     }
                 }
@@ -1296,8 +1228,8 @@ public class UT_reduce extends UnitTest {
         int[][] testSizes = testSizesList.toArray(new int[0][]);
         Arrays.sort(testSizes,
                 (a, b) -> {
-                    final int comp0 = ((Integer)a[0]).compareTo(b[0]);
-                    return (comp0 != 0 ? comp0 : ((Integer)a[1]).compareTo(b[1]));
+                    final int comp0 = ((Integer) a[0]).compareTo(b[0]);
+                    return (comp0 != 0 ? comp0 : ((Integer) a[1]).compareTo(b[1]));
                 });
 
         int[] lastTestSizeArg = null;
@@ -1305,11 +1237,11 @@ public class UT_reduce extends UnitTest {
             if ((testSizes[i][0] <= 0) || (testSizes[i][1] <= 0))
                 continue;
             if ((lastTestSizeArg != null) &&
-                (testSizes[i][0] == lastTestSizeArg[0]) &&
-                (testSizes[i][1] == lastTestSizeArg[1]))
+                    (testSizes[i][0] == lastTestSizeArg[0]) &&
+                    (testSizes[i][1] == lastTestSizeArg[1]))
                 continue;
             lastTestSizeArg = testSizes[i];
-            final int seedForTestExecution = seedForPickingTestSizes + 1 + i*maxSeedsPerTest;
+            final int seedForTestExecution = seedForPickingTestSizes + 1 + i * maxSeedsPerTest;
             pass &= run(td, RS, s, seedForTestExecution, lastTestSizeArg);
         }
 
@@ -1349,7 +1281,7 @@ public class UT_reduce extends UnitTest {
                             final int kPwrOf2 = 1 << k;
                             for (int kDelta = -1; kDelta <= 1; ++kDelta) {
                                 final int kSize = kPwrOf2 + kDelta;
-                                if ((long)iSize * (long)jSize * (long)kSize <= maxSize)
+                                if ((long) iSize * (long) jSize * (long) kSize <= maxSize)
                                     testSizesList.add(new int[]{iSize, jSize, kSize});
                             }
                         }
@@ -1364,7 +1296,7 @@ public class UT_reduce extends UnitTest {
             for (int j : sizePoints) {
                 final int size0 = 1 + r.nextInt(1 << i);
                 final int size1 = 1 + r.nextInt(Math.min(1 << j, maxSize / size0));
-                final int size2 = 1 + r.nextInt(maxSize / (size0*size1));
+                final int size2 = 1 + r.nextInt(maxSize / (size0 * size1));
 
                 testSizesList.add(new int[]{size0, size1, size2});
                 testSizesList.add(new int[]{size0, size2, size1});
@@ -1378,11 +1310,11 @@ public class UT_reduce extends UnitTest {
         int[][] testSizes = testSizesList.toArray(new int[0][]);
         Arrays.sort(testSizes,
                 (a, b) -> {
-                    int comp = ((Integer)a[0]).compareTo(b[0]);
+                    int comp = ((Integer) a[0]).compareTo(b[0]);
                     if (comp == 0)
-                        comp = ((Integer)a[1]).compareTo(b[1]);
+                        comp = ((Integer) a[1]).compareTo(b[1]);
                     if (comp == 0)
-                        comp = ((Integer)a[2]).compareTo(b[2]);
+                        comp = ((Integer) a[2]).compareTo(b[2]);
                     return comp;
                 });
 
@@ -1391,9 +1323,9 @@ public class UT_reduce extends UnitTest {
             if ((testSizes[i][0] <= 0) || (testSizes[i][1] <= 0) || (testSizes[i][2] <= 0))
                 continue;
             if ((lastTestSizeArg != null) &&
-                (testSizes[i][0] == lastTestSizeArg[0]) &&
-                (testSizes[i][1] == lastTestSizeArg[1]) &&
-                (testSizes[i][2] == lastTestSizeArg[2]))
+                    (testSizes[i][0] == lastTestSizeArg[0]) &&
+                    (testSizes[i][1] == lastTestSizeArg[1]) &&
+                    (testSizes[i][2] == lastTestSizeArg[2]))
                 continue;
 
             // Apply Z-dimension limiting.
@@ -1406,7 +1338,7 @@ public class UT_reduce extends UnitTest {
                 continue;
 
             lastTestSizeArg = testSizes[i];
-            final int seedForTestExecution = seedForPickingTestSizes + 1 + i*maxSeedsPerTest;
+            final int seedForTestExecution = seedForPickingTestSizes + 1 + i * maxSeedsPerTest;
             pass &= run(td, RS, s, seedForTestExecution, lastTestSizeArg);
         }
 
@@ -1414,16 +1346,16 @@ public class UT_reduce extends UnitTest {
     }
 
     private final TestDescription[] performanceTests = {
-        new TestDescription("addint1D", this::addint1D, 0, new int[]{100000 << 10}),
-        new TestDescription("addint2D", this::addint2D, 1, new int[]{450 << 5, 225 << 5}),
-        new TestDescription("addint3D", this::addint3D, 2, new int[]{37 << 3, 48 << 3, 49 << 3}),
-        new TestDescription("findMinAndMax", this::findMinAndMax, 3, new int[]{100000 << 9}),
-        new TestDescription("fz", this::fz, 4, new int[]{100000 << 10}),
-        new TestDescription("fz2", this::fz2, 5, new int[]{225 << 5, 450 << 5}),
-        new TestDescription("fz3", this::fz3, 6, new int[]{59 << 3, 48 << 3, 37 << 3}),
-        new TestDescription("histogram", this::histogram, 7, new int[]{100000 << 10}),
-        // might want to add: new TestDescription("mode", this::mode, 8, new int[]{100000}),
-        new TestDescription("sumgcd", this::sumgcd, 9, new int[]{1 << 21})
+            new TestDescription("addint1D", this::addint1D, 0, new int[]{100000 << 10}),
+            new TestDescription("addint2D", this::addint2D, 1, new int[]{450 << 5, 225 << 5}),
+            new TestDescription("addint3D", this::addint3D, 2, new int[]{37 << 3, 48 << 3, 49 << 3}),
+            new TestDescription("findMinAndMax", this::findMinAndMax, 3, new int[]{100000 << 9}),
+            new TestDescription("fz", this::fz, 4, new int[]{100000 << 10}),
+            new TestDescription("fz2", this::fz2, 5, new int[]{225 << 5, 450 << 5}),
+            new TestDescription("fz3", this::fz3, 6, new int[]{59 << 3, 48 << 3, 37 << 3}),
+            new TestDescription("histogram", this::histogram, 7, new int[]{100000 << 10}),
+            // might want to add: new TestDescription("mode", this::mode, 8, new int[]{100000}),
+            new TestDescription("sumgcd", this::sumgcd, 9, new int[]{1 << 21})
     };
 
     private boolean runPerformanceQuick(RenderScript RS, ScriptC_reduce s) {
@@ -1441,7 +1373,6 @@ public class UT_reduce extends UnitTest {
         boolean pass = true;
 
         pass &= patternDuplicateAnonymousResult(RS, s);
-        pass &= patternFindMinAndMaxInf(RS, s);
         pass &= patternInterleavedReduce(RS, s);
         pass &= patternRedundantGet(RS, s);
 

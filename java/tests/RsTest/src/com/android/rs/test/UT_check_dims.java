@@ -17,19 +17,19 @@
 package com.android.rs.test;
 
 import android.content.Context;
-import android.content.res.Resources;
-import android.renderscript.*;
+import android.renderscript.Allocation;
+import android.renderscript.Element;
+import android.renderscript.RenderScript;
+import android.renderscript.Type;
 
 public class UT_check_dims extends UnitTest {
-    private Resources mRes;
     byte mFailedArr[];
     int mData[];
     Allocation mA;
     static final int Pattern = 0xA5A5A5A5;
 
-    protected UT_check_dims(RSTestCore rstc, Resources res, Context ctx) {
+    protected UT_check_dims(RSTestCore rstc, Context ctx) {
         super(rstc, "Check Dims", ctx);
-        mRes = res;
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_check_dims s) {
@@ -49,8 +49,8 @@ public class UT_check_dims extends UnitTest {
         mA = Allocation.createTyped(RS, typeBuilder.create());
         s.set_pattern(Pattern);
 
-        mData = new int[X*Y];
-        for (int i = 0; i < X*Y; i++) {
+        mData = new int[X * Y];
+        for (int i = 0; i < X * Y; i++) {
             mData[i] = Pattern;
         }
         mA.copyFrom(mData);

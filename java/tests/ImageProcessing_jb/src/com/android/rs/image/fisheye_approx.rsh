@@ -38,7 +38,7 @@ void init_filter(uint32_t dim_x, uint32_t dim_y, float center_x, float center_y,
     const float bound = sqrt(bound2);
     const float radius = 1.15f * bound;
     radius2 = radius*radius;
-    const float max_radian = M_PI_2 - atan(alpha / bound * sqrt(radius2 - bound2));
+    const float max_radian = 1.570796326794896619231321691639751442f - atan(alpha / bound * sqrt(radius2 - bound2));
     factor = bound / max_radian;
 }
 
@@ -49,7 +49,7 @@ uchar4 __attribute__((kernel)) root(uint32_t x, uint32_t y) {
     const float2 scaledCoord = axis_scale * coord;
     const float dist2 = scaledCoord.x*scaledCoord.x + scaledCoord.y*scaledCoord.y;
     const float inv_dist = half_rsqrt(dist2);
-    const float radian = M_PI_2 - atan((alpha * half_sqrt(radius2 - dist2)) * inv_dist);
+    const float radian = 1.570796326794896619231321691639751442f - atan((alpha * half_sqrt(radius2 - dist2)) * inv_dist);
     const float scalar = radian * factor * inv_dist;
     const float2 new_coord = mad(coord, scalar, center);
     const float4 fout = rsSample(in_alloc, sampler, new_coord);
