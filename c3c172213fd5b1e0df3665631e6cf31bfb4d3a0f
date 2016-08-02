@@ -163,6 +163,30 @@
     },
     {
       "key": {
+        "uuid": "6f34c9be_424bc1b4",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1051,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-08-02T17:50:50Z",
+      "side": 1,
+      "message": "Ah, I see. The problem is that \";\" is not needed here. That\u0027s why Android Studio decided to put it a separate line.",
+      "parentUuid": "6f34c9be_3f37ca98",
+      "range": {
+        "startLine": 1049,
+        "startChar": 0,
+        "endLine": 1051,
+        "endChar": 5
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6f34c9be_7f3142a0",
         "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
         "patchSetId": 1
