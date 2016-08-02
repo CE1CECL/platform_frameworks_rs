@@ -91,6 +91,167 @@
       "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f34c9be_5f239e60",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 477,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-08-02T17:40:24Z",
+      "side": 1,
+      "message": "Looks strange.",
+      "range": {
+        "startLine": 475,
+        "startChar": 0,
+        "endLine": 477,
+        "endChar": 5
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f34c9be_9f0516c0",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 640,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-08-02T17:40:24Z",
+      "side": 1,
+      "message": "Looks strange.",
+      "range": {
+        "startLine": 638,
+        "startChar": 0,
+        "endLine": 640,
+        "endChar": 5
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f34c9be_3f37ca98",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1051,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-08-02T17:40:24Z",
+      "side": 1,
+      "message": "Looks strange.",
+      "range": {
+        "startLine": 1049,
+        "startChar": 0,
+        "endLine": 1051,
+        "endChar": 5
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f34c9be_7f3142a0",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-08-02T17:40:24Z",
+      "side": 1,
+      "message": "Looks strange.",
+      "range": {
+        "startLine": 1062,
+        "startChar": 0,
+        "endLine": 1064,
+        "endChar": 9
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f34c9be_bf2bba2b",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1075,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-08-02T17:40:24Z",
+      "side": 1,
+      "message": "Looks strange.",
+      "range": {
+        "startLine": 1073,
+        "startChar": 0,
+        "endLine": 1075,
+        "endChar": 9
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f34c9be_df286e31",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1086,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-08-02T17:40:24Z",
+      "side": 1,
+      "message": "Looks strange.",
+      "range": {
+        "startLine": 1084,
+        "startChar": 0,
+        "endLine": 1086,
+        "endChar": 9
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f34c9be_3fec2af7",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/UT_reduce.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 1113,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-08-02T17:40:24Z",
+      "side": 1,
+      "message": "Looks strange.",
+      "range": {
+        "startLine": 1111,
+        "startChar": 0,
+        "endLine": 1113,
+        "endChar": 5
+      },
+      "revId": "c3c172213fd5b1e0df3665631e6cf31bfb4d3a0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
