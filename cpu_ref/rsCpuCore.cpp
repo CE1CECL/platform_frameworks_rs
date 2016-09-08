@@ -45,7 +45,7 @@ RsdCpuReference::~RsdCpuReference() {
 }
 
 RsdCpuReference * RsdCpuReference::create(Context *rsc, uint32_t version_major,
-        uint32_t version_minor, sym_lookup_t lfn, script_lookup_t slfn
+        uint32_t version_minor, script_lookup_t slfn
         , RSSelectRTCallback pSelectRTCallback,
         const char *pBccPluginName
         ) {
@@ -54,7 +54,7 @@ RsdCpuReference * RsdCpuReference::create(Context *rsc, uint32_t version_major,
     if (!cpu) {
         return nullptr;
     }
-    if (!cpu->init(version_major, version_minor, lfn, slfn)) {
+    if (!cpu->init(version_major, version_minor, slfn)) {
         delete cpu;
         return nullptr;
     }
@@ -206,8 +206,7 @@ static void GetCpuInfo() {
 }
 
 bool RsdCpuReferenceImpl::init(uint32_t version_major, uint32_t version_minor,
-                               sym_lookup_t lfn, script_lookup_t slfn) {
-    mSymLookupFn = lfn;
+                               script_lookup_t slfn) {
     mScriptLookupFn = slfn;
 
     lockMutex();
@@ -923,11 +922,6 @@ RsdCpuScriptImpl * RsdCpuReferenceImpl::setTLS(RsdCpuScriptImpl *sc) {
     }
     return old;
 }
-
-const RsdCpuReference::CpuSymbol * RsdCpuReferenceImpl::symLookup(const char *name) {
-    return mSymLookupFn(mRSC, name);
-}
-
 
 RsdCpuReference::CpuScript * RsdCpuReferenceImpl::createScript(const ScriptC *s,
                                     char const *resName, char const *cacheDir,

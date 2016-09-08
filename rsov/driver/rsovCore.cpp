@@ -60,11 +60,6 @@ void FreeRuntimeMem(void* ptr) {
     free(ptr);
 }
 
-const RsdCpuReference::CpuSymbol *lookupRuntimeStubs(
-    Context *pContext, char const *name) {
-  return nullptr;
-}
-
 }  // anonymous namespace
 
 namespace rsov {
@@ -321,7 +316,6 @@ extern "C" bool rsdHalInit(RsContext c, uint32_t version_major,
   }
 
   std::unique_ptr<RsdCpuReference> cpuref(RsdCpuReference::create(rsc, version_major, version_minor,
-                                                                  &lookupRuntimeStubs,
                                                                   &rsov::lookupCpuScript));
   if (!cpuref) {
     ALOGE("RsdCpuReference::create for driver hal failed.");
