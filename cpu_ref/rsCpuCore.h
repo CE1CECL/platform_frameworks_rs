@@ -150,7 +150,7 @@ public:
     void lockMutex();
     void unlockMutex();
 
-    bool init(uint32_t version_major, uint32_t version_minor, sym_lookup_t, script_lookup_t);
+    bool init(uint32_t version_major, uint32_t version_minor, script_lookup_t);
     void setPriority(int32_t priority) override;
     virtual void launchThreads(WorkerCallback_t cbk, void *data);
     static void * helperThreadProc(void *vrsc);
@@ -173,8 +173,6 @@ public:
                              uint8_t const *bitcode, size_t bitcodeSize, uint32_t flags) override;
     CpuScript * createIntrinsic(const Script *s, RsScriptIntrinsicID iid, Element *e) override;
     void* createScriptGroup(const ScriptGroupBase *sg) override;
-
-    const RsdCpuReference::CpuSymbol *symLookup(const char *);
 
     RsdCpuReference::CpuScript *lookupScript(const Script *s) {
         return mScriptLookupFn(mRSC, s);
@@ -237,7 +235,6 @@ protected:
     };
     Workers mWorkers;
     bool mExit;
-    sym_lookup_t mSymLookupFn;
     script_lookup_t mScriptLookupFn;
 
     ScriptTLSStruct mTlsStruct;

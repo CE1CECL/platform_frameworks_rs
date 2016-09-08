@@ -329,7 +329,7 @@ extern "C" bool rsdHalInit(RsContext c, uint32_t version_major,
     rsc->mHal.drv = dc;
 
     dc->mCpuRef = RsdCpuReference::create(rsc, version_major, version_minor,
-                                          &rsdLookupRuntimeStub, &LookupScript);
+                                          &LookupScript);
     if (!dc->mCpuRef) {
         ALOGE("RsdCpuReference::create for driver hal failed.");
         rsc->mHal.drv = nullptr;
