@@ -1434,8 +1434,3 @@ void rsDebug(const char *s, const ulong4 ll) {
 void rsDebug(const char *s, const void *p) {
     ALOGD("%s %p", s, p);
 }
-
-extern const RsdCpuReference::CpuSymbol * rsdLookupRuntimeStub(Context * pContext, char const* name) {
-// TODO: remove
-    return nullptr;
-}

@@ -37,8 +37,6 @@ public:
         bool threadable;
     };
 
-    typedef const CpuSymbol * (* sym_lookup_t)(Context *, const char *name);
-
     struct CpuTls {
         Context *rsc;
         const ScriptC * sc;
@@ -114,7 +112,7 @@ public:
     static pthread_key_t getThreadTLSKey();
 
     static RsdCpuReference * create(Context *c, uint32_t version_major,
-                                    uint32_t version_minor, sym_lookup_t lfn, script_lookup_t slfn
+                                    uint32_t version_minor, script_lookup_t slfn
                                     , RSSelectRTCallback pSelectRTCallback = nullptr,
                                     const char *pBccPluginName = nullptr
                                     );
