@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8be1fa42_316f1abe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-09-13T22:34:24Z",
+      "side": 1,
+      "message": "Will reword.",
+      "parentUuid": "8be1fa42_b6de805c",
+      "revId": "c4c3468aa91b92862a375d536b890ed532042635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8be1fa42_f65be8f2",
         "filename": "java/tests/RsTest/src/com/android/rs/test/struct_field.rs",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2016-09-13T21:55:27Z",
       "side": 1,
       "message": "Not required, but I am curious if you can  add typedefed names for these structs and use them in another struct.",
+      "revId": "c4c3468aa91b92862a375d536b890ed532042635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8be1fa42_11abf6e4",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/struct_field.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-09-13T22:34:24Z",
+      "side": 1,
+      "message": "Can you provide an example of what you\u0027re thinking of here?",
+      "parentUuid": "8be1fa42_f65be8f2",
       "revId": "c4c3468aa91b92862a375d536b890ed532042635",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
