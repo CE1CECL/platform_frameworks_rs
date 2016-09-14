@@ -72,6 +72,24 @@
     },
     {
       "key": {
+        "uuid": "8be1fa42_d36ce8c8",
+        "filename": "java/tests/RsTest/src/com/android/rs/test/struct_field.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-09-14T20:16:36Z",
+      "side": 1,
+      "message": "E.g., \n\ntypedef struct InnerOne InnerS;\n\nand then add a field to Outer:\nInnerS f1;",
+      "parentUuid": "8be1fa42_11abf6e4",
+      "revId": "c4c3468aa91b92862a375d536b890ed532042635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8be1fa42_966b7c87",
         "filename": "java/tests/RsTest/src/com/android/rs/test/struct_field.rs",
         "patchSetId": 1
