@@ -70,8 +70,8 @@ build_rs_libs() {
   lunch $1
   # Build the RS runtime libraries.
   cd $MY_ANDROID_DIR/frameworks/rs/driver/runtime && mma -j$NUM_CORES && cd - || exit 1
-  # Build a sample support application to ensure that all the pieces are up to date.
-  cd $MY_ANDROID_DIR/frameworks/rs/java/tests/RSTest_CompatLib/ && mma -j$NUM_CORES && cd - || exit 2
+  # Build libRSSupport.so
+  cd $MY_ANDROID_DIR/frameworks/support/v8/renderscript && mma -j$NUM_CORES && cd - || exit 2
   # Build android-support-v8-renderscript.jar
   # We need to explicitly do so, since JACK won't generate a jar by default.
   cd $MY_ANDROID_DIR && make $RENDERSCRIPT_V8_JAR -j$NUM_CORES && cd - || exit 3
@@ -79,6 +79,13 @@ build_rs_libs() {
   cd $MY_ANDROID_DIR/external/compiler-rt && mma -j$NUM_CORES && cd - || exit 4
   # Build the blas libraries.
   cd $MY_ANDROID_DIR/external/cblas && mma -j$NUM_CORES && cd - || exit 5
+}
+
+build_rstest_compatlib() {
+  echo Building for target $1
+  lunch $1
+  # Build a sample support application to ensure that all the pieces are up to date.
+  cd $MY_ANDROID_DIR/frameworks/rs/java/tests/RSTest_CompatLib/ && mma -j$NUM_CORES && cd - || exit 6
 }
 
 # Build everything by default
@@ -239,4 +246,24 @@ done
 
 if [ $DARWIN -eq 0 ]; then
   echo "DON'T FORGET TO UPDATE THE DARWIN COMPILER PREBUILTS!!!"
+fi
+
+if [ $build_rs -eq 1 ]; then
+
+  echo BUILDING RSTest_CompatLib with the new prebuilts
+
+  echo "Using $NUM_CORES cores"
+
+  source build/envsetup.sh
+
+  for t in ${TARGETS[@]}; do
+    build_rstest_compatlib aosp_${t}-userdebug
+  done
+
+  echo DONE BUILDING RSTest_CompatLib
+
+else
+
+  echo SKIPPING BUILD OF RSTest_CompatLib
+
 fi
