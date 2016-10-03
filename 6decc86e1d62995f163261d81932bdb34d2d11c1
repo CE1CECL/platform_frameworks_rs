@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e2945d52_60921a09",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-10-03T23:21:59Z",
+      "side": 1,
+      "message": "Can this section get moved up above the darwin warning? That really should be the last thing in the Linux build.\n\nAlso, how does this affect the rest of the prebuilts? At this point, we have already produced the binaries/libraries and stripped them up above. Is this really necessary any more? We used to build RSTest_CompatLib just to make sure we built all the dependencies for compatibility. If your new change builds the support library directly, perhaps this is unnecessary.",
+      "revId": "6decc86e1d62995f163261d81932bdb34d2d11c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
