@@ -16,6 +16,24 @@
       "revId": "6decc86e1d62995f163261d81932bdb34d2d11c1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e2945d52_60d77a48",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-10-03T23:35:43Z",
+      "side": 1,
+      "message": "Aah, now I realize libRSSupport gets built during this step.  I was puzzled why a separate step to build libRSSupport was needed only now.\n\nRSTest_Compatlib should definitely get built and tested during an LLVM rebase (outside of this test).  But building the test might be a useful sanity check for prebuilts during a non-rebase update.",
+      "parentUuid": "e2945d52_60921a09",
+      "revId": "6decc86e1d62995f163261d81932bdb34d2d11c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
