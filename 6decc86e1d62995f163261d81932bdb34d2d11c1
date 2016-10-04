@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "02a09108_90f25acb",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-10-04T21:25:33Z",
+      "side": 1,
+      "message": "The .so\u0027s mentioned on line 41 are what FORCE_BUILD_RS_COMPAT causes to be generated. If we don\u0027t FORCE it, the device assumes it will only run in native mode, and skips generation of anything for actual compatibility. It really doesn\u0027t need to be \"RSTest_CompatLib\", but that is the app that uses compat mode that I chose for this. Honestly, it could build any app that uses the RS support library to cause those tools/libs to be generated (or we could actually specify all the makefile targets explicitly).",
+      "parentUuid": "02a09108_505f5271",
+      "range": {
+        "startLine": 88,
+        "startChar": 67,
+        "endLine": 88,
+        "endChar": 70
+      },
+      "revId": "6decc86e1d62995f163261d81932bdb34d2d11c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e2945d52_60921a09",
         "filename": "update_rs_prebuilts.sh",
         "patchSetId": 1
