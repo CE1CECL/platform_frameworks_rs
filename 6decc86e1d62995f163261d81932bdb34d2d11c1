@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "02a09108_505f5271",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-04T21:05:56Z",
+      "side": 1,
+      "message": "I didn\u0027t see that :-(  The comment at line 41 is very confusing (I have no idea what it actually means) and does not mention RSTest_CompatLib at all.",
+      "parentUuid": "02a09108_901a5ade",
+      "range": {
+        "startLine": 88,
+        "startChar": 67,
+        "endLine": 88,
+        "endChar": 70
+      },
+      "revId": "6decc86e1d62995f163261d81932bdb34d2d11c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e2945d52_60921a09",
         "filename": "update_rs_prebuilts.sh",
         "patchSetId": 1
