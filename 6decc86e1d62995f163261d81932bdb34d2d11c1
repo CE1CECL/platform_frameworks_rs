@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "02a09108_335e10e9",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-04T22:04:58Z",
+      "side": 1,
+      "message": "Why is it talking about \"bcc\"?\n\nIMO it\u0027s clearer if FORCE_BUILD_RS_COMPAT is passed as a make variable on the appropriate make invocation(s), so it\u0027s absolutely clear which build(s) it applies to.",
+      "parentUuid": "02a09108_90f25acb",
+      "range": {
+        "startLine": 88,
+        "startChar": 67,
+        "endLine": 88,
+        "endChar": 70
+      },
+      "revId": "6decc86e1d62995f163261d81932bdb34d2d11c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e2945d52_60921a09",
         "filename": "update_rs_prebuilts.sh",
         "patchSetId": 1
