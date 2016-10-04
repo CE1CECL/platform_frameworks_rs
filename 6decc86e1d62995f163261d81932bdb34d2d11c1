@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "02a09108_0dff7190",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-04T20:56:39Z",
+      "side": 1,
+      "message": "I thought this had to be built with FORCE_BUILD_RS_COMPAT\u003dtrue?\n\n(It wasn\u0027t built that way before this change, either.)",
+      "range": {
+        "startLine": 88,
+        "startChar": 67,
+        "endLine": 88,
+        "endChar": 70
+      },
+      "revId": "6decc86e1d62995f163261d81932bdb34d2d11c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e2945d52_60921a09",
         "filename": "update_rs_prebuilts.sh",
         "patchSetId": 1
