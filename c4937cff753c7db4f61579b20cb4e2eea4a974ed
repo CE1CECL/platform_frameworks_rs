@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f85bcca_c54d6c6b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-05T22:07:41Z",
+      "side": 1,
+      "message": "I\u0027m confused here.  Is it that we used to build RSTest_Compatlib before rather than after, or is it that there are some prebuilts that we weren\u0027t building?",
+      "range": {
+        "startLine": 11,
+        "startChar": 46,
+        "endLine": 13,
+        "endChar": 64
+      },
+      "revId": "c4937cff753c7db4f61579b20cb4e2eea4a974ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9f85bcca_e53bd0d1",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-05T22:07:41Z",
+      "side": 1,
+      "message": "Thanks.",
+      "range": {
+        "startLine": 83,
+        "startChar": 84,
+        "endLine": 83,
+        "endChar": 110
+      },
+      "revId": "c4937cff753c7db4f61579b20cb4e2eea4a974ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
