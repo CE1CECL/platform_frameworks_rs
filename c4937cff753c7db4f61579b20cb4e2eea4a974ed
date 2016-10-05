@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9f85bcca_45b4fc3a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-10-05T22:10:02Z",
+      "side": 1,
+      "message": "We used to build RSTest_Compatlib before updating the prebuilts.  Due to that, the app gets built using the old runtime libraries (librsrt*.bc).",
+      "parentUuid": "9f85bcca_c54d6c6b",
+      "range": {
+        "startLine": 11,
+        "startChar": 46,
+        "endLine": 13,
+        "endChar": 64
+      },
+      "revId": "c4937cff753c7db4f61579b20cb4e2eea4a974ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9f85bcca_e53bd0d1",
         "filename": "update_rs_prebuilts.sh",
         "patchSetId": 2
