@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1f7aac68_f1757f21",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-10-11T21:07:45Z",
+      "side": 1,
+      "message": "addresses",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 10,
+        "endChar": 7
+      },
+      "revId": "3e08c07b45b3cdce0df17865f4d21319f7da454d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f7aac68_eb0af12e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-10-11T21:07:45Z",
+      "side": 1,
+      "message": "s/it/its/",
+      "range": {
+        "startLine": 11,
+        "startChar": 55,
+        "endLine": 11,
+        "endChar": 57
+      },
+      "revId": "3e08c07b45b3cdce0df17865f4d21319f7da454d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f7aac68_b1622734",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-10-11T21:07:45Z",
+      "side": 1,
+      "message": "Clarification question (since it is not obvious from code here):\nIs a breakpoint set on a script group equivalent to breakpoints on each of the member kernels?\nIf so, after stopping on the first kernel in a script-group execution and continuing, the debugger may stop on other kernels?\nOr is it that any kernels after the first kernel are ignored while stopping for a group-level breakpoint.",
+      "revId": "3e08c07b45b3cdce0df17865f4d21319f7da454d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1f7aac68_7630859c",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-10-11T21:07:45Z",
+      "side": 1,
+      "message": "s/\u0026(kernels[0])/kernels.data()/",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 48
+      },
+      "revId": "3e08c07b45b3cdce0df17865f4d21319f7da454d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
