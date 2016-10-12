@@ -65,6 +65,24 @@
     },
     {
       "key": {
+        "uuid": "5c37d20c_803d767a",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 1078363
+      },
+      "writtenOn": "2016-10-12T17:30:49Z",
+      "side": 1,
+      "message": "To clarify after our discussion, the behaviour would be determined entirely in the renderscript runtime plugin for LLDB.  With the information provided here both behaviours can be implemented and selected by the user.  The default behaviour should be to only stop on the first kernel in the group, but take an optional flag to allow the user to specify they want to break on all kernels.",
+      "parentUuid": "1f7aac68_b1622734",
+      "revId": "3e08c07b45b3cdce0df17865f4d21319f7da454d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1f7aac68_7630859c",
         "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
         "patchSetId": 2
@@ -76,6 +94,30 @@
       "writtenOn": "2016-10-11T21:07:45Z",
       "side": 1,
       "message": "s/\u0026(kernels[0])/kernels.data()/",
+      "range": {
+        "startLine": 365,
+        "startChar": 0,
+        "endLine": 365,
+        "endChar": 48
+      },
+      "revId": "3e08c07b45b3cdce0df17865f4d21319f7da454d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9ccdca7b_a227be20",
+        "filename": "cpu_ref/rsCpuScriptGroup2.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1078363
+      },
+      "writtenOn": "2016-10-12T17:30:49Z",
+      "side": 1,
+      "message": "I did not know this has been added in C++11, great, data() is much more clean.",
+      "parentUuid": "1f7aac68_7630859c",
       "range": {
         "startLine": 365,
         "startChar": 0,
