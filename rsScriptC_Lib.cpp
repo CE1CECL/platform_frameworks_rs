@@ -253,12 +253,38 @@ void rsrAllocationSyncAll(Context *rsc, Allocation *a, RsAllocationUsageType usa
     a->syncAll(rsc, usage);
 }
 
+static bool validateCopyArgs(uint32_t expectedDim, const Allocation *alloc,
+                             uint32_t xoff, uint32_t yoff, uint32_t lod, uint32_t w, uint32_t h) {
+    if (lod >= alloc->mHal.drvState.lodCount)
+      return false;
+    if (xoff >= alloc->mHal.drvState.lod[lod].dimX || (xoff + w) > alloc->mHal.drvState.lod[lod].dimX)
+      return false;
+
+    if (expectedDim > 1) {
+        if (alloc->mHal.drvState.lod[lod].dimY == 0) // Copy2D was given an allocation of 1D
+            return false;
+        if (yoff >= alloc->mHal.drvState.lod[lod].dimY || (yoff + h) > alloc->mHal.drvState.lod[lod].dimY)
+            return false;
+    }
+
+    return true;
+}
+
 void rsrAllocationCopy1DRange(Context *rsc, Allocation *dstAlloc,
                               uint32_t dstOff,
                               uint32_t dstMip,
                               uint32_t count,
                               Allocation *srcAlloc,
                               uint32_t srcOff, uint32_t srcMip) {
+
+    // Bound checks for supplied allocations. Required only under Debug Context
+    if (!validateCopyArgs(1, dstAlloc, dstOff, 0, dstMip, count, 1) ||
+        !validateCopyArgs(1, srcAlloc, srcOff, 0, srcMip, count, 1)) {
+        rsc->setError(RS_ERROR_FATAL_DEBUG,
+                      "Invalid size for rsAllocationCopy1DRange");
+        return;
+    }
+
     rsi_AllocationCopy2DRange(rsc, dstAlloc, dstOff, 0,
                               dstMip, 0, count, 1,
                               srcAlloc, srcOff, 0, srcMip, 0);
@@ -271,6 +297,15 @@ void rsrAllocationCopy2DRange(Context *rsc, Allocation *dstAlloc,
                               Allocation *srcAlloc,
                               uint32_t srcXoff, uint32_t srcYoff,
                               uint32_t srcMip, uint32_t srcFace) {
+
+    // Bound checks for supplied allocations. Required only under Debug Context
+    if (!validateCopyArgs(2, dstAlloc, dstXoff, dstYoff, dstMip, width, height) ||
+        !validateCopyArgs(2, srcAlloc, srcXoff, srcYoff, srcMip, width, height)) {
+        rsc->setError(RS_ERROR_FATAL_DEBUG,
+                      "Invalid size for rsAllocationCopy2DRange");
+        return;
+    }
+
     rsi_AllocationCopy2DRange(rsc, dstAlloc, dstXoff, dstYoff,
                               dstMip, dstFace, width, height,
                               srcAlloc, srcXoff, srcYoff, srcMip, srcFace);
