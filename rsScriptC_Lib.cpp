@@ -26,6 +26,7 @@
 #endif
 
 #include <time.h>
+#include <sstream>
 
 using namespace android;
 using namespace android::renderscript;
@@ -253,12 +254,63 @@ void rsrAllocationSyncAll(Context *rsc, Allocation *a, RsAllocationUsageType usa
     a->syncAll(rsc, usage);
 }
 
+// We are doing the check even in a non-debug context, which is permissible because in that case
+// a failed bound check results in unspecified behavior.
+static bool validateCopyArgs(Context *rsc, bool isSrc, uint32_t expectDim,
+                             const Allocation *alloc, uint32_t xoff, uint32_t yoff,
+                             uint32_t lod, uint32_t w, uint32_t h) {
+    std::stringstream ss;
+    ss << (expectDim == 1 ? "rsAllocationCopy1DRange" : "rsAllocationCopy2DRange") << ": ";
+    ss << (isSrc? "source" : "destination") << " ";
+    if (lod >= alloc->mHal.drvState.lodCount) {
+        ss << "Mip level out of range: ";
+        ss << lod << " of " << alloc->mHal.drvState.lodCount;
+        rsc->setError(RS_ERROR_FATAL_DEBUG, ss.str().c_str());
+        return false;
+    }
+
+    if ((xoff + w) > alloc->mHal.drvState.lod[lod].dimX) {
+        ss << "X range: ";
+        ss << "[" << xoff << ", " << xoff + w << ") outside ";
+        ss << "[0, " << alloc->mHal.drvState.lod[lod].dimX << ")";
+        rsc->setError(RS_ERROR_FATAL_DEBUG, ss.str().c_str());
+        return false;
+    }
+
+    if (expectDim > 1) {
+        if (alloc->mHal.drvState.lod[lod].dimY == 0) {  // Copy2D was given an allocation of 1D
+            ss << "dimensionality invalid: expected 2D; given 1D Allocation";
+            rsc->setError(RS_ERROR_FATAL_DEBUG, ss.str().c_str());
+            return false;
+        }
+        if ((yoff + h) > alloc->mHal.drvState.lod[lod].dimY) {
+            ss << "Y range: ";
+            ss << "[" << yoff << ", " << yoff + h << ") outside ";
+            ss << "[0, " << alloc->mHal.drvState.lod[lod].dimY << ")";
+            rsc->setError(RS_ERROR_FATAL_DEBUG, ss.str().c_str());
+            return false;
+        }
+    } else {
+        if (alloc->mHal.drvState.lod[lod].dimY != 0) {  // Copy1D was given an allocation of 2D
+            ss << "dimensionality invalid: expected 1D; given 2D Allocation";
+            rsc->setError(RS_ERROR_FATAL_DEBUG, ss.str().c_str());
+            return false;
+        }
+    }
+
+    return true;
+}
+
 void rsrAllocationCopy1DRange(Context *rsc, Allocation *dstAlloc,
                               uint32_t dstOff,
                               uint32_t dstMip,
                               uint32_t count,
                               Allocation *srcAlloc,
                               uint32_t srcOff, uint32_t srcMip) {
+    if (!validateCopyArgs(rsc, false, 1, dstAlloc, dstOff, 0, dstMip, count, 1) ||
+        !validateCopyArgs(rsc, true, 1, srcAlloc, srcOff, 0, srcMip, count, 1)) {
+        return;
+    }
     rsi_AllocationCopy2DRange(rsc, dstAlloc, dstOff, 0,
                               dstMip, 0, count, 1,
                               srcAlloc, srcOff, 0, srcMip, 0);
@@ -271,6 +323,11 @@ void rsrAllocationCopy2DRange(Context *rsc, Allocation *dstAlloc,
                               Allocation *srcAlloc,
                               uint32_t srcXoff, uint32_t srcYoff,
                               uint32_t srcMip, uint32_t srcFace) {
+    if (!validateCopyArgs(rsc, false, 2, dstAlloc, dstXoff, dstYoff, dstMip, width, height) ||
+        !validateCopyArgs(rsc, true, 2, srcAlloc, srcXoff, srcYoff, srcMip, width, height)) {
+        return;
+    }
+
     rsi_AllocationCopy2DRange(rsc, dstAlloc, dstXoff, dstYoff,
                               dstMip, dstFace, width, height,
                               srcAlloc, srcXoff, srcYoff, srcMip, srcFace);
