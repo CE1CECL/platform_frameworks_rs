@@ -19,6 +19,47 @@
     },
     {
       "key": {
+        "uuid": "3c777f48_1f2facbf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-10-20T21:58:05Z",
+      "side": 1,
+      "message": "Actually, the http:// part is preferred for people who want to click on this from a \"git log\" in a terminal. Without that, you have to add the b/ part yourself.",
+      "parentUuid": "3c777f48_7fd83009",
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c777f48_bf23f8d7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-10-20T21:58:05Z",
+      "side": 1,
+      "message": "RenderscriptTest (missing a \u0027t\u0027)",
+      "range": {
+        "startLine": 14,
+        "startChar": 10,
+        "endLine": 14,
+        "endChar": 25
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3c777f48_bf621853",
         "filename": "rsScriptC_Lib.cpp",
         "patchSetId": 1
