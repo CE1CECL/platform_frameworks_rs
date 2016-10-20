@@ -60,6 +60,98 @@
     },
     {
       "key": {
+        "uuid": "3c913fcf_3e5ee92c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-20T23:54:17Z",
+      "side": 1,
+      "message": "It looks like this comment refers to a local commit rather than a remote commit, and so the comment should be deleted?",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 68
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c913fcf_3e0429c0",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-20T23:54:17Z",
+      "side": 1,
+      "message": "I see what you mentioned verbally about placing the checks one level down, instead of directly in the rsAllocationCopy*() functions.  I\u0027m puzzled why the checks cannot be placed in the rsAllocationCopy*() functions -- I even looked at the bcc-compiled code to verify that it contains calls to those functions, and it does (unless I didn\u0027t get the compilation process quite right).",
+      "range": {
+        "startLine": 256,
+        "startChar": 12,
+        "endLine": 256,
+        "endChar": 28
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c913fcf_812b1cdc",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-20T23:54:17Z",
+      "side": 1,
+      "message": "Why are we range checking both xoff and (xoff + w) (and similarly at line 266)?  Is this in case of overflow?\n\nIf we do need both, IMO the code would be clearer to read if alloc-\u003emHal.drvState.lod[lod].dimX only appeared once (copied to a local variable).",
+      "range": {
+        "startLine": 260,
+        "startChar": 8,
+        "endLine": 260,
+        "endChar": 12
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c913fcf_21bb287b",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-20T23:54:17Z",
+      "side": 1,
+      "message": "Shouldn\u0027t we have a check for Copy1D given an allocation of 2D, also?\n\nNit: I think we usually precede end-of-line comments with 2 spaces.",
+      "range": {
+        "startLine": 264,
+        "startChar": 53,
+        "endLine": 264,
+        "endChar": 92
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3c777f48_bf621853",
         "filename": "rsScriptC_Lib.cpp",
         "patchSetId": 1
@@ -76,6 +168,75 @@
         "startChar": 33,
         "endLine": 280,
         "endChar": 44
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c913fcf_1eb5add3",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-20T23:54:17Z",
+      "side": 1,
+      "message": "Should also mention (here and at line 301) that we are doing the check even in a non-debug context, which is permissible because in that case a failed bound check results in unspecified behavior.\n\nOr instead of duplicating the comments, just have one set of comments -- at the validateCopyArgs() definition.",
+      "range": {
+        "startLine": 280,
+        "startChar": 46,
+        "endLine": 280,
+        "endChar": 79
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c913fcf_9ec0dd3b",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-20T23:54:17Z",
+      "side": 1,
+      "message": "The definition of this constant in rsDefines.h cas a comment that says \"Errors that only occur in the debug context\".  Should we change the comment?  Should we pick/create a different error?  Should we make the error dependent on whether or not we are in a debug context?",
+      "range": {
+        "startLine": 283,
+        "startChar": 22,
+        "endLine": 283,
+        "endChar": 42
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c913fcf_0120ecc1",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-10-20T23:54:17Z",
+      "side": 1,
+      "message": "The other error reporting for bounds violations (such as ElementAt()) is more informative, indicating the coordinate and the size.  Can we do something similar here?  The message may be much more complex, because it should indicate a range rather than a point; and it probably requires a logic change here, in order to distinguish between an X violation, a Y violation, and a dimensionality violation.",
+      "range": {
+        "startLine": 284,
+        "startChar": 22,
+        "endLine": 284,
+        "endChar": 64
       },
       "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
