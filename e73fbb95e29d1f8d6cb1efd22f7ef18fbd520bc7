@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3c777f48_7fd83009",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-10-20T21:53:01Z",
+      "side": 1,
+      "message": "tip: No need to have a full URL. The number following \"Bug: \" is enough to create the link in Gerrit.",
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c777f48_bf621853",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 280,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-10-20T21:53:01Z",
+      "side": 1,
+      "message": "nit: Allocations. Capitalized.",
+      "range": {
+        "startLine": 280,
+        "startChar": 33,
+        "endLine": 280,
+        "endChar": 44
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c777f48_df67e461",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-10-20T21:53:01Z",
+      "side": 1,
+      "message": "ditto.",
+      "range": {
+        "startLine": 301,
+        "startChar": 33,
+        "endLine": 301,
+        "endChar": 44
+      },
+      "revId": "e73fbb95e29d1f8d6cb1efd22f7ef18fbd520bc7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
