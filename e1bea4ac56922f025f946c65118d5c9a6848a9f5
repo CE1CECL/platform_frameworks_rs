@@ -16,6 +16,24 @@
       "revId": "e1bea4ac56922f025f946c65118d5c9a6848a9f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26d84e6c_01f2daee",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-01T06:52:50Z",
+      "side": 1,
+      "message": "Not sure what you meant here. Each test for a violation calls initializeErrorMsg only once when there\u0027s a problem, and then returns (line 275, 286, 296, 304, 311) without going to other tests.",
+      "parentUuid": "26d84e6c_010bfa0a",
+      "revId": "e1bea4ac56922f025f946c65118d5c9a6848a9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
