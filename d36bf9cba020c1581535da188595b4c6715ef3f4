@@ -108,6 +108,24 @@
     },
     {
       "key": {
+        "uuid": "26d84e6c_bc144d24",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-01T16:21:24Z",
+      "side": 1,
+      "message": "Please re-read my comment. Unsigned wrapping behavior breaks your code.",
+      "parentUuid": "26d84e6c_5c60c9ea",
+      "revId": "d36bf9cba020c1581535da188595b4c6715ef3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86501a4a_ec38b391",
         "filename": "rsScriptC_Lib.cpp",
         "patchSetId": 2
