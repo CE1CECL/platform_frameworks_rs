@@ -34,6 +34,24 @@
       "revId": "e1bea4ac56922f025f946c65118d5c9a6848a9f5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26d84e6c_fc1c1580",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-01T16:00:20Z",
+      "side": 1,
+      "message": "Ah, I thought the original patch would detect errors and keep building up a string with all of the mismatched dimensions/offsets. Now that I see the returns, this looks good. Thanks.",
+      "parentUuid": "26d84e6c_01f2daee",
+      "revId": "e1bea4ac56922f025f946c65118d5c9a6848a9f5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
