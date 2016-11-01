@@ -19,6 +19,42 @@
     },
     {
       "key": {
+        "uuid": "26d84e6c_b61c6e8d",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-01T00:51:48Z",
+      "side": 1,
+      "message": "Good points. Fixed in next PS.",
+      "parentUuid": "86501a4a_cc57af15",
+      "revId": "d36bf9cba020c1581535da188595b4c6715ef3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26d84e6c_76072639",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-01T00:51:48Z",
+      "side": 1,
+      "message": "Good point - addressed in next PS.",
+      "parentUuid": "86501a4a_cc57af15",
+      "revId": "d36bf9cba020c1581535da188595b4c6715ef3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86501a4a_4cb9df21",
         "filename": "rsScriptC_Lib.cpp",
         "patchSetId": 2
@@ -30,6 +66,24 @@
       "writtenOn": "2016-10-28T22:12:09Z",
       "side": 1,
       "message": "I just saw David\u0027s comment about checking both xoff and xoff + w. You actually need to check both in the case that adding w causes an overflow (which will not get caught by this check).",
+      "revId": "d36bf9cba020c1581535da188595b4c6715ef3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "26d84e6c_56042a32",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-01T00:51:48Z",
+      "side": 1,
+      "message": "added back both checks (here and for Y).",
+      "parentUuid": "86501a4a_4cb9df21",
       "revId": "d36bf9cba020c1581535da188595b4c6715ef3f4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
