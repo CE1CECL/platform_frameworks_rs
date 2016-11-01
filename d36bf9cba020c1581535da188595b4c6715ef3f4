@@ -144,6 +144,24 @@
     },
     {
       "key": {
+        "uuid": "26d84e6c_0209b8a0",
+        "filename": "rsScriptC_Lib.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-01T17:50:55Z",
+      "side": 1,
+      "message": "I feel adding max here isn\u0027t make code much faster nor cleaner than \"xoff \u003e\u003d allocDimX || (xoff + w) \u003e allocDimX\" as in the 3rd PS.",
+      "parentUuid": "26d84e6c_9c19915e",
+      "revId": "d36bf9cba020c1581535da188595b4c6715ef3f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "86501a4a_ec38b391",
         "filename": "rsScriptC_Lib.cpp",
         "patchSetId": 2
