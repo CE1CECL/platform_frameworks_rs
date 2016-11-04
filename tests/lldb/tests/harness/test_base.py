@@ -1,3 +1,17 @@
+# Copyright (C) 2016 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 '''Module that contains TestBase, the base class of all tests.'''
 
 from __future__ import absolute_import
@@ -172,7 +186,7 @@ class TestBase(object):
 
         return output
 
-    def try_command(self, cmd, expected, expected_regex=None):
+    def try_command(self, cmd, expected=None, expected_regex=None):
         '''Run an lldb command and match the expected response.
 
         Args:
@@ -188,7 +202,6 @@ class TestBase(object):
         '''
         assert self._lldb
         assert self._ci
-
         log = util_log.get_logger()
         output = ''
         try:
@@ -198,7 +211,8 @@ class TestBase(object):
                 raise DisconnectedException('Lost connection to lldb-server.')
 
             # check the expected strings
-            self._match_literals(output, expected)
+            if expected:
+                self._match_literals(output, expected)
 
             # check the regexp patterns
             if expected_regex:
