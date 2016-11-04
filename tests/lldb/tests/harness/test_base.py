@@ -172,7 +172,7 @@ class TestBase(object):
 
         return output
 
-    def try_command(self, cmd, expected, expected_regex=None):
+    def try_command(self, cmd, expected=None, expected_regex=None):
         '''Run an lldb command and match the expected response.
 
         Args:
@@ -188,7 +188,6 @@ class TestBase(object):
         '''
         assert self._lldb
         assert self._ci
-
         log = util_log.get_logger()
         output = ''
         try:
@@ -198,7 +197,8 @@ class TestBase(object):
                 raise DisconnectedException('Lost connection to lldb-server.')
 
             # check the expected strings
-            self._match_literals(output, expected)
+            if expected:
+                self._match_literals(output, expected)
 
             # check the regexp patterns
             if expected_regex:
