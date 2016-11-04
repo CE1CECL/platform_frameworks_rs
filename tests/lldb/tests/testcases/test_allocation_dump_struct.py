@@ -1,3 +1,17 @@
+# Copyright (C) 2016 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 '''Module that contains the test TestAllocationDumpStruct.'''
 
 from __future__ import absolute_import
@@ -24,7 +38,7 @@ class TestAllocationDumpStruct(TestBaseRemote):
         # Hit struct_kernel on last coordinate, so almost all elements have been initalised
         self.try_command(
             'language renderscript kernel breakpoint set struct_kernel -c 23',
-            ['Conditional kernel breakpoint on coordinate 23, 0, 0',
+            ['Conditional kernel breakpoint on coordinate (23, 0, 0)',
             'Breakpoint(s) created'])
 
         self.try_command('process continue',
