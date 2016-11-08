@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2b19f7c0_88b47787",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-08T15:07:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bf38bab_43cd441b",
+      "range": {
+        "startLine": 27,
+        "startChar": 66,
+        "endLine": 27,
+        "endChar": 71
+      },
+      "revId": "e7dc0501669021c010d3f99dd53b4b69af68fea3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4bf38bab_5dc7e7a2",
         "filename": "tests/lldb/java/Reduction/Android.mk",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "0bf9938d_effedd43",
+        "filename": "tests/lldb/java/Reduction/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-08T15:07:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bf38bab_5dc7e7a2",
+      "range": {
+        "startLine": 2,
+        "startChar": 16,
+        "endLine": 2,
+        "endChar": 20
+      },
+      "revId": "e7dc0501669021c010d3f99dd53b4b69af68fea3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4bf38bab_43f0a4be",
         "filename": "tests/lldb/tests/testcases/test_reduction.py",
         "patchSetId": 1
@@ -59,6 +107,24 @@
       "writtenOn": "2016-11-08T03:43:06Z",
       "side": 1,
       "message": "Why only one thread?",
+      "revId": "e7dc0501669021c010d3f99dd53b4b69af68fea3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b6bb700_5bd87b36",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-08T15:07:56Z",
+      "side": 1,
+      "message": "We iterate through all allocation coordinates in `test_reduce_iterations` to check our conditional breakpoints are properly resolved. Testing this with multiple threads gets pretty hairy quite quickly, as lldb will present us with N stackframes eith N in the number of threads, and we\u0027ll need to `thread select` and parse the locals in each frame for each thread. That makes the testcase much harder to reason about, so we ensure we\u0027re scheduled on one thread only.\n\nWe do the oposite in `test_reduction_combiner.py` and *require* multiple hardware threads to test the behaviour of breakpoints set on the combiner which is scheduled on the output of a parallel reduction step.",
+      "parentUuid": "4bf38bab_43f0a4be",
       "revId": "e7dc0501669021c010d3f99dd53b4b69af68fea3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
