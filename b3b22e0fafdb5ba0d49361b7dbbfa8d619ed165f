@@ -22,6 +22,23 @@
       "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b91cbcd_b29ea8ec",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-10T22:32:59Z",
+      "side": 1,
+      "message": "I expected this to test both the find_min_user_type and find_min_user_type_auto_comb reduction kernels, but it looks like it only tests the former.  Am I reading this correctly?  If so, then why only the former?",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
