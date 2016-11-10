@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4b91cbcd_412d94a9",
+        "filename": "tests/lldb/java/Reduction/src/com/android/rs/lldbreductiontest/reduce_common.rsh",
+        "patchSetId": 5
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-10T22:20:16Z",
+      "side": 1,
+      "message": "Nit: Add a period at end of sentence?",
+      "range": {
+        "startLine": 45,
+        "startChar": 68,
+        "endLine": 45,
+        "endChar": 72
+      },
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
