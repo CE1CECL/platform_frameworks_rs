@@ -312,6 +312,7 @@ protected:
     int32_t mThreadPriority;
     bool mIsGraphicsContext;
 
+    bool mForceRSoV;
     bool mForceCpu;
 
     RsContextType mContextType;
@@ -349,7 +350,7 @@ private:
     uint32_t runRootScript();
 
     bool loadRuntime(const char* filename);
-    bool loadDriver(bool forceDefault);
+    bool loadDriver(bool forceDefault, bool forceRSoV);
     static void * threadProc(void *);
     static void * helperThreadProc(void *);
 
