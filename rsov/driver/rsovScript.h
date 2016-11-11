@@ -1,0 +1,117 @@
+#ifndef RSOV_SCRIPT_H
+#define RSOV_SCRIPT_H
+
+#include <vector>
+#include <vulkan/vulkan.h>
+
+#include "rsDefines.h"
+#include "rsd_cpu.h"
+
+namespace android {
+namespace renderscript {
+
+class Allocation;
+class Element;
+class Context;
+class Script;
+class ScriptC;
+
+namespace rsov {
+
+class RSoVAllocation;
+class RSoVContext;
+
+// TODO: CpuScript is a bad name for the base class. Fix with a refactoring.
+class RSoVScript : RsdCpuReference::CpuScript {
+ public:
+  RSoVScript(RSoVContext* context, const std::vector<uint32_t>&& spvWords);
+  virtual ~RSoVScript();
+
+  void populateScript(Script *) override;
+  void invokeFunction(uint32_t slot, const void *params, size_t paramLength) override;
+  int invokeRoot() override;
+
+  void invokeForEach(uint32_t slot,
+		     const Allocation ** ains,
+		     uint32_t inLen,
+		     Allocation * aout,
+		     const void * usr,
+		     uint32_t usrLen,
+		     const RsScriptCall *sc) override;
+
+  void invokeReduce(uint32_t slot,
+		    const Allocation ** ains, uint32_t inLen,
+		    Allocation *aout,
+		    const RsScriptCall *sc) override;
+
+  void invokeInit() override;
+  void invokeFreeChildren() override;
+
+  void setGlobalVar(uint32_t slot, const void *data, size_t dataLength) override;
+  void getGlobalVar(uint32_t slot, void *data, size_t dataLength) override;
+  void setGlobalVarWithElemDims(uint32_t slot, const void *data, size_t dataLength,
+				const Element *e,
+				const uint32_t *dims, size_t dimLength) override;
+
+  void setGlobalBind(uint32_t slot, Allocation *data) override;
+  void setGlobalObj(uint32_t slot, ObjectBase *obj) override;
+
+  Allocation* getAllocationForPointer(const void *ptr) const override;
+
+  // Returns number of global variables in this Script (may be 0 if
+  // compiler is not configured to emit this information).
+  int getGlobalEntries() const override;
+  // Returns the name of the global variable at index i.
+  const char * getGlobalName(int i) const override;
+  // Returns the CPU address of the global variable at index i.
+  const void * getGlobalAddress(int i) const override;
+  // Returns the size (in bytes) of the global variable at index i.
+  size_t getGlobalSize(int i) const override;
+  // Returns the properties of the global variable at index i.
+  uint32_t getGlobalProperties(int i) const override;
+
+  void setCpuScript(RsdCpuReference::CpuScript* cs) { mCpuScript = cs; }
+
+  RsdCpuReference::CpuScript* getCpuScript() const { return mCpuScript; }
+
+ private:
+  RSoVScript(RSoVContext* context, const std::vector<uint32_t>& spvWords);
+
+  void InitDescriptorAndPipelineLayouts();
+  void InitShader();
+  void InitDescriptorPool();
+  void InitDescriptorSet(const RSoVAllocation* inputAllocation,
+			 RSoVAllocation* outputAllocation);
+  void InitPipelineCache();
+  void InitPipeline();
+  void runForEach(const RSoVAllocation* input, RSoVAllocation* output);
+
+  RSoVContext *mRSoV;
+  VkDevice mDevice;
+  std::vector<uint32_t> mSPIRVWords;
+  RsdCpuReference::CpuScript* mCpuScript;
+
+  static constexpr int NUM_DESCRIPTOR_SETS = 1;
+  std::vector<VkDescriptorSetLayout> mDescLayout;
+  VkPipelineLayout mPipelineLayout;
+  VkPipeline mComputePipeline;
+  // TODO: Multiple stages for multiple kernels
+  VkPipelineShaderStageCreateInfo mShaderStage;
+  VkDescriptorPool mDescPool;
+  std::vector<VkDescriptorSet> mDescSet;
+
+};
+
+}  // namespace rsov
+}  // namespace renderscript
+}  // namespace android
+
+extern bool rsovScriptInit(const android::renderscript::Context *rsc,
+			   android::renderscript::ScriptC *script,
+			   char const *resName,
+			   char const *cacheDir,
+			   uint8_t const *bitcode,
+			   size_t bitcodeSize,
+			   uint32_t flags);
+
+#endif  // RSOV_SCRIPT_H
