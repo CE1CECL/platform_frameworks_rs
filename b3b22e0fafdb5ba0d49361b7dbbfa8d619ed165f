@@ -39,6 +39,24 @@
       "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0b56f3b8_47db3003",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-11T11:54:03Z",
+      "side": 1,
+      "message": "We test that kernel separately in [test_reduction_combiner.py](https://android-review.googlesource.com/#/c/300261/5/tests/lldb/tests/testcases/test_reduction_combiner.py)",
+      "parentUuid": "4b91cbcd_b29ea8ec",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
