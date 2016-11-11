@@ -73,6 +73,11 @@ struct DrvAllocation {
     ANativeWindow *wndSurface;
 };
 
+extern size_t AllocationBuildPointerTable(const android::renderscript::Context *rsc,
+					  const android::renderscript::Allocation *alloc,
+					  const android::renderscript::Type *type,
+					  uint8_t *ptr);
+
 #ifndef RS_COMPATIBILITY_LIB
 GLenum rsdTypeToGLType(RsDataType t);
 GLenum rsdKindToGLFormat(RsDataKind k);
