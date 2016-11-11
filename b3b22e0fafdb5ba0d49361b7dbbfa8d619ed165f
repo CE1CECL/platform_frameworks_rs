@@ -57,6 +57,24 @@
       "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4b91cbcd_9bd38460",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-11T18:59:25Z",
+      "side": 1,
+      "message": "Yes, I saw that.  But why wouldn\u0027t the tests in test_reduction.py be equally applicable to the find_min_user_type_auto_comb kernel?",
+      "parentUuid": "0b56f3b8_47db3003",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
