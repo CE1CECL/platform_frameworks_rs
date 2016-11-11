@@ -358,7 +358,7 @@ static size_t AllocationBuildPointerTable(const Context *rsc, const Allocation *
     return allocSize;
 }
 
-static size_t AllocationBuildPointerTable(const Context *rsc, const Allocation *alloc,
+size_t AllocationBuildPointerTable(const Context *rsc, const Allocation *alloc,
                                           const Type *type, uint8_t *ptr) {
     return AllocationBuildPointerTable(rsc, alloc, type, ptr, Allocation::kMinimumRSAlignment);
 }
