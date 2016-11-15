@@ -16,6 +16,24 @@
       "revId": "2532446ee4156c4d2476469a68fe7bdd09adbd26",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_b19f333b",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-11-15T22:49:16Z",
+      "side": 1,
+      "message": "Do you mean that if libLLVMWrap and such are listed as LOCAL_STATIC_LIBRARY for libbcinfo_static, they\u0027d get carried along for modules that depend on libbcinfo_static?  I can try that.",
+      "parentUuid": "d0a2cc7b_f17e0b1d",
+      "revId": "2532446ee4156c4d2476469a68fe7bdd09adbd26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
