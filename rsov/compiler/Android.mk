@@ -64,7 +64,9 @@ LOCAL_MODULE_CLASS := EXECUTABLES
 LOCAL_MODULE_HOST_OS := linux
 LOCAL_IS_HOST_MODULE := true
 
-LOCAL_SHARED_LIBRARIES_linux += libLLVM libbcinfo libSPIRV
+LOCAL_STATIC_LIBRARIES := libbcinfo_static
+
+LOCAL_SHARED_LIBRARIES_linux += libLLVM libSPIRV libcutils liblog
 
 # TODO: fix the remaining warnings
 
@@ -108,7 +110,9 @@ LOCAL_C_INCLUDES := \
 LOCAL_MODULE := rs2spirv
 LOCAL_MODULE_CLASS := EXECUTABLES
 
-LOCAL_SHARED_LIBRARIES += libLLVM libbcinfo libSPIRV
+LOCAL_STATIC_LIBRARIES := libbcinfo_static
+
+LOCAL_SHARED_LIBRARIES += libLLVM libSPIRV libcutils liblog
 
 LOCAL_CFLAGS += $(TOOL_CFLAGS) \
   -D_SPIRV_LLVM_API \
