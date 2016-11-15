@@ -75,6 +75,24 @@
       "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bf2d718_c0a38054",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-15T16:49:50Z",
+      "side": 1,
+      "message": "These tests are run single-threaded so we can iterate across the conditional breakpoint coordinate space. The combiner tests (AFAIU) must be run across multiple threads.",
+      "parentUuid": "4b91cbcd_9bd38460",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
