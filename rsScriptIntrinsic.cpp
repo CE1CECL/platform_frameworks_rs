@@ -18,8 +18,7 @@
 #include "rsScriptIntrinsic.h"
 #include <time.h>
 
-using namespace android;
-using namespace android::renderscript;
+using android::renderscript::ScriptIntrinsic;
 
 ScriptIntrinsic::ScriptIntrinsic(Context *rsc) : Script(rsc) {
     mIntrinsicID = 0;
@@ -99,5 +98,5 @@ RsScript rsi_ScriptIntrinsicCreate(Context *rsc, uint32_t id, RsElement ve) {
     return si;
 }
 
-}
-}
+} // namespace renderscript
+} // namespace android

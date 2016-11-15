@@ -32,6 +32,8 @@
 #include <sstream>
 #include <string>
 
+using android::renderscript::ScriptC;
+
 #ifdef _WIN32
 /* Define the default path separator for the platform. */
 #define OS_PATH_SEPARATOR     '\\'
@@ -44,9 +46,6 @@
 #define OS_PATH_SEPARATOR_STR "/"
 
 #endif
-
-using namespace android;
-using namespace android::renderscript;
 
 #define GET_TLS()  Context::ScriptTLSStruct * tls = \
     (Context::ScriptTLSStruct *)pthread_getspecific(Context::gThreadTLSKey); \

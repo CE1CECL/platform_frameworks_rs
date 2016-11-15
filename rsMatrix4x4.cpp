@@ -22,16 +22,12 @@
 #include "string.h"
 #include "math.h"
 
-using namespace android;
-using namespace android::renderscript;
-
 //////////////////////////////////////////////////////////////////////////////
 // Heavy math functions
 //////////////////////////////////////////////////////////////////////////////
 
-
-
-
+namespace android {
+namespace renderscript {
 
 // Returns true if the matrix was successfully inversed
 bool Matrix4x4::inverse() {
@@ -317,3 +313,6 @@ void Matrix4x4::logv(const char *s) const {
     ALOGV("%s  %f, %f, %f, %f",  s, m[2], m[6], m[10], m[14]);
     ALOGV("%s  %f, %f, %f, %f}", s, m[3], m[7], m[11], m[15]);
 }
+
+} // namespace renderscript
+} // namespace android
