@@ -22,6 +22,30 @@
       "revId": "d0377829acea00ac5ce5726d188a039085f1e96d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_3b7c7d23",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-11-15T22:49:16Z",
+      "side": 1,
+      "message": "Reworded.  See if it makes sense.",
+      "parentUuid": "d0a2cc7b_78475b1c",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 14
+      },
+      "revId": "d0377829acea00ac5ce5726d188a039085f1e96d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
