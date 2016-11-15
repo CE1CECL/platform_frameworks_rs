@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0a2cc7b_db6e8919",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-15T23:11:09Z",
+      "side": 1,
+      "message": "s/spriv2rs/rs2spirv",
+      "range": {
+        "startLine": 16,
+        "startChar": 2,
+        "endLine": 16,
+        "endChar": 10
+      },
+      "revId": "89df61da68bae2a599157929090487f30b0ef999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_9b98110a",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-15T23:11:09Z",
+      "side": 1,
+      "message": "Commit messag says \"libbcinfo.so can only be used if libLLVM is not also required\".\nSo why both are still linked here? (One statically, the other dynamically linked)",
+      "range": {
+        "startLine": 69,
+        "startChar": 32,
+        "endLine": 69,
+        "endChar": 39
+      },
+      "revId": "89df61da68bae2a599157929090487f30b0ef999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_fbd4a5a6",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-15T23:11:09Z",
+      "side": 1,
+      "message": "Commit message says LLVM cannot be linked if bcinfo is linked.",
+      "range": {
+        "startLine": 115,
+        "startChar": 26,
+        "endLine": 115,
+        "endChar": 33
+      },
+      "revId": "89df61da68bae2a599157929090487f30b0ef999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
