@@ -48,6 +48,30 @@
     },
     {
       "key": {
+        "uuid": "d0a2cc7b_fb3825ff",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-11-15T23:15:43Z",
+      "side": 1,
+      "message": "The difference to note is libbcinfo.so and libbcinfo_static.a.\n\nlibbcinfo.so statically includes some LLVM static libs that may have their own copy of static globals leading to unexpected errors.\n\nInstead, we are linking with libbcinfo_static.a and any LLVM symbols referred-to by libbcinfo_static.a would still be read from libLLVM.",
+      "parentUuid": "d0a2cc7b_9b98110a",
+      "range": {
+        "startLine": 69,
+        "startChar": 32,
+        "endLine": 69,
+        "endChar": 39
+      },
+      "revId": "89df61da68bae2a599157929090487f30b0ef999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0a2cc7b_fbd4a5a6",
         "filename": "rsov/compiler/Android.mk",
         "patchSetId": 3
@@ -59,6 +83,30 @@
       "writtenOn": "2016-11-15T23:11:09Z",
       "side": 1,
       "message": "Commit message says LLVM cannot be linked if bcinfo is linked.",
+      "range": {
+        "startLine": 115,
+        "startChar": 26,
+        "endLine": 115,
+        "endChar": 33
+      },
+      "revId": "89df61da68bae2a599157929090487f30b0ef999",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_9b15716a",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2016-11-15T23:15:43Z",
+      "side": 1,
+      "message": "Same as above.",
+      "parentUuid": "d0a2cc7b_fbd4a5a6",
       "range": {
         "startLine": 115,
         "startChar": 26,
