@@ -16,6 +16,24 @@
       "revId": "e939ce7e3b609ee53d73c2b48c5ff8f03b4579a3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_d46e53de",
+        "filename": "driver/rsdCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-16T17:17:37Z",
+      "side": 1,
+      "message": "\u003e Why not \"using namespace android;\" and \"using namespace\n \u003e android::renderscript\" here?\n\nThat is exactly the behavior that is being corrected for other aspects here. Overly broad \"using\" statements are generally worse for code quality.\n\n \u003e \n \u003e Putting extern \"C\" functions inside a C++ namespace looks strange.\n\nThis isn\u0027t all that uncommon. The only thing \"extern C\" applies to is the way the function appears to the outside world. It tells you nothing about the internals (which can certainly use a lot of C++, or any other programming language that supports the C FFI.\n\n \u003e \n \u003e I get it we want to be specific with names in the using clauses.\n \u003e But this seems to be going in another wrong direction.\n \u003e \n \u003e In general, \"using namesspace\" in .cpp files is not that bad.\n\nIt is against Google\u0027s style guide (and other projects too) for good reason. There is really no reason to not switch this now, and enforce it going forward.",
+      "parentUuid": "d0a2cc7b_d42093b2",
+      "revId": "e939ce7e3b609ee53d73c2b48c5ff8f03b4579a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
