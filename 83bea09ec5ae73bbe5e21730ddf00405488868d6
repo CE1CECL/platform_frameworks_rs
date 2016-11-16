@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0a2cc7b_6d0a2d8d",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 721,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-16T21:50:06Z",
+      "side": 1,
+      "message": "Nit: Looks like the delete[] are occurring in reverse order of declaration; so the new delete[] ought to appear between lines 707 and 709?",
+      "revId": "83bea09ec5ae73bbe5e21730ddf00405488868d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
