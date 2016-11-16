@@ -51,6 +51,24 @@
       "revId": "e939ce7e3b609ee53d73c2b48c5ff8f03b4579a3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_57390592",
+        "filename": "driver/rsdCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2016-11-16T18:24:36Z",
+      "side": 1,
+      "message": "I tried to minimize the change here. A lot of extern \"C\" or C++ functions could be moved in or out of the renderscript namespace, and I would leave that decision to code owners,\nmaybe in follow up CLs.\n\nIn this file I put rsdHalQueryHal into renderscript to avoid too many using statements for the enum values like RS_HAL_CORE_SHUTDOWN.",
+      "parentUuid": "d0a2cc7b_74019fb6",
+      "revId": "e939ce7e3b609ee53d73c2b48c5ff8f03b4579a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
