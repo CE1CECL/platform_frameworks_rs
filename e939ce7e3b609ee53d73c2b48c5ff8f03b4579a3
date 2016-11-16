@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0a2cc7b_d42093b2",
+        "filename": "driver/rsdCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-16T17:09:30Z",
+      "side": 1,
+      "message": "Why not \"using namespace android;\" and \"using namespace android::renderscript\" here?\n\nPutting extern \"C\" functions inside a C++ namespace looks strange.\n\nI get it we want to be specific with names in the using clauses. But this seems to be going in another wrong direction.\n\nIn general, \"using namesspace\" in .cpp files is not that bad.",
+      "revId": "e939ce7e3b609ee53d73c2b48c5ff8f03b4579a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
