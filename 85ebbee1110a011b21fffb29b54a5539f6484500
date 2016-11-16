@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0a2cc7b_9edd5a30",
+        "filename": "rsApiAllocation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-16T08:04:26Z",
+      "side": 1,
+      "message": "Stray character",
+      "range": {
+        "startLine": 31,
+        "startChar": 22,
+        "endLine": 31,
+        "endChar": 23
+      },
+      "revId": "85ebbee1110a011b21fffb29b54a5539f6484500",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_1ec08a35",
+        "filename": "rsg_generator.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-16T08:04:26Z",
+      "side": 1,
+      "message": "This is ok for now, but the RS folks might really want to generate all the appropriate declarations here in the future.",
+      "revId": "85ebbee1110a011b21fffb29b54a5539f6484500",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
