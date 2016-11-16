@@ -718,6 +718,7 @@ error:
     delete[] fieldIsObject;
     delete[] fieldAddress;
 
+    delete[] reduceDescriptions;
     return nullptr;
 }
 
