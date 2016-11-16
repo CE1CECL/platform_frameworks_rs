@@ -18,9 +18,6 @@
 #include "rsCpuIntrinsic.h"
 #include "rsCpuIntrinsicInlines.h"
 
-using namespace android;
-using namespace android::renderscript;
-
 namespace android {
 namespace renderscript {
 
@@ -108,6 +105,9 @@ extern void rsdIntrinsicBlendMultiply_K(void *dst, const void *src, uint32_t cou
 extern void rsdIntrinsicBlendAdd_K(void *dst, const void *src, uint32_t count8);
 extern void rsdIntrinsicBlendSub_K(void *dst, const void *src, uint32_t count8);
 #endif
+
+namespace android {
+namespace renderscript {
 
 void RsdCpuScriptIntrinsicBlend::kernel(const RsExpandKernelDriverInfo *info,
                                         uint32_t xstart, uint32_t xend,
@@ -504,6 +504,15 @@ RsdCpuScriptIntrinsicBlend::~RsdCpuScriptIntrinsicBlend() {
 void RsdCpuScriptIntrinsicBlend::populateScript(Script *s) {
     s->mHal.info.exportedVariableCount = 0;
 }
+
+} // namespace renderscript
+} // namespace android
+
+using android::renderscript::Element;
+using android::renderscript::RsdCpuReferenceImpl;
+using android::renderscript::RsdCpuScriptImpl;
+using android::renderscript::RsdCpuScriptIntrinsicBlend;
+using android::renderscript::Script;
 
 RsdCpuScriptImpl * rsdIntrinsic_Blend(RsdCpuReferenceImpl *ctx,
                                       const Script *s, const Element *e) {

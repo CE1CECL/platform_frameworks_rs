@@ -17,9 +17,6 @@
 #include "rsCpuIntrinsic.h"
 #include "rsCpuIntrinsicInlines.h"
 
-using namespace android;
-using namespace android::renderscript;
-
 namespace android {
 namespace renderscript {
 
@@ -76,9 +73,6 @@ protected:
                            uint32_t outstep);
 
 };
-
-}
-}
 
 void RsdCpuScriptIntrinsicHistogram::setGlobalObj(uint32_t slot, ObjectBase *data) {
     rsAssert(slot == 1);
@@ -324,6 +318,14 @@ void RsdCpuScriptIntrinsicHistogram::populateScript(Script *s) {
 void RsdCpuScriptIntrinsicHistogram::invokeFreeChildren() {
 }
 
+} // namespace renderscript
+} // namespace android
+
+using android::renderscript::Element;
+using android::renderscript::RsdCpuReferenceImpl;
+using android::renderscript::RsdCpuScriptImpl;
+using android::renderscript::RsdCpuScriptIntrinsicHistogram;
+using android::renderscript::Script;
 
 RsdCpuScriptImpl * rsdIntrinsic_Histogram(RsdCpuReferenceImpl *ctx, const Script *s, const Element *e) {
 

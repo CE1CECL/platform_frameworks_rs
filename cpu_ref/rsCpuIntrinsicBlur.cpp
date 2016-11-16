@@ -17,12 +17,8 @@
 #include "rsCpuIntrinsic.h"
 #include "rsCpuIntrinsicInlines.h"
 
-using namespace android;
-using namespace android::renderscript;
-
 namespace android {
 namespace renderscript {
-
 
 class RsdCpuScriptIntrinsicBlur : public RsdCpuScriptIntrinsic {
 public:
@@ -52,9 +48,6 @@ protected:
                          uint32_t outstep);
     void ComputeGaussianWeights();
 };
-
-}
-}
 
 
 void RsdCpuScriptIntrinsicBlur::ComputeGaussianWeights() {
@@ -147,6 +140,9 @@ static void OneVU1(const RsExpandKernelDriverInfo *info, float *out, int32_t x, 
 
     out[0] = blurredPixel;
 }
+
+} // namespace renderscript
+} // namespace android
 
 
 extern "C" void rsdIntrinsicBlurU1_K(uchar *out, uchar const *in, size_t w, size_t h,
@@ -247,6 +243,9 @@ static void OneVFU1(float *out,
     }
 }
 
+using android::renderscript::rsMin;
+using android::renderscript::rsMax;
+
 static void OneHU4(const RsExpandKernelDriverInfo *info, uchar4 *out, int32_t x,
                    const float4 *ptrIn, const float* gPtr, int iradius) {
 
@@ -277,6 +276,9 @@ static void OneHU1(const RsExpandKernelDriverInfo *info, uchar *out, int32_t x,
     out[0] = (uchar)blurredPixel;
 }
 
+
+namespace android {
+namespace renderscript {
 
 void RsdCpuScriptIntrinsicBlur::kernelU4(const RsExpandKernelDriverInfo *info,
                                          uint32_t xstart, uint32_t xend,
@@ -471,6 +473,14 @@ void RsdCpuScriptIntrinsicBlur::invokeFreeChildren() {
     mAlloc.clear();
 }
 
+} // namespace renderscript
+} // namespace android
+
+using android::renderscript::Element;
+using android::renderscript::RsdCpuReferenceImpl;
+using android::renderscript::RsdCpuScriptImpl;
+using android::renderscript::RsdCpuScriptIntrinsicBlur;
+using android::renderscript::Script;
 
 RsdCpuScriptImpl * rsdIntrinsic_Blur(RsdCpuReferenceImpl *ctx, const Script *s, const Element *e) {
 
