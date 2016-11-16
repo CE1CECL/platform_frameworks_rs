@@ -42,16 +42,16 @@ static pid_t gettid() {
 }
 #endif
 
-using namespace android;
-using namespace android::renderscript;
-
 #define REDUCE_ALOGV(mtls, level, ...) do { if ((mtls)->logReduce >= (level)) ALOGV(__VA_ARGS__); } while(0)
 
 static pthread_key_t gThreadTLSKey = 0;
 static uint32_t gThreadTLSKeyCount = 0;
 static pthread_mutex_t gInitMutex = PTHREAD_MUTEX_INITIALIZER;
 
-bool android::renderscript::gArchUseSIMD = false;
+namespace android {
+namespace renderscript {
+
+bool gArchUseSIMD = false;
 
 RsdCpuReference::~RsdCpuReference() {
 }
@@ -956,6 +956,14 @@ RsdCpuReference::CpuScript * RsdCpuReferenceImpl::createScript(const ScriptC *s,
     return i;
 }
 
+} // namespace renderscript
+} // namespace android
+
+using android::renderscript::Element;
+using android::renderscript::RsdCpuReferenceImpl;
+using android::renderscript::RsdCpuScriptImpl;
+using android::renderscript::Script;
+
 extern RsdCpuScriptImpl * rsdIntrinsic_3DLUT(RsdCpuReferenceImpl *ctx,
                                              const Script *s, const Element *e);
 extern RsdCpuScriptImpl * rsdIntrinsic_Convolve3x3(RsdCpuReferenceImpl *ctx,
@@ -978,6 +986,9 @@ extern RsdCpuScriptImpl * rsdIntrinsic_Resize(RsdCpuReferenceImpl *ctx,
                                               const Script *s, const Element *e);
 extern RsdCpuScriptImpl * rsdIntrinsic_BLAS(RsdCpuReferenceImpl *ctx,
                                               const Script *s, const Element *e);
+
+namespace android {
+namespace renderscript {
 
 RsdCpuReference::CpuScript * RsdCpuReferenceImpl::createIntrinsic(const Script *s,
                                     RsScriptIntrinsicID iid, Element *e) {
@@ -1041,3 +1052,6 @@ void* RsdCpuReferenceImpl::createScriptGroup(const ScriptGroupBase *sg) {
   }
   return nullptr;
 }
+
+} // namespace renderscript
+} // namespace android

@@ -18,9 +18,6 @@
 #include "rsCpuIntrinsic.h"
 #include "rsCpuIntrinsicInlines.h"
 
-using namespace android;
-using namespace android::renderscript;
-
 namespace android {
 namespace renderscript {
 
@@ -63,9 +60,6 @@ protected:
 
 
 };
-
-}
-}
 
 void RsdCpuScriptIntrinsicConvolve5x5::setGlobalObj(uint32_t slot, ObjectBase *data) {
     rsAssert(slot == 1);
@@ -699,6 +693,14 @@ void RsdCpuScriptIntrinsicConvolve5x5::invokeFreeChildren() {
     alloc.clear();
 }
 
+} // namespace renderscript
+} // namespace android
+
+using android::renderscript::Element;
+using android::renderscript::RsdCpuReferenceImpl;
+using android::renderscript::RsdCpuScriptImpl;
+using android::renderscript::RsdCpuScriptIntrinsicConvolve5x5;
+using android::renderscript::Script;
 
 RsdCpuScriptImpl * rsdIntrinsic_Convolve5x5(RsdCpuReferenceImpl *ctx,
                                             const Script *s, const Element *e) {

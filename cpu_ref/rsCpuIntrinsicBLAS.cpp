@@ -20,9 +20,6 @@
 #include "rsCpuBLASDispatch.h"
 #include "eight_bit_int_gemm.h"
 
-using namespace android;
-using namespace android::renderscript;
-
 namespace android {
 namespace renderscript {
 
@@ -59,9 +56,6 @@ protected:
 
 
 };
-
-}
-}
 
 void RsdCpuScriptIntrinsicBLAS::populateScript(Script *s) {
     s->mHal.info.exportedVariableCount = 0;
@@ -739,9 +733,14 @@ RsdCpuScriptIntrinsicBLAS::RsdCpuScriptIntrinsicBLAS(RsdCpuReferenceImpl *ctx,
 RsdCpuScriptIntrinsicBLAS::~RsdCpuScriptIntrinsicBLAS() {
 }
 
+} // namespace renderscript
+} // namespace android
 
-
-
+using android::renderscript::Element;
+using android::renderscript::RsdCpuReferenceImpl;
+using android::renderscript::RsdCpuScriptImpl;
+using android::renderscript::RsdCpuScriptIntrinsicBLAS;
+using android::renderscript::Script;
 
 RsdCpuScriptImpl * rsdIntrinsic_BLAS(RsdCpuReferenceImpl *ctx,
                                     const Script *s, const Element *e) {
