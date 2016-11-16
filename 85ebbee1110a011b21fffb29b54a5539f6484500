@@ -25,6 +25,57 @@
     },
     {
       "key": {
+        "uuid": "d0a2cc7b_b442b75c",
+        "filename": "rsApiDevice.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-16T17:13:17Z",
+      "side": 1,
+      "message": "again, not sure why this is better.\nwhy not \"using name \"? or even leave the \"using namespace\" there?",
+      "revId": "85ebbee1110a011b21fffb29b54a5539f6484500",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_743c3fd7",
+        "filename": "rsApiElement.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-16T17:13:17Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "85ebbee1110a011b21fffb29b54a5539f6484500",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0a2cc7b_9441bb58",
+        "filename": "rsApiType.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-16T17:13:17Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "85ebbee1110a011b21fffb29b54a5539f6484500",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0a2cc7b_1ec08a35",
         "filename": "rsg_generator.c",
         "patchSetId": 2
