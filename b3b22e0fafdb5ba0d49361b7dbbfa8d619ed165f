@@ -132,6 +132,24 @@
     },
     {
       "key": {
+        "uuid": "70acc09b_52ca345f",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-17T23:30:27Z",
+      "side": 1,
+      "message": "\"Seeing as the kernel is launch in a loop by the java app\" -- I\u0027m not familiar with how this testing system operates.  Where is the Java code that repeatedly launches this kernel?\n\nAs I think I\u0027ve mentioned before, if I were trying to ensure that all breakpoints are hit, my impulse would be to collect the set of hits and then confirm that it consists exactly of one instance of every expected breakpoint.  That would be order-independent.  Perhaps that doesn\u0027t fit naturally into this testing system?",
+      "parentUuid": "30e168e5_0786bcfb",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0a2cc7b_3617b930",
         "filename": "tests/lldb/tests/testcases/test_reduction.py",
         "patchSetId": 5
