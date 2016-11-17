@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "70acc09b_27aca486",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 967,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-17T21:38:03Z",
+      "side": 1,
+      "message": "We can likely convert these into the android::renderscript namespace too. I will try quickly to get it moved over like that, and see what happens. If it is too painful, I think that the explicit using statements above would be ok as well.",
+      "revId": "670e466b7f1861ee2c64a037062eee77928ffb29",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
