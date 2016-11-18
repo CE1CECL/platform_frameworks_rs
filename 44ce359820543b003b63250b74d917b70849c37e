@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "70acc09b_2912b209",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T18:15:33Z",
+      "side": 1,
+      "message": "You should probably be constructing a proper make target like \"rs-prebuilts\" similar to what we do in external/clang/Android.mk for \"clang-toolchain-full\" and other phony targets. This would be less fragile than MODULES-IN- which might change names in the future, as it is an implementation detail. You could place such a phony target directly in frameworks/rs/Android.mk.",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70acc09b_e9eefad1",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T18:15:33Z",
+      "side": 1,
+      "message": "nit: Space between \u0027#\u0027 and \"Copy\".",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70acc09b_09ec0ed8",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T18:15:33Z",
+      "side": 1,
+      "message": "nit: Space between \u0027#\u0027 and \"Copy\".",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70acc09b_29e9d2c7",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T18:15:33Z",
+      "side": 1,
+      "message": "nit: Space between \u0027#\u0027 and \"Copy\".",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70acc09b_49ac4687",
+        "filename": "update-prebuilts.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T18:15:33Z",
+      "side": 1,
+      "message": "Are you actually installing windows tools? I don\u0027t see any RS-specific built components in prebuilts/sdk today. It is just the NDK binutils, which are not built as part of any of your scripts.",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
