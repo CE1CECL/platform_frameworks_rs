@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f0e0b014_4c9dbf52",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70acc09b_8d911133",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 10
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_edd7eda8",
         "filename": "tests/lldb/java/Reduction/src/com/android/rs/lldbreductiontest/reduce_common.rsh",
         "patchSetId": 7
@@ -36,6 +60,30 @@
       "writtenOn": "2016-11-17T23:30:27Z",
       "side": 1,
       "message": "Nit: Are these x and y coordinates?  It looks like not.  If not, I would find the code less confusing if they were named something ellse, like a and b.",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 19
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0e0b014_6ce87bf7",
+        "filename": "tests/lldb/java/Reduction/src/com/android/rs/lldbreductiontest/reduce_common.rsh",
+        "patchSetId": 7
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "\u003e Nit: Are these x and y coordinates?  It looks like not.  If not, I\n \u003e would find the code less confusing if they were named something\n \u003e ellse, like a and b.\n\nNo they are the initial values used for the x, y pair in MinUserType. I think `x_*` `y_*` is correct here. Would `x_initval`, `y_initval` be better?",
+      "parentUuid": "70acc09b_edd7eda8",
       "range": {
         "startLine": 23,
         "startChar": 0,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "f0e0b014_4ce5bf1b",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "\u003e We are not checking to see if the val argument has the expected\n \u003e value (or an expected value), only whether it is printed in a\n \u003e syntactically correct fashion?\n\nGood catch. This is a mistake; fixed",
+      "parentUuid": "70acc09b_ad64153b",
+      "range": {
+        "startLine": 199,
+        "startChar": 0,
+        "endLine": 199,
+        "endChar": 75
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_8dce71bf",
         "filename": "tests/lldb/tests/testcases/test_reduction.py",
         "patchSetId": 7
@@ -82,6 +154,30 @@
       "writtenOn": "2016-11-17T23:30:27Z",
       "side": 1,
       "message": "It looks like:\n- we\u0027re not checking to see which breakpoints the debugger reports that it has set\n- for each combination, we simply verify that the next breakpoint that is hit is of one of the appropriate roles -- we do not (for example) verify that breakpoints are hit for both roles in the combination",
+      "range": {
+        "startLine": 218,
+        "startChar": 0,
+        "endLine": 219,
+        "endChar": 25
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0e0b014_ac73038e",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 219,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "Okay. Fixed by capturing the trapped breakpoints and seeing if both of the pair are trapped within an iteration over the Allocation. To do this I moved this to `reduce_common`, with the set of combinations tested calculated in the caller. This has also enabled me to add tests for all possible combinations in the multithreaded compbiner tests.",
+      "parentUuid": "70acc09b_8dce71bf",
       "range": {
         "startLine": 218,
         "startChar": 0,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "f0e0b014_0c6e97a8",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70acc09b_cdb6a923",
+      "range": {
+        "startLine": 252,
+        "startChar": 0,
+        "endLine": 254,
+        "endChar": 62
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_8d791170",
         "filename": "tests/lldb/tests/testcases/test_reduction.py",
         "patchSetId": 7
@@ -128,6 +248,30 @@
       "writtenOn": "2016-11-17T23:30:27Z",
       "side": 1,
       "message": "This is surprising -- we don\u0027t expect to stop in the combiner, right?  What happens if we query the RenderScript coordinate in a non-accumulator reduction kernel function -- initializer, combiner, or outconverter?  Conceptually, there is no coordinate.",
+      "range": {
+        "startLine": 291,
+        "startChar": 50,
+        "endLine": 291,
+        "endChar": 59
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0e0b014_8c6167bd",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "Makes sense; I\u0027ve changed this to be just `-t accumulator`.",
+      "parentUuid": "70acc09b_8d791170",
       "range": {
         "startLine": 291,
         "startChar": 50,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "f0e0b014_8caa8767",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70acc09b_ad3b358c",
+      "range": {
+        "startLine": 41,
+        "startChar": 0,
+        "endLine": 42,
+        "endChar": 19
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_6d011db7",
         "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
         "patchSetId": 7
@@ -174,6 +342,30 @@
       "writtenOn": "2016-11-17T23:30:27Z",
       "side": 1,
       "message": "Suggest: \"must\".",
+      "range": {
+        "startLine": 56,
+        "startChar": 21,
+        "endLine": 56,
+        "endChar": 32
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0e0b014_ccb08fdd",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70acc09b_6d011db7",
       "range": {
         "startLine": 56,
         "startChar": 21,
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "f0e0b014_ecab4b6e",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "I don\u0027t think that\u0027s a good idea. It would be misleading and frustrating for those running the test on single-core hardware or emulators. It\u0027s not a test failure; it\u0027s an something we can\u0027t test for.",
+      "parentUuid": "70acc09b_ed144df8",
+      "range": {
+        "startLine": 61,
+        "startChar": 8,
+        "endLine": 61,
+        "endChar": 22
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_df7bac2a",
         "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
         "patchSetId": 7
@@ -220,6 +436,30 @@
       "writtenOn": "2016-11-17T23:30:27Z",
       "side": 1,
       "message": "What does this mean?",
+      "range": {
+        "startLine": 88,
+        "startChar": 12,
+        "endLine": 88,
+        "endChar": 58
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f0e0b014_6ca07b86",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-18T21:00:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70acc09b_df7bac2a",
       "range": {
         "startLine": 88,
         "startChar": 12,
