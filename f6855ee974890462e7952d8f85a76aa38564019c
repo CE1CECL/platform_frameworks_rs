@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "9015b4c1_986be12c",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-11-18T23:57:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9015b4c1_9d29939e",
+      "revId": "f6855ee974890462e7952d8f85a76aa38564019c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9015b4c1_fd688fd4",
         "filename": "build_rs.py",
         "patchSetId": 7
@@ -30,6 +48,24 @@
       "writtenOn": "2016-11-18T23:19:45Z",
       "side": 1,
       "message": "Could we not put a specific app that requires this in our rs-prebuilts-full target too? Something like RSTestCompat might be sufficient to get this built too.",
+      "revId": "f6855ee974890462e7952d8f85a76aa38564019c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_3804f57a",
+        "filename": "build_rs.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2016-11-18T23:57:47Z",
+      "side": 1,
+      "message": "I think we could not do that because when building RSTest_CompatLib, only classes.jack will be generated. https://cs.corp.google.com/android/frameworks/rs/update_rs_prebuilts.sh?type\u003dcs\u0026q\u003dupdate_rs\u0026sq\u003dpackage:android\u0026l\u003d72",
+      "parentUuid": "9015b4c1_fd688fd4",
       "revId": "f6855ee974890462e7952d8f85a76aa38564019c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
