@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "70acc09b_c4d3dbee",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-18T18:36:30Z",
+      "side": 1,
+      "message": "nit: extra blank line, and many places below.",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_2912b209",
         "filename": "build_rs.py",
         "patchSetId": 6
@@ -13,6 +30,23 @@
       "writtenOn": "2016-11-18T18:15:33Z",
       "side": 1,
       "message": "You should probably be constructing a proper make target like \"rs-prebuilts\" similar to what we do in external/clang/Android.mk for \"clang-toolchain-full\" and other phony targets. This would be less fragile than MODULES-IN- which might change names in the future, as it is an implementation detail. You could place such a phony target directly in frameworks/rs/Android.mk.",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70acc09b_c4dd9bce",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-18T18:36:30Z",
+      "side": 1,
+      "message": "nit: move these for files into the intializer at line 151. \nOnly add/extend with the libc++ lib for non windows platforms.",
       "revId": "44ce359820543b003b63250b74d917b70849c37e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
