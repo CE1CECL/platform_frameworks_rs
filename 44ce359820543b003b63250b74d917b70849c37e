@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "70acc09b_043953ea",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T18:41:42Z",
+      "side": 1,
+      "message": "There is some inconsistency, but there really should be 2 blank lines between any function definitions like this per https://engdoc.corp.google.com/eng/doc/devguide/py/styleguide.shtml?cl\u003dhead#s3.5-blank-lines.",
+      "parentUuid": "70acc09b_c4d3dbee",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_2912b209",
         "filename": "build_rs.py",
         "patchSetId": 6
@@ -47,6 +65,24 @@
       "writtenOn": "2016-11-18T18:36:30Z",
       "side": 1,
       "message": "nit: move these for files into the intializer at line 151. \nOnly add/extend with the libc++ lib for non windows platforms.",
+      "revId": "44ce359820543b003b63250b74d917b70849c37e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "70acc09b_64204fb1",
+        "filename": "build_rs.py",
+        "patchSetId": 6
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T18:41:42Z",
+      "side": 1,
+      "message": "The difference is lib vs. lib64, so this is fine.",
+      "parentUuid": "70acc09b_c4dd9bce",
       "revId": "44ce359820543b003b63250b74d917b70849c37e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
