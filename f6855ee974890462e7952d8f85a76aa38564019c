@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9015b4c1_9d29939e",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T23:19:45Z",
+      "side": 1,
+      "message": "Where\u0027s the endif? Also rs-prebuilts needs to be marked phony too.",
+      "revId": "f6855ee974890462e7952d8f85a76aa38564019c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_fd688fd4",
+        "filename": "build_rs.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-18T23:19:45Z",
+      "side": 1,
+      "message": "Could we not put a specific app that requires this in our rs-prebuilts-full target too? Something like RSTestCompat might be sufficient to get this built too.",
+      "revId": "f6855ee974890462e7952d8f85a76aa38564019c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
