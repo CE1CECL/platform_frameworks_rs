@@ -69,6 +69,24 @@
       "revId": "f6855ee974890462e7952d8f85a76aa38564019c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_83093251",
+        "filename": "build_rs.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-19T01:06:24Z",
+      "side": 1,
+      "message": "We should probably file a feature request for the Jack folks, since generating classes.jar (or something equally useful) is vital for the support library.",
+      "parentUuid": "9015b4c1_3804f57a",
+      "revId": "f6855ee974890462e7952d8f85a76aa38564019c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
