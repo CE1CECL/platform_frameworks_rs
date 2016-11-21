@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9015b4c1_f79c23fd",
+        "filename": "rsov/driver/rsovAllocation.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-21T20:25:36Z",
+      "side": 1,
+      "message": "Shall we include standard copyright statements in this file",
+      "revId": "6228b9e7b17efe0ef2f5678360d7bb53cd42a2da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_57864fa5",
+        "filename": "rsov/driver/rsovAllocation.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-21T20:25:36Z",
+      "side": 1,
+      "message": "nit: this file has a different indentation style than others (see rsovAllocation.cpp). Shall we keep it consistent?",
+      "revId": "6228b9e7b17efe0ef2f5678360d7bb53cd42a2da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_f732e322",
+        "filename": "rsov/driver/rsovCore.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-21T20:25:36Z",
+      "side": 1,
+      "message": "nit: Ok now this file introduces the 3rd indentation style. We might want to keep just one style. Submitting a reformatting CL later is more likely to create merge conflicts for people working on these files than fixing it early.",
+      "revId": "6228b9e7b17efe0ef2f5678360d7bb53cd42a2da",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
