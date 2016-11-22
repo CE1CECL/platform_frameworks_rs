@@ -266,11 +266,13 @@ private:
     Constant* mConstant;  // Not owned
 
     std::string mValue;  // E.g. "3.1415"
+    std::string mType;   // E.g. "float"
 public:
     ConstantSpecification(Constant* constant) : mConstant(constant) {}
 
     Constant* getConstant() const { return mConstant; }
     std::string getValue() const { return mValue; }
+    std::string getType() const { return mType; }
 
     // Parse a constant specification and add it to specFile.
     static void scanConstantSpecification(Scanner* scanner, SpecFile* specFile, unsigned int maxApiLevel);
@@ -501,6 +503,7 @@ class SpecFile {
 private:
     std::string mSpecFileName;
     std::string mHeaderFileName;
+    std::string mSourceFileName;
     std::string mDetailedDocumentationUrl;
     std::string mBriefDescription;
     std::vector<std::string> mFullDescription;
@@ -531,6 +534,7 @@ public:
 
     std::string getSpecFileName() const { return mSpecFileName; }
     std::string getHeaderFileName() const { return mHeaderFileName; }
+    std::string getSourceFileName() const { return mSourceFileName; }
     std::string getDetailedDocumentationUrl() const { return mDetailedDocumentationUrl; }
     const std::string getBriefDescription() const { return mBriefDescription; }
     const std::vector<std::string>& getFullDescription() const { return mFullDescription; }

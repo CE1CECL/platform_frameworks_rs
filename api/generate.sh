@@ -41,6 +41,7 @@ rmdir test
 
 rm -f ../scriptc/*.rsh
 mv scriptc/*.rsh ../scriptc
+mv scriptc/*.c ../driver/runtime
 rmdir scriptc
 
 rm -f ../../base/docs/html/guide/topics/renderscript/reference/*.jd

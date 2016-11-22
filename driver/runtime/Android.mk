@@ -31,6 +31,10 @@ clcore_base_files := \
     rs_convert.c \
     rs_quaternion.c
 
+# C files produced when running the .spec file generator
+clcore_generated_files := \
+    rs_math.c
+
 clcore_cflags := -Iframeworks/rs/cpu_ref -DRS_DECLARE_EXPIRED_APIS
 
 clcore_base_files_32 := \
@@ -81,6 +85,7 @@ include $(CLEAR_VARS)
 LOCAL_MODULE := libclcore.bc
 LOCAL_CFLAGS += $(clcore_cflags)
 LOCAL_SRC_FILES := $(clcore_base_files)
+LOCAL_SRC_FILES += $(clcore_generated_files)
 LOCAL_SRC_FILES_32 := $(clcore_files_32)
 LOCAL_SRC_FILES_32 += arch/generic.c
 
@@ -150,7 +155,9 @@ LOCAL_MODULE := libclcore_g.bc
 rs_g_runtime := 1
 LOCAL_CFLAGS += $(clcore_cflags)
 LOCAL_CFLAGS += -g -O0
-LOCAL_SRC_FILES := $(clcore_base_files) $(clcore_g_files)
+LOCAL_SRC_FILES := $(clcore_base_files)
+LOCAL_SRC_FILES += $(clcore_g_files)
+LOCAL_SRC_FILES += $(clcore_generated_files)
 
 ifeq ($(TARGET_ARCH),$(filter $(TARGET_ARCH),arm64))
 LOCAL_CFLAGS_64 += -DARCH_ARM64_HAVE_NEON
