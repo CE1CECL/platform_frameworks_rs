@@ -116,12 +116,24 @@ static void writeConstantComment(GeneratedFile* file, const Constant& constant) 
                  constant.deprecated(), true);
 }
 
-static void writeConstantSpecification(GeneratedFile* file, const ConstantSpecification& spec) {
+static void writeConstantSpecification(GeneratedPair* filePair, const ConstantSpecification& spec) {
+    GeneratedFile& headerFile = filePair->mHeader;
+    GeneratedFile& sourceFile = filePair->mSource;
+
     const Constant* constant = spec.getConstant();
+
     VersionInfo info = spec.getVersionInfo();
-    writeVersionGuardStart(file, info, constant->getFinalVersion());
-    *file << "#define " << constant->getName() << " " << spec.getValue() << "\n\n";
-    writeVersionGuardEnd(file, info);
+    writeVersionGuardStart(&headerFile, info, constant->getFinalVersion());
+    headerFile << "#define " << constant->getName() << " " << spec.getValue() << "\n\n";
+    writeVersionGuardEnd(&headerFile, info);
+
+    if (!spec.getType().empty()) {
+        // If a constant is annotated with a type then it can be backed with static storage
+        // which will make it visible to the lldb debugger. Constants in the generated source
+        // file currently exist for the benefit of the debugger only.
+        sourceFile << "const " << spec.getType() << " " << constant->getName() <<
+                " = " << spec.getValue() << ";\n";
+    }
 }
 
 static void writeTypeSpecification(GeneratedFile* file, const TypeSpecification& spec) {
@@ -312,32 +324,39 @@ static void writeFunctionSpecification(GeneratedFile* file, const FunctionSpecif
     }
 }
 
-static bool writeHeaderFile(const string& directory, const SpecFile& specFile) {
+static bool writeGeneratedFiles(const string& directory, const SpecFile& specFile) {
     const string headerFileName = specFile.getHeaderFileName();
-
-    // We generate one header file for each spec file.
-    GeneratedFile file;
-    if (!file.start(directory, headerFileName)) {
+    const string sourceFileName = specFile.getSourceFileName();
+    // We generate one header file for each spec file as well as an optional source file.
+    GeneratedPair filePair;
+    if (!filePair.start(directory, headerFileName, sourceFileName)) {
         return false;
     }
+    GeneratedFile & header = filePair.mHeader;
 
-    // Write the comments that start the file.
-    file.writeNotices();
-    writeComment(&file, headerFileName, specFile.getBriefDescription(),
+    // Write the comments that start the header file.
+    header.writeNotices();
+    writeComment(&header, headerFileName, specFile.getBriefDescription(),
                  specFile.getFullDescription(), false, true);
-    file << "\n";
+    header << "\n";
+
+    // Write the comments that start the optional source file.
+    if (filePair.mSource.is_open()) {
+      auto & sourceFile = filePair.mSource;
+      sourceFile.writeNotices();
+    }
 
     // Write the ifndef that prevents the file from being included twice.
     const string guard = makeGuardString(headerFileName);
-    file << "#ifndef " << guard << "\n";
-    file << "#define " << guard << "\n\n";
+    header << "#ifndef " << guard << "\n";
+    header << "#define " << guard << "\n\n";
 
     // Add lines that need to be put in "as is".
     if (specFile.getVerbatimInclude().size() > 0) {
         for (auto s : specFile.getVerbatimInclude()) {
-            file << s << "\n";
+            header << s << "\n";
         }
-        file << "\n";
+        header << "\n";
     }
 
     /* Write the constants, types, and functions in the same order as
@@ -348,18 +367,18 @@ static bool writeHeaderFile(const string& directory, const SpecFile& specFile) {
         Constant* constant = spec->getConstant();
         if (documentedConstants.find(constant) == documentedConstants.end()) {
             documentedConstants.insert(constant);
-            writeConstantComment(&file, *constant);
+            writeConstantComment(&header, *constant);
         }
-        writeConstantSpecification(&file, *spec);
+        writeConstantSpecification(&filePair, *spec);
     }
     set<Type*> documentedTypes;
     for (auto spec : specFile.getTypeSpecifications()) {
         Type* type = spec->getType();
         if (documentedTypes.find(type) == documentedTypes.end()) {
             documentedTypes.insert(type);
-            writeTypeComment(&file, *type);
+            writeTypeComment(&header, *type);
         }
-        writeTypeSpecification(&file, *spec);
+        writeTypeSpecification(&header, *spec);
     }
 
     set<Function*> documentedFunctions;
@@ -371,20 +390,20 @@ static bool writeHeaderFile(const string& directory, const SpecFile& specFile) {
         Function* function = spec->getFunction();
         if (documentedFunctions.find(function) == documentedFunctions.end()) {
             documentedFunctions.insert(function);
-            writeFunctionComment(&file, *function);
+            writeFunctionComment(&header, *function);
         }
-        writeFunctionSpecification(&file, *spec);
+        writeFunctionSpecification(&header, *spec);
     }
 
-    file << "#endif // " << guard << "\n";
-    file.close();
+    header << "#endif // " << guard << "\n";
+    filePair.close();
     return true;
 }
 
 bool generateHeaderFiles(const string& directory) {
     bool success = true;
     for (auto specFile : systemSpecification.getSpecFiles()) {
-        if (!writeHeaderFile(directory, *specFile)) {
+        if (!writeGeneratedFiles(directory, *specFile)) {
             success = false;
         }
     }

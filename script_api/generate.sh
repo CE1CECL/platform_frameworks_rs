@@ -39,6 +39,7 @@ rm -f ../../../cts/tests/tests/renderscript/src/android/renderscript/cts/generat
 mv test/* ../../../cts/tests/tests/renderscript/src/android/renderscript/cts/generated/
 rmdir test
 
+mv scriptc/*.c ../driver/runtime
 rm -f ../../base/docs/html/guide/topics/renderscript/reference/*.jd
 mv docs/*.jd ../../base/docs/html/guide/topics/renderscript/reference/
 
