@@ -1,0 +1,9 @@
+Code-Review+2: Yang Ni <yangni@google.com>
+Code-Review+2: Stephen Hines <srhines@google.com>
+Verified+1: Pirama Arumuga Nainar <pirama@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Pirama Arumuga Nainar <pirama@google.com>
+Submitted-at: Tue, 22 Nov 2016 18:50:52 +0000
+Reviewed-on: https://android-review.googlesource.com/302840
+Project: platform/frameworks/rs
+Branch: refs/heads/master
