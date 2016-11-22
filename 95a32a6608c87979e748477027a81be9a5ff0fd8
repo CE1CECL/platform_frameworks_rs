@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b01e38f2_f4abf86d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-11-22T23:02:18Z",
+      "side": 1,
+      "message": "That was exactly what I meant for \"build\" here. I will just say so then. Thanks.",
+      "parentUuid": "b01e38f2_b49fc09e",
+      "range": {
+        "startLine": 15,
+        "startChar": 6,
+        "endLine": 15,
+        "endChar": 11
+      },
+      "revId": "95a32a6608c87979e748477027a81be9a5ff0fd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b01e38f2_0f977528",
         "filename": "rsov/compiler/rs2spirv_driver.sh",
         "patchSetId": 1
