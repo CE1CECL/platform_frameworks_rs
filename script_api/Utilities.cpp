@@ -215,3 +215,23 @@ void GeneratedFile::increaseIndent() {
 void GeneratedFile::decreaseIndent() {
     mIndent.erase(0, TAB_SIZE);
 }
+
+bool GeneratedPair::start(const std::string& directory,
+           const std::string& headerFileName,
+           const std::string& sourceFileName) {
+    bool success = true;
+    success &= mHeader.start(directory, headerFileName);
+    if (!sourceFileName.empty()) {
+        success &= mSource.start(directory, sourceFileName);
+    }
+    return success;
+}
+
+void GeneratedPair::close() {
+    if (mSource.is_open()) {
+        mSource.close();
+    }
+    if (mHeader.is_open()) {
+        mHeader.close();
+    }
+}

@@ -99,6 +99,21 @@ public:
     }
 };
 
+/* This class coordinates the output of a header and matching source file.
+ */
+class GeneratedPair {
+public:
+    // Open two file streams representing header and c files.
+    // 'sourceFileName' is optional and if empty will not be opened.
+    bool start(const std::string& directory, const std::string& headerFileName,
+               const std::string& sourceFileName);
+
+    // Close any open file streams.
+    void close();
+
+    GeneratedFile mHeader, mSource;
+};
+
 extern const char AUTO_GENERATED_WARNING[];
 
 #endif  // ANDROID_RS_API_GENERATOR_UTILITIES_H
