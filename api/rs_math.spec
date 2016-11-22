@@ -46,10 +46,12 @@ description:
  <li>half_: May perform internal computations using 16 bit floats.  Additionally, subnormal
    values may be flushed to zero, and rounding towards zero may be used.</li>
  </ul>
+emitSourceFile:
 end:
 
 # TODO Add f16 versions of these constants.
 constant: M_1_PI
+type: float
 value: 0.318309886183790671537767526745028724f
 summary: 1 / pi, as a 32 bit float
 description:
@@ -57,6 +59,7 @@ description:
 end:
 
 constant: M_2_PI
+type: float
 value: 0.636619772367581343075535053490057448f
 summary: 2 / pi, as a 32 bit float
 description:
@@ -64,6 +67,7 @@ description:
 end:
 
 constant: M_2_PIl
+type: float
 value: 0.636619772367581343075535053490057448f
 hidden:
 deprecated: 22, Use M_2_PI instead.
@@ -73,6 +77,7 @@ description:
 end:
 
 constant: M_2_SQRTPI
+type: float
 value: 1.128379167095512573896158903121545172f
 summary:  2 / sqrt(pi), as a 32 bit float
 description:
@@ -80,6 +85,7 @@ description:
 end:
 
 constant: M_E
+type: float
 value: 2.718281828459045235360287471352662498f
 summary: e, as a 32 bit float
 description:
@@ -87,6 +93,7 @@ description:
 end:
 
 constant: M_LN10
+type: float
 value: 2.302585092994045684017991454684364208f
 summary: log_e(10), as a 32 bit float
 description:
@@ -94,6 +101,7 @@ description:
 end:
 
 constant: M_LN2
+type: float
 value: 0.693147180559945309417232121458176568f
 summary: log_e(2), as a 32 bit float
 description:
@@ -101,6 +109,7 @@ description:
 end:
 
 constant: M_LOG10E
+type: float
 value: 0.434294481903251827651128918916605082f
 summary: log_10(e), as a 32 bit float
 description:
@@ -108,6 +117,7 @@ description:
 end:
 
 constant: M_LOG2E
+type: float
 value: 1.442695040888963407359924681001892137f
 summary: log_2(e), as a 32 bit float
 description:
@@ -115,6 +125,7 @@ description:
 end:
 
 constant: M_PI
+type: float
 value: 3.141592653589793238462643383279502884f
 summary: pi, as a 32 bit float
 description:
@@ -122,6 +133,7 @@ description:
 end:
 
 constant: M_PI_2
+type: float
 value: 1.570796326794896619231321691639751442f
 summary: pi / 2, as a 32 bit float
 description:
@@ -129,6 +141,7 @@ description:
 end:
 
 constant: M_PI_4
+type: float
 value: 0.785398163397448309615660845819875721f
 summary: pi / 4, as a 32 bit float
 description:
@@ -136,6 +149,7 @@ description:
 end:
 
 constant: M_SQRT1_2
+type: float
 value: 0.707106781186547524400844362104849039f
 summary: 1 / sqrt(2), as a 32 bit float
 description:
@@ -143,6 +157,7 @@ description:
 end:
 
 constant: M_SQRT2
+type: float
 value: 1.414213562373095048801688724209698079f
 summary: sqrt(2), as a 32 bit float
 description:
