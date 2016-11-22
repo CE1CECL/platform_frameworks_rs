@@ -1,0 +1,198 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9015b4c1_20beee98",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "driver",
+      "range": {
+        "startLine": 7,
+        "startChar": 8,
+        "endLine": 7,
+        "endChar": 15
+      },
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_00c3ea29",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "existence",
+      "range": {
+        "startLine": 15,
+        "startChar": 5,
+        "endLine": 15,
+        "endChar": 14
+      },
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_e0c7b631",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "scripts",
+      "range": {
+        "startLine": 15,
+        "startChar": 23,
+        "endLine": 15,
+        "endChar": 30
+      },
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_80b7dab5",
+        "filename": "driver/rsdAllocation.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "Tabs",
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_80ceba43",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 242,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "property",
+      "range": {
+        "startLine": 242,
+        "startChar": 18,
+        "endLine": 242,
+        "endChar": 28
+      },
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_e0de96f9",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "Tabs",
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_0019aaf2",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "Stale TODO now?",
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_602aa6ee",
+        "filename": "rsov/driver/.clang-format",
+        "patchSetId": 5
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "Trailing whitespace in this file.",
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_a0077e80",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "This probably deserves a TODO (along with the bnnmlowp library below too).",
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_20cf0e18",
+        "filename": "rsov/driver/rsovCore.h",
+        "patchSetId": 5
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-22T00:11:30Z",
+      "side": 1,
+      "message": "You can probably do this using templates + constexpr in a safer way, but this is ok for now.",
+      "revId": "009af5e0e4b682f1bdcf5f82f29a823111e49f24",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
