@@ -379,6 +379,9 @@ void ConstantSpecification::scanConstantSpecification(Scanner* scanner, SpecFile
     specFile->addConstantSpecification(spec, created);
     spec->mVersionInfo = info;
 
+    if (scanner->findOptionalTag("type:")) {
+      spec->mType = scanner->getValue();
+    }
     if (scanner->findTag("value:")) {
         spec->mValue = scanner->getValue();
     }
@@ -769,6 +772,10 @@ SpecFile::SpecFile(const string& specFileName) : mSpecFileName(specFileName) {
 
     // The header file name should have the same base but with a ".rsh" extension.
     mHeaderFileName = core + ".rsh";
+    // The source file name should have the same base but with a ".c" extension.
+    // This filename is generated in advance, however if the spec does not require a source
+    // file, then it will be cleared during parsing.
+    mSourceFileName = core + ".c";
     mDetailedDocumentationUrl = core + ".html";
 }
 
@@ -806,7 +813,7 @@ bool SpecFile::readSpecFile(unsigned int maxApiLevel) {
 
     Scanner scanner(mSpecFileName, specFile);
 
-    // Scan the header that should start the file.
+    // Scan the header that should start the spec file.
     scanner.skipBlankEntries();
     if (scanner.findTag("header:")) {
         if (scanner.findTag("summary:")) {
@@ -823,6 +830,10 @@ bool SpecFile::readSpecFile(unsigned int maxApiLevel) {
             while (scanner.findOptionalTag("")) {
                 mVerbatimInclude.push_back(scanner.getValue());
             }
+        }
+        if (!scanner.findOptionalTag("emitSourceFile:")) {
+            // Clear mSourceFileName so that a source file will not be created later.
+            mSourceFileName.clear();
         }
         scanner.findTag("end:");
     }
