@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b01e38f2_b49fc09e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-22T22:25:06Z",
+      "side": 1,
+      "message": "None of these changes have anything to do with a build, do they?  I would have expected:\n1) verify that lit tests run\n2) verify that rs2spirv_driver.sh correctly compiles some test case",
+      "range": {
+        "startLine": 15,
+        "startChar": 6,
+        "endLine": 15,
+        "endChar": 11
+      },
+      "revId": "95a32a6608c87979e748477027a81be9a5ff0fd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
