@@ -22,6 +22,40 @@
       "revId": "95a32a6608c87979e748477027a81be9a5ff0fd8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b01e38f2_0f977528",
+        "filename": "rsov/compiler/rs2spirv_driver.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-22T22:41:02Z",
+      "side": 1,
+      "message": "Just remove it, instead of commenting it out.",
+      "revId": "95a32a6608c87979e748477027a81be9a5ff0fd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b01e38f2_cf909d2f",
+        "filename": "rsov/compiler/tests/lit.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-22T22:41:02Z",
+      "side": 1,
+      "message": "I am working on resolving this dependence once for all. So hold off for this change.",
+      "revId": "95a32a6608c87979e748477027a81be9a5ff0fd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
