@@ -16,6 +16,24 @@
       "revId": "83bea09ec5ae73bbe5e21730ddf00405488868d6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9015b4c1_80ec7ad9",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 721,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2016-11-22T00:40:15Z",
+      "side": 1,
+      "message": "Sorry for taking forever to get back to this; done. :)",
+      "parentUuid": "d0a2cc7b_6d0a2d8d",
+      "revId": "83bea09ec5ae73bbe5e21730ddf00405488868d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
