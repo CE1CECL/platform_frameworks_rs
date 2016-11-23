@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b01e38f2_64109371",
+        "filename": "driver/rsdAllocation.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T00:12:50Z",
+      "side": 1,
+      "message": "Is this an abstraction violation -- part of the CPU driver being exposed to other drivers?",
+      "range": {
+        "startLine": 76,
+        "startChar": 0,
+        "endLine": 76,
+        "endChar": 41
+      },
+      "revId": "ed6be3c667e1a0b123d7557f4585d28e0c6a537f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
