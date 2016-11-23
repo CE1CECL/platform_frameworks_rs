@@ -70,6 +70,30 @@
       "revId": "ed6be3c667e1a0b123d7557f4585d28e0c6a537f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b01e38f2_d77fd3c8",
+        "filename": "driver/rsdAllocation.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-23T00:49:45Z",
+      "side": 1,
+      "message": "David is right in calling this a layering violation. You really can promote this function to a proper shared version so that other drivers could also make use of it (and that would be a good thing).",
+      "parentUuid": "b01e38f2_17beab98",
+      "range": {
+        "startLine": 76,
+        "startChar": 0,
+        "endLine": 76,
+        "endChar": 41
+      },
+      "revId": "ed6be3c667e1a0b123d7557f4585d28e0c6a537f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
