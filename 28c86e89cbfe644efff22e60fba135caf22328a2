@@ -94,6 +94,47 @@
     },
     {
       "key": {
+        "uuid": "2d266fad_d9fc57c5",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 11
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-23T19:56:08Z",
+      "side": 1,
+      "message": "If you are going to re-use things from driver/, you do indeed need your own copies. This is not better than just depending on libRSDriver as in PS10.",
+      "parentUuid": "2d266fad_39f7cb1d",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 42,
+        "endChar": 35
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_99101f03",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 11
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-23T19:56:08Z",
+      "side": 1,
+      "message": "You should not be depending on driver/ here either.",
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_f95b933e",
         "filename": "rsov/driver/rsovAllocation.cpp",
         "patchSetId": 11
@@ -134,6 +175,40 @@
         "endLine": 112,
         "endChar": 34
       },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_f9a03388",
+        "filename": "rsov/driver/rsovCore.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-23T19:56:08Z",
+      "side": 1,
+      "message": "This is where you are depending on driver/. These really should only be functions defined/used by rsov.",
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_1c799d34",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2016-11-23T19:56:08Z",
+      "side": 1,
+      "message": "I\u0027m not sure I agree with this comment. This is indeed the CPU reference implementation for all Script handling. What are you inheriting that matters for the Vulkan side? I guess I don\u0027t see how this is helping you to fall back.",
       "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
