@@ -46,6 +46,30 @@
       "revId": "ed6be3c667e1a0b123d7557f4585d28e0c6a537f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b01e38f2_17beab98",
+        "filename": "driver/rsdAllocation.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T00:39:37Z",
+      "side": 1,
+      "message": "I came away from previous design discussions with the understanding that RSoV driver is equivalent to a vendor driver from the standpoint of how it fits in to the RenderScript ecosystem.  Therefore, it should be able to use only the \"common utility bits\" of our driver that vendor drivers can also use.  Those common bits are cpu_ref; whereas driver is the CPU driver proper, a thin wrapper around cpu_ref.  Therefore, RSoV should use only bits from cpu_ref, not from driver.",
+      "parentUuid": "b01e38f2_a4122b1a",
+      "range": {
+        "startLine": 76,
+        "startChar": 0,
+        "endLine": 76,
+        "endChar": 41
+      },
+      "revId": "ed6be3c667e1a0b123d7557f4585d28e0c6a537f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
