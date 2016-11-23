@@ -22,6 +22,30 @@
       "revId": "ed6be3c667e1a0b123d7557f4585d28e0c6a537f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b01e38f2_a4122b1a",
+        "filename": "driver/rsdAllocation.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-23T00:27:20Z",
+      "side": 1,
+      "message": "probably not. i see rsov end up being a hybrid driver between CPU and GPU implementation, selecting the right device based on functionality and performance needs.\nsure. there might be some refactoring to be done, since we will find something currently considered CPU driver implementation to be nothing CPU-specific at all.",
+      "parentUuid": "b01e38f2_64109371",
+      "range": {
+        "startLine": 76,
+        "startChar": 0,
+        "endLine": 76,
+        "endChar": 41
+      },
+      "revId": "ed6be3c667e1a0b123d7557f4585d28e0c6a537f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
