@@ -71,6 +71,29 @@
     },
     {
       "key": {
+        "uuid": "2d266fad_1c2e3dbc",
+        "filename": "rsov/compiler/bcc_rsov.sh",
+        "patchSetId": 11
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T20:29:05Z",
+      "side": 1,
+      "message": "If any of these commands fails, then:\n1) We shouldn\u0027t call any subsequent commands, should we?\n2) We should return a nonzero exit status, shouldn\u0027t we?",
+      "range": {
+        "startLine": 58,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 41
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_39f7cb1d",
         "filename": "rsov/driver/Android.mk",
         "patchSetId": 11
