@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d266fad_99d5bfa4",
+        "filename": "cpu_ref/rsd_cpu.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T19:35:19Z",
+      "side": 1,
+      "message": "Why is this needed?",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 30
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_996a5f02",
+        "filename": "rsContext.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T19:35:19Z",
+      "side": 1,
+      "message": "Please add a comment about forceRSoV\u003dtrue taking priority over forceDefault\u003dtrue.",
+      "range": {
+        "startLine": 353,
+        "startChar": 4,
+        "endLine": 353,
+        "endChar": 55
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_792f83bb",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 11
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T19:35:19Z",
+      "side": 1,
+      "message": "Host?  Device?  And what is it for?",
+      "range": {
+        "startLine": 132,
+        "startChar": 2,
+        "endLine": 132,
+        "endChar": 12
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_39f7cb1d",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 11
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T19:35:19Z",
+      "side": 1,
+      "message": "I\u0027m confused about this.  Why does RSoV need to incorporate CPU driver sources?  And if it does need them, is this the right way to get them, or should it have its own copies?",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 42,
+        "endChar": 35
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_f95b933e",
+        "filename": "rsov/driver/rsovAllocation.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T19:35:19Z",
+      "side": 1,
+      "message": "The rsdAllocation.cpp version of this function has special handling for HAL_PIXEL_FORMAT_YCbCr_420_888.  Why is that not appropriate here?",
+      "range": {
+        "startLine": 71,
+        "startChar": 7,
+        "endLine": 71,
+        "endChar": 22
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_b97e3b81",
+        "filename": "rsov/driver/rsovAllocation.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T19:35:19Z",
+      "side": 1,
+      "message": "It might be better to move, rather than clone, this function and the related functions.  If that\u0027s not appropriate for this CL (don\u0027t want the complication, or not sure whether it\u0027s the right thing to do), please file a bug to track the issue as a TODO.",
+      "range": {
+        "startLine": 112,
+        "startChar": 7,
+        "endLine": 112,
+        "endChar": 34
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
