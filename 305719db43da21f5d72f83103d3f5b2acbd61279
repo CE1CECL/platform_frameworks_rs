@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "2d266fad_e5564048",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T23:44:01Z",
+      "side": 1,
+      "message": "Thanks.",
+      "parentUuid": "f0e0b014_4c9dbf52",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 10
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_edd7eda8",
         "filename": "tests/lldb/java/Reduction/src/com/android/rs/lldbreductiontest/reduce_common.rsh",
         "patchSetId": 7
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "\u003e Nit: Are these x and y coordinates?  It looks like not.  If not, I\n \u003e would find the code less confusing if they were named something\n \u003e ellse, like a and b.\n\nNo they are the initial values used for the x, y pair in MinUserType. I think `x_*` `y_*` is correct here. Would `x_initval`, `y_initval` be better?",
       "parentUuid": "70acc09b_edd7eda8",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 19
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_85142c6e",
+        "filename": "tests/lldb/java/Reduction/src/com/android/rs/lldbreductiontest/reduce_common.rsh",
+        "patchSetId": 7
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T23:44:01Z",
+      "side": 1,
+      "message": "But the (x, y) pair in MinUserType aren\u0027t coordinates either, are they?  If not, I would find the code less confusing if they were named something else, like a and b.",
+      "parentUuid": "f0e0b014_6ce87bf7",
       "range": {
         "startLine": 23,
         "startChar": 0,
@@ -284,6 +332,30 @@
     },
     {
       "key": {
+        "uuid": "2d266fad_f0072081",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T23:44:01Z",
+      "side": 1,
+      "message": "The \"what happens\" question still stands.  What happens if the user queries the RenderScript coordinate in a non-accumulator reduction kernel function -- initializer, combiner, or outconverter?  Conceptually, there is no coordinate.",
+      "parentUuid": "f0e0b014_8c6167bd",
+      "range": {
+        "startLine": 291,
+        "startChar": 50,
+        "endLine": 291,
+        "endChar": 59
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "70acc09b_ad3b358c",
         "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
         "patchSetId": 7
@@ -413,6 +485,30 @@
       "side": 1,
       "message": "I don\u0027t think that\u0027s a good idea. It would be misleading and frustrating for those running the test on single-core hardware or emulators. It\u0027s not a test failure; it\u0027s an something we can\u0027t test for.",
       "parentUuid": "70acc09b_ed144df8",
+      "range": {
+        "startLine": 61,
+        "startChar": 8,
+        "endLine": 61,
+        "endChar": 22
+      },
+      "revId": "305719db43da21f5d72f83103d3f5b2acbd61279",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_10df3cc6",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 7
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-23T23:44:01Z",
+      "side": 1,
+      "message": "What happens when we try to do combiner testing on a single-threaded device?",
+      "parentUuid": "f0e0b014_ecab4b6e",
       "range": {
         "startLine": 61,
         "startChar": 8,
