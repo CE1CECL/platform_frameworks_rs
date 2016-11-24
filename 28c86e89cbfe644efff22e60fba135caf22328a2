@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2d266fad_9f011f6e",
+        "filename": "cpu_ref/rsd_cpu.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-24T04:25:37Z",
+      "side": 1,
+      "message": "Not really needed for this CL. Just some cleanup I did along the way.\nI usually prefer forward declaration than heavy includes.\nThat\u0027s why I removed #include \"rsAllocation.h\"\nHowever, there are a few references here that I cannot do away with forward declarations, and I had to #include \"rsInternalDefines.h\". I think one of the is RsScriptIntrinsicID.\n\nI can leave this out, and do the cleanup in a separate CL.",
+      "parentUuid": "2d266fad_99d5bfa4",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 30
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_996a5f02",
         "filename": "rsContext.h",
         "patchSetId": 11
@@ -313,6 +337,30 @@
     },
     {
       "key": {
+        "uuid": "502fbc70_8aab2b6f",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-24T04:25:37Z",
+      "side": 1,
+      "message": "Either rvalue or la regular vector variable would be fine here. \nReturn value optimization would do a move on all returned vectors.",
+      "parentUuid": "502fbc70_0a0adb8b",
+      "range": {
+        "startLine": 518,
+        "startChar": 24,
+        "endLine": 518,
+        "endChar": 26
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_1c799d34",
         "filename": "rsov/driver/rsovScript.h",
         "patchSetId": 11
@@ -341,6 +389,30 @@
       "writtenOn": "2016-11-24T03:09:29Z",
       "side": 1,
       "message": "I don\u0027t know the specifics on c++ reference types, but is there any reason this is a const rvalue instead of a const lvalue or a regular rvalue? I\u0027ve never seen a const rvalue before.",
+      "range": {
+        "startLine": 43,
+        "startChar": 63,
+        "endLine": 43,
+        "endChar": 65
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502fbc70_4ac3f344",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-24T04:25:37Z",
+      "side": 1,
+      "message": "good catch. const is bad here.",
+      "parentUuid": "2d266fad_9c6c8db0",
       "range": {
         "startLine": 43,
         "startChar": 63,
