@@ -71,6 +71,52 @@
     },
     {
       "key": {
+        "uuid": "2d266fad_aae937c8",
+        "filename": "rsov/compiler/bcc_rsov.sh",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-24T03:09:29Z",
+      "side": 1,
+      "message": "This wouldn\u0027t work for me. I had to change it to /bin/bash",
+      "range": {
+        "startLine": 1,
+        "startChar": 3,
+        "endLine": 1,
+        "endChar": 17
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_6a4e7f3b",
+        "filename": "rsov/compiler/bcc_rsov.sh",
+        "patchSetId": 11
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-24T03:09:29Z",
+      "side": 1,
+      "message": "Should this be spaces instead of a tab?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 1
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_1c2e3dbc",
         "filename": "rsov/compiler/bcc_rsov.sh",
         "patchSetId": 11
@@ -221,6 +267,52 @@
     },
     {
       "key": {
+        "uuid": "502fbc70_8a1a4b88",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-24T03:09:29Z",
+      "side": 1,
+      "message": "If you actually want this to be moved instead of copied, spvWords can\u0027t be const and you need std::move around this.",
+      "range": {
+        "startLine": 107,
+        "startChar": 65,
+        "endLine": 107,
+        "endChar": 73
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502fbc70_0a0adb8b",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-24T03:09:29Z",
+      "side": 1,
+      "message": "Is there any reason this is an rvalue? I think this would work the same way (and would be clearer) if this was a regular vector variable.",
+      "range": {
+        "startLine": 518,
+        "startChar": 24,
+        "endLine": 518,
+        "endChar": 26
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_1c799d34",
         "filename": "rsov/driver/rsovScript.h",
         "patchSetId": 11
@@ -232,6 +324,29 @@
       "writtenOn": "2016-11-23T19:56:08Z",
       "side": 1,
       "message": "I\u0027m not sure I agree with this comment. This is indeed the CPU reference implementation for all Script handling. What are you inheriting that matters for the Vulkan side? I guess I don\u0027t see how this is helping you to fall back.",
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_9c6c8db0",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-24T03:09:29Z",
+      "side": 1,
+      "message": "I don\u0027t know the specifics on c++ reference types, but is there any reason this is a const rvalue instead of a const lvalue or a regular rvalue? I\u0027ve never seen a const rvalue before.",
+      "range": {
+        "startLine": 43,
+        "startChar": 63,
+        "endLine": 43,
+        "endChar": 65
+      },
       "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
