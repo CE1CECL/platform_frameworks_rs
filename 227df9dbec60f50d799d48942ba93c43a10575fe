@@ -45,6 +45,30 @@
       "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_335a346d",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-28T23:20:10Z",
+      "side": 1,
+      "message": "I thought the only thing std::move does is manufacture an rvalue reference, so if we already have one (we do), std::move is unneeded?",
+      "parentUuid": "2d266fad_041ed426",
+      "range": {
+        "startLine": 107,
+        "startChar": 65,
+        "endLine": 107,
+        "endChar": 73
+      },
+      "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
