@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2d266fad_67cd8ac2",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-28T22:03:15Z",
+      "side": 1,
+      "message": "Is cacheDir intentionally unused?",
+      "range": {
+        "startLine": 37,
+        "startChar": 54,
+        "endLine": 37,
+        "endChar": 62
+      },
+      "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_041ed426",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-28T22:03:15Z",
+      "side": 1,
+      "message": "This needs a std::move around it in order to invoke mSPIRVWords\u0027s move constructor.",
+      "range": {
+        "startLine": 107,
+        "startChar": 65,
+        "endLine": 107,
+        "endChar": 73
+      },
+      "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
