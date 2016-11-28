@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "2d266fad_67922a38",
+        "filename": "cpu_ref/rsd_cpu.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-28T20:11:47Z",
+      "side": 1,
+      "message": "My question was ambiguous, so it\u0027s good that you answered both interpretations :-)  I did mean \"why do we need this #include rather than nothing\".  I missed the use of RsScriptIntrinsicID -- thanks.\n\nI do wonder whether rsInternalDefines.h is supposed to be used from here -- at present, it is only used from rs/ and rs/cpp/.  Unfortunately there are no comments in the file to explain its intent.  Based on its contents, and the fact that rs/cpu_ref/rsCpuCore.h pulls it in transitively by including rsElement.h, it seems like it\u0027s at least SAFE to do this.\n\nIMO it\u0027s better to do this cleanup in a separate CL, unless the cleanup is required by rsov.",
+      "parentUuid": "2d266fad_9f011f6e",
+      "range": {
+        "startLine": 20,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 30
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_996a5f02",
         "filename": "rsContext.h",
         "patchSetId": 11
