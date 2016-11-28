@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "4d90030a_ff359f38",
+        "filename": "tests/lldb/java/Reduction/src/com/android/rs/lldbreductiontest/reduce_common.rsh",
+        "patchSetId": 8
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "yes, thanks; fixed.",
+      "parentUuid": "2d266fad_252318ce",
+      "range": {
+        "startLine": 45,
+        "startChar": 68,
+        "endLine": 46,
+        "endChar": 13
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_45f7341c",
         "filename": "tests/lldb/tests/harness/test_base.py",
         "patchSetId": 8
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "4d90030a_bf2f17e3",
+        "filename": "tests/lldb/tests/harness/test_base.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_45f7341c",
+      "range": {
+        "startLine": 189,
+        "startChar": 8,
+        "endLine": 189,
+        "endChar": 19
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_053dbc7f",
         "filename": "tests/lldb/tests/testcases/reduce_common.py",
         "patchSetId": 8
@@ -59,6 +107,30 @@
       "writtenOn": "2016-11-23T23:44:01Z",
       "side": 1,
       "message": "Typo",
+      "range": {
+        "startLine": 47,
+        "startChar": 52,
+        "endLine": 47,
+        "endChar": 58
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d90030a_5fa28b4c",
+        "filename": "tests/lldb/tests/testcases/reduce_common.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_053dbc7f",
       "range": {
         "startLine": 47,
         "startChar": 52,
@@ -117,6 +189,30 @@
     },
     {
       "key": {
+        "uuid": "4d90030a_1f164334",
+        "filename": "tests/lldb/tests/testcases/reduce_common.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_050a5cd2",
+      "range": {
+        "startLine": 64,
+        "startChar": 34,
+        "endLine": 64,
+        "endChar": 44
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_85df8c28",
         "filename": "tests/lldb/tests/testcases/reduce_common.py",
         "patchSetId": 8
@@ -128,6 +224,30 @@
       "writtenOn": "2016-11-23T23:44:01Z",
       "side": 1,
       "message": "\"will be\", right?",
+      "range": {
+        "startLine": 65,
+        "startChar": 55,
+        "endLine": 65,
+        "endChar": 60
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d90030a_7f118f3a",
+        "filename": "tests/lldb/tests/testcases/reduce_common.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_85df8c28",
       "range": {
         "startLine": 65,
         "startChar": 55,
@@ -163,6 +283,30 @@
     },
     {
       "key": {
+        "uuid": "4d90030a_dfff7bb7",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "As you pointed out, these are not used here. These roles are now tested [in TestReduceCombinerMultithreaded.test_function_role_breakpoints_combinations](https://android-review.googlesource.com/#/c/300261/8/tests/lldb/tests/testcases/test_reduction_combiner.py)",
+      "parentUuid": "2d266fad_65259071",
+      "range": {
+        "startLine": 221,
+        "startChar": 12,
+        "endLine": 221,
+        "endChar": 42
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_306b582d",
         "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
         "patchSetId": 8
@@ -186,6 +330,30 @@
     },
     {
       "key": {
+        "uuid": "4d90030a_9f09f30d",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_306b582d",
+      "range": {
+        "startLine": 44,
+        "startChar": 4,
+        "endLine": 44,
+        "endChar": 15
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_f0ede045",
         "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
         "patchSetId": 8
@@ -197,6 +365,30 @@
       "writtenOn": "2016-11-23T23:44:01Z",
       "side": 1,
       "message": "It looks like the previous patch set checked the messages emitted when setting the breakpoint, to see if the correct functions are reported, but this current patch set does not?",
+      "range": {
+        "startLine": 95,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 65
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d90030a_bf0637fb",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-28T17:24:18Z",
+      "side": 1,
+      "message": "`_test_func_role_combinations` is now part of the `ReductionMixin`. The test logic is now shared among multi-threaded and single-threaded tests.",
+      "parentUuid": "2d266fad_f0ede045",
       "range": {
         "startLine": 95,
         "startChar": 8,
