@@ -69,6 +69,30 @@
       "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d266fad_b37be467",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2016-11-28T23:41:31Z",
+      "side": 1,
+      "message": "I actually had to read up on rvalue mechanics again to make sure, but apparently the std::move is necessary because \"spvWords\" itself is an lvalue that refers to an rvalue. Essentially, the code doesn\u0027t know if it\u0027s safe to move its contents because that value can theoretically be used in the constructor body, so the user has to explicitly move it with std::forward or std::move.\n\nhttp://stackoverflow.com/questions/13138851/why-do-i-need-to-use-stdmove-in-the-initialization-list-of-a-move-constructor",
+      "parentUuid": "2d266fad_335a346d",
+      "range": {
+        "startLine": 107,
+        "startChar": 65,
+        "endLine": 107,
+        "endChar": 73
+      },
+      "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
