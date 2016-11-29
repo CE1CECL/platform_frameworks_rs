@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "502fbc70_7f886a41",
+        "filename": "tests/lldb/tests/testcases/reduce_common.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-29T19:06:52Z",
+      "side": 1,
+      "message": "What does this mean?",
+      "range": {
+        "startLine": 47,
+        "startChar": 67,
+        "endLine": 48,
+        "endChar": 38
+      },
+      "revId": "e59fbeb368b7a05bea4a1d4bfe6b161efbb44c01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502fbc70_1f620ec0",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-29T19:06:52Z",
+      "side": 1,
+      "message": "What happens if we try to do combiner testing on a single-threaded device?",
+      "range": {
+        "startLine": 65,
+        "startChar": 8,
+        "endLine": 65,
+        "endChar": 22
+      },
+      "revId": "e59fbeb368b7a05bea4a1d4bfe6b161efbb44c01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
