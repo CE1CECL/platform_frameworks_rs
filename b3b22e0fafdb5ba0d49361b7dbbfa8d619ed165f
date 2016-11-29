@@ -186,6 +186,24 @@
     },
     {
       "key": {
+        "uuid": "d041ec2c_ba002d1e",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-29T19:59:06Z",
+      "side": 1,
+      "message": "There\u0027s a dispatch loop in the Java App which launches the kernel repeatedly: https://android-review.googlesource.com/#/c/300261/9/tests/lldb/java/Reduction/src/com/android/rs/lldbreductiontest/MainActivity.java line 55. Regardless of order of test-dispatch, this way, we can perform multiple independent breakpoint tests on initializer, and outconverter functions without having to completely restart the test application which takes anywhere from several seconds - to several minutes on the MIPS emulator.",
+      "parentUuid": "502fbc70_9f7b5e92",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0a2cc7b_3617b930",
         "filename": "tests/lldb/tests/testcases/test_reduction.py",
         "patchSetId": 5
