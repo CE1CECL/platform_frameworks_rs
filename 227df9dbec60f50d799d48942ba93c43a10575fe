@@ -93,6 +93,30 @@
       "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502fbc70_d61eaa8a",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-11-29T00:39:29Z",
+      "side": 1,
+      "message": "correct. this causes non-moving copy constructor to be invoked. will fix.",
+      "parentUuid": "2d266fad_b37be467",
+      "range": {
+        "startLine": 107,
+        "startChar": 65,
+        "endLine": 107,
+        "endChar": 73
+      },
+      "revId": "227df9dbec60f50d799d48942ba93c43a10575fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
