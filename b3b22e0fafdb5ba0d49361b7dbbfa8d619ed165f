@@ -204,6 +204,24 @@
     },
     {
       "key": {
+        "uuid": "502fbc70_22cfb66e",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-30T01:34:59Z",
+      "side": 1,
+      "message": "Unfortunately, I don\u0027t understand Java (Android?) well enough to read this code.  What is it doing repeatedly (launching one kernel?  launching both kernels?), and how many times is it doing so?",
+      "parentUuid": "d041ec2c_ba002d1e",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0a2cc7b_3617b930",
         "filename": "tests/lldb/tests/testcases/test_reduction.py",
         "patchSetId": 5
