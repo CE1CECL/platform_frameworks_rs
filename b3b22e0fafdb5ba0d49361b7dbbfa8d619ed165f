@@ -222,6 +222,24 @@
     },
     {
       "key": {
+        "uuid": "8dd83b0a_31927037",
+        "filename": "tests/lldb/tests/testcases/test_reduction.py",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-30T20:38:01Z",
+      "side": 1,
+      "message": "\u003e Unfortunately, I don\u0027t understand Java (Android?) well enough to\n \u003e read this code.  What is it doing repeatedly (launching one kernel?\n \u003e  launching both kernels?), and how many times is it doing so?\nYes, the java app simply launches find_min_user_type and find_min_user_type_auto_comb \n\nIt\u0027s essentially an asynchronous version of the following pseudo-code:\n\n  while (true) {\n     launch(find_min_user_type_auto_comb)\n     launch(find_min_user_type)\n   }",
+      "parentUuid": "502fbc70_22cfb66e",
+      "revId": "b3b22e0fafdb5ba0d49361b7dbbfa8d619ed165f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d0a2cc7b_3617b930",
         "filename": "tests/lldb/tests/testcases/test_reduction.py",
         "patchSetId": 5
