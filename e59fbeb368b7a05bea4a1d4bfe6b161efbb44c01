@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "502fbc70_024d523d",
+        "filename": "tests/lldb/tests/testcases/reduce_common.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-30T01:34:59Z",
+      "side": 1,
+      "message": "Your proposed alternative text is quite clear.  I am a bit confused that the existing text refers to a maximum number of times we stop, whereas the proposed alternative refers to an exact number of times we stop.  Which is correct?",
+      "parentUuid": "d041ec2c_5a13c97e",
+      "range": {
+        "startLine": 47,
+        "startChar": 67,
+        "endLine": 48,
+        "endChar": 38
+      },
+      "revId": "e59fbeb368b7a05bea4a1d4bfe6b161efbb44c01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "502fbc70_1f620ec0",
         "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
         "patchSetId": 9
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "\u003e What happens if we try to do combiner testing on a single-threaded\n \u003e device?\n\nThe test is skipped, and it is logged: \"skipping multithreaded test (1 CPU present)\" - see #35 for the definition of the `multithreaded` decorator function",
       "parentUuid": "502fbc70_1f620ec0",
+      "range": {
+        "startLine": 65,
+        "startChar": 8,
+        "endLine": 65,
+        "endChar": 22
+      },
+      "revId": "e59fbeb368b7a05bea4a1d4bfe6b161efbb44c01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502fbc70_0d510352",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-30T01:34:59Z",
+      "side": 1,
+      "message": "I\u0027ll have to take your word for it -- this is one of many areas of Python I\u0027m not familiar with.  (I can vaguely see what decorators do, but I haven\u0027t been able to unscramble the behavior of skip_conditional().)  Perhaps line 60 should be changed to something like: \"This test *must* be run on multiple threads, and is skipped if the device does not support multiple threads\".\n\nHave you tested this on a single-threaded device?",
+      "parentUuid": "d06c8cba_392c47a9",
       "range": {
         "startLine": 65,
         "startChar": 8,
