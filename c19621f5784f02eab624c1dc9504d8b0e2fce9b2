@@ -494,6 +494,30 @@
       "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dd83b0a_9159dca7",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-30T20:38:01Z",
+      "side": 1,
+      "message": "Oh! I understand; my apologies.\n\nYou\u0027re correct that they don\u0027t check, the previous implementation was buggy. Because the breakpoints\u0027 locations are resolved lazily, the locations aren\u0027t known until any of the functions\u0027 modules are entered (given these are lazily loaded) means the output changes depending on when the module is loaded with `dlopen()`:\n\nFirst time the breakpoint is set:\n\n\u003cverbatim\u003e\n(lldb) language renderscript reduction breakpoint set find_min_user_type --function-role accumulator,outconverter\nBreakpoint 1: no locations (pending).\nBreakpoint(s) created\n(lldb) c\nProcess 17348 resuming\n2 locations added to breakpoint 1\nProcess 17348 stopped\n* thread #12: tid \u003d 17366, 0xcc564d7a librs.reduce.so`find_min_user_type_accum(accum\u003d0xcadfc560, val\u003d(a \u003d 10, b \u003d 10))...\n\u003c/verbatim\u003e\n\nSame session, after the above was resolved:\n\n\u003cverbatim\u003e\n(lldb) language renderscript reduction breakpoint set find_min_user_type --function-role accumulator,outconverter\nBreakpoint 2: 2 locations.\nBreakpoint(s) created\n\u003c/verbatim\u003e\n\nFinally:\n\n\u003cverbatim\u003e\n(lldb) breakpoint delete 2\n1 breakpoints deleted; 0 breakpoint locations disabled.\n(lldb) breakpoint list\nCurrent breakpoints:\n1: RenderScript reduce breakpoint for \u0027find_min_user_type\u0027, locations \u003d 2, resolved \u003d 2, hit count \u003d 8\n  Names:\n    RenderScriptReduction\n\n  1.1: where \u003d librs.reduce.so`find_min_user_type_accum + 58 at reduce_common.rsh:38, address \u003d 0xcc564d7a, resolved, hit count \u003d 8 \n  1.2: where \u003d librs.reduce.so`find_min_user_type_outc + 47 at reduce_common.rsh:58, address \u003d 0xcc564ecf, resolved, hit count \u003d 0 \n\u003c/verbatim\u003e",
+      "parentUuid": "502fbc70_ed13cfd1",
+      "range": {
+        "startLine": 95,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 65
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
