@@ -141,6 +141,30 @@
       "revId": "e59fbeb368b7a05bea4a1d4bfe6b161efbb44c01",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dd83b0a_510e14ac",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 9
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-11-30T20:38:01Z",
+      "side": 1,
+      "message": "I don\u0027t have a single core device available, but I\u0027ve runtime disabled the number of online cpus on a fugu device:\n\n`for n in 1 2 3 ; do adb shell \"echo 0 \u003e /sys/devices/system/cpu/cpu$n/online\" ; done`\n\nTurns out I need to use /sys/devices/system/cpu/online (updated) instead of `[..]/present`. I\u0027ve also improved the handling for the case where the available CPUs are something like \"0,2-5,7\"\n\n\nThe output then looks like the following:\n\u003cverbatim\u003e\n[test_reduction_combiner.py(java)] [INFO] running test \u0027test_function_role_breakpoints_combinations\u0027\nskipping \u003cfunction test_function_role_breakpoints_combinations at 0x7f846f21a050\u003e - skipping multithreaded test (1 CPU present)\n[test_reduction_combiner.py(java)] [INFO] running test \u0027test_reduction_breakpoint_set_single_type_auto_comb\u0027\nskipping \u003cfunction test_reduction_breakpoint_set_single_type_auto_comb at 0x7f846f21a320\u003e - skipping multithreaded test (1 CPU present)\n[test_reduction_combiner.py(java)] [INFO] running test \u0027test_reduction_breakpoint_set_single_type_user_comb\u0027\nskipping \u003cfunction test_reduction_breakpoint_set_single_type_user_comb at 0x7f846f21a1b8\u003e - skipping multithreaded test (1 CPU present)\n\u003c/verbatim\u003e\n\n\u003e Perhaps line 60 should be changed to something like: \"This test *must* be run on multiple threads, and is skipped if the device does not support multiple threads\".\n\nAgreed. That\u0027s much clearer without needing to track down what `skip_conditional` or `multithreaded()` are doing; I\u0027ve added this.",
+      "parentUuid": "502fbc70_0d510352",
+      "range": {
+        "startLine": 65,
+        "startChar": 8,
+        "endLine": 65,
+        "endChar": 22
+      },
+      "revId": "e59fbeb368b7a05bea4a1d4bfe6b161efbb44c01",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
