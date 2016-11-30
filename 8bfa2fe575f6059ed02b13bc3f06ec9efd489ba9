@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d556338_77a750a2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-30T23:18:28Z",
+      "side": 1,
+      "message": "Because I am paranoid, I would recommend at least RsTest, and maybe even cts, even though the chances that this change would build but result in an undesirable change in behavior are extremely low.",
+      "range": {
+        "startLine": 11,
+        "startChar": 6,
+        "endLine": 11,
+        "endChar": 8
+      },
+      "revId": "8bfa2fe575f6059ed02b13bc3f06ec9efd489ba9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
