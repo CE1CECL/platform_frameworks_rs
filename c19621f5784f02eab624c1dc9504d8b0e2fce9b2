@@ -470,6 +470,30 @@
       "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "502fbc70_ed13cfd1",
+        "filename": "tests/lldb/tests/testcases/test_reduction_combiner.py",
+        "patchSetId": 8
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-11-30T01:34:59Z",
+      "side": 1,
+      "message": "Oh, now I see.  But the new-for-PS8 tests for the function role combinations don\u0027t look for a message indicating where a breakpoint is set, do they?  If not, why not?",
+      "parentUuid": "705120f4_59ce7746",
+      "range": {
+        "startLine": 95,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 65
+      },
+      "revId": "c19621f5784f02eab624c1dc9504d8b0e2fce9b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
