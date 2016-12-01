@@ -18,6 +18,7 @@ LOCAL_PATH := $(call my-dir)
 LLVM_ROOT_PATH := external/llvm
 LIBBCC_ROOT_PATH := frameworks/compile/libbcc
 LIBSPIRV_ROOT_PATH := external/spirv-llvm/lib/SPIRV
+SPIRV_TOOLS_PATH := external/shaderc/spirv-tools
 
 FORCE_RS2SPIRV_DEBUG_BUILD ?= false
 RS2SPRIV_DEVICE_BUILD ?= true
@@ -38,7 +39,9 @@ RS2SPIRV_INCLUDES := \
   $(LIBSPIRV_ROOT_PATH)/libSPIRV \
   $(LIBBCC_ROOT_PATH)/include \
   $(LLVM_ROOT_PATH)/include \
-  $(LLVM_ROOT_PATH)/host/include
+  $(LLVM_ROOT_PATH)/host/include \
+  $(SPIRV_TOOLS_PATH)/include \
+  $(SPIRV_TOOLS_PATH)/source \
 
 #=====================================================================
 # Host Executable rs2spirv
@@ -61,10 +64,10 @@ LOCAL_MODULE_CLASS := EXECUTABLES
 
 # TODO: handle windows and darwin
 
-LOCAL_MODULE_HOST_OS := linux
 LOCAL_IS_HOST_MODULE := true
 
-LOCAL_SHARED_LIBRARIES_linux += libLLVM libbcinfo libSPIRV
+LOCAL_STATIC_LIBRARIES += SPIRV-Tools
+LOCAL_SHARED_LIBRARIES += libLLVM libbcinfo libSPIRV
 
 # TODO: fix the remaining warnings
 
@@ -108,6 +111,7 @@ LOCAL_C_INCLUDES := \
 LOCAL_MODULE := rs2spirv
 LOCAL_MODULE_CLASS := EXECUTABLES
 
+LOCAL_STATIC_LIBRARIES += SPIRV-Tools
 LOCAL_SHARED_LIBRARIES += libLLVM libbcinfo libSPIRV
 
 LOCAL_CFLAGS += $(TOOL_CFLAGS) \

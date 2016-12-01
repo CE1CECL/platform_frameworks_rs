@@ -402,7 +402,7 @@ bool InlineFunctionCalls(LinkerModule &LM, MainFunBlock &MB) {
     });
 
     if (Callee.size() != 1) {
-      errs() << "Callee not found\n";
+      errs() << "Callee " << FInfo.FName << " not found\n";
       return false;
     }
 
