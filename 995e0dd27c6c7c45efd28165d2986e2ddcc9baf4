@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "4d556338_96165d32",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-01T19:52:17Z",
+      "side": 1,
+      "message": "This is the second CL I saw that requires manual testing on rs2spirv_driver.sh. This almost means we still aren\u0027t going to have regression testing on this driver script.\n\nGiven that -as and -dis would be important use cases here, we need to automate these end-to-end tests.",
+      "revId": "995e0dd27c6c7c45efd28165d2986e2ddcc9baf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4d556338_a3a1a5de",
         "filename": "rsov/compiler/rs2spirv_driver.sh",
         "patchSetId": 2
