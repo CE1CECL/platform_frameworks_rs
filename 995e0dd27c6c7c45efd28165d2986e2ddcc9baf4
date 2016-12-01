@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4d556338_a3a1a5de",
+        "filename": "rsov/compiler/rs2spirv_driver.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-01T18:55:13Z",
+      "side": 1,
+      "message": "Should be superseded by https://android-review.googlesource.com/#/c/308106/1/rsov/compiler/rs2spirv_driver.sh",
+      "revId": "995e0dd27c6c7c45efd28165d2986e2ddcc9baf4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
