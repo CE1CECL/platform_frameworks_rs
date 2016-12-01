@@ -15,6 +15,9 @@
  */
 
 #include "RSSPIRVWriter.h"
+#include "spirv-tools/libspirv.h"
+#include "spirv_target_env.h"
+#include "unit_tests/TestRunner.h"
 #include "llvm/Bitcode/ReaderWriter.h"
 #include "llvm/IR/LLVMContext.h"
 #include "llvm/IR/Module.h"
@@ -27,7 +30,6 @@
 #include "llvm/Support/Signals.h"
 #include "llvm/Support/ToolOutputFile.h"
 #include "llvm/Support/raw_ostream.h"
-#include "unit_tests/TestRunner.h"
 
 #include <fstream>
 #include <iterator>
@@ -66,6 +68,14 @@ static cl::opt<bool>
     IsRegularization("s",
                      cl::desc("Regularize LLVM to be representable by SPIR-V"));
 
+static cl::opt<bool> RunAssembler(
+    "as", cl::desc("Create a SPIR-V binary module from SPIR-V assembly text"),
+    cl::init(false));
+
+static cl::opt<bool>
+    RunDisassembler("dis", cl::desc("Disassemble a SPIR-V binary module"),
+                    cl::init(false));
+
 #ifdef RS2SPIRV_DEBUG
 static cl::opt<bool> RunTests("run-tests", cl::desc("Run unit tests"),
                               cl::init(false));
@@ -80,6 +90,59 @@ static std::string removeExt(const std::string &FileName) {
   if (Pos != std::string::npos)
     return FileName.substr(0, Pos);
   return FileName;
+}
+
+template <typename T>
+static std::vector<T> readFile(const char *filename, int *err) {
+  std::filebuf fb;
+  if (!fb.open(filename, std::ios::in | std::ios::binary)) {
+    errs() << "fail to open " << filename << "\n";
+    *err = -1000;
+    return std::vector<T>();
+  }
+
+  std::istream ifs(&fb);
+
+  ifs.seekg(0, ifs.end);
+  int length = ifs.tellg();
+  ifs.seekg(0, ifs.beg);
+
+  if ((length % sizeof(T)) != 0) {
+    errs() << "file size is not multiples of " << sizeof(T) << "\n";
+    *err = -1001;
+    return std::vector<T>();
+  }
+
+  std::vector<T> contents(length / sizeof(T));
+
+  if (!ifs.read((char *)(contents.data()), length)) {
+    errs() << "fail to read " << filename << "\n";
+    *err = -1002;
+    return std::vector<T>();
+  }
+
+  fb.close();
+
+  *err = 0;
+  return contents;
+}
+
+template <typename T>
+static int writeFile(const char *filename, const T *contents, size_t count) {
+  std::filebuf fb;
+  if (!fb.open(filename, std::ios::out | std::ios::binary)) {
+    errs() << "fail to open " << filename << "\n";
+    return -2000;
+  }
+
+  std::ostream ofs(&fb);
+  if (!ofs.write((char *)(contents), sizeof(T) * count)) {
+    errs() << "fail to write " << filename << "\n";
+    return -2001;
+  }
+
+  fb.close();
+  return 0;
 }
 
 static int convertLLVMToSPIRV() {
@@ -135,6 +198,8 @@ static int convertLLVMToSPIRV() {
 }
 
 static int printAsWords() {
+  // TODO: rewrite this function with readFile<uint32_t>()
+
   std::ifstream IFS(InputFile, std::ios::binary);
   if (!IFS.good()) {
     errs() << "Could not open input file\n";
@@ -171,6 +236,66 @@ static int printAsWords() {
   return 0;
 }
 
+static int assemble() {
+  spv_target_env target_env = SPV_ENV_UNIVERSAL_1_1;
+
+  int err;
+  std::vector<char> contents = readFile<char>(InputFile.c_str(), &err);
+  if (err) {
+    return err;
+  }
+
+  spv_binary binary;
+  spv_diagnostic diagnostic = nullptr;
+  spv_context context = spvContextCreate(target_env);
+  spv_result_t res = spvTextToBinary(context, contents.data(), contents.size(),
+                                     &binary, &diagnostic);
+  spvContextDestroy(context);
+  if (res) {
+    spvDiagnosticPrint(diagnostic);
+    spvDiagnosticDestroy(diagnostic);
+    return res;
+  }
+
+  err =
+      writeFile<uint32_t>(OutputFile.c_str(), binary->code, binary->wordCount);
+
+  spvBinaryDestroy(binary);
+
+  return err;
+}
+
+static int disassemble() {
+  spv_target_env target_env = SPV_ENV_UNIVERSAL_1_1;
+
+  int err;
+  auto contents = readFile<uint32_t>(InputFile.c_str(), &err);
+  if (err) {
+    return err;
+  }
+
+  spv_text text = nullptr;
+  spv_diagnostic diagnostic = nullptr;
+  spv_context context = spvContextCreate(target_env);
+  uint32_t options = SPV_BINARY_TO_TEXT_OPTION_NONE |
+                     SPV_BINARY_TO_TEXT_OPTION_INDENT |
+                     SPV_BINARY_TO_TEXT_OPTION_FRIENDLY_NAMES;
+  spv_result_t res = spvBinaryToText(context, contents.data(), contents.size(),
+                                     options, &text, &diagnostic);
+  spvContextDestroy(context);
+  if (res) {
+    spvDiagnosticPrint(diagnostic);
+    spvDiagnosticDestroy(diagnostic);
+    return res;
+  }
+
+  err = writeFile<char>(OutputFile.c_str(), text->str, text->length);
+
+  spvTextDestroy(text);
+
+  return err;
+}
+
 int main(int ac, char **av) {
   EnablePrettyStackTrace();
   sys::PrintStackTraceOnErrorSignal(av[0]);
@@ -179,12 +304,27 @@ int main(int ac, char **av) {
   cl::ParseCommandLineOptions(ac, av, "RenderScript to SPIRV translator");
 
 #ifdef RS2SPIRV_DEBUG
-  if (RunTests)
+  if (RunTests) {
     return rs2spirv::TestRunnerContext::runTests();
+  }
 #endif
 
-  if (IsPrintAsWords)
+  if (IsPrintAsWords) {
     return printAsWords();
+  }
+
+  if (RunAssembler && RunDisassembler) {
+    errs() << "Don't run the assembler and the disassembler at the same time\n";
+    return -1;
+  }
+
+  if (RunAssembler) {
+    return assemble();
+  }
+
+  if (RunDisassembler) {
+    return disassemble();
+  }
 
   return convertLLVMToSPIRV();
 }
