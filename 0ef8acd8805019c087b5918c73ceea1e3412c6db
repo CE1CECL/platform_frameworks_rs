@@ -16,6 +16,24 @@
       "revId": "0ef8acd8805019c087b5918c73ceea1e3412c6db",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d159bc1_ac79cbe7",
+        "filename": "rsov/compiler/tests/run-lit-tests.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T19:44:37Z",
+      "side": 1,
+      "message": "The script already assumes it runs in that directory. I don\u0027t mind this restriction, which is also orthogonal to what this CL is doing.\n\nThis is CL is just to make tests passing. We can make other changes separately.",
+      "parentUuid": "8d159bc1_a9289db0",
+      "revId": "0ef8acd8805019c087b5918c73ceea1e3412c6db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
