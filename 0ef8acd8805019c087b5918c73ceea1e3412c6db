@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d159bc1_a9289db0",
+        "filename": "rsov/compiler/tests/run-lit-tests.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-02T19:07:24Z",
+      "side": 1,
+      "message": "Should we add a check that $current_dir is an expected directory?  Perhaps it should match $ANDROID_BUILD_TOP/frameworks/rs/rsov/compiler/tests?",
+      "revId": "0ef8acd8805019c087b5918c73ceea1e3412c6db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
