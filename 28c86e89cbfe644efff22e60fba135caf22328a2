@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "4d556338_e381d04e",
+        "filename": "rsContext.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_996a5f02",
+      "range": {
+        "startLine": 353,
+        "startChar": 4,
+        "endLine": 353,
+        "endChar": 55
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_792f83bb",
         "filename": "rsov/compiler/Android.mk",
         "patchSetId": 11
@@ -107,6 +131,30 @@
       "writtenOn": "2016-11-23T19:35:19Z",
       "side": 1,
       "message": "Host?  Device?  And what is it for?",
+      "range": {
+        "startLine": 132,
+        "startChar": 2,
+        "endLine": 132,
+        "endChar": 12
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_c35c8c0c",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 11
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "device. to compile bitcode into spirv on device from the driver.",
+      "parentUuid": "2d266fad_792f83bb",
       "range": {
         "startLine": 132,
         "startChar": 2,
@@ -142,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "4d556338_036684d3",
+        "filename": "rsov/compiler/bcc_rsov.sh",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "this is supposed to run on the device. not on the host.",
+      "parentUuid": "2d266fad_aae937c8",
+      "range": {
+        "startLine": 1,
+        "startChar": 3,
+        "endLine": 1,
+        "endChar": 17
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_6a4e7f3b",
         "filename": "rsov/compiler/bcc_rsov.sh",
         "patchSetId": 11
@@ -165,6 +237,30 @@
     },
     {
       "key": {
+        "uuid": "4d556338_e36270bd",
+        "filename": "rsov/compiler/bcc_rsov.sh",
+        "patchSetId": 11
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_6a4e7f3b",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 1
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_1c2e3dbc",
         "filename": "rsov/compiler/bcc_rsov.sh",
         "patchSetId": 11
@@ -176,6 +272,30 @@
       "writtenOn": "2016-11-23T20:29:05Z",
       "side": 1,
       "message": "If any of these commands fails, then:\n1) We shouldn\u0027t call any subsequent commands, should we?\n2) We should return a nonzero exit status, shouldn\u0027t we?",
+      "range": {
+        "startLine": 58,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 41
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_6380201e",
+        "filename": "rsov/compiler/bcc_rsov.sh",
+        "patchSetId": 11
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_1c2e3dbc",
       "range": {
         "startLine": 58,
         "startChar": 0,
@@ -235,6 +355,30 @@
     },
     {
       "key": {
+        "uuid": "4d556338_c38bec6e",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 11
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_d9fc57c5",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 42,
+        "endChar": 35
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_99101f03",
         "filename": "rsov/driver/Android.mk",
         "patchSetId": 11
@@ -275,6 +419,30 @@
     },
     {
       "key": {
+        "uuid": "4d556338_8320d463",
+        "filename": "rsov/driver/rsovAllocation.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_f95b933e",
+      "range": {
+        "startLine": 71,
+        "startChar": 7,
+        "endLine": 71,
+        "endChar": 22
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_b97e3b81",
         "filename": "rsov/driver/rsovAllocation.cpp",
         "patchSetId": 11
@@ -286,6 +454,30 @@
       "writtenOn": "2016-11-23T19:35:19Z",
       "side": 1,
       "message": "It might be better to move, rather than clone, this function and the related functions.  If that\u0027s not appropriate for this CL (don\u0027t want the complication, or not sure whether it\u0027s the right thing to do), please file a bug to track the issue as a TODO.",
+      "range": {
+        "startLine": 112,
+        "startChar": 7,
+        "endLine": 112,
+        "endChar": 34
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_43899c42",
+        "filename": "rsov/driver/rsovAllocation.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_b97e3b81",
       "range": {
         "startLine": 112,
         "startChar": 7,
@@ -315,6 +507,24 @@
     },
     {
       "key": {
+        "uuid": "4d556338_c32acc3f",
+        "filename": "rsov/driver/rsovCore.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2d266fad_f9a03388",
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "502fbc70_8a1a4b88",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 11
@@ -326,6 +536,30 @@
       "writtenOn": "2016-11-24T03:09:29Z",
       "side": 1,
       "message": "If you actually want this to be moved instead of copied, spvWords can\u0027t be const and you need std::move around this.",
+      "range": {
+        "startLine": 107,
+        "startChar": 65,
+        "endLine": 107,
+        "endChar": 73
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_be740b40",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "502fbc70_8a1a4b88",
       "range": {
         "startLine": 107,
         "startChar": 65,
@@ -402,6 +636,24 @@
     },
     {
       "key": {
+        "uuid": "4d556338_e306f0cd",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "The base class is an abstract class, with only pure virtual methods. It really has nothing to do with cpu implementation, but defines an interface for a script.\n\nThe primary usage case here is to share the interface between a cpu intrinsics and rsov script. so a script can fall back to cpu implementation if it is created as an cpu intrinsic.",
+      "parentUuid": "2d266fad_1c799d34",
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d266fad_9c6c8db0",
         "filename": "rsov/driver/rsovScript.h",
         "patchSetId": 11
@@ -437,6 +689,30 @@
       "side": 1,
       "message": "good catch. const is bad here.",
       "parentUuid": "2d266fad_9c6c8db0",
+      "range": {
+        "startLine": 43,
+        "startChar": 63,
+        "endLine": 43,
+        "endChar": 65
+      },
+      "revId": "28c86e89cbfe644efff22e60fba135caf22328a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d556338_5e6faf69",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-02T18:24:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "502fbc70_4ac3f344",
       "range": {
         "startLine": 43,
         "startChar": 63,
