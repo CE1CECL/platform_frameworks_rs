@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d159bc1_8cfba705",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-02T19:53:40Z",
+      "side": 1,
+      "message": "\"relying\"?",
+      "range": {
+        "startLine": 9,
+        "startChar": 11,
+        "endLine": 9,
+        "endChar": 19
+      },
+      "revId": "f3d11e9dcc12405f565f5223a3d2ead1fe5982fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d159bc1_8c284798",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-02T19:53:40Z",
+      "side": 1,
+      "message": "This looks odd -- why do we need source directory on include path?",
+      "range": {
+        "startLine": 43,
+        "startChar": 0,
+        "endLine": 44,
+        "endChar": 30
+      },
+      "revId": "f3d11e9dcc12405f565f5223a3d2ead1fe5982fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d159bc1_8c7607b5",
+        "filename": "rsov/compiler/tests/run-lit-tests.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-02T19:53:40Z",
+      "side": 1,
+      "message": "Looks unrelated to this change.",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 30
+      },
+      "revId": "f3d11e9dcc12405f565f5223a3d2ead1fe5982fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
