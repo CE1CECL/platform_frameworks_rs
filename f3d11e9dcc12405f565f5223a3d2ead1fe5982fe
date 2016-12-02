@@ -68,6 +68,30 @@
       "revId": "f3d11e9dcc12405f565f5223a3d2ead1fe5982fe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d159bc1_dda6eb5d",
+        "filename": "rsov/compiler/tests/run-lit-tests.sh",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-02T22:37:29Z",
+      "side": 1,
+      "message": "That change went to CL 309348 apparently",
+      "parentUuid": "8d159bc1_8c7607b5",
+      "range": {
+        "startLine": 4,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 30
+      },
+      "revId": "f3d11e9dcc12405f565f5223a3d2ead1fe5982fe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
