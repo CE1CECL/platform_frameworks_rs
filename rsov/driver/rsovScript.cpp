@@ -216,19 +216,23 @@ uint32_t RSoVScript::getGlobalProperties(int i) const {
 void RSoVScript::InitDescriptorAndPipelineLayouts() {
   VkDescriptorSetLayoutBinding layout_bindings[] = {
       {
-          // In the current implementation, these are all STORAGE_IMAGEs
-          // TODO:
-          // 1) replace all images with buffers
-          // 2) based on usage, select either images or buffers
           .binding = 0,
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE,
+#else
+          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+#endif
           .descriptorCount = 1,
           .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
           .pImmutableSamplers = nullptr,
       },
       {
           .binding = 1,
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE,
+#else
+          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+#endif
           .descriptorCount = 1,
           .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
           .pImmutableSamplers = nullptr,
@@ -321,12 +325,19 @@ void RSoVScript::InitDescriptorPool() {
 
   VkResult res;
   VkDescriptorPoolSize type_count[] = {
-      // The current implementation uses STORAGE_IMAGE for all allocations
       {
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
           .type = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE, .descriptorCount = 1,
+#else
+          .type = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER, .descriptorCount = 1,
+#endif
       },
       {
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
           .type = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE, .descriptorCount = 1,
+#else
+          .type = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER, .descriptorCount = 1,
+#endif
       },
 #ifdef SUPPORT_GLOBAL_VARIABLES
       {
@@ -372,8 +383,13 @@ void RSoVScript::InitDescriptorSet(const RSoVAllocation *inputAllocation,
           .dstBinding = 0,
           .dstArrayElement = 0,
           .descriptorCount = 1,
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE,
           .pImageInfo = inputAllocation->getImageInfo(),
+#else
+          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+          .pBufferInfo = inputAllocation->getBufferInfo(),
+#endif
       },
       {
           .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
@@ -381,8 +397,13 @@ void RSoVScript::InitDescriptorSet(const RSoVAllocation *inputAllocation,
           .dstBinding = 1,
           .dstArrayElement = 0,
           .descriptorCount = 1,
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE,
           .pImageInfo = outputAllocation->getImageInfo(),
+#else
+          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+          .pBufferInfo = outputAllocation->getBufferInfo(),
+#endif
       },
 #ifdef SUPPORT_GLOBAL_VARIABLES
       {
