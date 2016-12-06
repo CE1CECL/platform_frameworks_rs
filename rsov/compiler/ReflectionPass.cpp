@@ -64,16 +64,6 @@ std::string TypeToString(const Type *Ty) {
   if (Ty->isVoidTy())
     return "void";
 
-  if (auto *IT = dyn_cast<IntegerType>(Ty)) {
-    if (IT->getBitWidth() == 32)
-      return "int";
-    else if (IT->getBitWidth() == 8)
-      return "uchar";
-  }
-
-  if (Ty->isFloatTy())
-    return "float";
-
   if (auto *VT = dyn_cast<VectorType>(Ty)) {
     auto *ET = VT->getElementType();
     if (auto *IT = dyn_cast<IntegerType>(ET)) {
@@ -85,6 +75,16 @@ std::string TypeToString(const Type *Ty) {
     if (ET->isFloatTy())
       return "float4";
   }
+
+  if (auto *IT = dyn_cast<IntegerType>(Ty)) {
+    if (IT->getBitWidth() == 32)
+      return "int";
+    else if (IT->getBitWidth() == 8)
+      return "uchar";
+  }
+
+  if (Ty->isFloatTy())
+    return "float";
 
   std::string badNameString;
   raw_string_ostream badNameStream(badNameString);
@@ -182,10 +182,28 @@ class ReflectionPass : public ModulePass {
     return TM;
   }
 
+  std::string nextResultID();
+  std::string bufferNameToStructName(const std::string &);
+  std::string emitBuffer(const std::string &,
+                         const std::string &idBufVar = std::string(),
+                         const std::string &idArrTy = std::string());
+  std::string emitBufferUsingRSType(const std::string &,
+                                    const std::string &idBufVar = std::string(),
+                                    const std::string &idArrTy = std::string());
+  std::string emitInputBuffer(const KernelSignature &Kernel,
+                              const std::string &idBufVar = std::string(),
+                              const std::string &idArrTy = std::string());
+  std::string emitOutputBuffer(const KernelSignature &Kernel,
+                               const std::string &idBufVar = std::string(),
+                               const std::string &idArrTy = std::string());
+
   bool emitHeader(const Module &M, const KernelSignatures &Kernel);
   bool emitDecorations(const Module &M,
                        const SmallVectorImpl<RSAllocationInfo> &RSAllocs,
-                       const KernelSignatures &Kernels);
+                       const KernelSignatures &Kernels,
+                       const std::string &idInput, const std::string &idOutput,
+                       const std::string &idInputMemTy,
+                       const std::string &idOutputMemTy);
   void emitCommonTypes();
   bool extractKernelSignatures(const Module &M,
                                SmallVectorImpl<KernelSignature> &Out);
@@ -201,6 +219,10 @@ class ReflectionPass : public ModulePass {
       const SmallVectorImpl<RSAllocationCallInfo> &RSAllocAccesses);
   bool emitMain(const KernelSignature &Kernel,
                 const SmallVectorImpl<RSAllocationInfo> &RSAllocs);
+  bool emitMainUsingBuffersForInputOutput(
+      const KernelSignature &Kernel,
+      const SmallVectorImpl<RSAllocationInfo> &RSAllocs,
+      const std::string &inputBuffer, const std::string &outputBuffer);
 
 public:
   static char ID;
@@ -235,7 +257,8 @@ public:
       return false;
     }
 
-    if (!emitDecorations(M, RSAllocs, Kernels)) {
+    if (!emitDecorations(M, RSAllocs, Kernels, "inputBuffer", "outputBuffer",
+                         "inputMemTy", "outputMemTy")) {
       errs() << "Emiting decorations failed\n";
       return false;
     }
@@ -257,10 +280,27 @@ public:
     emitGLGlobalInput();
 
     for (const auto &Kernel : Kernels) {
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
       if (!emitOutputImage(Kernel)) {
         errs() << "Emitting output image for " << Kernel.name << " failed\n";
         return false;
       }
+
+#else
+      std::string inputBuffer =
+          emitInputBuffer(Kernel, "inputBuffer", "inputMemTy");
+      if (inputBuffer.empty()) {
+        errs() << "Emitting input buffer failed\n";
+        return false;
+      }
+
+      std::string outputBuffer =
+          emitOutputBuffer(Kernel, "outputBuffer", "outputMemTy");
+      if (outputBuffer.empty()) {
+        errs() << "Emitting output buffer failed\n";
+        return false;
+      }
+#endif
 
       if (!emitRSAllocImages(RSAllocs)) {
         errs() << "Emitting rs_allocation images for " << Kernel.name
@@ -283,10 +323,19 @@ public:
         return false;
       }
 
+#ifdef USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS
       if (!emitMain(Kernel, RSAllocs)) {
         errs() << "Emitting the definition for " << Kernel.name << " failed\n";
         return false;
       }
+#else
+      if (!emitMainUsingBuffersForInputOutput(
+              Kernel, RSAllocs, Kernel.getTempName("inputBuffer"),
+              Kernel.getTempName("outputBuffer"))) {
+        errs() << "Emitting main using buffers failed\n";
+        return false;
+      }
+#endif
     }
 
     // Return false, as the module is not modified.
@@ -330,7 +379,8 @@ bool ReflectionPass::emitHeader(const Module &M,
         "      OpMemoryModel Physical32 GLSL450\n";
   for (const auto &Kernel : Kernels) {
     OS << "      OpEntryPoint GLCompute " << Kernel.getWrapperName() << " "
-       << "\"" << Kernel.name << "\" %global_invocation_id\n";
+       << "\"" << Kernel.name
+       << "\" %gl_GlobalInvocationID %gl_NumWorkGroups\n";
   }
   for (const auto &Kernel : Kernels) {
     OS << "      OpExecutionMode " << Kernel.getWrapperName()
@@ -362,23 +412,42 @@ bool ReflectionPass::emitHeader(const Module &M,
 
 bool ReflectionPass::emitDecorations(
     const Module &M, const SmallVectorImpl<RSAllocationInfo> &RSAllocs,
-    const KernelSignatures &Kernels) {
+    const KernelSignatures &Kernels, const std::string &inputBuffer,
+    const std::string &outputBuffer, const std::string &inputMemTy,
+    const std::string &outputMemTy) {
   DEBUG(dbgs() << "emitDecorations\n");
 
-  OS << "\n"
-        "      OpDecorate %global_invocation_id BuiltIn GlobalInvocationId\n";
+  const std::string &inputBufferS = bufferNameToStructName(inputBuffer);
+  const std::string &outputBufferS = bufferNameToStructName(outputBuffer);
+
+  // TODO: adjust stride based on type
+  OS << R"(
+    OpDecorate %gl_GlobalInvocationID BuiltIn GlobalInvocationId
+    OpDecorate %gl_NumWorkGroups BuiltIn NumWorkgroups
+    OpDecorate %gl_WorkGroupSize BuiltIn WorkgroupSize
+)";
+
   for (const auto &K : Kernels) {
-    OS << "      OpDecorate " << K.getTempName("input_image")
-       << " DescriptorSet 0\n";
-    OS << "      OpDecorate " << K.getTempName("input_image") << " Binding 0\n";
-    OS << "      OpDecorate " << K.getTempName("input_image")
-       << " NonWritable\n";
-    OS << "      OpDecorate " << K.getTempName("output_image")
-       << " DescriptorSet 0\n";
-    OS << "      OpDecorate " << K.getTempName("output_image")
-       << " Binding 1\n";
-    OS << "      OpDecorate " << K.getTempName("output_image")
-       << " NonReadable\n";
+    OS << "OpDecorate " << K.getTempName(inputMemTy) << R"( ArrayStride 16
+    OpMemberDecorate )"
+       << K.getTempName(inputBufferS) << R"( 0 Offset 0
+    OpDecorate )"
+       << K.getTempName(inputBufferS) << R"( BufferBlock
+    OpDecorate )"
+       << K.getTempName(inputBuffer) << R"( DescriptorSet 0
+    OpDecorate )"
+       << K.getTempName(inputBuffer) << R"( Binding 0
+    OpDecorate )"
+       << K.getTempName(outputMemTy) << R"( ArrayStride 16
+    OpMemberDecorate )"
+       << K.getTempName(outputBufferS) << R"( 0 Offset 0
+    OpDecorate )"
+       << K.getTempName(outputBufferS) << R"( BufferBlock
+    OpDecorate )"
+       << K.getTempName(outputBuffer) << R"( DescriptorSet 0
+    OpDecorate )"
+       << K.getTempName(outputBuffer) << R"( Binding 1
+)";
   }
 
   const auto GlobalsB = M.globals().begin();
@@ -578,6 +647,64 @@ bool ReflectionPass::emitKernelTypes(const KernelSignature &Kernel) {
   return true;
 }
 
+std::string ReflectionPass::nextResultID() {
+  static unsigned int nextID = 0;
+  std::string str;
+  std::stringstream ss(str);
+  ss << "%res" << nextID++;
+  return ss.str();
+}
+
+std::string ReflectionPass::bufferNameToStructName(const std::string &buffer) {
+  return std::string(buffer).append("S");
+}
+
+std::string ReflectionPass::emitBuffer(const std::string &elementType,
+                                       const std::string &idBufVar,
+                                       const std::string &idArrTy) {
+  std::string arrayType = idArrTy.empty() ? nextResultID() : idArrTy;
+  std::string bufferPtrType = nextResultID();
+  std::string bufferVar = idBufVar.empty() ? nextResultID() : idBufVar;
+  std::string bufferType = bufferNameToStructName(bufferVar);
+
+  OS << arrayType << " = OpTypeRuntimeArray " << elementType << "\n";
+  OS << bufferType << " = OpTypeStruct " << arrayType << "\n";
+  OS << bufferPtrType << " = OpTypePointer Uniform " << bufferType << "\n";
+  OS << bufferVar << " = OpVariable " << bufferPtrType << " Uniform\n";
+
+  return bufferVar;
+  ;
+}
+
+std::string ReflectionPass::emitBufferUsingRSType(const std::string &type,
+                                                  const std::string &idBufVar,
+                                                  const std::string &idArrTy) {
+  const auto *ArgTMapping = getMappingOrPrintError(type);
+  if (!ArgTMapping)
+    return std::string();
+
+  std::string bufferID = emitBuffer(ArgTMapping->SPIRVTy, idBufVar, idArrTy);
+
+  return bufferID;
+}
+
+std::string ReflectionPass::emitInputBuffer(const KernelSignature &Kernel,
+                                            const std::string &idBufVar,
+                                            const std::string &idArrTy) {
+  DEBUG(dbgs() << __FUNCTION__ << "\n");
+  return emitBufferUsingRSType(Kernel.argumentType,
+                               Kernel.getTempName(idBufVar),
+                               Kernel.getTempName(idArrTy));
+}
+
+std::string ReflectionPass::emitOutputBuffer(const KernelSignature &Kernel,
+                                             const std::string &idBufVar,
+                                             const std::string &idArrTy) {
+  DEBUG(dbgs() << __FUNCTION__ << "\n");
+  return emitBufferUsingRSType(Kernel.returnType, Kernel.getTempName(idBufVar),
+                               Kernel.getTempName(idArrTy));
+}
+
 bool ReflectionPass::emitInputImage(const KernelSignature &Kernel) {
   DEBUG(dbgs() << "emitInputImage\n");
 
@@ -602,9 +729,20 @@ bool ReflectionPass::emitInputImage(const KernelSignature &Kernel) {
 void ReflectionPass::emitGLGlobalInput() {
   DEBUG(dbgs() << "emitGLGlobalInput\n");
 
-  OS << '\n'
-     << "%global_input_ptr_ty = OpTypePointer Input %v3uint\n"
-     << "%global_invocation_id = OpVariable %global_input_ptr_ty Input\n";
+  OS << R"(
+%_ptr_Function_uint = OpTypePointer Function %uint
+%_ptr_Function_v4float = OpTypePointer Function %v4float
+%_ptr_Input_uint = OpTypePointer Input %uint
+%_ptr_Input_v3uint = OpTypePointer Input %v3uint
+%gl_GlobalInvocationID = OpVariable %_ptr_Input_v3uint Input
+%gl_NumWorkGroups = OpVariable %_ptr_Input_v3uint Input
+%_ptr_Uniform_v4float = OpTypePointer Uniform %v4float
+%group_size_x = OpConstant %uint 1
+%group_size_y = OpConstant %uint 1
+%group_size_z = OpConstant %uint 1
+%gl_WorkGroupSize = OpConstantComposite %v3uint %group_size_x %group_size_y %group_size_z
+%global_input_ptr_ty = OpTypePointer Input %v3uint
+)";
 }
 
 bool ReflectionPass::emitOutputImage(const KernelSignature &Kernel) {
@@ -659,8 +797,9 @@ bool ReflectionPass::emitRSAllocImages(
 bool ReflectionPass::emitConstants(const KernelSignature &Kernel) {
   DEBUG(dbgs() << "emitConstants\n");
 
-  OS << "\n"
-        "%uint_zero = OpConstant %uint 0\n"
+  // TODO: The types do not seem to belong here
+  OS << "%uint_zero = OpConstant %uint 0\n"
+        "%uint_one = OpConstant %uint 1\n"
         "%float_zero = OpConstant %float 0\n";
 
   return true;
@@ -1065,6 +1204,72 @@ bool ReflectionPass::emitMain(
   OS << "         %11 = OpLabel\n"
         "               OpReturnValue %p\n"
         "               OpFunctionEnd\n";
+
+  return true;
+}
+
+bool ReflectionPass::emitMainUsingBuffersForInputOutput(
+    const KernelSignature &Kernel,
+    const SmallVectorImpl<RSAllocationInfo> &RSAllocs,
+    const std::string &inputBuffer, const std::string &outputBuffer) {
+  const auto *RTMapping = getMappingOrPrintError(Kernel.returnType);
+  if (!RTMapping) {
+    return false;
+  }
+  const auto &RetTy = RTMapping->SPIRVTy;
+
+  const auto *ArgTMapping = getMappingOrPrintError(Kernel.argumentType);
+  if (!ArgTMapping) {
+    return false;
+  }
+  const auto &ArgTy = ArgTMapping->SPIRVTy;
+
+#define TMP(X) (Kernel.getTempName(#X))
+
+  OS << Kernel.getWrapperName() << " = OpFunction %void None %fun_void\n"
+     << TMP(label) << " = OpLabel\n"
+     << TMP(coords_load) << " = OpLoad %v3uint %gl_GlobalInvocationID\n"
+     << TMP(coords_x) << " = OpCompositeExtract %uint " << TMP(coords_load)
+     << " 0\n"
+     << TMP(coords_y) << " = OpCompositeExtract %uint " << TMP(coords_load)
+     << " 1\n"
+     << TMP(coords_z) << " = OpCompositeExtract %uint " << TMP(coords_load)
+     << " 2\n"
+     << TMP(res) << " = OpVariable " << TMP(ptr_function_ty) << " Function\n";
+
+  for (const auto &A : RSAllocs)
+    OS << A.VarName << "_load = OpLoad " << A.VarName << "_image_ty "
+       << A.VarName << "_var\n";
+
+  OS << TMP(tmp1) << " = OpIMul %uint " << TMP(coords_y) << " %group_size_x\n"
+     << TMP(tmp2)
+     << " = OpAccessChain %_ptr_Input_uint %gl_NumWorkGroups %uint_zero\n"
+     << TMP(tmp3) << " = OpLoad %uint " << TMP(tmp2) << "\n"
+     << TMP(tmp4) << " = OpIMul %uint " << TMP(tmp1) << " " << TMP(tmp3) << "\n"
+     << TMP(tmp5) << " = OpIAdd %uint " << TMP(tmp4) << " " << TMP(coords_x)
+     << "\n"
+     << TMP(tmp6) << " = OpAccessChain " << TMP(ptr_function_ty) << " "
+     << inputBuffer << " %uint_zero " << TMP(tmp5) << "\n"
+     << TMP(inputPixel) << " = OpLoad " << ArgTy << " " << TMP(tmp6) << "\n"
+     << TMP(tmp7) << " = OpFunctionCall " << RetTy << " %RS_SPIRV_DUMMY_ "
+     << TMP(inputPixel);
+
+  const auto CoordsNum = size_t(Kernel.coordsKind);
+  for (size_t i = 0; i != CoordsNum; ++i)
+    OS << " " << TMP(coords_) << CoordsNames[i].str();
+
+  OS << "\n";
+
+  OS << "OpStore " << TMP(res) << " " << TMP(tmp7) << "\n"
+     << TMP(tmp8) << " = OpLoad " << RetTy << " " << TMP(res) << "\n"
+     << TMP(tmp9) << " = OpAccessChain " << TMP(ptr_function_ty) << " "
+     << outputBuffer << " %uint_zero " << TMP(tmp5) << "\n"
+     << "OpStore "
+     << " " << TMP(tmp9) << " " << TMP(tmp8) << R"(
+               OpReturn
+               OpFunctionEnd
+)";
+#undef TMP
 
   return true;
 }
