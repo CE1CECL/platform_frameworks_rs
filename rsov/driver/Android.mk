@@ -20,6 +20,7 @@ include $(CLEAR_VARS)
 
 LOCAL_MODULE := libRSDriver_RSoV
 
+
 LOCAL_SRC_FILES := \
     rsovAllocation.cpp \
     rsovContext.cpp \
@@ -44,7 +45,7 @@ LOCAL_SHARED_LIBRARIES := \
     libvulkan
 
 LOCAL_C_INCLUDES := \
-    $(LIBBCC_ROOT_PATH)/include \
+    frameworks/compile/libbcc/include \
     frameworks/native/vulkan/include \
     frameworks/rs \
     frameworks/rs/cpu_ref \

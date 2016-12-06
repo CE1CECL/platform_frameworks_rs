@@ -43,6 +43,6 @@ eval cat "$output_folder/$script.spt"
 
 RET=$?
 
-eval rm "$output_folder/$script.*"
+#eval rm "$output_folder/$script.*"
 
 exit $RET
