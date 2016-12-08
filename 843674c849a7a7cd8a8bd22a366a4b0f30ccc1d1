@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad833f54_d1eee540",
+        "filename": "rsov/compiler/LinkerModule.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-08T19:50:08Z",
+      "side": 1,
+      "message": "This prefix appears twice, in two different files.  Can we create a single definition (#define or const or . . .) somewhere to share?",
+      "range": {
+        "startLine": 371,
+        "startChar": 45,
+        "endLine": 371,
+        "endChar": 59
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_b15a416b",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-08T19:50:08Z",
+      "side": 1,
+      "message": "Nit: Is this explicit constructor invocation needed?",
+      "range": {
+        "startLine": 64,
+        "startChar": 11,
+        "endLine": 64,
+        "endChar": 22
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_f18a096c",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-08T19:50:08Z",
+      "side": 1,
+      "message": "Nit: Why a statement boundary and all the extra whitespace?\n\nSimilar question around line 335 and line 940.",
+      "range": {
+        "startLine": 333,
+        "startChar": 73,
+        "endLine": 334,
+        "endChar": 40
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_71b5b915",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 940,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-08T19:50:08Z",
+      "side": 1,
+      "message": "Nit: When the name was fixed length, this whitespace was so that the \"\u003d\" would all line up.  Without a fixed length name, this is no longer the case.  Is it worth doing some extra work to get the \"\u003d\" to line up again?  If not, should we bother with any initial whitespace on this single line?",
+      "range": {
+        "startLine": 940,
+        "startChar": 9,
+        "endLine": 940,
+        "endChar": 16
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_b10001e4",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 942,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-08T19:50:08Z",
+      "side": 1,
+      "message": "Nit: Old typo.",
+      "range": {
+        "startLine": 942,
+        "startChar": 10,
+        "endLine": 942,
+        "endChar": 16
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
