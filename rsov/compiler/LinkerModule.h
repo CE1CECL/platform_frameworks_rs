@@ -278,3 +278,4 @@ public:
 } // namespace rs2spirv
 
 #endif
+
