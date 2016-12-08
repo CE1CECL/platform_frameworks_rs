@@ -368,8 +368,8 @@ LinkerModule::LinkerModule(std::istream &ModuleIn) {
     Optional<StringRef> Id = It->getLHSIdentifier();
     assert(Id && "Functions should start with OpFunction");
 
-    FunctionBlock &FunBlck =
-        *Id == "%main" ? addBlock<MainFunBlock>() : addBlock<FunctionBlock>();
+    FunctionBlock &FunBlck = Id->startswith("%__rsov_entry_") ?
+        addBlock<MainFunBlock>() : addBlock<FunctionBlock>();
     bool HasReturn = false;
 
     while (It != End) {
