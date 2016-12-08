@@ -28,6 +28,7 @@
 #include <memory>
 #include <sstream>
 #include <vector>
+#include "KernelSignature.h"
 
 namespace rs2spirv {
 
@@ -278,3 +279,4 @@ public:
 } // namespace rs2spirv
 
 #endif
+
