@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ad833f54_d107c5c8",
+        "filename": "rsov/compiler/LinkerModule.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-08T20:06:27Z",
+      "side": 1,
+      "message": "Let me fix that. Yea I was debating with myself whether I should consolidate it into one defintiion..",
+      "parentUuid": "ad833f54_d1eee540",
+      "range": {
+        "startLine": 371,
+        "startChar": 45,
+        "endLine": 371,
+        "endChar": 59
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad833f54_b15a416b",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2016-12-08T19:50:08Z",
       "side": 1,
       "message": "Nit: Is this explicit constructor invocation needed?",
+      "range": {
+        "startLine": 64,
+        "startChar": 11,
+        "endLine": 64,
+        "endChar": 22
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_f1d8c93f",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-08T20:06:27Z",
+      "side": 1,
+      "message": "Probably not?",
+      "parentUuid": "ad833f54_b15a416b",
       "range": {
         "startLine": 64,
         "startChar": 11,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "ad833f54_ecc1ce21",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-08T20:06:27Z",
+      "side": 1,
+      "message": "The idea was to keep the output somewhat looking like how they are written in source. Maybe it\u0027s more confusing than it should be. I will remove them in the next PS.",
+      "parentUuid": "ad833f54_f18a096c",
+      "range": {
+        "startLine": 333,
+        "startChar": 73,
+        "endLine": 334,
+        "endChar": 40
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad833f54_71b5b915",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 1
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "ad833f54_4c133ad5",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 940,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-08T20:06:27Z",
+      "side": 1,
+      "message": "That\u0027s a good point. Will just kill the initial whitespaces.",
+      "parentUuid": "ad833f54_71b5b915",
+      "range": {
+        "startLine": 940,
+        "startChar": 9,
+        "endLine": 940,
+        "endChar": 16
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ad833f54_b10001e4",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 1
@@ -105,6 +201,30 @@
       "writtenOn": "2016-12-08T19:50:08Z",
       "side": 1,
       "message": "Nit: Old typo.",
+      "range": {
+        "startLine": 942,
+        "startChar": 10,
+        "endLine": 942,
+        "endChar": 16
+      },
+      "revId": "843674c849a7a7cd8a8bd22a366a4b0f30ccc1d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_0c1d32dc",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 942,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-08T20:06:27Z",
+      "side": 1,
+      "message": "Will fix it in next PS.",
+      "parentUuid": "ad833f54_b10001e4",
       "range": {
         "startLine": 942,
         "startChar": 10,
