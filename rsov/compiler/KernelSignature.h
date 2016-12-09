@@ -27,10 +27,14 @@ struct KernelSignature {
   std::string argumentType;
   Coords coordsKind;
 
-  inline void dump() const; 
+  inline void dump() const;
 
   inline std::string getWrapperName(void) const {
     return RSOV_WRAPPER_PREFIX + name;
+  }
+
+  inline std::string getWrapperName(const std::string suffix) const {
+    return RSOV_WRAPPER_PREFIX + name + suffix;
   }
 
   static bool isWrapper(const llvm::StringRef &id) {

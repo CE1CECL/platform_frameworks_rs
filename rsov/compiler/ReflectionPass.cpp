@@ -928,63 +928,103 @@ bool ReflectionPass::emitMain(
   if (!RTMapping || !ArgTMapping)
     return false;
 
+  // Produce boilerplate code for the kernel with unique SPIR-V textual IDs
   OS << '\n';
   OS << Kernel.getWrapperName();
   OS << " = OpFunction %void None %fun_void\n";
-  OS << "%label_main  = OpLabel\n"
-        "%input_pixel = OpVariable %ptr_function_access_ty Function\n"
-        "        %res = OpVariable %ptr_function_ty Function\n"
-        " %image_load = OpLoad %input_image_ty %input_image\n"
-        "%coords_load = OpLoad %v3uint %global_invocation_id\n"
-        "   %coords_x = OpCompositeExtract %uint %coords_load 0\n"
-        "   %coords_y = OpCompositeExtract %uint %coords_load 1\n"
-        "   %coords_z = OpCompositeExtract %uint %coords_load 2\n"
-        "   %shuffled = OpVectorShuffle %v2uint %coords_load %coords_load 0 1\n"
-        "  %bitcasted = OpBitcast %v2int %shuffled\n";
+  OS << Kernel.getWrapperName("_label") << " = OpLabel\n";
 
-  OS << " %image_read = OpImageRead " << ArgTMapping->SPIRVImageReadType
-     << " %image_load %bitcasted\n"
-        "               OpStore %input_pixel %image_read\n";
+  OS << Kernel.getWrapperName("_input_pixel");
+  OS << " = OpVariable %ptr_function_access_ty Function\n";
+
+  OS << Kernel.getWrapperName("_res");
+  OS << " = OpVariable %ptr_function_ty Function\n";
+
+  OS << Kernel.getWrapperName("_image_load");
+  OS << " = OpLoad %input_image_ty %input_image\n";
+
+  OS << Kernel.getWrapperName("_coords_load");
+  OS << " = OpLoad %v3uint %global_invocation_id\n";
+
+  OS << Kernel.getWrapperName("_coords_x");
+  OS << " = OpCompositeExtract %uint ";
+  OS << Kernel.getWrapperName("_coords_load") << " 0\n";
+
+  OS << Kernel.getWrapperName("_coords_y");
+  OS << " = OpCompositeExtract %uint ";
+  OS << Kernel.getWrapperName("_coords_load") << " 1\n";
+
+  OS << Kernel.getWrapperName("_coords_z");
+  OS << " = OpCompositeExtract %uint ";
+  OS << Kernel.getWrapperName("_coords_load") << " 2\n";
+
+  OS << Kernel.getWrapperName("_shuffled");
+  OS << " = OpVectorShuffle %v2uint ";
+  OS << Kernel.getWrapperName("_coords_load") << " ";
+  OS << Kernel.getWrapperName("_coords_load") << " 0 1\n";
+
+  OS << Kernel.getWrapperName("_bitcasted");
+  OS << " = OpBitcast %v2int " << Kernel.getWrapperName("_shuffled") << "\n";
+
+  OS << Kernel.getWrapperName("_image_read");
+  OS << " = OpImageRead " << ArgTMapping->SPIRVImageReadType;
+  OS << " " << Kernel.getWrapperName("_image_load");
+  OS << " " << Kernel.getWrapperName("_bitcasted") << "\n";
+
+  OS << "  OpStore " << Kernel.getWrapperName("_input_pixel") << " ";
+  OS << Kernel.getWrapperName("_image_read") << "\n";
 
   // TODO: Handle vector types of width different than 4.
   if (RTMapping->isVectorTy) {
-    OS << " %input_load = OpLoad " << ArgTMapping->SPIRVTy << " %input_pixel\n";
+    OS << " " << Kernel.getWrapperName("_input_load");
+    OS << " = OpLoad " << ArgTMapping->SPIRVTy;
+    OS << " " << Kernel.getWrapperName("_input_pixel") << "\n";
   } else {
-    OS << "%input_access_chain = OpAccessChain %ptr_function_ty "
-          "%input_pixel %uint_zero\n"
-       << " %input_load = OpLoad " << ArgTMapping->SPIRVTy
-       << " %input_access_chain\n";
+    OS << Kernel.getWrapperName("_input_access_chain");
+    OS << " = OpAccessChain %ptr_function_ty "
+       << Kernel.getWrapperName("_input_pixel") << " %uint_zero\n";
+    OS << Kernel.getWrapperName("_input_load");
+    OS << " = OpLoad " << ArgTMapping->SPIRVTy
+       << " " << Kernel.getWrapperName("_input_access_chain") << "\n";
   }
 
   for (const auto &A : RSAllocs)
     OS << A.VarName << "_load = OpLoad " << A.VarName << "_image_ty "
        << A.VarName << "_var\n";
 
-  OS << "%kernel_call = OpFunctionCall " << ArgTMapping->SPIRVTy
-     << " %RS_SPIRV_DUMMY_ %input_load";
+  OS << Kernel.getWrapperName("_kernel_call") << " = OpFunctionCall ";
+  OS << ArgTMapping->SPIRVTy;
+  OS << " %RS_SPIRV_DUMMY_ "<< Kernel.getWrapperName("_input_load");
 
   const auto CoordsNum = size_t(Kernel.coordsKind);
   for (size_t i = 0; i != CoordsNum; ++i)
-    OS << " %coords_" << CoordsNames[i].str();
+    OS << " " << Kernel.getWrapperName("_coords_") << CoordsNames[i].str();
 
   OS << '\n';
 
-  OS << "               OpStore %res %kernel_call\n"
-        "%output_load = OpLoad %output_image_ty %output_image\n";
-  OS << "   %res_load = OpLoad " << RTMapping->SPIRVTy << " %res\n";
+  OS << " OpStore " << Kernel.getWrapperName("_res") << " ";
+  OS << Kernel.getWrapperName("_kernel_call") << "\n";
+  OS << Kernel.getWrapperName("_output_load");
+  OS << " = OpLoad %input_image_ty %output_image\n";
+
+  OS << " " << Kernel.getWrapperName("_res_load") << " = OpLoad ";
+  OS << RTMapping->SPIRVTy << " " << Kernel.getWrapperName("_res") << "\n";
 
   if (!RTMapping->isVectorTy) {
-    OS << "%composite_constructed = OpCompositeConstruct "
+    OS << Kernel.getWrapperName("_composite_constructed")
+       << " = OpCompositeConstruct "
        << RTMapping->SPIRVImageReadType;
     for (size_t i = 0; i < RTMapping->vectorWidth; ++i)
-      OS << " %res_load";
+      OS << " " << Kernel.getWrapperName("_res_load");
 
     OS << "\n"
-          "               OpImageWrite %output_load %bitcasted "
-          "%composite_constructed\n";
-
+          " OpImageWrite " << Kernel.getWrapperName("_output_load");
+    OS << " " << Kernel.getWrapperName("_bitcasted") << " ";
+    OS << Kernel.getWrapperName("_composite_constructed") << "\n";
   } else {
-    OS << "               OpImageWrite %output_load %bitcasted %res_load\n";
+    OS << " OpImageWrite " << Kernel.getWrapperName("_output_load");
+    OS << " " << Kernel.getWrapperName("_bitcasted") << " ";
+    OS << Kernel.getWrapperName("_res_load") << "\n";
   }
 
   OS << "               OpReturn\n"
