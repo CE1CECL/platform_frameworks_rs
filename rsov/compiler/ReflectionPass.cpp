@@ -21,8 +21,8 @@
 #include "RSAllocationUtils.h"
 #include "bcinfo/MetadataExtractor.h"
 #include "llvm/ADT/StringSwitch.h"
-#include "llvm/IR/Module.h"
 #include "llvm/IR/Instructions.h"
+#include "llvm/IR/Module.h"
 #include "llvm/IR/PassManager.h"
 #include "llvm/Pass.h"
 #include "llvm/Support/Debug.h"
@@ -42,7 +42,6 @@ using namespace llvm;
 namespace {
 
 static const StringRef CoordsNames[] = {"x", "y", "z"};
-
 }
 
 namespace rs2spirv {
@@ -50,20 +49,18 @@ namespace rs2spirv {
 void KernelSignature::dump() const {
   dbgs() << returnType << ' ' << name << '(' << argumentType;
   const auto CoordsNum = size_t(coordsKind);
-  for (size_t i = 0; i != CoordsNum; ++i)
-    dbgs() << ", " << CoordsNames[i];
+  for (size_t i = 0; i != CoordsNum; ++i) dbgs() << ", " << CoordsNames[i];
 
   dbgs() << ")\n";
 }
 
-const std::string KernelSignature::wrapperPrefix =  "%__rsov_entry_";
+const std::string KernelSignature::wrapperPrefix = "%__rsov_";
 
 namespace {
 
 std::string TypeToString(const Type *Ty) {
   assert(Ty);
-  if (Ty->isVoidTy())
-    return "void";
+  if (Ty->isVoidTy()) return "void";
 
   if (auto *IT = dyn_cast<IntegerType>(Ty)) {
     if (IT->getBitWidth() == 32)
@@ -72,8 +69,7 @@ std::string TypeToString(const Type *Ty) {
       return "uchar";
   }
 
-  if (Ty->isFloatTy())
-    return "float";
+  if (Ty->isFloatTy()) return "float";
 
   if (auto *VT = dyn_cast<VectorType>(Ty)) {
     auto *ET = VT->getElementType();
@@ -83,8 +79,7 @@ std::string TypeToString(const Type *Ty) {
       else if (IT->getBitWidth() == 8)
         return "uchar4";
     }
-    if (ET->isFloatTy())
-      return "float4";
+    if (ET->isFloatTy()) return "float4";
   }
 
   std::string badNameString;
@@ -134,8 +129,11 @@ struct TypeMapping {
 
   TypeMapping(RSType RSTy, bool IsVectorTy, size_t VectorLen,
               StringRef SPIRVScalarTy, StringRef SPIRVImageFormat)
-      : RSTy(RSTy), isVectorTy(IsVectorTy), vectorWidth(VectorLen),
-        SPIRVScalarTy(SPIRVScalarTy), SPIRVImageFormat(SPIRVImageFormat) {
+      : RSTy(RSTy),
+        isVectorTy(IsVectorTy),
+        vectorWidth(VectorLen),
+        SPIRVScalarTy(SPIRVScalarTy),
+        SPIRVImageFormat(SPIRVImageFormat) {
     assert(vectorWidth != 0);
 
     if (isVectorTy) {
@@ -161,8 +159,7 @@ class ReflectionPass : public ModulePass {
 
   static const TypeMapping *getMapping(RSType RsTy) {
     auto it = TypeMappings.find(RsTy);
-    if (it != TypeMappings.end())
-      return &it->second;
+    if (it != TypeMappings.end()) return &it->second;
 
     return nullptr;
   };
@@ -200,7 +197,7 @@ class ReflectionPass : public ModulePass {
   bool emitMain(const KernelSignature &Kernel,
                 const SmallVectorImpl<RSAllocationInfo> &RSAllocs);
 
-public:
+ public:
   static char ID;
   explicit ReflectionPass(std::ostream &OS, bcinfo::MetadataExtractor &ME)
       : ModulePass(ID), OS(OS), ME(ME) {}
@@ -245,7 +242,6 @@ public:
     }
 
     emitCommonTypes();
-
 
     if (!emitKernelTypes(Kernel)) {
       errs() << "Emitting kernel types failed\n";
@@ -328,7 +324,8 @@ bool ReflectionPass::emitHeader(const Module &M,
   OS << "      OpEntryPoint GLCompute " << Kernel.getWrapperName() << " ";
   OS << "\"main\" %global_invocation_id\n"
         "      OpExecutionMode ";
-  OS << Kernel.getWrapperName() << " LocalSize 1 1 1\n"
+  OS << Kernel.getWrapperName()
+     << " LocalSize 1 1 1\n"
         "      OpSource GLSL 450\n"
         "      OpSourceExtension \"GL_ARB_separate_shader_objects\"\n"
         "      OpSourceExtension \"GL_ARB_shading_language_420pack\"\n"
@@ -337,8 +334,7 @@ bool ReflectionPass::emitHeader(const Module &M,
 
   const size_t RSKernelNum = ME.getExportForEachSignatureCount();
 
-  if (RSKernelNum == 0)
-    return false;
+  if (RSKernelNum == 0) return false;
 
   const char **RSKernelNames = ME.getExportForEachNameList();
 
@@ -368,13 +364,12 @@ bool ReflectionPass::emitDecorations(
 
   const auto GlobalsB = M.globals().begin();
   const auto GlobalsE = M.globals().end();
-  const auto Found =
-      std::find_if(GlobalsB, GlobalsE, [](const GlobalVariable &GV) {
-        return GV.getName() == "__GPUBlock";
-      });
+  const auto Found = std::find_if(
+      GlobalsB, GlobalsE,
+      [](const GlobalVariable &GV) { return GV.getName() == "__GPUBlock"; });
 
   if (Found == GlobalsE)
-    return true; // GPUBlock not found - not an error by itself.
+    return true;  // GPUBlock not found - not an error by itself.
 
   const GlobalVariable &G = *Found;
 
@@ -462,33 +457,29 @@ void ReflectionPass::emitCommonTypes() {
 }
 
 static Coords GetCoordsKind(const Function &F) {
-  if (F.arg_size() <= 1)
-    return Coords::None;
+  if (F.arg_size() <= 1) return Coords::None;
 
   DEBUG(F.getFunctionType()->dump());
 
   SmallVector<const Argument *, 4> Args;
   Args.reserve(F.arg_size());
-  for (const auto &Arg : F.args())
-    Args.push_back(&Arg);
+  for (const auto &Arg : F.args()) Args.push_back(&Arg);
 
   auto IsInt32 = [](const Argument *Arg) {
     assert(Arg);
     auto *Ty = Arg->getType();
     auto IntTy = dyn_cast<IntegerType>(Ty);
-    if (!IntTy)
-      return false;
+    if (!IntTy) return false;
 
     return IntTy->getBitWidth() == 32;
   };
 
   size_t LastInt32Num = 0;
-  size_t XPos = -1; // npos - not found.
+  size_t XPos = -1;  // npos - not found.
   auto RIt = Args.rbegin();
   const auto REnd = Args.rend();
   while (RIt != REnd && IsInt32(*RIt)) {
-    if ((*RIt)->getName() == "x")
-      XPos = Args.size() - 1 - LastInt32Num;
+    if ((*RIt)->getName() == "x") XPos = Args.size() - 1 - LastInt32Num;
 
     ++LastInt32Num;
     ++RIt;
@@ -501,8 +492,7 @@ static Coords GetCoordsKind(const Function &F) {
 
   // Check remaining coordinate names.
   for (size_t i = 1, c = XPos + 1, e = Args.size(); c != e; ++i, ++c)
-    if (Args[c]->getName() != CoordsNames[i])
-      return Coords::None;
+    if (Args[c]->getName() != CoordsNames[i]) return Coords::None;
 
   DEBUG(dbgs() << "Coords: not none!\n");
 
@@ -514,8 +504,7 @@ bool ReflectionPass::extractKernelSignatures(
   DEBUG(dbgs() << "extractKernelSignatures\n");
 
   for (const auto &F : M.functions()) {
-    if (F.isDeclaration())
-      continue;
+    if (F.isDeclaration()) continue;
 
     const auto CoordsKind = GetCoordsKind(F);
     const auto CoordsNum = unsigned(CoordsKind);
@@ -548,15 +537,14 @@ bool ReflectionPass::emitKernelTypes(const KernelSignature &Kernel) {
   const auto *RTMapping = getMappingOrPrintError(Kernel.returnType);
   const auto *ArgTMapping = getMappingOrPrintError(Kernel.argumentType);
 
-  if (!RTMapping || !ArgTMapping)
-    return false;
+  if (!RTMapping || !ArgTMapping) return false;
 
-  OS << '\n' << "%kernel_function_ty = OpTypeFunction " << RTMapping->SPIRVTy
-     << ' ' << ArgTMapping->SPIRVTy;
+  OS << '\n'
+     << "%kernel_function_ty = OpTypeFunction " << RTMapping->SPIRVTy << ' '
+     << ArgTMapping->SPIRVTy;
 
   const auto CoordsNum = unsigned(Kernel.coordsKind);
-  for (size_t i = 0; i != CoordsNum; ++i)
-    OS << " %uint";
+  for (size_t i = 0; i != CoordsNum; ++i) OS << " %uint";
 
   OS << '\n';
 
@@ -572,8 +560,7 @@ bool ReflectionPass::emitInputImage(const KernelSignature &Kernel) {
   DEBUG(dbgs() << "emitInputImage\n");
 
   const auto *ArgTMapping = getMappingOrPrintError(Kernel.argumentType);
-  if (!ArgTMapping)
-    return false;
+  if (!ArgTMapping) return false;
 
   OS << "%input_image_ty = OpTypeImage " << ArgTMapping->SPIRVScalarTy
      << " 2D 0 0 0 2 " << ArgTMapping->SPIRVImageFormat << '\n';
@@ -589,7 +576,8 @@ bool ReflectionPass::emitInputImage(const KernelSignature &Kernel) {
 void ReflectionPass::emitGLGlobalInput() {
   DEBUG(dbgs() << "emitGLGlobalInput\n");
 
-  OS << '\n' << "%global_input_ptr_ty = OpTypePointer Input %v3uint\n"
+  OS << '\n'
+     << "%global_input_ptr_ty = OpTypePointer Input %v3uint\n"
      << "%global_invocation_id = OpVariable %global_input_ptr_ty Input\n";
 }
 
@@ -597,8 +585,7 @@ bool ReflectionPass::emitOutputImage(const KernelSignature &Kernel) {
   DEBUG(dbgs() << "emitOutputImage\n");
 
   const auto *RTMapping = getMappingOrPrintError(Kernel.returnType);
-  if (!RTMapping)
-    return false;
+  if (!RTMapping) return false;
 
   OS << '\n';
   OS << "%output_image_ty = OpTypeImage " << RTMapping->SPIRVScalarTy
@@ -622,12 +609,13 @@ bool ReflectionPass::emitRSAllocImages(
     }
 
     const auto *AMapping = getMappingOrPrintError(*A.RSElementType);
-    if (!AMapping)
-      return false;
+    if (!AMapping) return false;
 
-    OS << '\n' << A.VarName << "_image_ty"
+    OS << '\n'
+       << A.VarName << "_image_ty"
        << " = OpTypeImage " << AMapping->SPIRVScalarTy << " 2D 0 0 0 2 "
-       << AMapping->SPIRVImageFormat << '\n' << A.VarName << "_image_ptr_ty"
+       << AMapping->SPIRVImageFormat << '\n'
+       << A.VarName << "_image_ptr_ty"
        << " = OpTypePointer UniformConstant " << A.VarName << "_image_ty\n";
 
     OS << A.VarName << "_var = OpVariable " << A.VarName
@@ -671,8 +659,9 @@ static std::string GenerateEISFun(const char *Name, const char *FType,
                                   const char *InstName) {
   std::ostringstream OS;
 
-  OS << '\n' << "%rs_linker_" << Name << " = OpFunction " << RType << " Pure "
-     << FType << '\n';
+  OS << '\n'
+     << "%rs_linker_" << Name << " = OpFunction " << RType << " Pure " << FType
+     << '\n';
 
   for (size_t i = 0, e = ArgTypes.size(); i < e; ++i)
     OS << "%param" << Name << i << " = OpFunctionParameter " << ArgTypes[i]
@@ -685,7 +674,8 @@ static std::string GenerateEISFun(const char *Name, const char *FType,
   for (size_t i = 0, e = ArgTypes.size(); i < e; ++i)
     OS << " %param" << Name << i;
 
-  OS << '\n' << "      OpReturnValue %res" << Name << "\n"
+  OS << '\n'
+     << "      OpReturnValue %res" << Name << "\n"
      << "      OpFunctionEnd\n";
 
   return OS.str();
@@ -899,13 +889,11 @@ bool ReflectionPass::emitRSAllocFunctions(
     solidifyRSAllocAccess(M, Access);
 
     auto *Fun = Access.FCall->getCalledFunction();
-    if (!Fun)
-      return false;
+    if (!Fun) return false;
 
     const auto FName = Fun->getName();
     auto *ETMapping = getMappingOrPrintError(Access.RSElementTy);
-    if (!ETMapping)
-      return false;
+    if (!ETMapping) return false;
 
     const auto ElementTy = ETMapping->SPIRVTy;
     const std::string LoadName = Access.RSAlloc.VarName + "_load";
@@ -928,66 +916,102 @@ bool ReflectionPass::emitMain(
   const auto *RTMapping = getMappingOrPrintError(Kernel.returnType);
   const auto *ArgTMapping = getMappingOrPrintError(Kernel.argumentType);
 
-  if (!RTMapping || !ArgTMapping)
-    return false;
+  if (!RTMapping || !ArgTMapping) return false;
 
+  // Produce boilerplate code for the kernel with unique SPIR-V textual IDs
   OS << '\n';
-  OS << Kernel.getWrapperName();
-  OS << " = OpFunction %void None %fun_void\n";
-  OS << "%label_main  = OpLabel\n"
-        "%input_pixel = OpVariable %ptr_function_access_ty Function\n"
-        "        %res = OpVariable %ptr_function_ty Function\n"
-        " %image_load = OpLoad %input_image_ty %input_image\n"
-        "%coords_load = OpLoad %v3uint %global_invocation_id\n"
-        "   %coords_x = OpCompositeExtract %uint %coords_load 0\n"
-        "   %coords_y = OpCompositeExtract %uint %coords_load 1\n"
-        "   %coords_z = OpCompositeExtract %uint %coords_load 2\n"
-        "   %shuffled = OpVectorShuffle %v2uint %coords_load %coords_load 0 1\n"
-        "  %bitcasted = OpBitcast %v2int %shuffled\n";
+  OS << Kernel.getWrapperName() << " = OpFunction %void None %fun_void\n";
 
-  OS << " %image_read = OpImageRead " << ArgTMapping->SPIRVImageReadType
-     << " %image_load %bitcasted\n"
-        "               OpStore %input_pixel %image_read\n";
+  OS << Kernel.getTempName("_label") << " = OpLabel\n";
+
+  OS << Kernel.getTempName("_input_pixel")
+     << " = OpVariable %ptr_function_access_ty Function\n";
+
+  OS << Kernel.getTempName("_res")
+     << " = OpVariable %ptr_function_ty Function\n";
+
+  OS << Kernel.getTempName("_image_load")
+     << " = OpLoad %input_image_ty %input_image\n";
+
+  OS << Kernel.getTempName("_coords_load")
+     << " = OpLoad %v3uint %global_invocation_id\n";
+
+  OS << Kernel.getTempName("_coords_x") << " = OpCompositeExtract %uint "
+     << Kernel.getTempName("_coords_load") << " 0\n";
+
+  OS << Kernel.getTempName("_coords_y") << " = OpCompositeExtract %uint "
+     << Kernel.getTempName("_coords_load") << " 1\n";
+
+  OS << Kernel.getTempName("_coords_z") << " = OpCompositeExtract %uint "
+     << Kernel.getTempName("_coords_load") << " 2\n";
+
+  OS << Kernel.getTempName("_shuffled") << " = OpVectorShuffle %v2uint "
+     << Kernel.getTempName("_coords_load") << " "
+     << Kernel.getTempName("_coords_load") << " 0 1\n";
+
+  OS << Kernel.getTempName("_bitcasted") << " = OpBitcast %v2int "
+     << Kernel.getTempName("_shuffled") << "\n";
+
+  OS << Kernel.getTempName("_image_read") << " = OpImageRead "
+     << ArgTMapping->SPIRVImageReadType << " "
+     << Kernel.getTempName("_image_load") << " "
+     << Kernel.getTempName("_bitcasted") << "\n";
+
+  OS << "  OpStore " << Kernel.getTempName("_input_pixel") << " "
+     << Kernel.getTempName("_image_read") << "\n";
 
   // TODO: Handle vector types of width different than 4.
   if (RTMapping->isVectorTy) {
-    OS << " %input_load = OpLoad " << ArgTMapping->SPIRVTy << " %input_pixel\n";
+    OS << " " << Kernel.getTempName("_input_load") << " = OpLoad "
+       << ArgTMapping->SPIRVTy << " " << Kernel.getTempName("_input_pixel")
+       << "\n";
   } else {
-    OS << "%input_access_chain = OpAccessChain %ptr_function_ty "
-          "%input_pixel %uint_zero\n"
-       << " %input_load = OpLoad " << ArgTMapping->SPIRVTy
-       << " %input_access_chain\n";
+    OS << Kernel.getTempName("_input_access_chain")
+       << " = OpAccessChain %ptr_function_ty "
+       << Kernel.getTempName("_input_pixel") << " %uint_zero\n";
+
+    OS << Kernel.getTempName("_input_load") << " = OpLoad "
+       << ArgTMapping->SPIRVTy << " "
+       << Kernel.getTempName("_input_access_chain") << "\n";
   }
 
   for (const auto &A : RSAllocs)
     OS << A.VarName << "_load = OpLoad " << A.VarName << "_image_ty "
        << A.VarName << "_var\n";
 
-  OS << "%kernel_call = OpFunctionCall " << ArgTMapping->SPIRVTy
-     << " %RS_SPIRV_DUMMY_ %input_load";
+  OS << Kernel.getTempName("_kernel_call") << " = OpFunctionCall "
+     << ArgTMapping->SPIRVTy << " %RS_SPIRV_DUMMY_ "
+     << Kernel.getTempName("_input_load");
 
   const auto CoordsNum = size_t(Kernel.coordsKind);
   for (size_t i = 0; i != CoordsNum; ++i)
-    OS << " %coords_" << CoordsNames[i].str();
+    OS << " " << Kernel.getTempName("_coords_") << CoordsNames[i].str();
 
   OS << '\n';
 
-  OS << "               OpStore %res %kernel_call\n"
-        "%output_load = OpLoad %output_image_ty %output_image\n";
-  OS << "   %res_load = OpLoad " << RTMapping->SPIRVTy << " %res\n";
+  OS << " OpStore " << Kernel.getTempName("_res") << " "
+     << Kernel.getTempName("_kernel_call") << "\n";
+
+  OS << Kernel.getTempName("_output_load")
+     << " = OpLoad %input_image_ty %output_image\n";
+
+  OS << " " << Kernel.getTempName("_res_load") << " = OpLoad "
+     << RTMapping->SPIRVTy << " " << Kernel.getTempName("_res") << "\n";
 
   if (!RTMapping->isVectorTy) {
-    OS << "%composite_constructed = OpCompositeConstruct "
-       << RTMapping->SPIRVImageReadType;
+    OS << Kernel.getTempName("_composite_constructed")
+       << " = OpCompositeConstruct " << RTMapping->SPIRVImageReadType;
     for (size_t i = 0; i < RTMapping->vectorWidth; ++i)
-      OS << " %res_load";
+      OS << " " << Kernel.getTempName("_res_load");
 
-    OS << "\n"
-          "               OpImageWrite %output_load %bitcasted "
-          "%composite_constructed\n";
-
+    OS << "\n";
+    OS << " OpImageWrite " << Kernel.getTempName("_output_load") << " "
+       << Kernel.getTempName("_bitcasted") << " "
+       << Kernel.getTempName("_composite_constructed") << "\n";
   } else {
-    OS << "               OpImageWrite %output_load %bitcasted %res_load\n";
+    OS << " OpImageWrite " << Kernel.getTempName("_output_load") << " "
+       << Kernel.getTempName("_bitcasted") << " "
+       << Kernel.getTempName("_res_load") << "\n";
   }
 
   OS << "               OpReturn\n"
@@ -1009,4 +1033,4 @@ bool ReflectionPass::emitMain(
   return true;
 }
 
-} // namespace rs2spirv
+}  // namespace rs2spirv
