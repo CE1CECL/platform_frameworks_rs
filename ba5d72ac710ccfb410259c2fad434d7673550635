@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a2b0780_2b8c0358",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:40:26Z",
+      "side": 1,
+      "message": "code?",
+      "range": {
+        "startLine": 11,
+        "startChar": 59,
+        "endLine": 11,
+        "endChar": 64
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_0b894747",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:40:26Z",
+      "side": 1,
+      "message": "fixed most? Is the problem fixed?",
+      "range": {
+        "startLine": 12,
+        "startChar": 28,
+        "endLine": 12,
+        "endChar": 36
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_0b14a703",
+        "filename": "rsov/compiler/KernelSignature.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:40:26Z",
+      "side": 1,
+      "message": "We really should have two methods.\nOne to generate the unique wrapper name for each kernel?\nAnd another one to create a unique result ID (temp name) given the original result ID (temp name).",
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_cb1d7f29",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 935,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:40:26Z",
+      "side": 1,
+      "message": "This function name is pretty confusing. Should have a different function just to generate unique temps.",
+      "range": {
+        "startLine": 935,
+        "startChar": 15,
+        "endLine": 935,
+        "endChar": 29
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
