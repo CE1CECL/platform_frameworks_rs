@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad833f54_c71cfce2",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 17
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T19:48:16Z",
+      "side": 1,
+      "message": "As we chatted offline about this - we should have a different error if the cached file didn\u0027t open. Not a showstopper.",
+      "revId": "75f0d3110b04346b901771f96ce15cdbe907278f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad833f54_278708a3",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 17
+      },
+      "lineNbr": 260,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T19:48:16Z",
+      "side": 1,
+      "message": "The underlying stack may fail out of various reasons, so shall we return error codes instead of assert success here? However I am fine with fixing this later.",
+      "revId": "75f0d3110b04346b901771f96ce15cdbe907278f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
