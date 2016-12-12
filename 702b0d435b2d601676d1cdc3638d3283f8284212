@@ -22,6 +22,30 @@
       "revId": "702b0d435b2d601676d1cdc3638d3283f8284212",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_9940eea6",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T23:25:12Z",
+      "side": 1,
+      "message": "I ran clang-format in next CL and this will be fixed there.",
+      "parentUuid": "3a2b0780_59216612",
+      "range": {
+        "startLine": 59,
+        "startChar": 50,
+        "endLine": 59,
+        "endChar": 51
+      },
+      "revId": "702b0d435b2d601676d1cdc3638d3283f8284212",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
