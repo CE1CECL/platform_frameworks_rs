@@ -195,6 +195,24 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_a3725786",
+        "filename": "rsov/compiler/LinkerModule.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T22:31:26Z",
+      "side": 1,
+      "message": "never mind - there are indeed one extra \\n",
+      "parentUuid": "3a2b0780_a39497d0",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_d059aea4",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 2
