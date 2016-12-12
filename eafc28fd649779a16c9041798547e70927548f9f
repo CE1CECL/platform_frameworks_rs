@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a2b0780_b60f3a19",
+        "filename": "rsov/compiler/LinkerModule.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T21:24:52Z",
+      "side": 1,
+      "message": "nit: blank line before this. not after.",
+      "revId": "eafc28fd649779a16c9041798547e70927548f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_f6b14228",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T21:24:52Z",
+      "side": 1,
+      "message": "nit: blank line before this line. not after.",
+      "revId": "eafc28fd649779a16c9041798547e70927548f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
