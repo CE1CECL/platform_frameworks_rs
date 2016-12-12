@@ -177,6 +177,24 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_a39497d0",
+        "filename": "rsov/compiler/LinkerModule.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T22:28:42Z",
+      "side": 1,
+      "message": "This is what I saw when I did the following on this version:\n\n$ od -c LinkerModule.cpp | tail -n 2\n0026000   p   i   r   v  \\n\n0026005\n\nSo apparently the original patch set didn\u0027t have that newline.",
+      "parentUuid": "3a2b0780_1683ae58",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_d059aea4",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 2
