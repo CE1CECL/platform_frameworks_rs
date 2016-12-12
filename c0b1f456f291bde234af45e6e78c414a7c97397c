@@ -1,0 +1,118 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a2b0780_70731a55",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:32:24Z",
+      "side": 1,
+      "message": "still",
+      "range": {
+        "startLine": 16,
+        "startChar": 8,
+        "endLine": 16,
+        "endChar": 12
+      },
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_9095661f",
+        "filename": "rsov/compiler/KernelSignature.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:32:24Z",
+      "side": 1,
+      "message": "missing header guard.",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_50781e2f",
+        "filename": "rsov/compiler/KernelSignature.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:32:24Z",
+      "side": 1,
+      "message": "trailing space.\nYou may want to rung clang-format before submit this.",
+      "range": {
+        "startLine": 30,
+        "startChar": 27,
+        "endLine": 30,
+        "endChar": 28
+      },
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_70179abd",
+        "filename": "rsov/compiler/LinkerModule.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:32:24Z",
+      "side": 1,
+      "message": "This should go to the consuming .cpp file, since it is not actually used in this .h file.\n\nIn any case, this #include is not correctly sorted. Again, clang-format will fix this.",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_50f37e7b",
+        "filename": "rsov/compiler/LinkerModule.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:32:24Z",
+      "side": 1,
+      "message": "Why an extra line?",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_d059aea4",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T20:32:24Z",
+      "side": 1,
+      "message": "not sorted correctly. run clang-format to (or manually) fix.",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
