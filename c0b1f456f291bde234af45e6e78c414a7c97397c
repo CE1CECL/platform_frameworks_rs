@@ -159,6 +159,24 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_1683ae58",
+        "filename": "rsov/compiler/LinkerModule.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-12T21:24:52Z",
+      "side": 1,
+      "message": "Isn\u0027t there already a line after #endif? Line 281 in patch set 1.\nOr line 281 in the base patch set.",
+      "parentUuid": "3a2b0780_36210a14",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_d059aea4",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 2
