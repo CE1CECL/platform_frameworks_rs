@@ -65,6 +65,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_f6cf0242",
+        "filename": "rsov/compiler/KernelSignature.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T21:12:43Z",
+      "side": 1,
+      "message": "Good point! Will do so for next PS.",
+      "parentUuid": "3a2b0780_50781e2f",
+      "range": {
+        "startLine": 30,
+        "startChar": 27,
+        "endLine": 30,
+        "endChar": 28
+      },
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_70179abd",
         "filename": "rsov/compiler/LinkerModule.h",
         "patchSetId": 2
@@ -76,6 +100,24 @@
       "writtenOn": "2016-12-12T20:32:24Z",
       "side": 1,
       "message": "This should go to the consuming .cpp file, since it is not actually used in this .h file.\n\nIn any case, this #include is not correctly sorted. Again, clang-format will fix this.",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_b6c85a11",
+        "filename": "rsov/compiler/LinkerModule.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T21:12:43Z",
+      "side": 1,
+      "message": "I ran clang-forma on this file, and it was correcting a lot of other stuff but this one. Anyways this line is removed in next PS.",
+      "parentUuid": "3a2b0780_70179abd",
       "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -99,6 +141,24 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_36210a14",
+        "filename": "rsov/compiler/LinkerModule.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 282,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T21:12:43Z",
+      "side": 1,
+      "message": "This? http://stackoverflow.com/questions/72271/no-newline-at-end-of-file-compiler-warning",
+      "parentUuid": "3a2b0780_50f37e7b",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_d059aea4",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 2
@@ -110,6 +170,24 @@
       "writtenOn": "2016-12-12T20:32:24Z",
       "side": 1,
       "message": "not sorted correctly. run clang-format to (or manually) fix.",
+      "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_f614a265",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-12T21:12:43Z",
+      "side": 1,
+      "message": "Manually fixed it. There are too many irrelevant formatting changes produced by clang-format that I think a separate CL would work better.",
+      "parentUuid": "3a2b0780_d059aea4",
       "revId": "c0b1f456f291bde234af45e6e78c414a7c97397c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
