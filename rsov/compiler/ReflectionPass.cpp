@@ -42,7 +42,6 @@ using namespace llvm;
 namespace {
 
 static const StringRef CoordsNames[] = {"x", "y", "z"};
-
 }
 
 namespace rs2spirv {
@@ -56,7 +55,7 @@ void KernelSignature::dump() const {
   dbgs() << ")\n";
 }
 
-const std::string KernelSignature::wrapperPrefix =  "%__rsov_entry_";
+const std::string KernelSignature::wrapperPrefix = "%__rsov_entry_";
 
 namespace {
 
@@ -246,7 +245,6 @@ public:
 
     emitCommonTypes();
 
-
     if (!emitKernelTypes(Kernel)) {
       errs() << "Emitting kernel types failed\n";
       return false;
@@ -328,7 +326,8 @@ bool ReflectionPass::emitHeader(const Module &M,
   OS << "      OpEntryPoint GLCompute " << Kernel.getWrapperName() << " ";
   OS << "\"main\" %global_invocation_id\n"
         "      OpExecutionMode ";
-  OS << Kernel.getWrapperName() << " LocalSize 1 1 1\n"
+  OS << Kernel.getWrapperName()
+     << " LocalSize 1 1 1\n"
         "      OpSource GLSL 450\n"
         "      OpSourceExtension \"GL_ARB_separate_shader_objects\"\n"
         "      OpSourceExtension \"GL_ARB_shading_language_420pack\"\n"
