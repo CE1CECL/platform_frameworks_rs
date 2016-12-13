@@ -274,6 +274,8 @@ void * Context::threadProc(void *vrsc) {
     if (forceRSoV) {
         ALOGD("Force the use of RSoV driver");
         rsc->mForceRSoV = true;
+    } else {
+        rsc->mForceRSoV = false;
     }
 
     bool forceCpu = getProp("debug.rs.default-CPU-driver") != 0;
