@@ -39,7 +39,7 @@ struct KernelSignature {
   }
 
   inline std::string getTempName(const std::string suffix) const {
-    return wrapperPrefix + name + suffix;
+    return wrapperPrefix + name + "_" + suffix;
   }
 
   static bool isWrapper(const llvm::StringRef &id) {

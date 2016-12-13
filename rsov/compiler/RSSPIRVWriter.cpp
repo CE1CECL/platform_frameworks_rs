@@ -191,23 +191,20 @@ bool Link(llvm::StringRef KernelFilename, llvm::StringRef WrapperFilename,
   if (!HeaderB || !isa<HeaderBlock>(KIt->get()))
     return false;
 
-  SmallVector<StringRef, 2> KernelNames;
-  const bool KernelsFound = HeaderB->getRSKernelNames(KernelNames);
+  SmallVector<StringRef, 2> KernelNameRefs;
+  const bool KernelsFound = HeaderB->getRSKernelNames(KernelNameRefs);
 
   if (!KernelsFound) {
     errs() << "RS kernel names not found in wrapper\n";
     return false;
   }
 
-  // TODO: Support more than one kernel.
-  if (KernelNames.size() != 1) {
-    errs() << "Unsupported number of kernels: " << KernelNames.size() << '\n';
-    return false;
+  // StringRefs can go stale
+  SmallVector<std::string, 2> KernelNames;
+  for (auto n : KernelNameRefs) {
+    KernelNames.push_back(n);
+    DEBUG(dbgs() << "Kernel names: " << n << "\n");
   }
-
-  const std::string KernelName =
-      Prefix + KernelNames.front().drop_front().str();
-  DEBUG(dbgs() << "Kernel name: " << KernelName << '\n');
 
   // Kernel's HeaderBlock is skipped - it has OpenCL-specific code that
   // is replaced here with compute shader code.
@@ -252,7 +249,7 @@ bool Link(llvm::StringRef KernelFilename, llvm::StringRef WrapperFilename,
   else
     --KIt;
 
-  MainFunBlock *MainB = nullptr;
+  SmallVector<MainFunBlock *, 2> MainBs;
 
   while (++WIt != WEnd) {
     auto *FunB = dyn_cast<FunctionBlock>(WIt->get());
@@ -260,18 +257,13 @@ bool Link(llvm::StringRef KernelFilename, llvm::StringRef WrapperFilename,
       return false;
 
     if (auto *MB = dyn_cast<MainFunBlock>(WIt->get())) {
-      if (MainB) {
-        errs() << "More than one main function found in wrapper module\n";
-        return false;
-      }
-
-      MainB = &OutM.addBlock<MainFunBlock>(*MB);
+      MainBs.push_back(&OutM.addBlock<MainFunBlock>(*MB));
     } else {
       OutM.addBlock<FunctionBlock>(*FunB);
     }
   }
 
-  if (!MainB) {
+  if (!MainBs.size()) {
     errs() << "Wrapper module has no main function\n";
     return false;
   }
@@ -296,11 +288,21 @@ bool Link(llvm::StringRef KernelFilename, llvm::StringRef WrapperFilename,
   }
 
   OutM.fixBlockOrder();
-  if (!FixMain(OutM, *MainB, KernelName))
-    return false;
 
-  if (!FixVectorShuffles(*MainB))
-    return false;
+  auto KN = KernelNames.begin();
+  const auto KE = KernelNames.end();
+  auto MainB = MainBs.begin();
+  const auto ME = MainBs.end();
+
+  for (; KN != KE && MainB != ME; ++KN, ++MainB) {
+
+    const std::string KernelName = Prefix + KN->substr(1);
+    DEBUG(dbgs() << "Kernel name: " << KernelName << '\n');
+    if (!FixMain(OutM, **MainB, KernelName))
+      return false;
+    if (!FixVectorShuffles(**MainB))
+      return false;
+  }
 
   OutM.removeUnusedFunctions();
 
