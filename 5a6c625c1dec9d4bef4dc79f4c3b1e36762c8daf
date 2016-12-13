@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_3737c13f",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-13T00:48:36Z",
+      "side": 1,
+      "message": "Other source files in rsov/compiler do not seem to be following this convention.",
+      "parentUuid": "3a2b0780_77e1c9b3",
+      "range": {
+        "startLine": 52,
+        "startChar": 42,
+        "endLine": 52,
+        "endChar": 75
+      },
+      "revId": "5a6c625c1dec9d4bef4dc79f4c3b1e36762c8daf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cd41532d_3161c82a",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 1
