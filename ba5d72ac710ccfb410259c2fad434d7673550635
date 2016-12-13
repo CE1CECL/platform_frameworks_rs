@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_7c8f700f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-13T00:07:29Z",
+      "side": 1,
+      "message": "Ping.",
+      "parentUuid": "3a2b0780_1114d803",
+      "range": {
+        "startLine": 7,
+        "startChar": 39,
+        "endLine": 7,
+        "endChar": 46
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_2b8c0358",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
