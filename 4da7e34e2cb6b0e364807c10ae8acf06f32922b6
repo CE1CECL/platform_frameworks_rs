@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3a2b0780_c878da6c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-13T05:52:18Z",
+      "side": 1,
+      "message": "Nit: Should we mention the fixed prefix also?  \"(fixed prefix) + (kernel name) + (name to localize)\" (I\u0027m NOT suggesting the quoted text -- I\u0027m just trying to clarify what my question is.)",
+      "range": {
+        "startLine": 12,
+        "startChar": 29,
+        "endLine": 12,
+        "endChar": 52
+      },
+      "revId": "4da7e34e2cb6b0e364807c10ae8acf06f32922b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_28899e47",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-13T05:52:18Z",
+      "side": 1,
+      "message": "NIt: Maybe say \"by localization,\" because \"localized\" is a term used later on.",
+      "range": {
+        "startLine": 12,
+        "startChar": 26,
+        "endLine": 12,
+        "endChar": 28
+      },
+      "revId": "4da7e34e2cb6b0e364807c10ae8acf06f32922b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_a828ee4b",
+        "filename": "rsov/compiler/KernelSignature.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-13T05:52:18Z",
+      "side": 1,
+      "message": "We always (?) seem to have a suffix that starts with \"_\".  Maybe that should be implicit:\n\n  return wrapperPrefix + name + \"_\" + suffix",
+      "range": {
+        "startLine": 42,
+        "startChar": 34,
+        "endLine": 42,
+        "endChar": 40
+      },
+      "revId": "4da7e34e2cb6b0e364807c10ae8acf06f32922b6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
