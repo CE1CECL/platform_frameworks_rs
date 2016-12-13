@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_1c4e2c88",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-13T00:24:13Z",
+      "side": 1,
+      "message": "Fixed in PS3",
+      "parentUuid": "3a2b0780_7c8f700f",
+      "range": {
+        "startLine": 7,
+        "startChar": 39,
+        "endLine": 7,
+        "endChar": 46
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_2b8c0358",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
@@ -83,6 +107,30 @@
       "writtenOn": "2016-12-12T20:40:26Z",
       "side": 1,
       "message": "fixed most? Is the problem fixed?",
+      "range": {
+        "startLine": 12,
+        "startChar": 28,
+        "endLine": 12,
+        "endChar": 36
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_062819f4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-13T00:24:13Z",
+      "side": 1,
+      "message": "Not entirely in this CL, because this CL does not fully localize OpEntryPoint so RSoVTest could still run.",
+      "parentUuid": "3a2b0780_0b894747",
       "range": {
         "startLine": 12,
         "startChar": 28,
@@ -241,6 +289,30 @@
     },
     {
       "key": {
+        "uuid": "3a2b0780_b9284a4c",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 941,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-13T00:24:13Z",
+      "side": 1,
+      "message": "This is going to be fixed in next CL where real multi-kernel support would be added there. This CL is more on fixing internal temp variable names.",
+      "parentUuid": "3a2b0780_83999b09",
+      "range": {
+        "startLine": 941,
+        "startChar": 23,
+        "endLine": 941,
+        "endChar": 39
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3a2b0780_83e19bb6",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 1
@@ -276,6 +348,30 @@
       "side": 1,
       "message": "No, these input images are different, depending on the input type of the kernel.\nSame for the output.",
       "parentUuid": "3a2b0780_83e19bb6",
+      "range": {
+        "startLine": 944,
+        "startChar": 19,
+        "endLine": 944,
+        "endChar": 47
+      },
+      "revId": "ba5d72ac710ccfb410259c2fad434d7673550635",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3a2b0780_19219e61",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 944,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-13T00:24:13Z",
+      "side": 1,
+      "message": "Same as line 941.",
+      "parentUuid": "3a2b0780_0337eb0c",
       "range": {
         "startLine": 944,
         "startChar": 19,
