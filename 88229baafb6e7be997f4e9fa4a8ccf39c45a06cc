@@ -22,6 +22,30 @@
       "revId": "88229baafb6e7be997f4e9fa4a8ccf39c45a06cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_3690592d",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-14T20:38:48Z",
+      "side": 0,
+      "message": "This routine only sees kernel functions reported by SPIR-V header (I think).",
+      "parentUuid": "da6aeb2c_5ba97ec6",
+      "range": {
+        "startLine": 536,
+        "startChar": 0,
+        "endLine": 536,
+        "endChar": 68
+      },
+      "revId": "88229baafb6e7be997f4e9fa4a8ccf39c45a06cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
