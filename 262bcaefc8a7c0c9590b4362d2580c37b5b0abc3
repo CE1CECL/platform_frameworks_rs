@@ -143,6 +143,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_959e62a0",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T21:45:07Z",
+      "side": 1,
+      "message": "Then we no longer need the copy from KernelNameRefs to KernelNames, do we?",
+      "parentUuid": "da6aeb2c_1b354693",
+      "range": {
+        "startLine": 202,
+        "startChar": 5,
+        "endLine": 202,
+        "endChar": 28
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_3b9a0200",
         "filename": "rsov/compiler/RSSPIRVWriter.cpp",
         "patchSetId": 3
@@ -178,6 +202,30 @@
       "side": 1,
       "message": "Probably Module. But that\u0027s an old comment from Kuba..",
       "parentUuid": "da6aeb2c_3b9a0200",
+      "range": {
+        "startLine": 209,
+        "startChar": 5,
+        "endLine": 209,
+        "endChar": 11
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_d5e9bafd",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T21:45:07Z",
+      "side": 1,
+      "message": "If it\u0027s actually for Kernel rather than for Module, then this is probably code that has to be changed to support multiple Kernels.  If it\u0027s for Module, please fix the comment to prevent confusion.\n\nSame issue at line 221.",
+      "parentUuid": "da6aeb2c_3bdcc232",
       "range": {
         "startLine": 209,
         "startChar": 5,
@@ -554,6 +602,30 @@
       "side": 1,
       "message": "Old code? Part of this file loads compiled SPIR-V binary after calling bcc_rsov. I merely moved that #include, which is not really a Google coding style requirement, but this source file seems to follow the LLVM style on #includes.",
       "parentUuid": "da6aeb2c_3b78426a",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 18
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_1586f236",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T21:45:07Z",
+      "side": 1,
+      "message": "Sorry, I missed that this is just a reordering of #include.  Please disregard my comment.",
+      "parentUuid": "da6aeb2c_16b6fdb7",
       "range": {
         "startLine": 27,
         "startChar": 0,
