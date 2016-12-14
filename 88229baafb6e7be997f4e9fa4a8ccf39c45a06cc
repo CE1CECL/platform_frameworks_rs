@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6aeb2c_5ba97ec6",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 536,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 0,
+      "message": "This is (was) a confusing comment.  Does it imply that we need to distinguish non-kernels from kernels, or is this routine actually guaranteed to see only kernel functions?",
+      "range": {
+        "startLine": 536,
+        "startChar": 0,
+        "endLine": 536,
+        "endChar": 68
+      },
+      "revId": "88229baafb6e7be997f4e9fa4a8ccf39c45a06cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

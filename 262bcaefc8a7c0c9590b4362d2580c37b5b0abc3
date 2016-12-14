@@ -2,6 +2,224 @@
   "comments": [
     {
       "key": {
+        "uuid": "da6aeb2c_80a8e773",
+        "filename": "rsov/compiler/KernelSignature.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Nit: I thought convention was two spaces before end-of-line comment?",
+      "range": {
+        "startLine": 53,
+        "startChar": 1,
+        "endLine": 53,
+        "endChar": 2
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_1b12a677",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "(Old code) Should probably be\n\n  const char Prefix[]",
+      "range": {
+        "startLine": 162,
+        "startChar": 2,
+        "endLine": 162,
+        "endChar": 26
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_dba00e79",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "How does this happen?\n\nWould it be better for getRSKernelNames to produce string rather than StringRef if we have a staleness problem?",
+      "range": {
+        "startLine": 202,
+        "startChar": 5,
+        "endLine": 202,
+        "endChar": 28
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_3b9a0200",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Kernel or Module?",
+      "range": {
+        "startLine": 209,
+        "startChar": 5,
+        "endLine": 209,
+        "endChar": 11
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_7b947ad0",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Kernel or Module?",
+      "range": {
+        "startLine": 221,
+        "startChar": 5,
+        "endLine": 221,
+        "endChar": 11
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_5b317e1b",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Rename variable as KernelName?",
+      "range": {
+        "startLine": 292,
+        "startChar": 7,
+        "endLine": 292,
+        "endChar": 9
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_fb394a01",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 298,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Nit: Unneeded blank line?",
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_bbf19223",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "What is the first character, which we are skipping?",
+      "range": {
+        "startLine": 299,
+        "startChar": 46,
+        "endLine": 299,
+        "endChar": 57
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_bb58b273",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "We should check to make sure that KN\u003d\u003dKE \u0026\u0026 MainB\u003d\u003dME.",
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_7b3abada",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Nit: For all of these cases (in this loop and others) where we may have a failure processing a particular kernel, it would be valuable to report which kernel is the problem.",
+      "range": {
+        "startLine": 247,
+        "startChar": 8,
+        "endLine": 247,
+        "endChar": 14
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_e036fb40",
         "filename": "rsov/compiler/tests/multi_kernel/invert.ll",
         "patchSetId": 3
@@ -37,6 +255,47 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_7b19da5f",
+        "filename": "rsov/compiler/tests/multi_kernel/invert.ll",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Looks like this just verifies that the compiler doesn\u0027t abort?  (Although I don\u0027t think it aborts on all errors!)\n\nI agree with Yang\u0027s implication that there ought to be some CHECKs to verify that the generated code is as expected.",
+      "parentUuid": "da6aeb2c_e036fb40",
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_3b78426a",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Why is this needed?",
+      "range": {
+        "startLine": 27,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 18
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_00b957a8",
         "filename": "rsov/driver/rsovScript.h",
         "patchSetId": 3
@@ -66,6 +325,29 @@
       "side": 1,
       "message": "Can you elaborate a bit on why we are not happy to see ME being passed?",
       "parentUuid": "da6aeb2c_00b957a8",
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_fbe30a18",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-14T20:18:51Z",
+      "side": 1,
+      "message": "Could be\n\n  const bcinfo::MetadataExtractor *mME\n\n?",
+      "range": {
+        "startLine": 122,
+        "startChar": 2,
+        "endLine": 122,
+        "endChar": 32
+      },
       "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
