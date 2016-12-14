@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6aeb2c_00b957a8",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2016-12-14T19:01:42Z",
+      "side": 1,
+      "message": "Can we pass in the kernel names instead of ME?\nAnother alternative is to pass in the bitcode, and generate both spirv words and metadata in the constructor (or later).",
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
