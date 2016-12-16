@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a51fff3_6d88d2b3",
+        "filename": "rsov/compiler/LinkerModule.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-16T22:02:58Z",
+      "side": 1,
+      "message": "I\u0027m having trouble with the preexisting code.\n\nWhile this change looks plausible, I\u0027m having a very hard time reading this function -- too many \"auto\", so I don\u0027t know what types I\u0027m looking at.\n\nFurthermore, there are some types with the same names (except for qualification) as other types in external/spirv-llvm -- in particular SPIRVLine -- which is quite confusing.\n\nDoes it make sense to do StringRef-to-string translation here, or should getRHSIdentifiers() be producing string instead of StringRef?",
+      "range": {
+        "startLine": 200,
+        "startChar": 51,
+        "endLine": 200,
+        "endChar": 62
+      },
+      "revId": "30d28cd6ce3013042340f0767de0ec6e68232293",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a51fff3_4def8e40",
+        "filename": "rsov/compiler/tests/multi_kernel/invert.ll",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-16T22:02:58Z",
+      "side": 1,
+      "message": "Would FuncId1 and FuncId2 be clearer?  On first reading this, I thought it was representing a name, not an id.",
+      "range": {
+        "startLine": 12,
+        "startChar": 34,
+        "endLine": 12,
+        "endChar": 39
+      },
+      "revId": "30d28cd6ce3013042340f0767de0ec6e68232293",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a51fff3_cd6ffeda",
+        "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/UT_multi.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-16T22:02:58Z",
+      "side": 1,
+      "message": "Should specify a seed, for reproducibilty.  (Other tests in this suite have the same problem.)",
+      "range": {
+        "startLine": 58,
+        "startChar": 46,
+        "endLine": 58,
+        "endChar": 54
+      },
+      "revId": "30d28cd6ce3013042340f0767de0ec6e68232293",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
