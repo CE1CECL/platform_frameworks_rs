@@ -191,6 +191,30 @@
     },
     {
       "key": {
+        "uuid": "da6aeb2c_5b6247c0",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-16T00:21:55Z",
+      "side": 1,
+      "message": "Actually, it did go stale. The reason being getRSKernelNames was returning StringRefs of a temporary string (bad!). Revised that part instead in next PS.",
+      "parentUuid": "da6aeb2c_4f0d33b0",
+      "range": {
+        "startLine": 202,
+        "startChar": 5,
+        "endLine": 202,
+        "endChar": 28
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "da6aeb2c_3b9a0200",
         "filename": "rsov/compiler/RSSPIRVWriter.cpp",
         "patchSetId": 3
@@ -274,6 +298,30 @@
       "side": 1,
       "message": "Will fix the comment.",
       "parentUuid": "da6aeb2c_d5e9bafd",
+      "range": {
+        "startLine": 209,
+        "startChar": 5,
+        "endLine": 209,
+        "endChar": 11
+      },
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_7b38e38c",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-16T00:21:55Z",
+      "side": 1,
+      "message": "I think what Kuba meant was the KernelM module. So I revised that way in next PS.",
+      "parentUuid": "da6aeb2c_6ff90f5d",
       "range": {
         "startLine": 209,
         "startChar": 5,
@@ -715,6 +763,24 @@
       "side": 1,
       "message": "Can you elaborate a bit on why we are not happy to see ME being passed?",
       "parentUuid": "da6aeb2c_00b957a8",
+      "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "da6aeb2c_eda89d74",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2016-12-16T00:21:55Z",
+      "side": 1,
+      "message": "Per offline discussion, keeping ME here is necessary since ME owns the kernel name strings.",
+      "parentUuid": "da6aeb2c_7bf0fadf",
       "revId": "262bcaefc8a7c0c9590b4362d2580c37b5b0abc3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
