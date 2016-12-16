@@ -259,7 +259,7 @@ LOCAL_SRC_FILES:= \
 	rsApiType.cpp \
 
 LOCAL_SHARED_LIBRARIES += libRS_internal
-LOCAL_SHARED_LIBRARIES += liblog
+LOCAL_SHARED_LIBRARIES += liblog libui
 
 LOCAL_CFLAGS += $(rs_base_CFLAGS)
 
