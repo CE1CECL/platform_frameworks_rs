@@ -1,1 +1,4 @@
-subdirs = ["cpp"]
+subdirs = [
+    "cpp",
+    "rsov",
+]
