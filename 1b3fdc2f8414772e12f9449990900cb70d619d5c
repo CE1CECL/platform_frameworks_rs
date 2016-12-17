@@ -22,6 +22,29 @@
       "revId": "1b3fdc2f8414772e12f9449990900cb70d619d5c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a51fff3_abaf02c5",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 675,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2016-12-17T01:15:51Z",
+      "side": 1,
+      "message": "We should be able to simplify this by keeping with the current convention that there are no optional fields.  The driver and bcc will always be consistent on a given device, so it\u0027s a simple matter of ensuring that bcc always emits this field.",
+      "range": {
+        "startLine": 675,
+        "startChar": 10,
+        "endLine": 675,
+        "endChar": 32
+      },
+      "revId": "1b3fdc2f8414772e12f9449990900cb70d619d5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
