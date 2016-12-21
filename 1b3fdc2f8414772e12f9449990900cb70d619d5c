@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "faa88ff5_ec682b35",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1087203
+      },
+      "writtenOn": "2016-12-21T18:32:23Z",
+      "side": 1,
+      "message": "thanks. Fixed",
+      "parentUuid": "da6aeb2c_2a8c5b58",
+      "range": {
+        "startLine": 7,
+        "startChar": 25,
+        "endLine": 7,
+        "endChar": 35
+      },
+      "revId": "1b3fdc2f8414772e12f9449990900cb70d619d5c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a51fff3_abaf02c5",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 1
