@@ -109,7 +109,7 @@ class TestCoordinates(TestBaseRemote):
 
         self.try_command('frame select 1',
                          ['librs.simple.so`simple_kernel.expand',
-                         'at generated.rs:1'])
+                         'at generated.rs:17'])
 
         # Inspect the invocation length, should be the same every time.
         self.try_command('expr p->dim',
