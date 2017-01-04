@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_775ac70d",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "What\u0027s the reason for moving this part of code down?",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_d53aab25",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "One convention I used (as suggested by David) is each output SPIR line share one output to the OS. This way it\u0027s easier for the reader to associate multiple source lines with one output SPIR code.\n\nPlease group statements that output to OS so that one output SPIR line uses one OS. This way it\u0027s more readable. See line 368, 371, 373, 374 of the original version for examples.",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_957cb3d5",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 721,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Please break them into multiple OS invocations and fix the indentation.",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_1a9a9257",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1237,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "This line is too long - should we break this into two? I see you were probably trying to keep 1-1 mapping of C++ source line with one line in output SPIR. But this gets inevitably too long in some cases like this one.\n\nSee the comment at line 432 for the style suggestion.",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_772c875e",
+        "filename": "rsov/compiler/tests/rs2spirv_lit_driver.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Is this for temporary debugging?",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_77d7270e",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Why a new line here?",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_77d0070d",
+        "filename": "rsov/driver/rsovAllocation.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "We have assumed buffers are used instead of images already in rsovScript.cpp, so the image-as-allocation path is already broken there. Unless we add back image support and guard them with USING_IMAGE_FOR_INPUT_OUT_ALLOCATIONS in rsovScript.cpp as well, the code won\u0027t run if we define this macro.",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_7a454e16",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 220,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Should we guard this change with USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS?",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_9a4a2224",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_3af4b6ae",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_5af96aa3",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_1a1d3227",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 1,
+      "message": "Should we also guard this change with USING_IMAGE_FOR_INPUT_OUTPUT_ALLOCATIONS?",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

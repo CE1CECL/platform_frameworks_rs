@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_374bef2d",
+        "filename": "rsov/compiler/tests/rs_allocation/access_same.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 0,
+      "message": "Now that this is removed, should we check if buffer accesses are generated instead?",
+      "revId": "c70a3c925512d31c1909ee998407d1002ce08b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_57f943a3",
+        "filename": "rsov/compiler/tests/rs_allocation/multi_read.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 0,
+      "message": "Ditto - should we check for generated buffer access instructions?",
+      "revId": "c70a3c925512d31c1909ee998407d1002ce08b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_77fe478e",
+        "filename": "rsov/compiler/tests/rs_allocation/read.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 0,
+      "message": "Ditto.",
+      "revId": "c70a3c925512d31c1909ee998407d1002ce08b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_b707ffcc",
+        "filename": "rsov/compiler/tests/rs_allocation/read_write.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 0,
+      "message": "Ditto",
+      "revId": "c70a3c925512d31c1909ee998407d1002ce08b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_170fcbe2",
+        "filename": "rsov/compiler/tests/rs_allocation/write.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-04T21:41:41Z",
+      "side": 0,
+      "message": "Ditto",
+      "revId": "c70a3c925512d31c1909ee998407d1002ce08b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
