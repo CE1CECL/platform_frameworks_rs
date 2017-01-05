@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_48835dee",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-05T00:29:04Z",
+      "side": 1,
+      "message": "reverted. may have done this accidentally",
+      "parentUuid": "b7b632e5_775ac70d",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_d53aab25",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2017-01-04T21:41:41Z",
       "side": 1,
       "message": "One convention I used (as suggested by David) is each output SPIR line share one output to the OS. This way it\u0027s easier for the reader to associate multiple source lines with one output SPIR code.\n\nPlease group statements that output to OS so that one output SPIR line uses one OS. This way it\u0027s more readable. See line 368, 371, 373, 374 of the original version for examples.",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_6604d334",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-05T00:29:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7b632e5_d53aab25",
       "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_86d7270d",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 721,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-05T00:29:04Z",
+      "side": 1,
+      "message": "In this case, the code is clearly more readable this way as a multi-line string.",
+      "parentUuid": "b7b632e5_957cb3d5",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_1a9a9257",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 1
@@ -64,6 +118,24 @@
       "writtenOn": "2017-01-04T21:41:41Z",
       "side": 1,
       "message": "This line is too long - should we break this into two? I see you were probably trying to keep 1-1 mapping of C++ source line with one line in output SPIR. But this gets inevitably too long in some cases like this one.\n\nSee the comment at line 432 for the style suggestion.",
+      "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_a6dc2b30",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1237,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-05T00:29:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7b632e5_1a9a9257",
       "revId": "575685c491973b69f7b608cf35414f718d3b2cc2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
