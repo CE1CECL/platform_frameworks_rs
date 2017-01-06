@@ -266,8 +266,7 @@ RSoVAllocation::RSoVAllocation(RSoVContext *context, const Type *type)
 }
 
 RSoVAllocation::~RSoVAllocation() {
-  vkDestroyImageView(mDevice, mImageView, nullptr);
-  vkDestroyImage(mDevice, mImage, nullptr);
+  vkDestroyBuffer(mDevice, mBuf, nullptr);
   vkFreeMemory(mDevice, mMem, nullptr);
 }
 

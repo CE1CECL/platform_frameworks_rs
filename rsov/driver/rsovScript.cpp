@@ -122,12 +122,11 @@ void RSoVScript::populateScript(Script *) {
 
 void RSoVScript::invokeFunction(uint32_t slot, const void *params,
                                 size_t paramLength) {
-  // TODO: implement this
+  getCpuScript()->invokeFunction(slot, params, paramLength);
 }
 
 int RSoVScript::invokeRoot() {
-  // TODO: implement this
-  return 0;
+  return getCpuScript()->invokeRoot();
 }
 
 void RSoVScript::invokeForEach(uint32_t slot, const Allocation **ains,
@@ -526,16 +525,7 @@ using android::renderscript::rsov::compileBitcode;
 bool rsovScriptInit(const Context *rsc, ScriptC *script, char const *resName,
                     char const *cacheDir, uint8_t const *bitcode,
                     size_t bitcodeSize, uint32_t flags) {
-  std::vector<uint32_t> &&spvWords =
-      compileBitcode(resName, cacheDir, (const char *)bitcode, bitcodeSize);
-
-  if (spvWords.empty()) {
-    ALOGE("compilation failed for script %s", resName);
-    return false;
-  }
-
   RSoVHal *hal = static_cast<RSoVHal *>(rsc->mHal.drv);
-  RSoVContext *rsov = hal->mRSoV;
 
   std::unique_ptr<RsdCpuReference::CpuScript> cs(hal->mCpuRef->createScript(
       script, resName, cacheDir, bitcode, bitcodeSize, flags));
@@ -544,25 +534,30 @@ bool rsovScriptInit(const Context *rsc, ScriptC *script, char const *resName,
   }
   cs->populateScript(script);
 
-  bcinfo::MetadataExtractor *bitcodeMetadata =
-      new bcinfo::MetadataExtractor((const char *)bitcode, bitcodeSize);
-  if (!bitcodeMetadata->extract()) {
-    ALOGE("Could not extract metadata from bitcode");
+  std::unique_ptr<bcinfo::MetadataExtractor> bitcodeMetadata(
+      new bcinfo::MetadataExtractor((const char *)bitcode, bitcodeSize));
+  if (!bitcodeMetadata || !bitcodeMetadata->extract()) {
+    ALOGE("Could not extract metadata from bitcode from %s", resName);
     return false;
   }
 
-  RSoVScript *rsovScript =
-      new RSoVScript(rsov, std::move(spvWords), bitcodeMetadata);
+  auto spvWords =
+      compileBitcode(resName, cacheDir, (const char *)bitcode, bitcodeSize);
+  if (!spvWords.empty()) {
+    RSoVContext *rsov = hal->mRSoV;
+    std::unique_ptr<RSoVScript> rsovScript(
+        new RSoVScript(rsov, std::move(spvWords), bitcodeMetadata.release()));
 
-  if (!rsovScript) {
-    ALOGV("Failed creating a RSoV script");
-    // Uncomment below to choose CPU driver instead
-    // script->mHal.drv = cs;
-    return false;
+    if (rsovScript) {
+      rsovScript->setCpuScript(cs.release());
+      script->mHal.drv = rsovScript.release();
+      return true;
+    }
   }
 
-  rsovScript->setCpuScript(cs.release());
-  script->mHal.drv = rsovScript;
+  ALOGV("Failed creating a RSoV script for %s", resName);
+  // Fall back to CPU driver instead
+  script->mHal.drv = cs.release();
 
   return true;
 }
