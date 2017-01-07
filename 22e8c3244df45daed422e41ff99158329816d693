@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_07b0558e",
+        "filename": "rsov/compiler/KernelSignature.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-07T01:16:44Z",
+      "side": 1,
+      "message": "Does this take care of special arguments, which are not inputs?\nIf not, add a TODO here so we can follow up in another CL to handle them.\n\nFor now, you can simply ignore the last few (up to 3) arguments with the information in CK.",
+      "range": {
+        "startLine": 69,
+        "startChar": 26,
+        "endLine": 69,
+        "endChar": 39
+      },
+      "revId": "22e8c3244df45daed422e41ff99158329816d693",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
