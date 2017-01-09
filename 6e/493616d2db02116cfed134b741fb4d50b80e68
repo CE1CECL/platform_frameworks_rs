@@ -1,0 +1,10 @@
+Code-Review+2: Jean-Luc Brouillet <jeanluc@google.com>
+Code-Review+1: Mark Salyzyn <salyzyn@google.com>
+Verified+1: Mark Salyzyn <salyzyn@google.com>
+Autosubmit+1: Mark Salyzyn <salyzyn@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Mon, 09 Jan 2017 20:12:44 +0000
+Reviewed-on: https://android-review.googlesource.com/319916
+Project: platform/frameworks/rs
+Branch: refs/heads/master
