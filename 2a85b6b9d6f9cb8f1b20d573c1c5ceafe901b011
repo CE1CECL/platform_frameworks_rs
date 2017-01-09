@@ -49,6 +49,24 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_df9b7a00",
+        "filename": "build_rs.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-09T23:05:36Z",
+      "side": 1,
+      "message": "Perhaps then this part needs to create both include/ and a symlink for scriptc/?",
+      "parentUuid": "b7b632e5_41286f98",
+      "revId": "2a85b6b9d6f9cb8f1b20d573c1c5ceafe901b011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_81b1a793",
         "filename": "update_rs_prebuilts.sh",
         "patchSetId": 2
