@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_73555012",
+        "filename": "script_api/include/rs_allocation_create.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-09T18:23:55Z",
+      "side": 1,
+      "message": "The directory name \"include\" might be misleading. These header files are generated for use by RenderScript program or scripts, not to be included by the platform code here in framework/rs (except for tests). Even tests don\u0027t have to include them, except for the sole purpose of testing these generated headers. E.g., add this directory to any INCLUDE path in this directory or one above would be wrong.\n\n\"generated_headers\" or \"generated\" is a more appropriate name than \"include\" here. This way it does not get confused with other includes meant for the platform.",
+      "revId": "ce7712d4f54ade5af5515572e3f1b8eb08fe3765",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
