@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_21c45bfa",
+        "filename": "build_rs.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-09T21:52:16Z",
+      "side": 1,
+      "message": "Is this intended? Shouldn\u0027t this go into an include directory now too? That might mean updating the script that pulls files from the buildbots. Miao might know more here.",
+      "range": {
+        "startLine": 253,
+        "startChar": 50,
+        "endLine": 253,
+        "endChar": 57
+      },
+      "revId": "2a85b6b9d6f9cb8f1b20d573c1c5ceafe901b011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_81b1a793",
+        "filename": "update_rs_prebuilts.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-09T21:52:16Z",
+      "side": 1,
+      "message": "Thanks for updating this script as well. This is needed to ensure that we can rebuild prebuilts for the RS/LLVM updates.",
+      "revId": "2a85b6b9d6f9cb8f1b20d573c1c5ceafe901b011",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
