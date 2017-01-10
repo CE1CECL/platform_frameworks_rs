@@ -1,0 +1,107 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_73d377bc",
+        "filename": "rsov/compiler/KernelSignature.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-10T23:17:05Z",
+      "side": 1,
+      "message": "This is probably insufficient to handle all special arguments.\nLeave a TODO here, unless you want to complete support for special arguments in this CL. That would also require additional tests for special arguments, with multiple input allocations.",
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_93bbaba5",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-10T23:17:05Z",
+      "side": 1,
+      "message": "we can return early here if false.\nno point continuing, if one bufStr is already empty for an argument.",
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_33d3bfef",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-10T23:17:05Z",
+      "side": 1,
+      "message": "this is TMP in this function.",
+      "range": {
+        "startLine": 1015,
+        "startChar": 29,
+        "endLine": 1015,
+        "endChar": 47
+      },
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_7326172c",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1026,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-10T23:17:05Z",
+      "side": 1,
+      "message": "TMP",
+      "range": {
+        "startLine": 1026,
+        "startChar": 35,
+        "endLine": 1026,
+        "endChar": 53
+      },
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_33b01f8d",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-10T23:17:05Z",
+      "side": 1,
+      "message": "would be good if there is a check that checks %__rsov_sum2_inputBuffer0 is defined with the type %__rsov_sum2_inputBuffer0S. See invert.ll for example.",
+      "range": {
+        "startLine": 17,
+        "startChar": 74,
+        "endLine": 17,
+        "endChar": 98
+      },
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
