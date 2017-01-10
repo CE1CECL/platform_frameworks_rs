@@ -16,6 +16,24 @@
       "revId": "ce7712d4f54ade5af5515572e3f1b8eb08fe3765",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_736c5721",
+        "filename": "script_api/include/rs_allocation_create.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-10T23:17:43Z",
+      "side": 1,
+      "message": "We could also add a README.txt (or similar) to clarify this.\n\nOther possible names in place of \"include\": \"include_rsh\", \"rsh_include\".\n\nWhat is the corresponding name in the SDK?",
+      "parentUuid": "b7b632e5_73555012",
+      "revId": "ce7712d4f54ade5af5515572e3f1b8eb08fe3765",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
