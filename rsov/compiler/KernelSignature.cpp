@@ -69,6 +69,8 @@ KernelSignature::KernelSignature(const FunctionType *FT,
   for (const auto *ArgT : FT->params()) {
     argumentTypes.push_back(TypeToString(ArgT));
   }
+  // Drop special arguments
+  argumentTypes.resize(argumentTypes.size()-size_t(CK));
 }
 
 void KernelSignature::dump() const {
