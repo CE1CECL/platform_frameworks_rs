@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_10994e62",
+        "filename": "rsov/compiler/KernelSignature.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T01:39:44Z",
+      "side": 1,
+      "message": "Alright - will do.",
+      "parentUuid": "b7b632e5_73d377bc",
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_93bbaba5",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 2
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_70aa8a6b",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 627,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T01:39:44Z",
+      "side": 1,
+      "message": "Right - will fix in next PS.",
+      "parentUuid": "b7b632e5_93bbaba5",
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_33d3bfef",
         "filename": "rsov/compiler/ReflectionPass.cpp",
         "patchSetId": 2
@@ -47,6 +83,30 @@
       "writtenOn": "2017-01-10T23:17:05Z",
       "side": 1,
       "message": "this is TMP in this function.",
+      "range": {
+        "startLine": 1015,
+        "startChar": 29,
+        "endLine": 1015,
+        "endChar": 47
+      },
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_30b012da",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1015,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T01:39:44Z",
+      "side": 1,
+      "message": "Can\u0027t use stringification here since we have an expression that needs to be evaluated at runtime.",
+      "parentUuid": "b7b632e5_33d3bfef",
       "range": {
         "startLine": 1015,
         "startChar": 29,
@@ -82,6 +142,30 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_50b3c6e5",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1026,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T01:39:44Z",
+      "side": 1,
+      "message": "Ditto",
+      "parentUuid": "b7b632e5_7326172c",
+      "range": {
+        "startLine": 1026,
+        "startChar": 35,
+        "endLine": 1026,
+        "endChar": 53
+      },
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_33b01f8d",
         "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
         "patchSetId": 2
@@ -93,6 +177,30 @@
       "writtenOn": "2017-01-10T23:17:05Z",
       "side": 1,
       "message": "would be good if there is a check that checks %__rsov_sum2_inputBuffer0 is defined with the type %__rsov_sum2_inputBuffer0S. See invert.ll for example.",
+      "range": {
+        "startLine": 17,
+        "startChar": 74,
+        "endLine": 17,
+        "endChar": 98
+      },
+      "revId": "36d1f575bd2fc304a83b81e4b31005b5ab839a2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_305a6863",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T01:39:44Z",
+      "side": 1,
+      "message": "Will add so in next PS.",
+      "parentUuid": "b7b632e5_33b01f8d",
       "range": {
         "startLine": 17,
         "startChar": 74,
