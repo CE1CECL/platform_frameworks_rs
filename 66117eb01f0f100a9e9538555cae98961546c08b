@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a3d9950f_7f32fbc8",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T18:40:38Z",
+      "side": 1,
+      "message": "sure",
+      "parentUuid": "a3d9950f_e40e62eb",
+      "range": {
+        "startLine": 6,
+        "startChar": 42,
+        "endLine": 6,
+        "endChar": 51
+      },
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3d9950f_a4effac8",
         "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
         "patchSetId": 5
@@ -36,6 +60,24 @@
       "writtenOn": "2017-01-11T17:28:15Z",
       "side": 1,
       "message": "We might be able to reuse the type definition for all input buffers, but it is OK to leave this as is for this CL.",
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_2a88b307",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T18:40:38Z",
+      "side": 1,
+      "message": "We cannot reuse the type across buffers. Per current buffer declaration logic, if a kernel has two input allocations of different types (say uint and float), then BUF0S will be a decoration to a member of OpTypeRuntimeArray %uint, but BUF1S will be a decoration to a member of OpTypeRuntimeArray %float.",
+      "parentUuid": "a3d9950f_a4effac8",
       "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -82,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "a3d9950f_0a9fef41",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T18:40:38Z",
+      "side": 1,
+      "message": "See above.",
+      "parentUuid": "a3d9950f_04ba86cc",
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3d9950f_a49dba58",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 5
@@ -93,6 +153,24 @@
       "writtenOn": "2017-01-11T17:28:15Z",
       "side": 1,
       "message": "Since you already started updating the driver here, do you want to finish it in this CL?",
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_6a031b87",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-11T18:40:38Z",
+      "side": 1,
+      "message": "Changes here are the minimal changes to keep existing tests working. I\u0027d like to keep the real changes to runtime and compiler separated since the CL would for sure be too big after checking in runtime and some additional RSoV tests with real multiple allocations.",
+      "parentUuid": "a3d9950f_a49dba58",
       "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
