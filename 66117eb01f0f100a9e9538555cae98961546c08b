@@ -1,0 +1,101 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a3d9950f_e40e62eb",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-11T17:28:15Z",
+      "side": 1,
+      "message": "2. since input arguments start at binding number 2 per your current design.",
+      "range": {
+        "startLine": 6,
+        "startChar": 42,
+        "endLine": 6,
+        "endChar": 51
+      },
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_a4effac8",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-11T17:28:15Z",
+      "side": 1,
+      "message": "We might be able to reuse the type definition for all input buffers, but it is OK to leave this as is for this CL.",
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_040cc6f0",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-11T17:28:15Z",
+      "side": 1,
+      "message": "3",
+      "range": {
+        "startLine": 9,
+        "startChar": 43,
+        "endLine": 9,
+        "endChar": 52
+      },
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_04ba86cc",
+        "filename": "rsov/compiler/tests/arguments/foreach_multi_simple.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-11T17:28:15Z",
+      "side": 1,
+      "message": "Again, if we use the same type definition for input buffers, these two pointer types are the same.",
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_a49dba58",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-11T17:28:15Z",
+      "side": 1,
+      "message": "Since you already started updating the driver here, do you want to finish it in this CL?",
+      "revId": "66117eb01f0f100a9e9538555cae98961546c08b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
