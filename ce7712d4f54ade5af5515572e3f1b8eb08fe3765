@@ -52,6 +52,24 @@
       "revId": "ce7712d4f54ade5af5515572e3f1b8eb08fe3765",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_302828b3",
+        "filename": "script_api/include/rs_allocation_create.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-11T01:37:17Z",
+      "side": 1,
+      "message": "We\u0027ll stick to include/ for now.  I like the idea of a README file, not just for this, but for all the directories.  I\u0027ll add them in another CL.",
+      "parentUuid": "b7b632e5_90263ecd",
+      "revId": "ce7712d4f54ade5af5515572e3f1b8eb08fe3765",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
