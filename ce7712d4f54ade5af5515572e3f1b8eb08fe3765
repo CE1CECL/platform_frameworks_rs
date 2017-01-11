@@ -34,6 +34,24 @@
       "revId": "ce7712d4f54ade5af5515572e3f1b8eb08fe3765",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_90263ecd",
+        "filename": "script_api/include/rs_allocation_create.rsh",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-11T00:48:25Z",
+      "side": 1,
+      "message": "The SDK uses include/, so I would think you would want to also use include/ now going forward. Note that we do sometimes uses these files as includes in regular C source files (for building the runtime library at least). In my opinion, the fact that they are \".rsh\" files should clue anyone in on accidentally including them in regular C/C++ source files.",
+      "parentUuid": "b7b632e5_736c5721",
+      "revId": "ce7712d4f54ade5af5515572e3f1b8eb08fe3765",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
