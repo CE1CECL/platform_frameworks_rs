@@ -1,11 +1,11 @@
-﻿This document is to explain the process to extract kernel running time of Refocus(Lens Blur) app in GoogleCamera. A test app is made to run two versions of refocus renderscript and compare the result. 
-The app that comes with this documentation can be found inside android source tree at frameworks/rs/java/tests/Refocus
-The folder frameworks/rs/java/tests/Refocus/dataExtraction contains all the shell scripts and sample data files to extract kernel time
+﻿This document is to explain the process to extract kernel running time of Refocus(Lens Blur) app in GoogleCamera. A test app is made to run two versions of refocus renderscript and compare the result.
+The app that comes with this documentation can be found inside android source tree at frameworks/rs/tests/java/Refocus
+The folder frameworks/rs/tests/java/Refocus/dataExtraction contains all the shell scripts and sample data files to extract kernel time
 
 
 Here are somethings you might want to know:
-1. All the timing numbers are in nanoseconds, since a lot of the kernel is processed really fast. 
-2. To process one image, a lot of the kernels are called more than once. Therefore, we need to add the running time of the same kernel together to get the total time of one kernel. For example, if a kernel “MarkLayerMask” is called 7 times to process one image, then the logcat would have 7 time entries for this kernel and we need to add these 7 numbers together. 
+1. All the timing numbers are in nanoseconds, since a lot of the kernel is processed really fast.
+2. To process one image, a lot of the kernels are called more than once. Therefore, we need to add the running time of the same kernel together to get the total time of one kernel. For example, if a kernel “MarkLayerMask” is called 7 times to process one image, then the logcat would have 7 time entries for this kernel and we need to add these 7 numbers together.
 3. You might want to run the script several times with some short intervals (a few seconds) and average the performance number. Make sure not to use the first two runs since the device might take some time to set things right
 
 
@@ -30,7 +30,7 @@ Here are the timing process:
 
 
 3. Put the file “extract_ave.sh” and “extract_data.sh” in the same directory as the file N5.txt
-4. Type command “./extract_date.sh N5.txt N5cleanData.txt”  
+4. Type command “./extract_date.sh N5.txt N5cleanData.txt”
 This command strip up the messy log and put the clean data into a new file called N5cleanData.txt
-5. Type command “./extract_ave.sh N5cleanData.txt N5aveData.txt” 
+5. Type command “./extract_ave.sh N5cleanData.txt N5aveData.txt”
 This command averages the  clean data and stores the final result in N5aveData.txt
