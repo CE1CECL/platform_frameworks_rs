@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e39b8d7a_26eaee7f",
+        "filename": "build_rs.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2017-01-13T20:10:13Z",
+      "side": 1,
+      "message": "http://b/34273721 (very few things actually hyperlink bug numbers, so it\u0027s best to always make them links)",
+      "range": {
+        "startLine": 159,
+        "startChar": 15,
+        "endLine": 159,
+        "endChar": 23
+      },
+      "revId": "243932d2f01495e64eda1069ab7c9ca2097d8232",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
