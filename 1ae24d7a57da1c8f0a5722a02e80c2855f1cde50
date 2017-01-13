@@ -34,6 +34,172 @@
       "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_afe499b0",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "What if inLen is zero, or too big? We have a const defined somewhere for the maximum input allocations allowed. Check.\nWhat if inputAllocations ends up being null? Alternatively, you can use a vector for all input Allocations, and push ains[i] into it in the following loop.",
+      "range": {
+        "startLine": 153,
+        "startChar": 59,
+        "endLine": 153,
+        "endChar": 64
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_52bdf415",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "The indentation seems off. Run clang-format under rsov/driver without -style option.",
+      "range": {
+        "startLine": 238,
+        "startChar": 0,
+        "endLine": 238,
+        "endChar": 6
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_b2c38088",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "again use a vector or check memory allocation failure.",
+      "range": {
+        "startLine": 238,
+        "startChar": 10,
+        "endLine": 238,
+        "endChar": 38
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_f2cd08b5",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "feel free to ignore global variables for now. otherwise, you have to be consistent on this everywhere.",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_129a8cb5",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "why +1 here and +2 in other places?",
+      "range": {
+        "startLine": 383,
+        "startChar": 28,
+        "endLine": 383,
+        "endChar": 32
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_52941486",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "Yes, Java or C++ API verifies this. Safe to assume that here in the driver.",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_4f1e4ddc",
+        "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/RSoVTestCore.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "To be clear, rename this multi_kernel, and the next multi_input.",
+      "range": {
+        "startLine": 59,
+        "startChar": 26,
+        "endLine": 59,
+        "endChar": 34
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_2f21891b",
+        "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/foreach_multi.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T16:41:34Z",
+      "side": 1,
+      "message": "redundant blank line.",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
