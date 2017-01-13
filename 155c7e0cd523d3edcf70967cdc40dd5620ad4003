@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e39b8d7a_dbed7f42",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T19:33:06Z",
+      "side": 1,
+      "message": "java/tests",
+      "range": {
+        "startLine": 7,
+        "startChar": 9,
+        "endLine": 7,
+        "endChar": 18
+      },
+      "revId": "155c7e0cd523d3edcf70967cdc40dd5620ad4003",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_3b1ccb87",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T19:33:06Z",
+      "side": 1,
+      "message": "tests\n\nOr you can give full path ${TOP}/frameworks/rs/java/tests and ${TOP}/frameworks/rs/tests/java_api",
+      "range": {
+        "startLine": 7,
+        "startChar": 35,
+        "endLine": 7,
+        "endChar": 42
+      },
+      "revId": "155c7e0cd523d3edcf70967cdc40dd5620ad4003",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
