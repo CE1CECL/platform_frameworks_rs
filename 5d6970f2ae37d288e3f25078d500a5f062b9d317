@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a3d9950f_0fe285b5",
+        "filename": "tests/lldb/cpp/Allocations/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:18:38Z",
+      "side": 0,
+      "message": "These are required for debugging.",
+      "range": {
+        "startLine": 15,
+        "startChar": 27,
+        "endLine": 15,
+        "endChar": 28
+      },
+      "revId": "5d6970f2ae37d288e3f25078d500a5f062b9d317",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

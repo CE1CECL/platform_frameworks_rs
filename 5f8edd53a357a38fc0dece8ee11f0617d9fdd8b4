@@ -1,0 +1,124 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a3d9950f_efb5c1c0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:18:38Z",
+      "side": 1,
+      "message": "We should have  a bug for this move, to track all CLs involved.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 33
+      },
+      "revId": "5f8edd53a357a38fc0dece8ee11f0617d9fdd8b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_cfc47d25",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:18:38Z",
+      "side": 1,
+      "message": "This probably should be in a separate CL to avoid unintended mistakes.\nThis CL should limit to only the move and changes to makefiles required by moved file locations. Anything else should go to separate CLs.",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 66
+      },
+      "revId": "5f8edd53a357a38fc0dece8ee11f0617d9fdd8b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_6fa9d165",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:18:38Z",
+      "side": 1,
+      "message": "Should run all of them. Or at least list those you have verified.",
+      "range": {
+        "startLine": 20,
+        "startChar": 6,
+        "endLine": 20,
+        "endChar": 21
+      },
+      "revId": "5f8edd53a357a38fc0dece8ee11f0617d9fdd8b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_4c9bbb62",
+        "filename": "tests/cpp/common.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:18:38Z",
+      "side": 1,
+      "message": "I suggest keep this CL only for moving files.\nAny other cleanups should be in separate CLs.\n\nIn fact, this file itself, as the others, should be be a result of \"git mv\". Even comments should be avoided.",
+      "revId": "5f8edd53a357a38fc0dece8ee11f0617d9fdd8b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_0f94c525",
+        "filename": "tests/cpp/cppallocation/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:18:38Z",
+      "side": 1,
+      "message": "-ldl is probably not needed. again, should be cleaned up in a separate cl after the move.",
+      "revId": "5f8edd53a357a38fc0dece8ee11f0617d9fdd8b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3d9950f_efdce1fa",
+        "filename": "tests/lldb/cpp/Allocations/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:18:38Z",
+      "side": 1,
+      "message": "This directory has not moved? Why do you change the makefiles?",
+      "revId": "5f8edd53a357a38fc0dece8ee11f0617d9fdd8b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
