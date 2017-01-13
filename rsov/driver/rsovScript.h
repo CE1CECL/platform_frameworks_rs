@@ -99,14 +99,15 @@ class RSoVScript : RsdCpuReference::CpuScript {
   RsdCpuReference::CpuScript *getCpuScript() const { return mCpuScript; }
 
  private:
-  void InitDescriptorAndPipelineLayouts();
+  void InitDescriptorAndPipelineLayouts(uint32_t inLen);
   void InitShader(uint32_t slot);
   void InitDescriptorPool();
-  void InitDescriptorSet(const RSoVAllocation *inputAllocation,
+  void InitDescriptorSet(uint32_t inLen,
+                         const RSoVAllocation *inputAllocation[],
                          RSoVAllocation *outputAllocation);
   void InitPipelineCache();
   void InitPipeline();
-  void runForEach(uint32_t slot, const RSoVAllocation *input,
+  void runForEach(uint32_t slot, uint32_t inLen, const RSoVAllocation *input[],
                   RSoVAllocation *output);
 
   static constexpr int CPU_SCRIPT_MAGIC_NUMBER = 0x60000;
