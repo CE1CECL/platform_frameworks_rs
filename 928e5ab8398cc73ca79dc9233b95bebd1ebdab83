@@ -22,6 +22,30 @@
       "revId": "928e5ab8398cc73ca79dc9233b95bebd1ebdab83",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_b5944ad4",
+        "filename": "tests/java/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-13T18:35:59Z",
+      "side": 1,
+      "message": "It was in java/tests/Android.mk.  No change in functionality, although I intend in reviewing this later.",
+      "parentUuid": "e39b8d7a_356cda71",
+      "range": {
+        "startLine": 7,
+        "startChar": 30,
+        "endLine": 7,
+        "endChar": 32
+      },
+      "revId": "928e5ab8398cc73ca79dc9233b95bebd1ebdab83",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
