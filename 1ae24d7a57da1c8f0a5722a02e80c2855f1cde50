@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a3d9950f_cf123dd1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-13T05:24:40Z",
+      "side": 1,
+      "message": "Please add the Feature Bug number. I forgot to remind you for previous CLs.",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
