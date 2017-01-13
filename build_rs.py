@@ -155,6 +155,10 @@ def install_built_host_files(build_dir, install_dir, host):
 
     for built_file in built_files:
         dirname = os.path.dirname(built_file)
+        # Put dlls and exes into bin/ for windows.
+        # Bug: 34273721
+        if is_windows:
+            dirname = 'bin'
         install_path = os.path.join(install_dir, dirname)
         if not os.path.exists(install_path):
             os.makedirs(install_path)
