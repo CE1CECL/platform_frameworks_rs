@@ -148,14 +148,17 @@ void RSoVScript::invokeForEach(uint32_t slot, const Allocation **ains,
                                const void *usr, uint32_t usrLen,
                                const RsScriptCall *sc) {
   // TODO: Handle kernel without input Allocation
-  // TODO: Handle multi-input kernel
-  rsAssert(ains && inLen == 1);
+  rsAssert(ains);
 
-  RSoVAllocation *inputAllocation =
-      static_cast<RSoVAllocation *>(ains[0]->mHal.drv);
+  RSoVAllocation **inputAllocations = new RSoVAllocation *[inLen];
+  for (uint32_t i = 0; i < inLen; ++i) {
+    inputAllocations[i] = static_cast<RSoVAllocation *>(ains[i]->mHal.drv);
+  }
   RSoVAllocation *outputAllocation =
       static_cast<RSoVAllocation *>(aout->mHal.drv);
-  runForEach(slot, inputAllocation, outputAllocation);
+  runForEach(slot, inLen, const_cast<const RSoVAllocation **>(inputAllocations),
+             outputAllocation);
+  delete[] inputAllocations;
 }
 
 void RSoVScript::invokeReduce(uint32_t slot, const Allocation **ains,
@@ -226,38 +229,45 @@ uint32_t RSoVScript::getGlobalProperties(int i) const {
   return 0;
 }
 
-void RSoVScript::InitDescriptorAndPipelineLayouts() {
-  VkDescriptorSetLayoutBinding layout_bindings[] = {
-      {
-          .binding = 2,
-          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .descriptorCount = 1,
-          .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
-          .pImmutableSamplers = nullptr,
-      },
-      {
-          .binding = 1,
-          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .descriptorCount = 1,
-          .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
-          .pImmutableSamplers = nullptr,
-      },
-#ifdef SUPPORT_GLOBAL_VARIABLES
-      {
-          .binding = 0,
-          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .descriptorCount = 1,
-          .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
-          .pImmutableSamplers = nullptr,
-      }
-#endif
-  };
+void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen) {
+  // total # of descriptors = # of input allocations + one output allocation +
+  // one buffer for global variables (TBD)
+  uint32_t nLayoutBindings = inLen + 2;
+  // TODO: kernels with zero output allocations
+  VkDescriptorSetLayoutBinding *layout_bindings =
+      new VkDescriptorSetLayoutBinding[nLayoutBindings]{
+          {
+              // For global variables
+              .binding = 0,
+              .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+              .descriptorCount = 1,
+              .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+              .pImmutableSamplers = nullptr,
+          },
+          {
+              // for the output allocation
+              .binding = 1,
+              .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+              .descriptorCount = 1,
+              .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+              .pImmutableSamplers = nullptr,
+          },
+      };
+
+  // initialize descriptors for input allocations
+  for (uint32_t i = 2; i < nLayoutBindings; ++i) {
+    layout_bindings[i].binding = i;
+    layout_bindings[i].descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER;
+    layout_bindings[i].descriptorCount = 1;
+    layout_bindings[i].stageFlags = VK_SHADER_STAGE_COMPUTE_BIT;
+    layout_bindings[i].pImmutableSamplers = nullptr;
+  }
 
   VkDescriptorSetLayoutCreateInfo descriptor_layout = {
       .sType = VK_STRUCTURE_TYPE_DESCRIPTOR_SET_LAYOUT_CREATE_INFO,
       .pNext = nullptr,
       .flags = 0,
-      .bindingCount = NELEM(layout_bindings),
+      .bindingCount = nLayoutBindings,
       .pBindings = layout_bindings,
   };
 
@@ -271,13 +281,7 @@ void RSoVScript::InitDescriptorAndPipelineLayouts() {
                         "vkCreateDescriptorSetLayout() returns %d", res);
   }
   rsAssert(res == VK_SUCCESS);
-  /*
-    VkPushConstantRange pushConstantRange[] = { {
-    .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
-    .offset = 0,
-    .size = 16
-    } };
-  */
+
   /* Now use the descriptor layout to create a pipeline layout */
   VkPipelineLayoutCreateInfo pPipelineLayoutCreateInfo = {
       .sType = VK_STRUCTURE_TYPE_PIPELINE_LAYOUT_CREATE_INFO,
@@ -293,6 +297,7 @@ void RSoVScript::InitDescriptorAndPipelineLayouts() {
   rsAssert(res == VK_SUCCESS);
 
   ALOGV("%s succeeded.", __FUNCTION__);
+  delete[] layout_bindings;
 }
 
 void RSoVScript::InitShader(uint32_t slot) {
@@ -357,7 +362,8 @@ void RSoVScript::InitDescriptorPool() {
   ALOGV("%s succeeded.", __FUNCTION__);
 }
 
-void RSoVScript::InitDescriptorSet(const RSoVAllocation *inputAllocation,
+void RSoVScript::InitDescriptorSet(uint32_t inLen,
+                                   const RSoVAllocation *inputAllocations[],
                                    RSoVAllocation *outputAllocation) {
   VkResult res;
 
@@ -373,16 +379,9 @@ void RSoVScript::InitDescriptorSet(const RSoVAllocation *inputAllocation,
   res = vkAllocateDescriptorSets(mDevice, &alloc_info, mDescSet.data());
   rsAssert(res == VK_SUCCESS);
 
-  const VkWriteDescriptorSet writes[] = {
-      {
-          .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
-          .dstSet = mDescSet[0],
-          .dstBinding = 2,
-          .dstArrayElement = 0,
-          .descriptorCount = 1,
-          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .pBufferInfo = inputAllocation->getBufferInfo(),
-      },
+  // TODO: support for set up the binding(s) of global variables
+  uint32_t nBindings = inLen + 1;  // input + output.
+  VkWriteDescriptorSet *writes = new VkWriteDescriptorSet[nBindings]{
       {
           .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
           .dstSet = mDescSet[0],
@@ -392,20 +391,19 @@ void RSoVScript::InitDescriptorSet(const RSoVAllocation *inputAllocation,
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
           .pBufferInfo = outputAllocation->getBufferInfo(),
       },
-#ifdef SUPPORT_GLOBAL_VARIABLES
-      {
-          .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
-          .dstSet = mDescSet[0],
-          .dstBinding = 0,
-          .dstArrayElement = 0,
-          .descriptorCount = 1,
-          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .pBufferInfo = somebuffer_info,
-      },
-#endif
   };
+  for (uint32_t i = 0; i < inLen; ++i) {
+    writes[i + 1].sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET;
+    writes[i + 1].dstSet = mDescSet[0];
+    writes[i + 1].dstBinding = 2 + i;
+    writes[i + 1].dstArrayElement = 0;
+    writes[i + 1].descriptorCount = 1;
+    writes[i + 1].descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER;
+    writes[i + 1].pBufferInfo = inputAllocations[i]->getBufferInfo();
+  }
 
-  vkUpdateDescriptorSets(mDevice, NELEM(writes), writes, 0, NULL);
+  vkUpdateDescriptorSets(mDevice, nBindings, writes, 0, NULL);
+  delete[] writes;
 
   ALOGV("%s succeeded.", __FUNCTION__);
 }
@@ -431,15 +429,16 @@ void RSoVScript::InitPipeline() {
   ALOGV("%s succeeded.", __FUNCTION__);
 }
 
-void RSoVScript::runForEach(uint32_t slot,
-                            const RSoVAllocation *inputAllocation,
+void RSoVScript::runForEach(uint32_t slot, uint32_t inLen,
+                            const RSoVAllocation *inputAllocations[],
                             RSoVAllocation *outputAllocation) {
   VkResult res;
+  const RSoVAllocation *inputAllocation = inputAllocations[0];
 
-  InitDescriptorAndPipelineLayouts();
+  InitDescriptorAndPipelineLayouts(inLen);
   InitShader(slot);
   InitDescriptorPool();
-  InitDescriptorSet(inputAllocation, outputAllocation);
+  InitDescriptorSet(inLen, inputAllocations, outputAllocation);
   // InitPipelineCache();
   InitPipeline();
 
@@ -470,7 +469,7 @@ void RSoVScript::runForEach(uint32_t slot,
 
   vkCmdBindDescriptorSets(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mPipelineLayout,
                           0, mDescSet.size(), mDescSet.data(), 0, nullptr);
-
+  // FIXME: can we assume all input allocations are of the same dimensions?
   const uint32_t width = inputAllocation->getWidth();
   const uint32_t height = rsMax(inputAllocation->getHeight(), 1U);
   const uint32_t depth = rsMax(inputAllocation->getDepth(), 1U);
