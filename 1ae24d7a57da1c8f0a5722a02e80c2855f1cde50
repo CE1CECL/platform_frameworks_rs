@@ -60,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "e39b8d7a_26190ea9",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "Didn\u0027t know I could use std::vector. Will do it that way instead.",
+      "parentUuid": "a3d9950f_afe499b0",
+      "range": {
+        "startLine": 153,
+        "startChar": 59,
+        "endLine": 153,
+        "endChar": 64
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e39b8d7a_52bdf415",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 1
@@ -106,6 +130,54 @@
     },
     {
       "key": {
+        "uuid": "e39b8d7a_6655d631",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "Didn\u0027t know I can use std::vector here in RS driver. Will use that instead.",
+      "parentUuid": "e39b8d7a_b2c38088",
+      "range": {
+        "startLine": 238,
+        "startChar": 10,
+        "endLine": 238,
+        "endChar": 38
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_2632ee30",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "This is already clang-formatted (w/o -style). Maybe we hit a corner case clang-format didn\u0027t handle?",
+      "parentUuid": "e39b8d7a_52bdf415",
+      "range": {
+        "startLine": 238,
+        "startChar": 0,
+        "endLine": 238,
+        "endChar": 6
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e39b8d7a_f2cd08b5",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 1
@@ -117,6 +189,24 @@
       "writtenOn": "2017-01-13T16:41:34Z",
       "side": 1,
       "message": "feel free to ignore global variables for now. otherwise, you have to be consistent on this everywhere.",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_8631da2a",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "Alright. Let me just kill the global variable buffer layout here.",
+      "parentUuid": "e39b8d7a_f2cd08b5",
       "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -146,6 +236,30 @@
     },
     {
       "key": {
+        "uuid": "e39b8d7a_e63f06f2",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "That\u0027s the same problem being whether we declare and set the buffer for global variables or not.",
+      "parentUuid": "e39b8d7a_129a8cb5",
+      "range": {
+        "startLine": 383,
+        "startChar": 28,
+        "endLine": 383,
+        "endChar": 32
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e39b8d7a_52941486",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 1
@@ -157,6 +271,24 @@
       "writtenOn": "2017-01-13T16:41:34Z",
       "side": 1,
       "message": "Yes, Java or C++ API verifies this. Safe to assume that here in the driver.",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_063deaf9",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 472,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "ok. Thanks for the confirmation.",
+      "parentUuid": "e39b8d7a_52941486",
       "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -186,6 +318,30 @@
     },
     {
       "key": {
+        "uuid": "e39b8d7a_662316d9",
+        "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/RSoVTestCore.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "ok",
+      "parentUuid": "a3d9950f_4f1e4ddc",
+      "range": {
+        "startLine": 59,
+        "startChar": 26,
+        "endLine": 59,
+        "endChar": 34
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3d9950f_2f21891b",
         "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/foreach_multi.rs",
         "patchSetId": 1
@@ -197,6 +353,24 @@
       "writtenOn": "2017-01-13T16:41:34Z",
       "side": 1,
       "message": "redundant blank line.",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_a60c1e64",
+        "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/foreach_multi.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-13T20:33:08Z",
+      "side": 1,
+      "message": "will fix that in next PS",
+      "parentUuid": "a3d9950f_2f21891b",
       "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
