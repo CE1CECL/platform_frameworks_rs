@@ -1,0 +1,9 @@
+Code-Review+2: Miao Wang <miaowang@google.com>
+Code-Review+2: Yang Ni <yangni@google.com>
+Verified+1: Jean-Luc Brouillet <jeanluc@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Jean-Luc Brouillet <jeanluc@google.com>
+Submitted-at: Sat, 14 Jan 2017 04:06:21 +0000
+Reviewed-on: https://android-review.googlesource.com/322113
+Project: platform/frameworks/rs
+Branch: refs/heads/master
