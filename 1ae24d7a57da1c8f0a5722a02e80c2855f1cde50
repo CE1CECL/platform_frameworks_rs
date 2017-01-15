@@ -178,6 +178,30 @@
     },
     {
       "key": {
+        "uuid": "e39b8d7a_679eb0f9",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-15T07:01:23Z",
+      "side": 1,
+      "message": "Fixed in next PS.",
+      "parentUuid": "e39b8d7a_6655d631",
+      "range": {
+        "startLine": 238,
+        "startChar": 10,
+        "endLine": 238,
+        "endChar": 38
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e39b8d7a_f2cd08b5",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 1
@@ -207,6 +231,24 @@
       "side": 1,
       "message": "Alright. Let me just kill the global variable buffer layout here.",
       "parentUuid": "e39b8d7a_f2cd08b5",
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_274bc898",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-15T07:01:23Z",
+      "side": 1,
+      "message": "Have removed this in next PS.",
+      "parentUuid": "e39b8d7a_8631da2a",
       "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -248,6 +290,30 @@
       "side": 1,
       "message": "That\u0027s the same problem being whether we declare and set the buffer for global variables or not.",
       "parentUuid": "e39b8d7a_129a8cb5",
+      "range": {
+        "startLine": 383,
+        "startChar": 28,
+        "endLine": 383,
+        "endChar": 32
+      },
+      "revId": "1ae24d7a57da1c8f0a5722a02e80c2855f1cde50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_67fa3001",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-15T07:01:23Z",
+      "side": 1,
+      "message": "Changed to std::vector in next PS, so we no longer needs this variable.",
+      "parentUuid": "e39b8d7a_e63f06f2",
       "range": {
         "startLine": 383,
         "startChar": 28,
