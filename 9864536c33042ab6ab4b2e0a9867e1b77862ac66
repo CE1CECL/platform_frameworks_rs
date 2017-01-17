@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e39b8d7a_27d9f763",
+        "filename": "build_rs.py",
+        "patchSetId": 3
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2017-01-17T19:48:04Z",
+      "side": 1,
+      "message": "I\u0027m pretty sure I had to do something about this for Clang. I don\u0027t see a problem with shipping the shared lib, but if you prefer static you should go look at the clang build.",
+      "revId": "9864536c33042ab6ab4b2e0a9867e1b77862ac66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
