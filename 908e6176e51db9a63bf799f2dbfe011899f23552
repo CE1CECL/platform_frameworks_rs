@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e39b8d7a_def1e2e7",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-17T16:30:12Z",
+      "side": 1,
+      "message": "nit: layout_bindings.data()",
+      "range": {
+        "startLine": 259,
+        "startChar": 19,
+        "endLine": 259,
+        "endChar": 39
+      },
+      "revId": "908e6176e51db9a63bf799f2dbfe011899f23552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_fefea6b6",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-17T16:30:12Z",
+      "side": 1,
+      "message": "nit: writes.data()",
+      "range": {
+        "startLine": 394,
+        "startChar": 49,
+        "endLine": 394,
+        "endChar": 59
+      },
+      "revId": "908e6176e51db9a63bf799f2dbfe011899f23552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e39b8d7a_3ee82ef6",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 425,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-17T16:30:12Z",
+      "side": 1,
+      "message": "It is a bit confusing to define to inputAllocation as inputAllocations[0].\n\nThe only reference to inputAllocation is when we set the dispatch size in line 461.\n\nIt is probably better to directly use inputAllocations[0] there or name inputAllocation properly as inputAllocation0 or firstInputAllocation, and define it close to the uses.",
+      "range": {
+        "startLine": 425,
+        "startChar": 0,
+        "endLine": 425,
+        "endChar": 62
+      },
+      "revId": "908e6176e51db9a63bf799f2dbfe011899f23552",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
