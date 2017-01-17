@@ -22,6 +22,30 @@
       "revId": "d051d08a0100fe0a801ce2496b72cf6d97a76903",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a39fd578_89dcc155",
+        "filename": "rsov/compiler/KernelSignature.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-17T22:59:40Z",
+      "side": 1,
+      "message": "If you meant x, y, and z, these are handled by line 74. CK is calculated earlier by some code from Kubak and it was apparently handling such cases. Also the testcase contain a special argument x.",
+      "parentUuid": "43aa999c_26eb9c2e",
+      "range": {
+        "startLine": 72,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 45
+      },
+      "revId": "d051d08a0100fe0a801ce2496b72cf6d97a76903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }

@@ -22,6 +22,30 @@
       "revId": "de68c6b118f9dbd15e5752efe1e39ca3389d6723",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43aa999c_71fba051",
+        "filename": "rsov/compiler/tests/errors/unsupported_type.ll",
+        "patchSetId": 6
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-17T22:59:40Z",
+      "side": 0,
+      "message": "The code path is changed so that it errors out as soon as seeing an invalid return type. The original code path returns after generating both the return type and the input allocation.",
+      "parentUuid": "036b4132_9d9773d8",
+      "range": {
+        "startLine": 8,
+        "startChar": 1,
+        "endLine": 8,
+        "endChar": 64
+      },
+      "revId": "de68c6b118f9dbd15e5752efe1e39ca3389d6723",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
