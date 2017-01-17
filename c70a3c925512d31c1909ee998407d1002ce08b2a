@@ -60,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "a39fd578_e9ffcd86",
+        "filename": "rsov/compiler/tests/rs_allocation/access_same.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-17T23:02:22Z",
+      "side": 0,
+      "message": "Those Ops are tested in another dedicated test case.",
+      "parentUuid": "434619f3_dd7cebd6",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 57
+      },
+      "revId": "c70a3c925512d31c1909ee998407d1002ce08b2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7b632e5_57f943a3",
         "filename": "rsov/compiler/tests/rs_allocation/multi_read.ll",
         "patchSetId": 1
