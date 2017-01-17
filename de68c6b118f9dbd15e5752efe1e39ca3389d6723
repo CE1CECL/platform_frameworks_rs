@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "036b4132_9d9773d8",
+        "filename": "rsov/compiler/tests/errors/unsupported_type.ll",
+        "patchSetId": 6
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-17T22:24:22Z",
+      "side": 0,
+      "message": "What changed so that we only have a single message?",
+      "range": {
+        "startLine": 8,
+        "startChar": 1,
+        "endLine": 8,
+        "endChar": 64
+      },
+      "revId": "de68c6b118f9dbd15e5752efe1e39ca3389d6723",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

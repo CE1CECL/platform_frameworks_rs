@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43aa999c_26eb9c2e",
+        "filename": "rsov/compiler/KernelSignature.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-17T22:24:22Z",
+      "side": 1,
+      "message": "What happens if we actually do have special arguments?  Will we fail compilation and punt back to CPU?",
+      "range": {
+        "startLine": 72,
+        "startChar": 0,
+        "endLine": 73,
+        "endChar": 45
+      },
+      "revId": "d051d08a0100fe0a801ce2496b72cf6d97a76903",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
