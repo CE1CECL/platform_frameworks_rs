@@ -46,6 +46,30 @@
       "revId": "40bca772a4d2d74569ca556a7007695a1369fd12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a35c3506_078c80d2",
+        "filename": "cpp/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-18T19:44:40Z",
+      "side": 1,
+      "message": "What would such cleanup look like, roughly?",
+      "parentUuid": "a35c3506_e7e30ca7",
+      "range": {
+        "startLine": 44,
+        "startChar": 45,
+        "endLine": 44,
+        "endChar": 61
+      },
+      "revId": "40bca772a4d2d74569ca556a7007695a1369fd12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
