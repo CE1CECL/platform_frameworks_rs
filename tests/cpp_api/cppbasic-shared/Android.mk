@@ -17,7 +17,7 @@ intermediates := $(call intermediates-dir-for,STATIC_LIBRARIES,libRS,TARGET,)
 
 LOCAL_CFLAGS := -std=c++11 -Werror
 
-LOCAL_C_INCLUDES += frameworks/rs/cpp
+#LOCAL_C_INCLUDES += frameworks/rs/cpp
 LOCAL_C_INCLUDES += frameworks/rs
 LOCAL_C_INCLUDES += $(intermediates)
 
