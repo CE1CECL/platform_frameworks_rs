@@ -22,6 +22,30 @@
       "revId": "40bca772a4d2d74569ca556a7007695a1369fd12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a35c3506_e7e30ca7",
+        "filename": "cpp/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-18T19:37:29Z",
+      "side": 1,
+      "message": "Indirect dependency:\n\nUsers of libRScpp will use rs/cpp/RenderScript.h, \nwhich includes rs/cpp/rsCppStructs.h,\nwhich includes rs/rsDefines.h.\n\nHence, we need both a path to rs/cpp and rs.\n\nThat should probably be cleaned up in another CL.",
+      "parentUuid": "a35c3506_cc638fc0",
+      "range": {
+        "startLine": 44,
+        "startChar": 45,
+        "endLine": 44,
+        "endChar": 61
+      },
+      "revId": "40bca772a4d2d74569ca556a7007695a1369fd12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
