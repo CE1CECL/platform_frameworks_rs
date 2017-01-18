@@ -1,0 +1,135 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_a74de4d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-18T22:10:15Z",
+      "side": 1,
+      "message": "Did you run these tests after change?",
+      "revId": "f48e68ad555de5cede40485517573258af66e9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_c7a46090",
+        "filename": "tests/cpp_api/cppallocation/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-18T22:10:15Z",
+      "side": 1,
+      "message": "Shall we update this?",
+      "revId": "f48e68ad555de5cede40485517573258af66e9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_67ddacf3",
+        "filename": "tests/cpp_api/cppallocation/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-18T22:10:15Z",
+      "side": 1,
+      "message": "unnecessary?",
+      "range": {
+        "startLine": 16,
+        "startChar": 23,
+        "endLine": 16,
+        "endChar": 27
+      },
+      "revId": "f48e68ad555de5cede40485517573258af66e9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_47f0706f",
+        "filename": "tests/cpp_api/cppbasic/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-18T22:10:15Z",
+      "side": 1,
+      "message": "update?",
+      "revId": "f48e68ad555de5cede40485517573258af66e9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_67eb6c83",
+        "filename": "tests/cpp_api/cppbasic/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-18T22:10:15Z",
+      "side": 1,
+      "message": "unnecessary?",
+      "range": {
+        "startLine": 16,
+        "startChar": 23,
+        "endLine": 16,
+        "endChar": 27
+      },
+      "revId": "f48e68ad555de5cede40485517573258af66e9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_07ea787b",
+        "filename": "tests/lldb/cpp/common.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-18T22:10:15Z",
+      "side": 1,
+      "message": "unnecessary?",
+      "revId": "f48e68ad555de5cede40485517573258af66e9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_2789f40b",
+        "filename": "tests/lldb/jni/common.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-18T22:10:15Z",
+      "side": 1,
+      "message": "libdl is probably unnecessary.\n\nnit: We use -llog in some places, and liblog in others. Worth making it consistent.",
+      "revId": "f48e68ad555de5cede40485517573258af66e9fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
