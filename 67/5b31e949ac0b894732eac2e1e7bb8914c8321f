@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Jean-Luc Brouillet <jeanluc@google.com>
+Code-Review+2: David Gross <dgross@google.com>
+Submitted-by: Jean-Luc Brouillet <jeanluc@google.com>
+Submitted-at: Thu, 19 Jan 2017 23:06:27 +0000
+Reviewed-on: https://android-review.googlesource.com/322609
+Project: platform/frameworks/rs
+Branch: refs/heads/master
