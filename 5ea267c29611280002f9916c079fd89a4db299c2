@@ -228,6 +228,29 @@
       "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_c5f0b171",
+        "filename": "support/rs_support/Android.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-01-20T21:09:27Z",
+      "side": 0,
+      "message": "Why is this removed? (and other places?)\nWhen LOCAL_SDK_VERSION is set, the build system will use NDK to build these libraries, which will use C++98 as default.\n\nI guess we should keep this option for all binaries with LOCAL_SDK_VERSION set in there Android.mk.",
+      "range": {
+        "startLine": 4,
+        "startChar": 50,
+        "endLine": 4,
+        "endChar": 61
+      },
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
