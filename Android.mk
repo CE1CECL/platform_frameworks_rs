@@ -22,7 +22,7 @@ rs-prebuilts-full: \
     host_cross_bcc_compat
 endif
 
-rs_base_CFLAGS := -Werror -Wall -Wextra -Wno-unused-parameter -Wno-unused-variable -fno-exceptions -std=c++11
+rs_base_CFLAGS := -Werror -Wall -Wextra -Wno-unused-parameter -Wno-unused-variable
 
 ifneq ($(OVERRIDE_RS_DRIVER),)
   rs_base_CFLAGS += -DOVERRIDE_RS_DRIVER=$(OVERRIDE_RS_DRIVER)
@@ -39,7 +39,6 @@ endif
 include $(CLEAR_VARS)
 LOCAL_CLANG := true
 LOCAL_MODULE := libRSDriver
-LOCAL_MODULE_TARGET_ARCH_WARN := arm mips mips64 x86 x86_64 arm64
 
 LOCAL_SRC_FILES:= \
 	driver/rsdAllocation.cpp \
@@ -71,12 +70,7 @@ LOCAL_SHARED_LIBRARIES += libbcinfo
 
 LOCAL_C_INCLUDES += frameworks/compile/libbcc/include
 
-LOCAL_CXX_STL := libc++
-
 LOCAL_CFLAGS += $(rs_base_CFLAGS)
-LOCAL_CPPFLAGS += -fno-exceptions
-
-LOCAL_MODULE_TAGS := optional
 
 include $(BUILD_SHARED_LIBRARY)
 
@@ -88,7 +82,6 @@ LOCAL_MODULE := rsg-generator
 # These symbols are normally defined by BUILD_XXX, but we need to define them
 # here so that local-intermediates-dir works.
 
-LOCAL_IS_HOST_MODULE := true
 LOCAL_MODULE_CLASS := EXECUTABLES
 intermediates := $(local-intermediates-dir)
 
@@ -101,13 +94,11 @@ LOCAL_SANITIZE := never
 
 include $(BUILD_HOST_EXECUTABLE)
 
-# TODO: This should go into build/core/config.mk
 RSG_GENERATOR:=$(LOCAL_BUILT_MODULE)
 
 include $(CLEAR_VARS)
 LOCAL_CLANG := true
 LOCAL_MODULE := libRS_internal
-LOCAL_MODULE_TARGET_ARCH_WARN := arm mips mips64 x86 x86_64 arm64
 
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 generated_sources:= $(local-generated-sources-dir)
@@ -191,23 +182,13 @@ LOCAL_SHARED_LIBRARIES += libft2 libpng
 
 LOCAL_SHARED_LIBRARIES += libbcinfo
 
-LOCAL_C_INCLUDES += external/freetype/include
-LOCAL_C_INCLUDES += frameworks/compile/libbcc/include
-
-LOCAL_CXX_STL := libc++
-
 LOCAL_CFLAGS += $(rs_base_CFLAGS)
-
-LOCAL_CPPFLAGS += -fno-exceptions
-
-LOCAL_MODULE_TAGS := optional
 
 include $(BUILD_SHARED_LIBRARY)
 
 include $(CLEAR_VARS)
 LOCAL_CLANG := true
 LOCAL_MODULE := libRS
-LOCAL_MODULE_TARGET_ARCH_WARN := arm mips mips64 x86 x86_64 arm64
 
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 generated_sources:= $(local-generated-sources-dir)
@@ -260,11 +241,7 @@ LOCAL_SHARED_LIBRARIES += liblog
 
 LOCAL_CFLAGS += $(rs_base_CFLAGS)
 
-LOCAL_CPPFLAGS += -fno-exceptions
-
 LOCAL_LDFLAGS += -Wl,--version-script,${LOCAL_PATH}/libRS.map
-
-LOCAL_MODULE_TAGS := optional
 
 # These runtime modules, including libcompiler_rt.so, are required for
 # RenderScript.
@@ -286,9 +263,7 @@ include $(BUILD_SHARED_LIBRARY)
 # Now build a host version for serialization
 include $(CLEAR_VARS)
 LOCAL_MODULE:= libRS
-LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := STATIC_LIBRARIES
-LOCAL_IS_HOST_MODULE := true
 
 intermediates := $(call local-generated-sources-dir)
 
@@ -325,7 +300,6 @@ LOCAL_GENERATED_SOURCES += $(GEN)
 LOCAL_CFLAGS += $(rs_base_CFLAGS)
 LOCAL_CFLAGS += -DANDROID_RS_SERIALIZE
 LOCAL_CFLAGS += -fPIC
-LOCAL_CPPFLAGS += -fno-exceptions
 
 LOCAL_SRC_FILES:= \
 	rsAllocation.cpp \

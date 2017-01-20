@@ -14,11 +14,11 @@ LOCAL_C_INCLUDES += \
 	frameworks/rs/cpp \
 	frameworks/rs/driver
 
-LOCAL_CFLAGS += -Wno-unused-parameter -Werror
-LOCAL_CFLAGS += -DRS_COMPATIBILITY_LIB -std=c++11
+LOCAL_CFLAGS += -Werror -Wall -Wextra \
+		-Wno-unused-parameter \
+		-DRS_COMPATIBILITY_LIB
 
 LOCAL_MODULE:= libRSSupportIO
-LOCAL_MODULE_TAGS := optional
 
 LOCAL_LDLIBS += -landroid
 LOCAL_LDFLAGS += -ldl -Wl,--exclude-libs,libc++_static.a
@@ -44,10 +44,9 @@ LOCAL_C_INCLUDES += \
 	frameworks/rs \
 	frameworks/rs/cpp
 
-LOCAL_CFLAGS += -Wno-unused-parameter -Werror -std=c++11
+LOCAL_CFLAGS += -Werror -Wall -Wextra -Wno-unused-parameter
 
 LOCAL_MODULE:= librsjni
-LOCAL_MODULE_TAGS := optional
 LOCAL_REQUIRED_MODULES := libRSSupport
 
 LOCAL_LDFLAGS += -ldl -llog -Wl,--exclude-libs,libc++_static.a
