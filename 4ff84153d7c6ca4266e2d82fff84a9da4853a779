@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_b7596e6e",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T19:03:20Z",
+      "side": 1,
+      "message": "Shall we just use one PassManager?",
+      "revId": "4ff84153d7c6ca4266e2d82fff84a9da4853a779",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_37a69efd",
+        "filename": "rsov/compiler/RemoveNonkernelsPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T19:03:20Z",
+      "side": 1,
+      "message": "after inlining, we don\u0027t expect any use of non-kernel functions (and even kernel functions), do we?\nif so, why bother doing this replacement?",
+      "revId": "4ff84153d7c6ca4266e2d82fff84a9da4853a779",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
