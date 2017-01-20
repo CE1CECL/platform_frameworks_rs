@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_0578098f",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 6
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T21:27:54Z",
+      "side": 1,
+      "message": "Typo",
+      "range": {
+        "startLine": 312,
+        "startChar": 40,
+        "endLine": 312,
+        "endChar": 45
+      },
+      "revId": "df55e5f7279573bcbff219a5afa0f08a3fe8eea3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_45c3a18a",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 6
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T21:27:54Z",
+      "side": 1,
+      "message": "Thanks :-)\nFor bonus points, assert (statically?) that sizeof(f)\u003d\u003dsizeof(result).",
+      "range": {
+        "startLine": 313,
+        "startChar": 4,
+        "endLine": 313,
+        "endChar": 35
+      },
+      "revId": "df55e5f7279573bcbff219a5afa0f08a3fe8eea3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
