@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_5e500e17",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:25:42Z",
+      "side": 1,
+      "message": "I mention it there because it\u0027s removed for some makefiles but not others.",
+      "parentUuid": "284ae270_a8810c26",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_e36965d1",
         "filename": "/COMMIT_MSG",
         "patchSetId": 7
@@ -30,6 +48,30 @@
       "writtenOn": "2017-01-20T22:54:28Z",
       "side": 1,
       "message": "This is confusing, because the current CL changes the makefiles, and mentions that it does so (17..21, maybe 10..16 also).  What makefile changes does this CL make, and what future makefile changes is this CL preparing for?",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 38
+      },
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_be6ee2d6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:25:42Z",
+      "side": 1,
+      "message": "Merge problems due to editing this online \u0026 in my client.  Fixed.",
+      "parentUuid": "284ae270_e36965d1",
       "range": {
         "startLine": 29,
         "startChar": 0,
@@ -76,6 +118,30 @@
       "writtenOn": "2017-01-20T23:22:15Z",
       "side": 1,
       "message": "gnu++14 is the default actually (build/soong/cc/config/global.go - search for CppStdVersion). You can probably remove this, unless you are also using the base_CFLAGS to drive tests (that use NDK/LOCAL_SDK_VERSION).",
+      "parentUuid": "284ae270_e887043a",
+      "range": {
+        "startLine": 27,
+        "startChar": 11,
+        "endLine": 27,
+        "endChar": 12
+      },
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_5e7ece80",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:25:42Z",
+      "side": 1,
+      "message": "Fixed the nit.  I decided to not change that flag in this CL.",
       "parentUuid": "284ae270_e887043a",
       "range": {
         "startLine": 27,
@@ -192,6 +258,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_deb75e37",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:25:42Z",
+      "side": 1,
+      "message": "See http://stackoverflow.com/questions/4328342/float-bits-and-strict-aliasing",
+      "parentUuid": "284ae270_439f194f",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_e3e285b5",
         "filename": "rs_hal.h",
         "patchSetId": 7
@@ -209,6 +293,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_9e0fa617",
+        "filename": "rs_hal.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:25:42Z",
+      "side": 1,
+      "message": "No, _RS_OBJECT_DECL is still there.  Fixed the comment.",
+      "parentUuid": "284ae270_e3e285b5",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_83a87162",
         "filename": "rs_hal.h",
         "patchSetId": 7
@@ -220,6 +322,24 @@
       "writtenOn": "2017-01-20T22:36:19Z",
       "side": 1,
       "message": "Where is RS_BASE_NULL_OBJ used?",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_5ef12ee6",
+        "filename": "rs_hal.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:25:42Z",
+      "side": 1,
+      "message": "It\u0027s not currently used.",
+      "parentUuid": "284ae270_83a87162",
       "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
