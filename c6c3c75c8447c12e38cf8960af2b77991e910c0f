@@ -2,6 +2,52 @@
   "comments": [
     {
       "key": {
+        "uuid": "284ae270_3190eedc",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 1,
+      "message": "It\u0027s confusing somewhere the leading _ is missing in this macro, while it exists here.",
+      "range": {
+        "startLine": 40,
+        "startChar": 30,
+        "endLine": 40,
+        "endChar": 42
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_51412a67",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 301,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 1,
+      "message": "0xff800000U",
+      "range": {
+        "startLine": 301,
+        "startChar": 36,
+        "endLine": 301,
+        "endChar": 46
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_8e5e6353",
         "filename": "driver/runtime/rs_cl.c",
         "patchSetId": 2
@@ -48,6 +94,23 @@
     },
     {
       "key": {
+        "uuid": "284ae270_11b3b24e",
+        "filename": "rs_hal.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 1,
+      "message": "note there is no leading _ here, while previous .c files reference the variant with a leading _.",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_6e44477a",
         "filename": "script_api/include/rs_object_types.rsh",
         "patchSetId": 2
@@ -65,6 +128,64 @@
         "endLine": 37,
         "endChar": 24
       },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_b1c17e85",
+        "filename": "script_api/include/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 1,
+      "message": "they are used in driver/runtime/*.c files.\nHowever, there is a slightly different version of this defined. keep only one.",
+      "parentUuid": "284ae270_6e44477a",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 24
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_d1951a84",
+        "filename": "script_api/rs_object_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 1,
+      "message": "Another definition of these. Are you sure one is not enough?",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_b16dfeac",
+        "filename": "tests/cpp_api/cppf16/compute.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 1,
+      "message": "logcat instead of printf?",
       "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false

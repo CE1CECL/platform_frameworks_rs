@@ -22,6 +22,110 @@
       "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_b1c3be1b",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 0,
+      "message": "Same question?\nWe should keep -fno-exception",
+      "parentUuid": "284ae270_ae323f2c",
+      "range": {
+        "startLine": 25,
+        "startChar": 83,
+        "endLine": 25,
+        "endChar": 98
+      },
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_711306d5",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 0,
+      "message": "Is this removal because libc++ is the default STL library?",
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_71f2e625",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 0,
+      "message": "it seems you removed the function neginf(). Intended?",
+      "range": {
+        "startLine": 308,
+        "startChar": 19,
+        "endLine": 308,
+        "endChar": 25
+      },
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_f16b7657",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 0,
+      "message": "Why removing this?",
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_d1707a48",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T18:26:29Z",
+      "side": 0,
+      "message": "Please don\u0027t remove this.",
+      "range": {
+        "startLine": 50,
+        "startChar": 37,
+        "endLine": 50,
+        "endChar": 53
+      },
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
