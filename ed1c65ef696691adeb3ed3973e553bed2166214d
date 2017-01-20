@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "284ae270_3227c91b",
+        "filename": "rsov/compiler/RemoveNonkernelsPass.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-20T20:48:38Z",
+      "side": 1,
+      "message": "The iterator gets invalidated as we remove functions in the loop below.",
+      "parentUuid": "284ae270_af547637",
+      "range": {
+        "startLine": 65,
+        "startChar": 19,
+        "endLine": 65,
+        "endChar": 29
+      },
+      "revId": "ed1c65ef696691adeb3ed3973e553bed2166214d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_6f58be37",
         "filename": "rsov/compiler/RemoveNonkernelsPass.cpp",
         "patchSetId": 7
