@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_5df13bad",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T20:30:40Z",
+      "side": 1,
+      "message": "that",
+      "range": {
+        "startLine": 12,
+        "startChar": 18,
+        "endLine": 12,
+        "endChar": 21
+      },
+      "revId": "01e7dce5a685f7251a35ba543eca812a62140f32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_bdd70ffa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T20:30:40Z",
+      "side": 1,
+      "message": "what is $call?\nyou mean include $(BUILD_HOST_*)?",
+      "range": {
+        "startLine": 17,
+        "startChar": 53,
+        "endLine": 17,
+        "endChar": 59
+      },
+      "revId": "01e7dce5a685f7251a35ba543eca812a62140f32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_9da573a5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T20:30:40Z",
+      "side": 1,
+      "message": "actually, -ldl is needed only if the code uses dlopen() or similar dl routines.",
+      "revId": "01e7dce5a685f7251a35ba543eca812a62140f32",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
