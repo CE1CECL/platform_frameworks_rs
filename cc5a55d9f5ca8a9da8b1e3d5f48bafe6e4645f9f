@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_a8810c26",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T22:36:19Z",
+      "side": 1,
+      "message": "If you end up not removing it, don\u0027t mention it in the commit message here.",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_e887043a",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T22:36:19Z",
+      "side": 1,
+      "message": "Isn\u0027t C++11 the default in the platform build?\nnit: trailing space",
+      "range": {
+        "startLine": 27,
+        "startChar": 11,
+        "endLine": 27,
+        "endChar": 12
+      },
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_c389c90c",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T22:36:19Z",
+      "side": 1,
+      "message": "nit: this is fine, but you can try using a union as well.",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_e3e285b5",
+        "filename": "rs_hal.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T22:36:19Z",
+      "side": 1,
+      "message": "It seems you removed that definition form the .spec file.",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_83a87162",
+        "filename": "rs_hal.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T22:36:19Z",
+      "side": 1,
+      "message": "Where is RS_BASE_NULL_OBJ used?",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
