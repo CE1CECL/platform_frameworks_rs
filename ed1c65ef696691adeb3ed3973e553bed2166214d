@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_af547637",
+        "filename": "rsov/compiler/RemoveNonkernelsPass.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T20:36:03Z",
+      "side": 1,
+      "message": "why not using M.functions() directly here?",
+      "range": {
+        "startLine": 65,
+        "startChar": 19,
+        "endLine": 65,
+        "endChar": 29
+      },
+      "revId": "ed1c65ef696691adeb3ed3973e553bed2166214d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_6f58be37",
+        "filename": "rsov/compiler/RemoveNonkernelsPass.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T20:36:03Z",
+      "side": 1,
+      "message": "nit: You may well just spell out StringRef here.",
+      "range": {
+        "startLine": 69,
+        "startChar": 6,
+        "endLine": 69,
+        "endChar": 16
+      },
+      "revId": "ed1c65ef696691adeb3ed3973e553bed2166214d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
