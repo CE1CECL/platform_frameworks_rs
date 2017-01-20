@@ -182,6 +182,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_3cd44529",
+        "filename": "script_api/include/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T18:45:07Z",
+      "side": 1,
+      "message": "I agree. This is adding to your expected API surface. Future users could depend on this definition for doing things, and it really is neither type-safe nor is it generally useful for developers. If you want this define available for constructing the bc runtime libraries, perhaps there should be another header that you explicitly include for it (i.e. rs_internal.rsh).",
+      "parentUuid": "284ae270_dc541139",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_d1951a84",
         "filename": "script_api/rs_object_types.spec",
         "patchSetId": 2
@@ -193,6 +211,24 @@
       "writtenOn": "2017-01-20T18:26:29Z",
       "side": 1,
       "message": "Another definition of these. Are you sure one is not enough?",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_3c79e56c",
+        "filename": "script_api/rs_object_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T18:45:07Z",
+      "side": 1,
+      "message": "This is the spec file that makes the .rsh we were just talking about in the prior file.",
+      "parentUuid": "284ae270_d1951a84",
       "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -233,6 +269,24 @@
         "endLine": 29,
         "endChar": 47
       },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_5c27011a",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T18:45:07Z",
+      "side": 1,
+      "message": "Please remove this comment. You need to include this line because you are using the NDK (because of LOCAL_SDK_VERSION), and that implies the default of C++98, not C++11/14 like the platform build.",
+      "parentUuid": "284ae270_ae27dfe3",
       "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false

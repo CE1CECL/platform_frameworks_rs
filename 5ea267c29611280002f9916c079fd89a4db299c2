@@ -49,6 +49,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_fcdc6dc8",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T18:45:07Z",
+      "side": 0,
+      "message": "-fno-exceptions is on by default for platform code.",
+      "parentUuid": "284ae270_b1c3be1b",
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_711306d5",
         "filename": "Android.mk",
         "patchSetId": 2
@@ -60,6 +78,24 @@
       "writtenOn": "2017-01-20T18:26:29Z",
       "side": 0,
       "message": "Is this removal because libc++ is the default STL library?",
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_5c7a61d3",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T18:45:07Z",
+      "side": 0,
+      "message": "libc++ is indeed the default.",
+      "parentUuid": "284ae270_711306d5",
       "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -100,6 +136,24 @@
       "writtenOn": "2017-01-20T18:26:29Z",
       "side": 0,
       "message": "Why removing this?",
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_bcc15585",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T18:45:07Z",
+      "side": 0,
+      "message": "This is unnecessary so long as you are using one of the traditional BUILD_HOST_* commands in your makefile.",
+      "parentUuid": "284ae270_f16b7657",
       "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
