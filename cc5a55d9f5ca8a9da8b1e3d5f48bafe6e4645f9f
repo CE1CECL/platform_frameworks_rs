@@ -172,6 +172,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_5e0b6ed9",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:33:05Z",
+      "side": 1,
+      "message": "If I don\u0027t have them, I get an error.",
+      "parentUuid": "284ae270_fe8d7a8a",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_be870269",
         "filename": "Android.mk",
         "patchSetId": 7
@@ -183,6 +201,60 @@
       "writtenOn": "2017-01-20T23:22:15Z",
       "side": 1,
       "message": "Same question about this one still being necessary.",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_f98fd410",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:33:05Z",
+      "side": 1,
+      "message": "As discussed, left for now to avoid problems with the build system.",
+      "parentUuid": "284ae270_be870269",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_5977083d",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:33:05Z",
+      "side": 1,
+      "message": "As discussed, left for now to avoid problems with the build system.",
+      "parentUuid": "284ae270_be870269",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_fee33ae9",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:33:05Z",
+      "side": 1,
+      "message": "See above.",
+      "parentUuid": "284ae270_be870269",
       "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -206,6 +278,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_b9895c0d",
+        "filename": "cpp/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:33:05Z",
+      "side": 1,
+      "message": "As discussed, we can do that cleanup another time.",
+      "parentUuid": "284ae270_1ea616fd",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_5eda4e58",
         "filename": "cpu_ref/Android.mk",
         "patchSetId": 7
@@ -217,6 +307,24 @@
       "writtenOn": "2017-01-20T23:22:15Z",
       "side": 1,
       "message": "Is -std\u003dc++11 needed for this project?",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_998ea012",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T23:33:05Z",
+      "side": 1,
+      "message": "As discussed, we can do that cleanup another time.",
+      "parentUuid": "284ae270_5eda4e58",
       "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
