@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "284ae270_824192a3",
+        "filename": "driver/runtime/rs_allocation.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 1,
+      "message": "I changed one of the names to be more obvious.  The problem is that RS_BASE_OBJ and _RS_OBJECT_DECL are the same.  They should be unified in another CL.",
+      "parentUuid": "284ae270_3190eedc",
+      "range": {
+        "startLine": 40,
+        "startChar": 30,
+        "endLine": 40,
+        "endChar": 42
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_51412a67",
         "filename": "driver/runtime/rs_cl.c",
         "patchSetId": 2
@@ -94,6 +118,30 @@
     },
     {
       "key": {
+        "uuid": "284ae270_e295e683",
+        "filename": "driver/runtime/rs_element.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 1,
+      "message": "Changed the comment.  For another CL.",
+      "parentUuid": "284ae270_0e34b31b",
+      "range": {
+        "startLine": 26,
+        "startChar": 11,
+        "endLine": 26,
+        "endChar": 24
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_11b3b24e",
         "filename": "rs_hal.h",
         "patchSetId": 2
@@ -105,6 +153,24 @@
       "writtenOn": "2017-01-20T18:26:29Z",
       "side": 1,
       "message": "note there is no leading _ here, while previous .c files reference the variant with a leading _.",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_42a6fafd",
+        "filename": "rs_hal.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 1,
+      "message": "That\u0027s because there are two definitions.  I changed the name to make it less confusing.",
+      "parentUuid": "284ae270_11b3b24e",
       "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -200,6 +266,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_dd5acb91",
+        "filename": "script_api/include/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "284ae270_3cd44529",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_d1951a84",
         "filename": "script_api/rs_object_types.spec",
         "patchSetId": 2
@@ -235,6 +319,24 @@
     },
     {
       "key": {
+        "uuid": "284ae270_bd5f0f81",
+        "filename": "script_api/rs_object_types.spec",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "284ae270_3c79e56c",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_b16dfeac",
         "filename": "tests/cpp_api/cppf16/compute.cpp",
         "patchSetId": 2
@@ -246,6 +348,24 @@
       "writtenOn": "2017-01-20T18:26:29Z",
       "side": 1,
       "message": "logcat instead of printf?",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_fd3ea72a",
+        "filename": "tests/cpp_api/cppf16/compute.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 1,
+      "message": "I\u0027m just following the convention found in all the cpp tests.",
+      "parentUuid": "284ae270_b16dfeac",
       "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -287,6 +407,24 @@
       "side": 1,
       "message": "Please remove this comment. You need to include this line because you are using the NDK (because of LOCAL_SDK_VERSION), and that implies the default of C++98, not C++11/14 like the platform build.",
       "parentUuid": "284ae270_ae27dfe3",
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_3dfb1fc7",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 1,
+      "message": "That was not meant to be there. Done.",
+      "parentUuid": "284ae270_5c27011a",
       "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false

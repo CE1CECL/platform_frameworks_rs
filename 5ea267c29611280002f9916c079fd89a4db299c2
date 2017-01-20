@@ -125,6 +125,30 @@
     },
     {
       "key": {
+        "uuid": "284ae270_023fe228",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 0,
+      "message": "Yes, it was unused and triggered a warning.",
+      "parentUuid": "284ae270_71f2e625",
+      "range": {
+        "startLine": 308,
+        "startChar": 19,
+        "endLine": 308,
+        "endChar": 25
+      },
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_f16b7657",
         "filename": "rsov/compiler/Android.mk",
         "patchSetId": 2
@@ -171,6 +195,30 @@
       "writtenOn": "2017-01-20T18:26:29Z",
       "side": 0,
       "message": "Please don\u0027t remove this.",
+      "range": {
+        "startLine": 50,
+        "startChar": 37,
+        "endLine": 50,
+        "endChar": 53
+      },
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_826f52a1",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-20T21:04:00Z",
+      "side": 0,
+      "message": "It\u0027s the default now.",
+      "parentUuid": "284ae270_d1707a48",
       "range": {
         "startLine": 50,
         "startChar": 37,
