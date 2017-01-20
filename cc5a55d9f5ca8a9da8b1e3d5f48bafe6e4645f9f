@@ -19,6 +19,29 @@
     },
     {
       "key": {
+        "uuid": "284ae270_e36965d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T22:54:28Z",
+      "side": 1,
+      "message": "This is confusing, because the current CL changes the makefiles, and mentions that it does so (17..21, maybe 10..16 also).  What makefile changes does this CL make, and what future makefile changes is this CL preparing for?",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 38
+      },
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_e887043a",
         "filename": "Android.mk",
         "patchSetId": 7
@@ -53,6 +76,24 @@
       "writtenOn": "2017-01-20T22:36:19Z",
       "side": 1,
       "message": "nit: this is fine, but you can try using a union as well.",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_439f194f",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 313,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T22:54:28Z",
+      "side": 1,
+      "message": "Using a union is not standard compliant.",
+      "parentUuid": "284ae270_c389c90c",
       "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
