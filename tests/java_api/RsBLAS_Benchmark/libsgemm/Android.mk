@@ -20,7 +20,7 @@ include $(CLEAR_VARS)
 LOCAL_CLANG := true
 
 LOCAL_MODULE := libgemmdata
-LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_TAGS := tests
 LOCAL_SRC_FILES := test_data.cpp
 LOCAL_SDK_VERSION := 14
 
