@@ -28,6 +28,7 @@ include:
  {\
    const int* const p;\
  } __attribute__((packed, aligned(4)))
+ #define _RS_NULL_OBJ {0}
  #else
  #define _RS_OBJECT_DECL \
  {\
@@ -36,6 +37,7 @@ include:
    const long* const v1;\
    const long* const v2;\
  }
+ #define _RS_NULL_OBJ {0, 0, 0, 0}
  #endif
 end:
 

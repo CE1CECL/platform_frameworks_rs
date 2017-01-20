@@ -16,7 +16,7 @@ rs_cpp_SRC_FILES := \
 LOCAL_ADDITIONAL_DEPENDENCIES := $(LOCAL_PATH)/Android.mk
 include frameworks/compile/slang/rs_version.mk
 local_cflags_for_rs_cpp += $(RS_VERSION_DEFINE)
-local_cflags_for_rs_cpp += -Werror -Wall -Wextra -Wno-unused-parameter -Wno-unused-variable -fno-exceptions -std=c++11
+local_cflags_for_rs_cpp += -Werror -Wall -Wextra -Wno-unused-parameter -Wno-unused-variable
 
 LOCAL_SRC_FILES := $(rs_cpp_SRC_FILES)
 
@@ -35,8 +35,6 @@ LOCAL_STATIC_LIBRARIES := \
         libRSDispatch
 
 LOCAL_MODULE:= libRScpp
-
-LOCAL_MODULE_TAGS := optional
 
 LOCAL_C_INCLUDES += frameworks/rs
 LOCAL_C_INCLUDES += $(intermediates)
@@ -70,8 +68,6 @@ LOCAL_WHOLE_STATIC_LIBRARIES := \
 	libRSDispatch
 
 LOCAL_MODULE:= libRScpp_static
-
-LOCAL_MODULE_TAGS := optional
 
 LOCAL_C_INCLUDES += frameworks/rs
 LOCAL_C_INCLUDES += $(intermediates)
