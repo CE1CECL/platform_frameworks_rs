@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_5d2a5b49",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T20:04:54Z",
+      "side": 1,
+      "message": "Can you move all these PassMgr.add() calls into the addPassesForRS2SPRIV() function?\n\nIt is better to keep all those additions in one place.",
+      "revId": "0bc1dc25383d69fb7391433d5920e634f9ffef2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_bd54afbe",
+        "filename": "rsov/compiler/tests/single_kernel/mixed.ll",
+        "patchSetId": 5
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-20T20:04:54Z",
+      "side": 1,
+      "message": "Nice.\n\nCan you also add a separate test in which a kernel calls an invokable function?",
+      "revId": "0bc1dc25383d69fb7391433d5920e634f9ffef2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
