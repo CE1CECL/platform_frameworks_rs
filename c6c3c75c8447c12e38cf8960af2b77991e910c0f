@@ -158,6 +158,30 @@
     },
     {
       "key": {
+        "uuid": "284ae270_dc541139",
+        "filename": "script_api/include/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T18:38:16Z",
+      "side": 1,
+      "message": "The .rsh files are included by scripts.  Let\u0027s not put definitions in .rsh files if they\u0027re not needed by scripts (for example, if this #define is only needed in driver/runtime/*.c).",
+      "parentUuid": "284ae270_b1c17e85",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 24
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_d1951a84",
         "filename": "script_api/rs_object_types.spec",
         "patchSetId": 2
