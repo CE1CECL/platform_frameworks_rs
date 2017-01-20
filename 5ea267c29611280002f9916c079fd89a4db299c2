@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_ae323f2c",
+        "filename": "Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T17:02:42Z",
+      "side": 0,
+      "message": "Why are we removing this option (here and elsewhere)?",
+      "range": {
+        "startLine": 25,
+        "startChar": 83,
+        "endLine": 25,
+        "endChar": 98
+      },
+      "revId": "5ea267c29611280002f9916c079fd89a4db299c2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

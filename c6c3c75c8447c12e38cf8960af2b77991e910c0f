@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_8e5e6353",
+        "filename": "driver/runtime/rs_cl.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T17:02:42Z",
+      "side": 1,
+      "message": "Like the code it replaces, this is not standard compliant; and a sufficiently aggressive compiler may break it.\n\nOld code: Declared type of object is int, being accessed through lvalue of type float.\n\nNew code: Declared type of object is float, being accessed through lvalue of type unsigned int.",
+      "range": {
+        "startLine": 309,
+        "startChar": 11,
+        "endLine": 309,
+        "endChar": 39
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_0e34b31b",
+        "filename": "driver/runtime/rs_element.c",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T17:02:42Z",
+      "side": 1,
+      "message": "What are \"the other fields\"?  Should this be addressed before this CL is submitted?",
+      "range": {
+        "startLine": 26,
+        "startChar": 11,
+        "endLine": 26,
+        "endChar": 24
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_6e44477a",
+        "filename": "script_api/include/rs_object_types.rsh",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T17:02:42Z",
+      "side": 1,
+      "message": "Where is this used?",
+      "range": {
+        "startLine": 37,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 24
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_ae27dfe3",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-20T17:02:42Z",
+      "side": 1,
+      "message": "What does this comment mean?  And to which line(s) of this file is it referring?",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 29,
+        "endChar": 47
+      },
+      "revId": "c6c3c75c8447c12e38cf8960af2b77991e910c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
