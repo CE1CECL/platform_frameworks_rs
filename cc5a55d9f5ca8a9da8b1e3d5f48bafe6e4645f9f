@@ -65,6 +65,98 @@
     },
     {
       "key": {
+        "uuid": "284ae270_9e7326c2",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T23:22:15Z",
+      "side": 1,
+      "message": "gnu++14 is the default actually (build/soong/cc/config/global.go - search for CppStdVersion). You can probably remove this, unless you are also using the base_CFLAGS to drive tests (that use NDK/LOCAL_SDK_VERSION).",
+      "parentUuid": "284ae270_e887043a",
+      "range": {
+        "startLine": 27,
+        "startChar": 11,
+        "endLine": 27,
+        "endChar": 12
+      },
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_fe8d7a8a",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T23:22:15Z",
+      "side": 1,
+      "message": "Was this one not able to be removed?",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_be870269",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T23:22:15Z",
+      "side": 1,
+      "message": "Same question about this one still being necessary.",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_1ea616fd",
+        "filename": "cpp/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T23:22:15Z",
+      "side": 1,
+      "message": "Do you need the -std\u003dc++11 line here too? Are these flags being reused for the tests?",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_5eda4e58",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-01-20T23:22:15Z",
+      "side": 1,
+      "message": "Is -std\u003dc++11 needed for this project?",
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_c389c90c",
         "filename": "driver/runtime/rs_cl.c",
         "patchSetId": 7
