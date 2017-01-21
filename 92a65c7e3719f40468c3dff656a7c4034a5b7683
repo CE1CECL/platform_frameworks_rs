@@ -52,6 +52,24 @@
       "revId": "92a65c7e3719f40468c3dff656a7c4034a5b7683",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_bde82561",
+        "filename": "rsov/compiler/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-01-21T01:30:44Z",
+      "side": 0,
+      "message": "A switch in Android.mk won\u0027t change the way the Android.bp compiles.",
+      "parentUuid": "284ae270_790c0462",
+      "revId": "92a65c7e3719f40468c3dff656a7c4034a5b7683",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
