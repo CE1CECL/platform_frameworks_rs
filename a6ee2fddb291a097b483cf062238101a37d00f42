@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_a3c6c647",
+        "filename": "rsov/compiler/tests/arguments/signness.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-21T03:38:47Z",
+      "side": 1,
+      "message": "Please add comments showing the .rs from which this .ll is generated.  This is useful both for the sake of general understanding, and in case we ever have to regenerate the .ll (for example, if LLVM IR format changes).",
+      "revId": "a6ee2fddb291a097b483cf062238101a37d00f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
