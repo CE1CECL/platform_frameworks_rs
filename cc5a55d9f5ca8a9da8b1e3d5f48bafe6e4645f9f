@@ -155,6 +155,30 @@
     },
     {
       "key": {
+        "uuid": "284ae270_fa5463bf",
+        "filename": "Android.mk",
+        "patchSetId": 7
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-01-21T01:10:20Z",
+      "side": 1,
+      "message": "Interesting. I wonder what c++11- but non-gnu++14- features used here.",
+      "parentUuid": "284ae270_5e7ece80",
+      "range": {
+        "startLine": 27,
+        "startChar": 11,
+        "endLine": 27,
+        "endChar": 12
+      },
+      "revId": "cc5a55d9f5ca8a9da8b1e3d5f48bafe6e4645f9f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "284ae270_fe8d7a8a",
         "filename": "Android.mk",
         "patchSetId": 7
