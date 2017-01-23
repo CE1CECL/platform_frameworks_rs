@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "284ae270_1a505442",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-23T18:58:47Z",
+      "side": 1,
+      "message": "This is not exactly true -- see the nuw and nsw keywords, which are an indication of signedness.  However, it is true that signedness is not indicated on values (including arguments) -- only on (certain) instructions.",
+      "range": {
+        "startLine": 276,
+        "startChar": 62,
+        "endLine": 277,
+        "endChar": 31
+      },
+      "revId": "af6f04487e0dbc96a4914eb0f6116a2bb49f9105",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
