@@ -22,6 +22,30 @@
       "revId": "af6f04487e0dbc96a4914eb0f6116a2bb49f9105",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "284ae270_759d1945",
+        "filename": "rsov/compiler/ReflectionPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-01-23T19:26:56Z",
+      "side": 1,
+      "message": "Let me revise the comments there. Thanks.",
+      "parentUuid": "284ae270_1a505442",
+      "range": {
+        "startLine": 276,
+        "startChar": 62,
+        "endLine": 277,
+        "endChar": 31
+      },
+      "revId": "af6f04487e0dbc96a4914eb0f6116a2bb49f9105",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
