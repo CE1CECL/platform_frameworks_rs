@@ -25,6 +25,29 @@
     },
     {
       "key": {
+        "uuid": "08b681ab_e9a152d8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-25T20:38:52Z",
+      "side": 1,
+      "message": "Done",
+      "range": {
+        "startLine": 14,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 28
+      },
+      "revId": "d6b8732679c05141ee906c310282d56f2115e99b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3d9950f_2982f0eb",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 3
@@ -36,6 +59,29 @@
       "writtenOn": "2017-01-12T23:11:41Z",
       "side": 1,
       "message": "Should we include the invalid count in the message?  Something like\n\n  ALOGE(\"invalid versionInfo count %zu (1 expected)\", nLines);",
+      "range": {
+        "startLine": 680,
+        "startChar": 10,
+        "endLine": 680,
+        "endChar": 45
+      },
+      "revId": "d6b8732679c05141ee906c310282d56f2115e99b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed902e96_f39fb21c",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 680,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-25T20:38:52Z",
+      "side": 1,
+      "message": "Oops -- the check is not for the value of nLines, but that the line is parseable.  Disregard my comment/suggestion.",
       "range": {
         "startLine": 680,
         "startChar": 10,
