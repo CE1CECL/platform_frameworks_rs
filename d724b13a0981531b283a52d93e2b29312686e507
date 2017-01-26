@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "62853895_b58e5b60",
+        "filename": "script_api/Generator.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-26T19:39:21Z",
+      "side": 1,
+      "message": "What are the possible values?  Probably want to say it can be any C type.",
+      "range": {
+        "startLine": 65,
+        "startChar": 34,
+        "endLine": 65,
+        "endChar": 36
+      },
+      "revId": "d724b13a0981531b283a52d93e2b29312686e507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1aeb5f78_8b58cca5",
+        "filename": "script_api/Specification.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 835,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-01-26T19:39:21Z",
+      "side": 1,
+      "message": "That\u0027s hacky.  Better to set a boolean that we want to emit a source file.",
+      "range": {
+        "startLine": 835,
+        "startChar": 21,
+        "endLine": 835,
+        "endChar": 36
+      },
+      "revId": "d724b13a0981531b283a52d93e2b29312686e507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
