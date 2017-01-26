@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "060a277f_7d211183",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-01-26T02:08:59Z",
+      "side": 1,
+      "message": "The implication here is that if this is a non-weak definition, then any caller that can see that definition can avoid passing arguments that are unused?",
+      "range": {
+        "startLine": 29,
+        "startChar": 48,
+        "endLine": 29,
+        "endChar": 66
+      },
+      "revId": "7a0e93b4a9464253d01837a596db7b33dcddea3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
