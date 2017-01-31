@@ -1,0 +1,36 @@
+#include <memory>
+#include <vector>
+
+#include "deque_word_stream.h"
+#include "gtest/gtest.h"
+#include "instructions.h"
+
+TEST(InstructionTest, testOpCapability) {
+  std::vector<uint32_t> words = {0x00020011, 0x00000001};
+  std::unique_ptr<InputWordStream> IS(new DequeWordStream(std::move(words)));
+  auto *i = ::Deserialize<CapabilityInst>(*IS);
+  EXPECT_NE(nullptr, i);
+}
+
+TEST(InstructionTest, testOpExtension) {
+  uint8_t bytes[] = {0x0a, 0x00, 0x03, 0x00, 0x41, 0x42,
+                     0x43, 0x44, 0x45, 0x46, 'G',  0x00};
+  std::vector<uint32_t> words((uint32_t *)bytes,
+                              (uint32_t *)(bytes + sizeof(bytes)));
+  std::unique_ptr<InputWordStream> IS(new DequeWordStream(std::move(words)));
+  auto *i = ::Deserialize<ExtensionInst>(*IS);
+  ASSERT_NE(nullptr, i);
+  EXPECT_STREQ("ABCDEFG", i->mOperand1);
+}
+
+TEST(InstructionTest, testOpExtInstImport) {
+  uint8_t bytes[] = {0x0b, 0x00, 0x06, 0x00, 0x01, 0x00, 0x00, 0x00,
+                     0x47, 0x4c, 0x53, 0x4c, 0x2e, 0x73, 0x74, 0x64,
+                     0x2e, 0x34, 0x35, 0x30, 0x00, 0x00, 0x00, 0x00};
+  std::vector<uint32_t> words((uint32_t *)bytes,
+                              (uint32_t *)(bytes + sizeof(bytes)));
+  std::unique_ptr<InputWordStream> IS(new DequeWordStream(std::move(words)));
+  auto *i = ::Deserialize<ExtInstImportInst>(*IS);
+  ASSERT_NE(nullptr, i);
+  EXPECT_STREQ("GLSL.std.450", i->mOperand1);
+}
