@@ -1,0 +1,102 @@
+#include "Wrapper.h"
+#include "bcinfo/MetadataExtractor.h"
+#include "file_utils.h"
+#include "gtest/gtest.h"
+#include "spirit.h"
+#include "test_utils.h"
+
+namespace android {
+namespace spirit {
+
+class WrapperTest : public ::testing::Test {
+protected:
+  virtual void SetUp() {
+    mWordsGreyscale = readWords("greyscale.spv");
+    mWordsGreyscale2 = readWords("greyscale2.spv");
+    mWordsInvert = readWords("invert.spv");
+  }
+
+  std::vector<uint32_t> mWordsGreyscale;
+  std::vector<uint32_t> mWordsGreyscale2;
+  std::vector<uint32_t> mWordsInvert;
+
+private:
+  std::vector<uint32_t> readWords(const char *testFile) {
+    static const std::string testDataPath("frameworks/rs/rsov/compiler/spirit/test_data/");
+    const std::string &fullPath = getAbsolutePath(testDataPath + testFile);
+    return readFile<uint32_t>(fullPath);
+  }
+};
+
+TEST_F(WrapperTest, testAddBuffer) {
+  Builder b;
+  Module m(&b);
+  auto elemType  = m.getIntType(32);
+  VariableInst *buffer = AddBuffer(elemType, 2, b, &m);
+  ASSERT_NE(nullptr, buffer);
+
+  GlobalSection *gs = m.getGlobalSection();
+
+  EXPECT_EQ(1, countEntity<TypeRuntimeArrayInst>(gs));
+  EXPECT_EQ(1, countEntity<TypeStructInst>(gs));
+  EXPECT_EQ(1, countEntity<VariableInst>(gs));
+}
+
+TEST_F(WrapperTest, testAddWrapper1) {
+  DequeWordStream IS(mWordsGreyscale);
+  std::unique_ptr<Module> m(Deserialize<Module>(IS));
+
+  ASSERT_NE(nullptr, m);
+
+  m->resolveIds();
+
+  Builder b;
+  m->setBuilder(&b);
+
+  constexpr uint32_t sig = bcinfo::MD_SIG_Kernel | bcinfo::MD_SIG_In |
+    bcinfo::MD_SIG_Out;
+
+  EXPECT_FALSE(AddWrapper("foo", sig, 1, b, m.get()));
+
+  EXPECT_TRUE(AddWrapper("greyscale(vf4;", sig, 1, b, m.get()));
+
+  // The input already has an entry point
+  EXPECT_EQ(2, countEntity<EntryPointDefinition>(m.get()));
+}
+
+TEST_F(WrapperTest, testAddWrapper2) {
+  DequeWordStream IS(mWordsInvert);
+  std::unique_ptr<Module> m(Deserialize<Module>(IS));
+
+  ASSERT_NE(nullptr, m);
+
+  m->resolveIds();
+
+  Builder b;
+  m->setBuilder(&b);
+
+  uint32_t sig = bcinfo::MD_SIG_Kernel | bcinfo::MD_SIG_In |
+    bcinfo::MD_SIG_Out;
+
+  EXPECT_FALSE(AddWrapper("foo", sig, 1, b, m.get()));
+
+  ASSERT_TRUE(AddWrapper("invert", sig, 1, b, m.get()));
+
+  EXPECT_EQ(1, countEntity<EntryPointDefinition>(m.get()));
+}
+
+TEST_F(WrapperTest, testAddWrapperForRoot) {
+  DequeWordStream IS(mWordsInvert);
+  std::unique_ptr<Module> m(Deserialize<Module>(IS));
+
+  ASSERT_NE(nullptr, m);
+
+  Builder b;
+  m->setBuilder(&b);
+
+  bool success = AddWrapper("root", 0, 1, b, m.get());
+  ASSERT_TRUE(success);
+}
+
+} // namespace spirit
+} // namespace android
