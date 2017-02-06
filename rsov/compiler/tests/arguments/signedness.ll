@@ -1,13 +1,13 @@
 ; RUN: rs2spirv_lit_driver.sh %s | FileCheck %s
 
-; CHECK: %__rsov_increment4_inputMemTy0 = OpTypeRuntimeArray %v4uint
-; CHECK: %__rsov_increment4_outputMemTy = OpTypeRuntimeArray %v4uint
-; CHECK: %__rsov_uincrement4_inputMemTy0 = OpTypeRuntimeArray %v4uint
-; CHECK: %__rsov_uincrement4_outputMemTy = OpTypeRuntimeArray %v4uint
-; CHECK: %__rsov_increment_inputMemTy0 = OpTypeRuntimeArray %uint
-; CHECK: %__rsov_increment_outputMemTy = OpTypeRuntimeArray %uint
-; CHECK: %__rsov_uincrement_inputMemTy0 = OpTypeRuntimeArray %uint
-; CHECK: %__rsov_uincrement_outputMemTy = OpTypeRuntimeArray %uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %v4uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %v4uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %v4uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %v4uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %uint
+; CHECK: %{{.*}} = OpTypeRuntimeArray %uint
 
 ; // the RS the .rs from which this .ll is generated
 ; #pragma version(1)
