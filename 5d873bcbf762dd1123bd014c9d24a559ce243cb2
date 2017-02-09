@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "337a3396_5c3ec872",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-09T18:34:08Z",
+      "side": 1,
+      "message": "Hadn\u0027t run them all.  Now have done so.",
+      "parentUuid": "b9106a4c_9a24d1ab",
+      "revId": "5d873bcbf762dd1123bd014c9d24a559ce243cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "aedd6570_a176a767",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -47,6 +65,30 @@
       "writtenOn": "2017-02-07T23:02:35Z",
       "side": 1,
       "message": "We should probably have an error if value: and type: are not found now.  Check usage of scanner-error(...) above.",
+      "range": {
+        "startLine": 385,
+        "startChar": 26,
+        "endLine": 385,
+        "endChar": 30
+      },
+      "revId": "5d873bcbf762dd1123bd014c9d24a559ce243cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e3c1037b_3d1b770c",
+        "filename": "script_api/Specification.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-09T18:34:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "080febeb_8503f4b6",
       "range": {
         "startLine": 385,
         "startChar": 26,
