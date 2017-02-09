@@ -381,6 +381,13 @@ void ConstantSpecification::scanConstantSpecification(Scanner* scanner, SpecFile
 
     if (scanner->findTag("value:")) {
         spec->mValue = scanner->getValue();
+    } else {
+        scanner->error() << "Should have a value.\n";
+    }
+    if (scanner->findTag("type:")) {
+        spec->mType = scanner->getValue();
+    } else {
+        scanner->error() << "Should have a type.\n";
     }
     constant->scanDocumentationTags(scanner, created, specFile);
 
