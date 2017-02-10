@@ -101,6 +101,30 @@
     },
     {
       "key": {
+        "uuid": "8d10d1e6_508adfec",
+        "filename": "script_api/Specification.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 385,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-02-10T04:33:24Z",
+      "side": 1,
+      "message": "Apologies, the code was correct.  findTag generates an error.  findOptionalTag does not.",
+      "parentUuid": "e3c1037b_3d1b770c",
+      "range": {
+        "startLine": 385,
+        "startChar": 26,
+        "endLine": 385,
+        "endChar": 30
+      },
+      "revId": "5d873bcbf762dd1123bd014c9d24a559ce243cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6994db45_984b8c8d",
         "filename": "tests/lldb/cpp/KernelVariables/simple.rs",
         "patchSetId": 2
