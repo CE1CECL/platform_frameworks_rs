@@ -1,0 +1,429 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "307c6125_b1b89609",
+        "filename": "rsov/compiler/spirit/deque_word_stream.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "nit: We are probably assuming little endian here?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7acc8578_01f185cf",
+        "filename": "rsov/compiler/spirit/deque_word_stream.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Consider removing commented out code",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c29be9bd_945260a0",
+        "filename": "rsov/compiler/spirit/disassembler.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Please put Android copyright text here",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5d1d62c7_dd869812",
+        "filename": "rsov/compiler/spirit/generate.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "nit: there are probably more pythonic ways to do so, like zipping with a generator-generated list and reduce it to a string.",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe95b64f_9fcfc341",
+        "filename": "rsov/compiler/spirit/generate.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Consider removing unused lines",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "621ed050_862087a8",
+        "filename": "rsov/compiler/spirit/generate.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Consider removing unused lines",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "671f2bb7_dcd3b4e8",
+        "filename": "rsov/compiler/spirit/instructions.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "std::cerr may be better for dumping debug messages - so it won\u0027t mix with redirected output.",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5404792d_93c82a58",
+        "filename": "rsov/compiler/spirit/instructions.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Shall we put an assert failure here until we could report an error?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "bbb45bb3_b3336a96",
+        "filename": "rsov/compiler/spirit/instructions.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "ordering of headers?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ff1117a5_ad0113be",
+        "filename": "rsov/compiler/spirit/instructions_test.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Please add Android copyright text here.",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "187e732f_33801fe1",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "keep or remove?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1704bee4_028dd70c",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Why do we have three magic numbers?\n\nAlso, can we defin the magic number as a constant of the class",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a1ed7749_81e76748",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "keep or remove? also shall we use cerr or Module::errrs()",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fda93459_eee0fd21",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Consider putting an assert() here?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cd64822_997667be",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "This is fishy. Shall we put a TODO, assert() or leave it as-is?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc9f8231_70c198c4",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Keep or remove?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "716981a8_6d35073a",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 909,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Keep or remove?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "68ba4ebb_ff7cde8d",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 915,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Remove, or guard it with some debug level testing",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7a697dd1_4e85b47c",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "So.. Please delete pointers in vectors?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "74198ba1_4e5a11e7",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Can we have a description on what is TODO here?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ba7fe1cd_bec17fc6",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9da01009_821bc2fc",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "I like this comment style. Can we apply similar style when appropriate in other classes?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2ed63f2b_17c8fdd1",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb9e3e47_baaad3e0",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Ditto. In addition I thought Google coding style (yes yes not applicable here) requires TODOs followed by some description of what is really to be done.",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7d304802_b9a01149",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-13T19:49:27Z",
+      "side": 1,
+      "message": "Please do so.",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
