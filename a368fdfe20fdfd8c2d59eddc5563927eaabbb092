@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "3545caf1_45c985d9",
+        "filename": "rsov/compiler/spirit/deque_word_stream.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "the code was independent of byte order.\nHowever, I changed this part a bit so that the implementations of \u003c\u003c and \u003e\u003e operators for const char * are consistent.",
+      "parentUuid": "307c6125_b1b89609",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7acc8578_01f185cf",
         "filename": "rsov/compiler/spirit/deque_word_stream.h",
         "patchSetId": 13
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "a44fe1f1_0d8a07ef",
+        "filename": "rsov/compiler/spirit/deque_word_stream.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7acc8578_01f185cf",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c29be9bd_945260a0",
         "filename": "rsov/compiler/spirit/disassembler.cpp",
         "patchSetId": 13
@@ -47,6 +83,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "Please put Android copyright text here",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dd113dc3_2f9d8351",
+        "filename": "rsov/compiler/spirit/disassembler.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "This file is not needed. I removed it.",
+      "parentUuid": "c29be9bd_945260a0",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -87,6 +141,24 @@
     },
     {
       "key": {
+        "uuid": "a44d743b_3318396d",
+        "filename": "rsov/compiler/spirit/generate.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fe95b64f_9fcfc341",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "621ed050_862087a8",
         "filename": "rsov/compiler/spirit/generate.py",
         "patchSetId": 13
@@ -98,6 +170,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "Consider removing unused lines",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "afa5039d_32834482",
+        "filename": "rsov/compiler/spirit/generate.py",
+        "patchSetId": 13
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "621ed050_862087a8",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -138,6 +228,24 @@
     },
     {
       "key": {
+        "uuid": "93a4ddcd_6db36146",
+        "filename": "rsov/compiler/spirit/instructions.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Assert is often a no-op. does not really help. \nI put a message to std::cerr.",
+      "parentUuid": "5404792d_93c82a58",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bbb45bb3_b3336a96",
         "filename": "rsov/compiler/spirit/instructions.h",
         "patchSetId": 13
@@ -149,6 +257,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "ordering of headers?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b8528f24_610d13eb",
+        "filename": "rsov/compiler/spirit/instructions.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "LLVM coding style does not talk about this.\nGoogle C++ coding style has C system headers listed before C++ system headers, followed by project headers.",
+      "parentUuid": "bbb45bb3_b3336a96",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -172,6 +298,24 @@
     },
     {
       "key": {
+        "uuid": "d249f378_94f89267",
+        "filename": "rsov/compiler/spirit/instructions_test.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ff1117a5_ad0113be",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "187e732f_33801fe1",
         "filename": "rsov/compiler/spirit/module.cpp",
         "patchSetId": 13
@@ -183,6 +327,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "keep or remove?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "646b94d4_791b7387",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "187e732f_33801fe1",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -223,6 +385,24 @@
     },
     {
       "key": {
+        "uuid": "9bc7dc8f_48f8cc44",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 533,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a1ed7749_81e76748",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fda93459_eee0fd21",
         "filename": "rsov/compiler/spirit/module.cpp",
         "patchSetId": 13
@@ -234,6 +414,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "Consider putting an assert() here?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d0d1e1e1_46690475",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 539,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fda93459_eee0fd21",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -257,6 +455,24 @@
     },
     {
       "key": {
+        "uuid": "9d336cc0_5f5696e9",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "I added more comments here.",
+      "parentUuid": "3cd64822_997667be",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dc9f8231_70c198c4",
         "filename": "rsov/compiler/spirit/module.cpp",
         "patchSetId": 13
@@ -268,6 +484,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "Keep or remove?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7fa2b98f_8da0dab1",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 772,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "dc9f8231_70c198c4",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -291,6 +525,24 @@
     },
     {
       "key": {
+        "uuid": "7c0cedde_4d4aebac",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 909,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "716981a8_6d35073a",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "68ba4ebb_ff7cde8d",
         "filename": "rsov/compiler/spirit/module.cpp",
         "patchSetId": 13
@@ -302,6 +554,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "Remove, or guard it with some debug level testing",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b457b1d5_832e6762",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 915,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "68ba4ebb_ff7cde8d",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -325,6 +595,24 @@
     },
     {
       "key": {
+        "uuid": "b98c9d2f_c8043e42",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7a697dd1_4e85b47c",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "74198ba1_4e5a11e7",
         "filename": "rsov/compiler/spirit/module.h",
         "patchSetId": 13
@@ -336,6 +624,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "Can we have a description on what is TODO here?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1fd03e39_19f2798c",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "74198ba1_4e5a11e7",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -359,6 +665,24 @@
     },
     {
       "key": {
+        "uuid": "0bb85c6f_0b6650fa",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ba7fe1cd_bec17fc6",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9da01009_821bc2fc",
         "filename": "rsov/compiler/spirit/module.h",
         "patchSetId": 13
@@ -370,6 +694,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "I like this comment style. Can we apply similar style when appropriate in other classes?",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c6f98698_a1a1f37a",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 323,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "I tried to comment this way where it applies.",
+      "parentUuid": "9da01009_821bc2fc",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -393,6 +735,24 @@
     },
     {
       "key": {
+        "uuid": "15d9f3e1_d7aff481",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ed63f2b_17c8fdd1",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cb9e3e47_baaad3e0",
         "filename": "rsov/compiler/spirit/module.h",
         "patchSetId": 13
@@ -410,6 +770,24 @@
     },
     {
       "key": {
+        "uuid": "6db1bba9_5d6626b4",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 375,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cb9e3e47_baaad3e0",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7d304802_b9a01149",
         "filename": "rsov/compiler/spirit/module.h",
         "patchSetId": 13
@@ -421,6 +799,24 @@
       "writtenOn": "2017-02-13T19:49:27Z",
       "side": 1,
       "message": "Please do so.",
+      "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7462dca6_a02e61d7",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 527,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-14T00:33:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7d304802_b9a01149",
       "revId": "a368fdfe20fdfd8c2d59eddc5563927eaabbb092",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
