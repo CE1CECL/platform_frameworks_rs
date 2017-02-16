@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb77b0cc_48ba4709",
+        "filename": "rsov/compiler/tests/image/blend.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 0,
+      "message": "I assume __GPUBlock was there for handling global variables. Is it still there in the new SPIRIT version? If so we should still test it.",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3ecee46b_db2a8401",
+        "filename": "rsov/compiler/tests/image/contrast.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 0,
+      "message": "see my comments in blend.ll",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "886b16bc_c832593b",
+        "filename": "rsov/compiler/tests/single_kernel/identity.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 0,
+      "message": "What\u0027s the reason for removing this test",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

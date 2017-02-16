@@ -1,0 +1,276 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "127fe1b6_9fd26e17",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Looks a bit dangerous. How can we be sure name[] is always valid and has at least 10 elements. Consider using std::string maybe?",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "13eda418_5519ebd6",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "I am not sure if the indentation here is correct.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "52c3ac98_ab0d9c20",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Remove or guard these with some #ifdefs.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a5c3dff1_b66fb9d4",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "remove or guard the debug messages with some flags.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad390233_61d5c21e",
+        "filename": "rsov/compiler/Builtin.h",
+        "patchSetId": 11
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Extraneous space here.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4ac361dd_771cc9ef",
+        "filename": "rsov/compiler/Builtin_test.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Copyright here",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f167de64_8f72f78d",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 110,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "I like this one.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "46189d53_19da7788",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Why do we need to spell out namespace here?",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f126ccec_e645b7af",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Why do we need to spell out namespace here?",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0be6bb17_610e28d3",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Not all architectures support misaligned loads. Do we have a more portable way of doing so?",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "58932584_3cede454",
+        "filename": "rsov/compiler/Wrapper_test.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Copyright",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c47782ae_ada487f8",
+        "filename": "rsov/compiler/bcc_rsov.sh",
+        "patchSetId": 11
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "This looks SO MUCH NICER than it was. Good job.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e6ebdf02_767594bc",
+        "filename": "rsov/compiler/tests/arguments/signedness.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "How do I know the correct arrays got declared if it\u0027s matching .*",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c71cb007_58b886d6",
+        "filename": "rsov/compiler/tests/globals/mul2.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "This is nice.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7c8ebff5_a77aff64",
+        "filename": "rsov/compiler/tests/multi_kernel/invert.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Good simplification",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "643f4fff_6d765159",
+        "filename": "rsov/compiler/tests/rs_allocation/access_same.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-16T22:23:02Z",
+      "side": 1,
+      "message": "Ok, looks like we still have __GPUBlock. Now I wonder what\u0027s the reason for removing that in blend.ll",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
