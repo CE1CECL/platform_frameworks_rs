@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "109ffdee_2bee5fbf",
+        "filename": "rsov/compiler/spirit/word_stream.cpp",
+        "patchSetId": 22
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T22:09:02Z",
+      "side": 1,
+      "message": "Done.\nAlso ran clang-format on .h and .cpp files.",
+      "parentUuid": "44ff7ae0_11665433",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c4523806_c1e0a2d7",
         "filename": "rsov/compiler/spirit/word_stream.h",
         "patchSetId": 22
@@ -47,6 +65,24 @@
       "writtenOn": "2017-02-16T21:59:24Z",
       "side": 1,
       "message": "Why an empty line here?",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86eb7586_d4d8f26d",
+        "filename": "rsov/compiler/spirit/word_stream.h",
+        "patchSetId": 22
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T22:09:02Z",
+      "side": 1,
+      "message": "separate C system headers from C++ system headers.",
+      "parentUuid": "c4523806_c1e0a2d7",
       "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
