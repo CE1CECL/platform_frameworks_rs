@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e909f9af_9ad503f1",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-16T23:33:44Z",
+      "side": 1,
+      "message": "Should any of the newly-added table entries be added to the checks that verify that all (or only some?) of the table entries are non-null?",
+      "revId": "cd765f0aedc0b3f223cb6df3d033b075eea1e2c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
