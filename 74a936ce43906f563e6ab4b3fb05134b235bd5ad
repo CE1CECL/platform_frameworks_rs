@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "787215b9_dc402191",
+        "filename": "rsov/compiler/tests/image/blend.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 0,
+      "message": "This test is meant only to test the runtime/builtin functions.\n\nGPUBlock is still being tested by other tests, which is still supported (partially) as before.",
+      "parentUuid": "fb77b0cc_48ba4709",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3ecee46b_db2a8401",
         "filename": "rsov/compiler/tests/image/contrast.ll",
         "patchSetId": 11
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "bcc922e1_21368bc0",
+        "filename": "rsov/compiler/tests/image/contrast.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 0,
+      "message": "responded there",
+      "parentUuid": "3ecee46b_db2a8401",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "886b16bc_c832593b",
         "filename": "rsov/compiler/tests/single_kernel/identity.ll",
         "patchSetId": 11
@@ -47,6 +83,24 @@
       "writtenOn": "2017-02-16T22:23:02Z",
       "side": 0,
       "message": "What\u0027s the reason for removing this test",
+      "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0fbbdeef_1d0a886d",
+        "filename": "rsov/compiler/tests/single_kernel/identity.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 0,
+      "message": "This line with linkageattribute is not something we care. we don\u0027t generate it.",
+      "parentUuid": "886b16bc_c832593b",
       "revId": "74a936ce43906f563e6ab4b3fb05134b235bd5ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false

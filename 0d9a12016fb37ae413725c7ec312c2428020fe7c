@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "cc61e9b8_bc4edc88",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "Caller checks that. name[10] is either \u00272\u0027, \u00273\u0027, or \u00274\u0027.",
+      "parentUuid": "127fe1b6_9fd26e17",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "13eda418_5519ebd6",
         "filename": "rsov/compiler/Builtin.cpp",
         "patchSetId": 11
@@ -30,6 +48,24 @@
       "writtenOn": "2017-02-16T22:23:02Z",
       "side": 1,
       "message": "I am not sure if the indentation here is correct.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ee2c4e85_3e7b4bc9",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "my editor formatted this.\nI will run clang-format in the end.",
+      "parentUuid": "13eda418_5519ebd6",
       "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -64,6 +100,42 @@
       "writtenOn": "2017-02-16T22:23:02Z",
       "side": 1,
       "message": "remove or guard the debug messages with some flags.",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0ea874d5_dbe2afbd",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5c3dff1_b66fb9d4",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fafae83f_6d6d6900",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "52c3ac98_ab0d9c20",
       "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -138,6 +210,24 @@
     },
     {
       "key": {
+        "uuid": "0f9ef8e0_1aada1ba",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "because we now have android::spirit::Module too.",
+      "parentUuid": "46189d53_19da7788",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f126ccec_e645b7af",
         "filename": "rsov/compiler/RSSPIRVWriter.cpp",
         "patchSetId": 11
@@ -155,6 +245,24 @@
     },
     {
       "key": {
+        "uuid": "b63c7e46_4151ff33",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "ditto",
+      "parentUuid": "f126ccec_e645b7af",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0be6bb17_610e28d3",
         "filename": "rsov/compiler/RSSPIRVWriter.cpp",
         "patchSetId": 11
@@ -166,6 +274,24 @@
       "writtenOn": "2017-02-16T22:23:02Z",
       "side": 1,
       "message": "Not all architectures support misaligned loads. Do we have a more portable way of doing so?",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "376114df_ad191320",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0be6bb17_610e28d3",
       "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -223,6 +349,24 @@
     },
     {
       "key": {
+        "uuid": "57a1f70f_5b8cd74c",
+        "filename": "rsov/compiler/tests/arguments/signedness.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "The names are not longer hardcoded. I refined the test.",
+      "parentUuid": "e6ebdf02_767594bc",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c71cb007_58b886d6",
         "filename": "rsov/compiler/tests/globals/mul2.ll",
         "patchSetId": 11
@@ -268,6 +412,24 @@
       "writtenOn": "2017-02-16T22:23:02Z",
       "side": 1,
       "message": "Ok, looks like we still have __GPUBlock. Now I wonder what\u0027s the reason for removing that in blend.ll",
+      "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e00763ed_e35a699a",
+        "filename": "rsov/compiler/tests/rs_allocation/access_same.ll",
+        "patchSetId": 11
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-16T23:32:14Z",
+      "side": 1,
+      "message": "as i send, blend.ll is meant only to test runtime functions. Keeping checks for GPUBlock there would increase maintenance work. Imagine we continue to finish the global variable support, we will have to update all global variable related tests again.",
+      "parentUuid": "643f4fff_6d765159",
       "revId": "0d9a12016fb37ae413725c7ec312c2428020fe7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
