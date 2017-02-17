@@ -16,6 +16,24 @@
       "revId": "cd765f0aedc0b3f223cb6df3d033b075eea1e2c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2c8f0d73_1732818d",
+        "filename": "cpp/rsDispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-02-17T00:05:13Z",
+      "side": 1,
+      "message": "Yes, I am planning to add checks for the newly added entry. But that needs to be done behind a flag, or within another function, so that we don\u0027t mess up the support lib path.\n\nThis CL was part of the client-side CL, but due to the build breakage after merging the HAL \u0026 default implementation. I break this part out the client-side CL to fix the build. The checks will be added via another CL.",
+      "parentUuid": "e909f9af_9ad503f1",
+      "revId": "cd765f0aedc0b3f223cb6df3d033b075eea1e2c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
