@@ -16,6 +16,24 @@
       "revId": "d609d32b5096a5383a69dd11589bdb75b70c98ed",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe7b03e1_f2242899",
+        "filename": "rsov/compiler/spirit/module.h",
+        "patchSetId": 27
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-17T18:45:37Z",
+      "side": 1,
+      "message": "spirv-val catches this.\nwe should run it regularly.\nI also added it to the lit tests for rs2spirv.",
+      "parentUuid": "438f517a_277fd12c",
+      "revId": "d609d32b5096a5383a69dd11589bdb75b70c98ed",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
