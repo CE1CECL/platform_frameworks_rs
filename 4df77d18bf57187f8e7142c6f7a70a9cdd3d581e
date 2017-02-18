@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "96968580_6f18d818",
+        "filename": "rsov/compiler/spirit/generate.py",
+        "patchSetId": 28
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-02-18T06:43:16Z",
+      "side": 1,
+      "message": "This broke builds for devices with - in ${TARGET_DEVICE}",
+      "revId": "4df77d18bf57187f8e7142c6f7a70a9cdd3d581e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
