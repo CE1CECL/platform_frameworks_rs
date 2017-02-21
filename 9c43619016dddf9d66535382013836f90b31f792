@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2b248381_301481be",
+        "filename": "rsov/driver/rsovAllocation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-21T23:05:01Z",
+      "side": 1,
+      "message": "Ok done.",
+      "parentUuid": "6cac6a48_070febe9",
+      "revId": "9c43619016dddf9d66535382013836f90b31f792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a3098848_1285ad14",
         "filename": "rsov/driver/rsovAllocation.h",
         "patchSetId": 2
@@ -42,6 +60,30 @@
     },
     {
       "key": {
+        "uuid": "bc5aa9fc_6d641603",
+        "filename": "rsov/driver/rsovAllocation.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-21T23:05:01Z",
+      "side": 1,
+      "message": "Per offline discussion, RSoVBuffer still needs RSoVContext for other Vulkan-specific helper functions.",
+      "parentUuid": "a3098848_1285ad14",
+      "range": {
+        "startLine": 39,
+        "startChar": 26,
+        "endLine": 39,
+        "endChar": 33
+      },
+      "revId": "9c43619016dddf9d66535382013836f90b31f792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9a146a0b_b9663c8b",
         "filename": "rsov/driver/rsovAllocation.h",
         "patchSetId": 2
@@ -53,6 +95,24 @@
       "writtenOn": "2017-02-21T22:33:39Z",
       "side": 1,
       "message": "Keep this in RSoVAllocation.",
+      "revId": "9c43619016dddf9d66535382013836f90b31f792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c52843e6_5fdb36f2",
+        "filename": "rsov/driver/rsovAllocation.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-21T23:05:01Z",
+      "side": 1,
+      "message": "Adding mRSoV back to RSoVAllocation as  of now would trigger an error \"error: private field \u0027mRSoV\u0027 is not used [-Werror,-Wunused-private-field]\"\n\nI would recommend adding it back to RSoVAllocation when we have real use of that field there (maybe for images?)",
+      "parentUuid": "9a146a0b_b9663c8b",
       "revId": "9c43619016dddf9d66535382013836f90b31f792",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
