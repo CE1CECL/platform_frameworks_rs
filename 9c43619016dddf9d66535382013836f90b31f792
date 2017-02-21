@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6cac6a48_070febe9",
+        "filename": "rsov/driver/rsovAllocation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-21T22:33:39Z",
+      "side": 1,
+      "message": "Delete this too since you delete the user of this below.",
+      "revId": "9c43619016dddf9d66535382013836f90b31f792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3098848_1285ad14",
+        "filename": "rsov/driver/rsovAllocation.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-21T22:33:39Z",
+      "side": 1,
+      "message": "Pass in RSoVContext-\u003emDevice instead.",
+      "range": {
+        "startLine": 39,
+        "startChar": 26,
+        "endLine": 39,
+        "endChar": 33
+      },
+      "revId": "9c43619016dddf9d66535382013836f90b31f792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a146a0b_b9663c8b",
+        "filename": "rsov/driver/rsovAllocation.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-21T22:33:39Z",
+      "side": 1,
+      "message": "Keep this in RSoVAllocation.",
+      "revId": "9c43619016dddf9d66535382013836f90b31f792",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
