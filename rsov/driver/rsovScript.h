@@ -19,9 +19,9 @@
 
 #include <vulkan/vulkan.h>
 
+#include <string>
 #include <vector>
 
-#include "bcinfo/MetadataExtractor.h"
 #include "rsDefines.h"
 #include "rs_hal.h"
 #include "rsd_cpu.h"
@@ -44,9 +44,9 @@ class RSoVContext;
 class RSoVScript : RsdCpuReference::CpuScript {
  public:
   RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
-             bcinfo::MetadataExtractor *ME);
+             std::vector<std::string> &&kernelNames);
   RSoVScript(RSoVContext *context, const std::vector<uint32_t> &spvWords,
-             bcinfo::MetadataExtractor *ME) = delete;
+             const std::vector<std::string> &kernelNames) = delete;
 
   virtual ~RSoVScript();
 
@@ -125,8 +125,7 @@ class RSoVScript : RsdCpuReference::CpuScript {
   VkPipelineShaderStageCreateInfo mShaderStage;
   VkDescriptorPool mDescPool;
   std::vector<VkDescriptorSet> mDescSet;
-  // For kernel names
-  const bcinfo::MetadataExtractor *mME;
+  std::vector<std::string> mKernelNames;
 };
 
 }  // namespace rsov

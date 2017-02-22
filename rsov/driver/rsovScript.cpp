@@ -120,15 +120,14 @@ void RSoVScript::initScriptOnRSoV(Script *s, RSoVScript *rsovScript) {
 }
 
 RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
-                       bcinfo::MetadataExtractor *ME)
+                       std::vector<std::string> &&kernelNames)
     : mRSoV(context),
       mDevice(context->getDevice()),
       mSPIRVWords(std::move(spvWords)),
-      mME(ME) {}
+      mKernelNames(std::move(kernelNames)) {}
 
 RSoVScript::~RSoVScript() {
   delete mCpuScript;
-  delete mME;
 }
 
 void RSoVScript::populateScript(Script *) {
@@ -294,14 +293,9 @@ void RSoVScript::InitShader(uint32_t slot) {
   mShaderStage.pSpecializationInfo = nullptr;
   mShaderStage.flags = 0;
   mShaderStage.stage = VK_SHADER_STAGE_COMPUTE_BIT;
-  const char **RSKernelNames = mME->getExportForEachNameList();
-  size_t RSKernelNum = mME->getExportForEachSignatureCount();
-  rsAssert(slot < RSKernelNum);
-  rsAssert(RSKernelNames);
-  rsAssert(RSKernelNames[slot]);
-  ALOGV("slot = %d kernel name = %s", slot, RSKernelNames[slot]);
+  rsAssert(slot < mKernelNames.size());
   std::string entryName("entry_");
-  entryName.append(RSKernelNames[slot]);
+  entryName.append(mKernelNames[slot]);
   mShaderStage.pName = strndup(entryName.c_str(), entryName.size());
 
   VkShaderModuleCreateInfo moduleCreateInfo = {
@@ -533,18 +527,24 @@ bool rsovScriptInit(const Context *rsc, ScriptC *script, char const *resName,
   }
   cs->populateScript(script);
 
-  std::unique_ptr<bcinfo::MetadataExtractor> bitcodeMetadata(
-      new bcinfo::MetadataExtractor((const char *)bitcode, bitcodeSize));
-  if (!bitcodeMetadata || !bitcodeMetadata->extract()) {
-    ALOGE("Could not extract metadata from bitcode from %s", resName);
-    return false;
-  }
-
   auto spvWords =
       compileBitcode(resName, cacheDir, (const char *)bitcode, bitcodeSize);
   if (!spvWords.empty()) {
+    bcinfo::MetadataExtractor bitcodeMetadata((const char *)bitcode, bitcodeSize);
+    if (!bitcodeMetadata.extract()) {
+      ALOGE("Could not extract metadata from bitcode from %s", resName);
+      return false;
+    }
+
+    const char **names = bitcodeMetadata.getExportForEachNameList();
+    size_t count = bitcodeMetadata.getExportForEachSignatureCount();
+    std::vector<std::string> kernelNames;
+    for (size_t i = 0; i < count; i++) {
+      kernelNames.push_back(std::string(names[i]));
+    }
+
     RSoVScript *rsovScript = new RSoVScript(hal->mRSoV, std::move(spvWords),
-                                            bitcodeMetadata.release());
+                                            std::move(kernelNames));
     if (rsovScript) {
       rsovScript->setCpuScript(cs.release());
       RSoVScript::initScriptOnRSoV(script, rsovScript);
