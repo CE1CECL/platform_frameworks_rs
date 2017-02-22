@@ -25,6 +25,7 @@
 #include "llvm/Support/Debug.h"
 #include "llvm/Support/raw_ostream.h"
 
+#include "Context.h"
 #include "RSAllocationUtils.h"
 
 #define DEBUG_TYPE "rs2spirv-global-merge"
@@ -56,10 +57,16 @@ public:
     SmallVector<Type *, 8> Tys;
     Tys.reserve(Globals.size());
 
+    Context &ctxt = Context::getInstance();
+
+    uint32_t index = 0;
     for (auto *GV : Globals) {
       auto *Ty = GV->getValueType();
       MergedSize += DL.getTypeAllocSize(Ty);
       Tys.push_back(Ty);
+      const char *name = GV->getName().data();
+      ctxt.addExportVarIndex(name, index);
+      index++;
     }
 
     auto *MergedTy = StructType::create(M.getContext(), "struct.__GPUBuffer");
