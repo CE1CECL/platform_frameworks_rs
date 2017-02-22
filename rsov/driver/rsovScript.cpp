@@ -119,16 +119,17 @@ void RSoVScript::initScriptOnRSoV(Script *s, RSoVScript *rsovScript) {
   s->mHal.info.mVersionMinor = 0;
 }
 
-RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
-                       bcinfo::MetadataExtractor *ME)
+RSoVScript::RSoVScript(RSoVContext *context, const std::vector<uint32_t> &spvWords,
+                       std::vector<std::string> &&entryNames)
     : mRSoV(context),
       mDevice(context->getDevice()),
-      mSPIRVWords(std::move(spvWords)),
-      mME(ME) {}
+      mEntryNames(std::move(entryNames)) {
+  InitShaderModule(spvWords);
+}
 
 RSoVScript::~RSoVScript() {
   delete mCpuScript;
-  delete mME;
+  vkDestroyShaderModule(mDevice, mShaderModule, nullptr);
 }
 
 void RSoVScript::populateScript(Script *) {
@@ -286,33 +287,18 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen) {
   ALOGV("%s succeeded.", __FUNCTION__);
 }
 
-void RSoVScript::InitShader(uint32_t slot) {
+void RSoVScript::InitShaderModule(const std::vector<uint32_t> &words) {
   VkResult res;
-
-  mShaderStage.sType = VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO;
-  mShaderStage.pNext = nullptr;
-  mShaderStage.pSpecializationInfo = nullptr;
-  mShaderStage.flags = 0;
-  mShaderStage.stage = VK_SHADER_STAGE_COMPUTE_BIT;
-  const char **RSKernelNames = mME->getExportForEachNameList();
-  size_t RSKernelNum = mME->getExportForEachSignatureCount();
-  rsAssert(slot < RSKernelNum);
-  rsAssert(RSKernelNames);
-  rsAssert(RSKernelNames[slot]);
-  ALOGV("slot = %d kernel name = %s", slot, RSKernelNames[slot]);
-  std::string entryName("entry_");
-  entryName.append(RSKernelNames[slot]);
-  mShaderStage.pName = strndup(entryName.c_str(), entryName.size());
 
   VkShaderModuleCreateInfo moduleCreateInfo = {
       .sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO,
       .pNext = nullptr,
       .flags = 0,
-      .codeSize = mSPIRVWords.size() * sizeof(unsigned int),
-      .pCode = mSPIRVWords.data(),
+      .codeSize = words.size() * sizeof(unsigned int),
+      .pCode = words.data(),
   };
   res = vkCreateShaderModule(mDevice, &moduleCreateInfo, NULL,
-                             &mShaderStage.module);
+                             &mShaderModule);
   rsAssert(res == VK_SUCCESS);
 
   ALOGV("%s succeeded.", __FUNCTION__);
@@ -390,10 +376,20 @@ void RSoVScript::InitDescriptorSet(
   ALOGV("%s succeeded.", __FUNCTION__);
 }
 
-void RSoVScript::InitPipeline() {
-  // DEPENDS on mShaderStage, i.e., InitShader()
-
+void RSoVScript::InitPipeline(uint32_t slot) {
   VkResult res;
+
+  rsAssert(slot < mEntryNames.size());
+
+  VkPipelineShaderStageCreateInfo shaderStageInfo = {
+    .sType = VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO,
+    .pNext = nullptr,
+    .flags = 0,
+    .stage = VK_SHADER_STAGE_COMPUTE_BIT,
+    .module = mShaderModule,
+    .pName = mEntryNames[slot].c_str(),
+    .pSpecializationInfo = nullptr,
+  };
 
   VkComputePipelineCreateInfo pipeline_info = {
       .sType = VK_STRUCTURE_TYPE_COMPUTE_PIPELINE_CREATE_INFO,
@@ -402,7 +398,7 @@ void RSoVScript::InitPipeline() {
       .basePipelineHandle = VK_NULL_HANDLE,
       .basePipelineIndex = 0,
       .flags = 0,
-      .stage = mShaderStage,
+      .stage = shaderStageInfo,
   };
   res = vkCreateComputePipelines(mDevice, VK_NULL_HANDLE, 1, &pipeline_info,
                                  NULL, &mComputePipeline);
@@ -418,11 +414,10 @@ void RSoVScript::runForEach(
   VkResult res;
 
   InitDescriptorAndPipelineLayouts(inLen);
-  InitShader(slot);
   InitDescriptorPool(inLen);
   InitDescriptorSet(inputAllocations, outputAllocation);
   // InitPipelineCache();
-  InitPipeline();
+  InitPipeline(slot);
 
   VkCommandBuffer cmd;
 
@@ -497,8 +492,6 @@ void RSoVScript::runForEach(
   vkDestroyPipelineLayout(mDevice, mPipelineLayout, nullptr);
   vkFreeDescriptorSets(mDevice, mDescPool, NUM_DESCRIPTOR_SETS, mDescSet.data());
   vkDestroyDescriptorPool(mDevice, mDescPool, nullptr);
-  free((void*)mShaderStage.pName);
-  vkDestroyShaderModule(mDevice, mShaderStage.module, nullptr);
 
   ALOGV("%s succeeded.", __FUNCTION__);
 }
@@ -533,18 +526,26 @@ bool rsovScriptInit(const Context *rsc, ScriptC *script, char const *resName,
   }
   cs->populateScript(script);
 
-  std::unique_ptr<bcinfo::MetadataExtractor> bitcodeMetadata(
-      new bcinfo::MetadataExtractor((const char *)bitcode, bitcodeSize));
-  if (!bitcodeMetadata || !bitcodeMetadata->extract()) {
-    ALOGE("Could not extract metadata from bitcode from %s", resName);
-    return false;
-  }
-
   auto spvWords =
       compileBitcode(resName, cacheDir, (const char *)bitcode, bitcodeSize);
   if (!spvWords.empty()) {
-    RSoVScript *rsovScript = new RSoVScript(hal->mRSoV, std::move(spvWords),
-                                            bitcodeMetadata.release());
+    bcinfo::MetadataExtractor bitcodeMetadata((const char *)bitcode, bitcodeSize);
+    if (!bitcodeMetadata.extract()) {
+      ALOGE("Could not extract metadata from bitcode from %s", resName);
+      return false;
+    }
+
+    const char **names = bitcodeMetadata.getExportForEachNameList();
+    size_t count = bitcodeMetadata.getExportForEachSignatureCount();
+    std::vector<std::string> entryNames;
+    for (size_t i = 0; i < count; i++) {
+      std::string entryName("entry_");
+      entryName.append(names[i]);
+      entryNames.push_back(entryName);
+    }
+
+    RSoVScript *rsovScript = new RSoVScript(hal->mRSoV, spvWords,
+                                            std::move(entryNames));
     if (rsovScript) {
       rsovScript->setCpuScript(cs.release());
       RSoVScript::initScriptOnRSoV(script, rsovScript);
