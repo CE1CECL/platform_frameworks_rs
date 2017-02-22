@@ -19,9 +19,9 @@
 
 #include <vulkan/vulkan.h>
 
+#include <string>
 #include <vector>
 
-#include "bcinfo/MetadataExtractor.h"
 #include "rsDefines.h"
 #include "rs_hal.h"
 #include "rsd_cpu.h"
@@ -43,10 +43,10 @@ class RSoVContext;
 // TODO: CpuScript is a bad name for the base class. Fix with a refactoring.
 class RSoVScript : RsdCpuReference::CpuScript {
  public:
-  RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
-             bcinfo::MetadataExtractor *ME);
   RSoVScript(RSoVContext *context, const std::vector<uint32_t> &spvWords,
-             bcinfo::MetadataExtractor *ME) = delete;
+             std::vector<std::string> &&entryNames);
+  RSoVScript(RSoVContext *context, const std::vector<uint32_t> &spvWords,
+             const std::vector<std::string> &entryNames) = delete;
 
   virtual ~RSoVScript();
 
@@ -99,13 +99,13 @@ class RSoVScript : RsdCpuReference::CpuScript {
   RsdCpuReference::CpuScript *getCpuScript() const { return mCpuScript; }
 
  private:
+  void InitShaderModule(const std::vector<uint32_t> &words);
   void InitDescriptorAndPipelineLayouts(uint32_t inLen);
-  void InitShader(uint32_t slot);
   void InitDescriptorPool(uint32_t inLen);
   void InitDescriptorSet(const std::vector<RSoVAllocation *> &inputAllocations,
                          RSoVAllocation *outputAllocation);
   void InitPipelineCache();
-  void InitPipeline();
+  void InitPipeline(uint32_t slot);
   void runForEach(uint32_t slot, uint32_t inLen,
                   const std::vector<RSoVAllocation *> &input,
                   RSoVAllocation *output);
@@ -114,19 +114,16 @@ class RSoVScript : RsdCpuReference::CpuScript {
 
   RSoVContext *mRSoV;
   VkDevice mDevice;
-  std::vector<uint32_t> mSPIRVWords;
   RsdCpuReference::CpuScript *mCpuScript;
 
   static constexpr int NUM_DESCRIPTOR_SETS = 1;
   std::vector<VkDescriptorSetLayout> mDescLayout;
   VkPipelineLayout mPipelineLayout;
   VkPipeline mComputePipeline;
-  // TODO: Multiple stages for multiple kernels
-  VkPipelineShaderStageCreateInfo mShaderStage;
+  VkShaderModule mShaderModule;
   VkDescriptorPool mDescPool;
   std::vector<VkDescriptorSet> mDescSet;
-  // For kernel names
-  const bcinfo::MetadataExtractor *mME;
+  std::vector<std::string> mEntryNames;
 };
 
 }  // namespace rsov
