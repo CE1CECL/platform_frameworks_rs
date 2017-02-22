@@ -16,6 +16,24 @@
       "revId": "4eb4a949709624ae6dc518e92c3e54e5f858f5c9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6ccadbdf_350eaa21",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 381,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-22T17:06:23Z",
+      "side": 1,
+      "message": "It\u0027s just much easier to avoid merge conflicts if I do these two together.\nThey are kind of related due to the use of the entry point name.",
+      "parentUuid": "ee9784e8_46cc2edb",
+      "revId": "4eb4a949709624ae6dc518e92c3e54e5f858f5c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
