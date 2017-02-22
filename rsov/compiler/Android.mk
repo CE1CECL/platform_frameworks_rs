@@ -25,6 +25,7 @@ RS2SPRIV_DEVICE_BUILD ?= true
 RS2SPIRV_SOURCES := \
   rs2spirv.cpp \
   Builtin.cpp \
+  Context.cpp \
   GlobalAllocPass.cpp \
   GlobalAllocSPIRITPass.cpp \
   GlobalMergePass.cpp \
@@ -51,6 +52,7 @@ include $(CLEAR_TBLGEN_VARS)
 
 LOCAL_SRC_FILES := \
   Builtin.cpp \
+  Context.cpp \
   GlobalAllocSPIRITPass.cpp \
   RSAllocationUtils.cpp \
   Wrapper.cpp \
@@ -139,6 +141,8 @@ ifeq (true, $(FORCE_RS2SPIRV_DEBUG_BUILD))
 endif
 
 LOCAL_SHARED_LIBRARIES := libLLVM libbcinfo libSPIRV libspirit
+
+LOCAL_C_INCLUDES := external/googletest/googletest/include
 
 include $(LLVM_ROOT_PATH)/llvm.mk
 include $(LLVM_HOST_BUILD_MK)
