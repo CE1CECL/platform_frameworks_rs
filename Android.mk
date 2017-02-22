@@ -238,6 +238,7 @@ LOCAL_SRC_FILES:= \
 
 LOCAL_SHARED_LIBRARIES += libRS_internal
 LOCAL_SHARED_LIBRARIES += liblog
+LOCAL_HEADER_LIBRARIES += libutils_headers
 
 LOCAL_CFLAGS += $(rs_base_CFLAGS)
 
