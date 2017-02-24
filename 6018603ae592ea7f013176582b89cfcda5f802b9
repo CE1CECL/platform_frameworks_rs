@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "27b45bee_b8004909",
+        "filename": "rsov/compiler/GlobalAllocPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-24T22:59:34Z",
+      "side": 1,
+      "message": "Maybe cleaner?\n\n  for (auto *G : GlobalAllocs) {",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 57,
+        "endChar": 32
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a5aa7d8a_d5e745bf",
+        "filename": "rsov/compiler/GlobalAllocPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-24T22:59:34Z",
+      "side": 1,
+      "message": "What do we do with global variables that are not rs_allocation but contain rs_allocation?",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 30
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f3afba7e_486b874c",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-24T22:59:34Z",
+      "side": 1,
+      "message": "What is this saying?\n\nAlso, would be good to add a comment showing the transformation (what does the IR look like before, what does the IR look like after).",
+      "range": {
+        "startLine": 30,
+        "startChar": 49,
+        "endLine": 31,
+        "endChar": 11
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "827072e4_509e000b",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-24T22:59:34Z",
+      "side": 1,
+      "message": "Why not strcmp?  We\u0027re starting with two char* and then promoting to std::string just to check for equality.",
+      "range": {
+        "startLine": 50,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 57
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "afa66c21_ecbec579",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-24T22:59:34Z",
+      "side": 1,
+      "message": "What does this mean?",
+      "range": {
+        "startLine": 50,
+        "startChar": 12,
+        "endLine": 50,
+        "endChar": 39
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0c51c745_3da433e0",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-24T22:59:34Z",
+      "side": 1,
+      "message": "This looks strange -- we are assuming that the size on the host is the same as the size in Vulkan/SPIR-V?",
+      "range": {
+        "startLine": 60,
+        "startChar": 22,
+        "endLine": 60,
+        "endChar": 38
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2908478d_343ee169",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-24T22:59:34Z",
+      "side": 1,
+      "message": "What does this mean?",
+      "range": {
+        "startLine": 451,
+        "startChar": 5,
+        "endLine": 451,
+        "endChar": 61
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
