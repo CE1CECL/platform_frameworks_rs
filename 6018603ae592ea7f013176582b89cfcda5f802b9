@@ -72,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "88d754ce_7c61bc1e",
+        "filename": "rsov/compiler/GlobalAllocPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-25T01:55:52Z",
+      "side": 1,
+      "message": "What happens if we have such global variables?  Do we fallback to CPU?  Compiler error?  Something else?  Are we tracking this issue anywhere?",
+      "parentUuid": "e6c4f38e_6a193019",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 30
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f3afba7e_486b874c",
         "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
         "patchSetId": 1
@@ -107,6 +131,30 @@
       "side": 1,
       "message": "Added more comments and an example.",
       "parentUuid": "f3afba7e_486b874c",
+      "range": {
+        "startLine": 30,
+        "startChar": 49,
+        "endLine": 31,
+        "endChar": 11
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "849e938c_c686a1b8",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-25T01:55:52Z",
+      "side": 1,
+      "message": "Thanks, very helpful.",
+      "parentUuid": "dd8a5d76_7fc3e66b",
       "range": {
         "startLine": 30,
         "startChar": 49,
@@ -260,6 +308,30 @@
     },
     {
       "key": {
+        "uuid": "9250423a_186d95de",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-25T01:55:52Z",
+      "side": 1,
+      "message": "I acknowledge that this discussion is extremely pedantic.\n\nDoes SPIR-V specify the (storage) size of a 32-bit integer?  I assume it must say something, in order for the offset decorations to be meaningful.\n\nWith respect to uint32_t there are two issues -- how many bits in the value (guaranteed to be 32) and how many in the representation.  The C standard allows the representation of an integer type to contain padding bits, but it does explicitly say that exact-size types such as uint32_t contain no padding.",
+      "parentUuid": "c3ed3807_2ee72095",
+      "range": {
+        "startLine": 60,
+        "startChar": 22,
+        "endLine": 60,
+        "endChar": 38
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2908478d_343ee169",
         "filename": "rsov/compiler/Wrapper.cpp",
         "patchSetId": 1
@@ -295,6 +367,30 @@
       "side": 1,
       "message": "That\u0027s related to working around a known problem in SPIRIT transformer per offline discussion with yangni@.",
       "parentUuid": "2908478d_343ee169",
+      "range": {
+        "startLine": 451,
+        "startChar": 5,
+        "endLine": 451,
+        "endChar": 61
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "08a8915f_253a7514",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-25T01:55:52Z",
+      "side": 1,
+      "message": "Can you either explain it here, or add a pointer to an explanation here?",
+      "parentUuid": "e478219b_a97ee227",
       "range": {
         "startLine": 451,
         "startChar": 5,
