@@ -20,20 +20,22 @@
 #include <vector>
 
 #include "instructions.h"
+#include "pass.h"
 #include "visitor.h"
 #include "word_stream.h"
 
 namespace android {
 namespace spirit {
 
-class Transformer : public DoNothingVisitor {
+class Transformer : public Pass, public DoNothingVisitor {
 public:
   Transformer() : mStream(WordStream::Create()) {}
 
   virtual ~Transformer() {}
 
-  Module *applyTo(Module *m);
-  std::vector<uint32_t> transformSerialize(Module *m);
+  Module *run(Module *m, int *error = nullptr) override;
+
+  std::vector<uint32_t> runAndSerialize(Module *module, int *error = nullptr) override;
 
   // Inserts a new instruction before the current instruction
   void insert(Instruction *);

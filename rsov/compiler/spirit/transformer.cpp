@@ -21,18 +21,20 @@
 namespace android {
 namespace spirit {
 
-Module *Transformer::applyTo(Module *m) {
-  // TODO fix Module::accept() to have the header serialization code there
-  m->SerializeHeader(*mStream);
-  m->accept(this);
+Module *Transformer::run(Module *module, int *error) {
+  auto words = runAndSerialize(module, error);
   std::unique_ptr<InputWordStream> IS(
-      InputWordStream::Create(mStream->getWords()));
+      InputWordStream::Create(words));
   return Deserialize<Module>(*IS);
 }
 
-std::vector<uint32_t> Transformer::transformSerialize(Module *m) {
+std::vector<uint32_t> Transformer::runAndSerialize(Module *m, int *error) {
+  // TODO fix Module::accept() to have the header serialization code there
   m->SerializeHeader(*mStream);
   m->accept(this);
+  if (error) {
+    *error = 0;
+  }
   return mStream->getWords();
 }
 
