@@ -519,7 +519,7 @@ Instruction *DebugInfoSection::lookupByName(const char *name) const {
   for (auto inst : mNames) {
     if (inst->getOpCode() == OpName) {
       NameInst *nameInst = static_cast<NameInst *>(inst);
-      if (strcmp(nameInst->mOperand2, name) == 0) {
+      if (nameInst->mOperand2.compare(name) == 0) {
         return nameInst->mOperand1.mInstruction;
       }
     }
@@ -534,7 +534,7 @@ DebugInfoSection::lookupNameByInstruction(const Instruction *target) const {
     if (inst->getOpCode() == OpName) {
       NameInst *nameInst = static_cast<NameInst *>(inst);
       if (nameInst->mOperand1.mInstruction == target) {
-        return nameInst->mOperand2;
+        return nameInst->mOperand2.c_str();
       }
     }
     // Ignore member names

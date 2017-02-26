@@ -39,7 +39,7 @@ TEST(InstructionTest, testOpExtension) {
   std::unique_ptr<InputWordStream> IS(InputWordStream::Create(words));
   auto *i = Deserialize<ExtensionInst>(*IS);
   ASSERT_NE(nullptr, i);
-  EXPECT_STREQ("ABCDEFG", i->mOperand1);
+  EXPECT_STREQ("ABCDEFG", i->mOperand1.c_str());
 }
 
 TEST(InstructionTest, testOpExtInstImport) {
@@ -51,7 +51,7 @@ TEST(InstructionTest, testOpExtInstImport) {
   std::unique_ptr<InputWordStream> IS(InputWordStream::Create(words));
   auto *i = Deserialize<ExtInstImportInst>(*IS);
   ASSERT_NE(nullptr, i);
-  EXPECT_STREQ("GLSL.std.450", i->mOperand1);
+  EXPECT_STREQ("GLSL.std.450", i->mOperand1.c_str());
 }
 
 } // namespace spirit

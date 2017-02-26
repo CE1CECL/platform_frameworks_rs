@@ -70,7 +70,7 @@ TEST_F(TransformerTest, testMulToAdd) {
   EXPECT_EQ(1, countEntity<IMulInst>(m.get()));
 
   MulToAddTransformer trans;
-  std::unique_ptr<Module> m1(trans.applyTo(m.get()));
+  std::unique_ptr<Module> m1(trans.run(m.get()));
 
   ASSERT_NE(nullptr, m1);
 
@@ -89,7 +89,7 @@ TEST_F(TransformerTest, testDeletion) {
   EXPECT_EQ(1, countEntity<IMulInst>(m.get()));
 
   Deleter trans;
-  std::unique_ptr<Module> m1(trans.applyTo(m.get()));
+  std::unique_ptr<Module> m1(trans.run(m.get()));
 
   ASSERT_NE(nullptr, m1.get());
 
