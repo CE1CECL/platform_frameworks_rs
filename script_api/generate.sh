@@ -51,6 +51,6 @@ for ((i=11; i<=RS_API_LEVEL; i++))
 done
 rm -rf slangtest
 
-mv RSStubsWhiteList.cpp ../../compile/libbcc/lib/Renderscript/
+mv RSStubsWhiteList.cpp ../../compile/libbcc/lib/
 
 echo "Be sure to update platform/frameworks/base/docs/html/guide/guide_toc.cs if needed."
