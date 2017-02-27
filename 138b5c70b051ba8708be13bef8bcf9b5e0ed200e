@@ -2,6 +2,57 @@
   "comments": [
     {
       "key": {
+        "uuid": "18fa7ac6_da0ac6eb",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-27T19:20:42Z",
+      "side": 1,
+      "message": "dont\u0027 include unless you use this",
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8efa7082_db9a8d18",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-27T19:20:42Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d1f8b9c6_f65cbdf3",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-27T19:20:42Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f466df29_341b57a9",
         "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
         "patchSetId": 2
@@ -88,6 +139,46 @@
         "endLine": 53,
         "endChar": 73
       },
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d8acc4d4_370f06a4",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-27T19:20:42Z",
+      "side": 1,
+      "message": "nit: please use nullptr",
+      "range": {
+        "startLine": 69,
+        "startChar": 24,
+        "endLine": 69,
+        "endChar": 28
+      },
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f7dd52f9_e93dd8b8",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-27T19:20:42Z",
+      "side": 1,
+      "message": "this would be a bit cleaner looking using the new PassQueue.",
       "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
