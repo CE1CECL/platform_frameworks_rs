@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "67ccf54e_35e6728a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-27T21:52:40Z",
+      "side": 1,
+      "message": "how about SPIRIT unit test?",
+      "revId": "5b6fd30dc9fa8efe0e9192b2e8705a62aabc5e46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "545a74c4_127b2241",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 531,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-27T21:52:40Z",
+      "side": 1,
+      "message": "We might want to document who owns this string. If not sure, we shall return std::string too.",
+      "revId": "5b6fd30dc9fa8efe0e9192b2e8705a62aabc5e46",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
