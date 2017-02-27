@@ -19,7 +19,7 @@
 
 #include "rsType.h"
 
-#if !defined(RS_SERVER) && !defined(RS_COMPATIBILITY_LIB)
+#if !defined(RS_COMPATIBILITY_LIB)
 #include <ui/GraphicBuffer.h>
 #include "rsGrallocConsumer.h"
 #include "gui/CpuConsumer.h"
@@ -220,7 +220,7 @@ protected:
         mHal.state.type = t;
     }
 
-#if !defined(RS_SERVER) && !defined(RS_COMPATIBILITY_LIB)
+#ifndef RS_COMPATIBILITY_LIB
     class NewBufferListener : public android::ConsumerBase::FrameAvailableListener {
     public:
         explicit NewBufferListener(uint32_t numAlloc);
