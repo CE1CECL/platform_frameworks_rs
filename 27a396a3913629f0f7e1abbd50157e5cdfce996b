@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3f250fd1_e88500fd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-28T23:21:16Z",
+      "side": 1,
+      "message": "just curious, can the downstream process correctly handle the file in the new location?",
+      "revId": "27a396a3913629f0f7e1abbd50157e5cdfce996b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ef2571fc_7c235e4d",
+        "filename": "script_api/generate.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-28T23:21:16Z",
+      "side": 1,
+      "message": "is this still uptodate?",
+      "revId": "27a396a3913629f0f7e1abbd50157e5cdfce996b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
