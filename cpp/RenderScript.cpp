@@ -25,11 +25,7 @@
 #include <dlfcn.h>
 #include <unistd.h>
 
-#if !defined(RS_COMPATIBILITY_LIB) && defined(__ANDROID__)
-#include <cutils/properties.h>
-#else
-#include "rsCompatibilityLib.h"
-#endif
+#include <sys/system_properties.h>
 
 using android::RSC::RS;
 using android::RSC::RSError;
@@ -92,8 +88,12 @@ static bool loadSO(const char* filename, int targetApi) {
 static uint32_t getProp(const char *str) {
 #if !defined(__LP64__) && defined(__ANDROID__)
     char buf[256];
-    property_get(str, buf, "0");
-    return atoi(buf);
+    int len = __system_property_get(str, buf);
+    if (len > 0) {
+        return atoi(buf);
+    } else {
+        return 0;
+    }
 #else
     return 0;
 #endif
