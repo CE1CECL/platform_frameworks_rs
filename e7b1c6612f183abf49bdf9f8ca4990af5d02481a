@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "55093938_35722afd",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 300,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-28T19:44:38Z",
+      "side": 1,
+      "message": "Nit: Why the initial level of indentation?",
+      "range": {
+        "startLine": 213,
+        "startChar": 0,
+        "endLine": 300,
+        "endChar": 6
+      },
+      "revId": "e7b1c6612f183abf49bdf9f8ca4990af5d02481a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
