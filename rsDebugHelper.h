@@ -38,7 +38,7 @@ public:
 
     void dump() {
 #ifndef RS_COMPATIBILITY_LIB
-        String8 s = mStack.toString();
+        android::String8 s = mStack.toString();
         ALOGV("%s", s.string());
         //mStack.dump();
 #endif
