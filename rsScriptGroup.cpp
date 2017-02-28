@@ -94,26 +94,13 @@ bool ScriptGroup::calcOrderRecurse(Node *n, int depth) {
     return ret;
 }
 
-#ifndef RS_COMPATIBILITY_LIB
-static int CompareNodeForSort(ScriptGroup::Node *const* lhs,
-                              ScriptGroup::Node *const* rhs) {
-    if (lhs[0]->mOrder > rhs[0]->mOrder) {
-        return 1;
-    }
-    return 0;
-}
-#else
 class NodeCompare {
 public:
     bool operator() (const ScriptGroup::Node* lhs,
                      const ScriptGroup::Node* rhs) {
-        if (lhs->mOrder > rhs->mOrder) {
-            return true;
-        }
-        return false;
+        return (lhs->mOrder < rhs->mOrder);
     }
 };
-#endif
 
 bool ScriptGroup::calcOrder() {
     // Make nodes
@@ -197,13 +184,8 @@ bool ScriptGroup::calcOrder() {
         }
     }
 
-    // sort
-#ifndef RS_COMPATIBILITY_LIB
-    mNodes.sort(&CompareNodeForSort);
-#else
+    // Sort mNodes in the increasing order.
     std::sort(mNodes.begin(), mNodes.end(), NodeCompare());
-#endif
-
     return ret;
 }
 
