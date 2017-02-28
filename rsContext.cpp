@@ -202,7 +202,7 @@ void Context::setupProgramStore() {
 
 static uint32_t getProp(const char *str) {
 #ifdef __ANDROID__
-    char buf[PROPERTY_VALUE_MAX];
+    char buf[PROP_VALUE_MAX];
     property_get(str, buf, "0");
     return atoi(buf);
 #else
