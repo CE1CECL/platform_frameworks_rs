@@ -26,7 +26,7 @@
 #include "rsdShader.h"
 #include "rsdShaderCache.h"
 
-using android::String8;
+using android::renderscript::String8;
 using android::renderscript::Allocation;
 using android::renderscript::Context;
 using android::renderscript::Element;
