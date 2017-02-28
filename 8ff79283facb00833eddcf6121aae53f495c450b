@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9d44eadb_5e833a05",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-02-28T18:31:03Z",
+      "side": 1,
+      "message": "Having a version of RenderScript running on the desktop.  It has not fully worked for a very long time.  We would do it differently if we started now.",
+      "parentUuid": "28ed2bcd_4d2b9e6b",
+      "range": {
+        "startLine": 9,
+        "startChar": 3,
+        "endLine": 9,
+        "endChar": 41
+      },
+      "revId": "8ff79283facb00833eddcf6121aae53f495c450b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8b9846a8_a6c20205",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-02-28T18:27:53Z",
       "side": 1,
       "message": "This isn\u0027t related to the RS_SERVER macro, is it?",
+      "range": {
+        "startLine": 10,
+        "startChar": 3,
+        "endLine": 10,
+        "endChar": 31
+      },
+      "revId": "8ff79283facb00833eddcf6121aae53f495c450b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fcae755a_111a85f4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-02-28T18:31:03Z",
+      "side": 1,
+      "message": "No but it\u0027s fine to do both cleanup at the same time.  It\u0027s not much more to review and reduces the amount of testing we have to do.",
+      "parentUuid": "8b9846a8_a6c20205",
       "range": {
         "startLine": 10,
         "startChar": 3,
