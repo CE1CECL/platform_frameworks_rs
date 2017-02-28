@@ -24,7 +24,7 @@
 #include <GLES/gl.h>
 #include <GLES2/gl2.h>
 
-using android::String8;
+using android::renderscript::String8;
 using android::renderscript::Context;
 
 RsdShaderCache::RsdShaderCache() {

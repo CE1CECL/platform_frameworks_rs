@@ -116,9 +116,9 @@ protected:
     std::string *mUniformNames;
     uint32_t *mUniformArraySizes;
 
-    android::Vector<android::String8> mTextureNames;
+    android::renderscript::Vector<android::renderscript::String8> mTextureNames;
 
-    android::Vector<StateBasedKey*> mStateBasedShaders;
+    android::renderscript::Vector<StateBasedKey*> mStateBasedShaders;
 
     int32_t mTextureUniformIndexStart;
 
