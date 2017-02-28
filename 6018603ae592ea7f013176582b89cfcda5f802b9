@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "ac3863e6_b1585307",
+        "filename": "rsov/compiler/GlobalAllocPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T19:33:21Z",
+      "side": 1,
+      "message": "I will add an assert() if we still see remaining unhandled global variables in a later CL.",
+      "parentUuid": "88d754ce_7c61bc1e",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 68,
+        "endChar": 30
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f3afba7e_486b874c",
         "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
         "patchSetId": 1
@@ -332,6 +356,30 @@
     },
     {
       "key": {
+        "uuid": "f4574046_02b5746a",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T19:33:21Z",
+      "side": 1,
+      "message": "Now I get what you meant here. It seems to me that the storage size of an integer needs to be specified in SPIR-V. We may need to open an issue in the Khronos repo to clarify this.",
+      "parentUuid": "9250423a_186d95de",
+      "range": {
+        "startLine": 60,
+        "startChar": 22,
+        "endLine": 60,
+        "endChar": 38
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2908478d_343ee169",
         "filename": "rsov/compiler/Wrapper.cpp",
         "patchSetId": 1
@@ -391,6 +439,30 @@
       "side": 1,
       "message": "Can you either explain it here, or add a pointer to an explanation here?",
       "parentUuid": "e478219b_a97ee227",
+      "range": {
+        "startLine": 451,
+        "startChar": 5,
+        "endLine": 451,
+        "endChar": 61
+      },
+      "revId": "6018603ae592ea7f013176582b89cfcda5f802b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "205c41a8_e31a5c14",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T19:33:21Z",
+      "side": 1,
+      "message": "This part of code will be gone as yangni@ created a pass manager which eliminates the need of this workaround.",
+      "parentUuid": "08a8915f_253a7514",
       "range": {
         "startLine": 451,
         "startChar": 5,
