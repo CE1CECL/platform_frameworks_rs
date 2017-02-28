@@ -39,7 +39,7 @@ public:
         uint32_t size;
         uint32_t stride;
         bool normalized;
-        android::String8 name;
+        android::renderscript::String8 name;
 
         Attrib();
         void clear();
