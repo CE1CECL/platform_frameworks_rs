@@ -93,6 +93,30 @@
       "revId": "8ff79283facb00833eddcf6121aae53f495c450b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e0505c9d_7d835bb9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-02-28T19:32:35Z",
+      "side": 1,
+      "message": "miaowang: Please rewrite the commit comment to clarify that these are two separate unrelated cleanups done at the same time (probably just means rewriting the headline).",
+      "parentUuid": "fcae755a_111a85f4",
+      "range": {
+        "startLine": 10,
+        "startChar": 3,
+        "endLine": 10,
+        "endChar": 31
+      },
+      "revId": "8ff79283facb00833eddcf6121aae53f495c450b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
