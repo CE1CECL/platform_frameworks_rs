@@ -99,6 +99,30 @@
     },
     {
       "key": {
+        "uuid": "ba6c1839_08158f51",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T00:15:09Z",
+      "side": 1,
+      "message": "That part is uploaded in the following PS.",
+      "parentUuid": "21a0fe62_7ac29ce9",
+      "range": {
+        "startLine": 42,
+        "startChar": 21,
+        "endLine": 42,
+        "endChar": 47
+      },
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "34f3f59c_cb2d33ec",
         "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
         "patchSetId": 2
@@ -110,6 +134,30 @@
       "writtenOn": "2017-02-25T01:55:52Z",
       "side": 1,
       "message": "Nit: \"where\"?",
+      "range": {
+        "startLine": 44,
+        "startChar": 3,
+        "endLine": 44,
+        "endChar": 8
+      },
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "360238a4_7ba9993d",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T00:15:09Z",
+      "side": 1,
+      "message": "Revised.",
+      "parentUuid": "34f3f59c_cb2d33ec",
       "range": {
         "startLine": 44,
         "startChar": 3,
@@ -145,6 +193,30 @@
     },
     {
       "key": {
+        "uuid": "2543bd82_300efa6f",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T00:15:09Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "a554e41a_2e8f27af",
+      "range": {
+        "startLine": 52,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 73
+      },
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d8acc4d4_370f06a4",
         "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
         "patchSetId": 2
@@ -156,6 +228,30 @@
       "writtenOn": "2017-02-27T19:20:42Z",
       "side": 1,
       "message": "nit: please use nullptr",
+      "range": {
+        "startLine": 69,
+        "startChar": 24,
+        "endLine": 69,
+        "endChar": 28
+      },
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cc1ea82d_f41f06a7",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T00:15:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d8acc4d4_370f06a4",
       "range": {
         "startLine": 69,
         "startChar": 24,
@@ -185,6 +281,24 @@
     },
     {
       "key": {
+        "uuid": "4996156b_b1b3f04f",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T00:15:09Z",
+      "side": 1,
+      "message": "Will revise it once the new PassQueue CL gets merged.",
+      "parentUuid": "f7dd52f9_e93dd8b8",
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ed63c4fb_3e85a1fe",
         "filename": "rsov/compiler/Wrapper.cpp",
         "patchSetId": 2
@@ -196,6 +310,30 @@
       "writtenOn": "2017-02-25T01:55:52Z",
       "side": 1,
       "message": "Does this imply that some particular Vulkan driver implementation has a bug?",
+      "range": {
+        "startLine": 50,
+        "startChar": 26,
+        "endLine": 50,
+        "endChar": 69
+      },
+      "revId": "138b5c70b051ba8708be13bef8bcf9b5e0ed200e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2fd555bc_78aba254",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-02-28T00:15:09Z",
+      "side": 1,
+      "message": "I am still investigating that part; no conclusion yet. For now, my goal is to get an end-to-end testcase working.",
+      "parentUuid": "ed63c4fb_3e85a1fe",
       "range": {
         "startLine": 50,
         "startChar": 26,
