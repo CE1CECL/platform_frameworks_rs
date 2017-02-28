@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6523c568_c48d8c4c",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-28T20:53:40Z",
+      "side": 1,
+      "message": "why not using property_get() now in rsCppUtils.cpp?",
+      "revId": "5a16a1b6860958d44c0062a5b61c3faec3a0ee06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8ca87a42_513789d3",
+        "filename": "rsCompatibilityLib.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-28T20:53:40Z",
+      "side": 1,
+      "message": "should this whole file go to the directory for support lib?",
+      "revId": "5a16a1b6860958d44c0062a5b61c3faec3a0ee06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d9a9899f_4cb74d1b",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-02-28T20:53:40Z",
+      "side": 1,
+      "message": "are these used at all?",
+      "revId": "5a16a1b6860958d44c0062a5b61c3faec3a0ee06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
