@@ -26,7 +26,6 @@ LOCAL_CFLAGS += $(local_cflags_for_rs_cpp)
 
 LOCAL_SHARED_LIBRARIES := \
 	libz \
-	libcutils \
 	libutils \
 	liblog \
 	libdl \
@@ -61,8 +60,6 @@ endif
 LOCAL_CFLAGS += -DRS_COMPATIBILITY_LIB
 
 LOCAL_SRC_FILES := $(rs_cpp_SRC_FILES)
-
-LOCAL_SRC_FILES += ../rsCompatibilityLib.cpp
 
 LOCAL_WHOLE_STATIC_LIBRARIES := \
 	libRSDispatch
