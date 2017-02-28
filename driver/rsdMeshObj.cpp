@@ -26,7 +26,7 @@
 #include "rsdMeshObj.h"
 #include "rsdGL.h"
 
-using android::String8;
+using android::renderscript::String8;
 using android::renderscript::Allocation;
 using android::renderscript::Context;
 using android::renderscript::Element;
@@ -117,7 +117,7 @@ bool RsdMeshObj::init(const Context *rsc) {
             mAttribs[userNum].stride = stride;
             String8 tmp(RS_SHADER_ATTR);
             tmp.append(elem->mHal.state.fieldNames[fieldI]);
-            mAttribs[userNum].name = tmp.string();
+            mAttribs[userNum].name = String8(tmp.string());
 
             // Remember which allocation this attribute came from
             mAttribAllocationIndex[userNum] = ct;
