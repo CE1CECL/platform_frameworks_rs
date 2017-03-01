@@ -90,6 +90,23 @@
       "revId": "9d73d08c545462e706ef6951952acff94c37605a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dbba2d8c_e7c07248",
+        "filename": "rsov/compiler/tests/globals/getdimx.ll",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-01T19:08:58Z",
+      "side": 1,
+      "message": "These new tests should be in frameworks/rs/rsov/compiler/tests/rs_allocation instead of here.\nI should have caught this earlier.\n\nThe globals directory is for non-allocation global variable related tests.\nThe rs_allocation is for global allocation related tests.",
+      "revId": "9d73d08c545462e706ef6951952acff94c37605a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
