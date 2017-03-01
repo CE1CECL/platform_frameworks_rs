@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "40922fb5_e914f472",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-01T03:53:07Z",
+      "side": 1,
+      "message": "did you run some tests (RsTest or CTS), especially with some of the properties set to non-default values?",
+      "revId": "5a16a1b6860958d44c0062a5b61c3faec3a0ee06",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6523c568_c48d8c4c",
         "filename": "cpp/RenderScript.cpp",
         "patchSetId": 4
