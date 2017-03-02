@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4e54f5fb_eb9ba609",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "Will do.",
+      "parentUuid": "5bdf20b6_20cd90fa",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "667b13c0_964cd917",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -30,6 +48,30 @@
       "writtenOn": "2017-03-02T19:18:16Z",
       "side": 1,
       "message": "Does this apply to x86-64 too?",
+      "range": {
+        "startLine": 9,
+        "startChar": 3,
+        "endLine": 9,
+        "endChar": 10
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e920e02e_e2a33bad",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "Most likely, but I don\u0027t have any data points here.",
+      "parentUuid": "667b13c0_964cd917",
       "range": {
         "startLine": 9,
         "startChar": 3,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "52f2ae78_fa81d56b",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "It is usually a much longer name for that full memcpy. Like llvm.memcpy.p0i8.p0i8.i64 and there could be variants?",
+      "parentUuid": "85484366_178e55e4",
+      "range": {
+        "startLine": 111,
+        "startChar": 20,
+        "endLine": 111,
+        "endChar": 30
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2e3d103f_81817989",
         "filename": "rsov/compiler/RSAllocationUtils.cpp",
         "patchSetId": 2
@@ -76,6 +142,30 @@
       "writtenOn": "2017-03-02T19:18:16Z",
       "side": 1,
       "message": "nit: use a different variable name for better readability, since CopyDest was the casted result, and after stripped the cast, it is the alloca\u0027ed local/temp value.",
+      "range": {
+        "startLine": 115,
+        "startChar": 12,
+        "endLine": 115,
+        "endChar": 20
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6311469_037dac26",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "Sure.",
+      "parentUuid": "2e3d103f_81817989",
       "range": {
         "startLine": 115,
         "startChar": 12,
@@ -105,6 +195,24 @@
     },
     {
       "key": {
+        "uuid": "6a8bdc69_9be4ff1f",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "We have to do so here. At this point the CopyDest would be a local variable created by alloca. The user of that local variable would be actual RS allocation accessor functions.",
+      "parentUuid": "cf2ca286_7593f986",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fbe84155_89f608b5",
         "filename": "rsov/compiler/RSAllocationUtils.cpp",
         "patchSetId": 2
@@ -116,6 +224,30 @@
       "writtenOn": "2017-03-02T19:18:16Z",
       "side": 1,
       "message": "s/startwith/equals/",
+      "range": {
+        "startLine": 137,
+        "startChar": 47,
+        "endLine": 137,
+        "endChar": 57
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "23de01c5_2ce5e936",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "The demangled name has full prototype, so using startswith is more appropriate here.",
+      "parentUuid": "fbe84155_89f608b5",
       "range": {
         "startLine": 137,
         "startChar": 47,
@@ -145,6 +277,24 @@
     },
     {
       "key": {
+        "uuid": "3c96b36d_72316e10",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "DCE doesn\u0027t deal with memcpys apparently.",
+      "parentUuid": "4c556172_ac7dcedf",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ca7c87dc_f8f8681e",
         "filename": "rsov/compiler/RSSPIRVWriter.cpp",
         "patchSetId": 2
@@ -156,6 +306,24 @@
       "writtenOn": "2017-03-02T19:18:16Z",
       "side": 1,
       "message": "same here, if all uses of the original global allocations are gone, why DCE decides to keep them?",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "152ebead_09b1d111",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-02T19:27:45Z",
+      "side": 1,
+      "message": "because RS global variables have external visibility. DCE pass would not try to remove such variables.",
+      "parentUuid": "ca7c87dc_f8f8681e",
       "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
