@@ -1,0 +1,164 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5bdf20b6_20cd90fa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "Add to the commit message that this CL also remove all globals allocations from the result module.",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "667b13c0_964cd917",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "Does this apply to x86-64 too?",
+      "range": {
+        "startLine": 9,
+        "startChar": 3,
+        "endLine": 9,
+        "endChar": 10
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "85484366_178e55e4",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "s/startwith/equals",
+      "range": {
+        "startLine": 111,
+        "startChar": 20,
+        "endLine": 111,
+        "endChar": 30
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2e3d103f_81817989",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "nit: use a different variable name for better readability, since CopyDest was the casted result, and after stripped the cast, it is the alloca\u0027ed local/temp value.",
+      "range": {
+        "startLine": 115,
+        "startChar": 12,
+        "endLine": 115,
+        "endChar": 20
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cf2ca286_7593f986",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "I don\u0027t think you need to add this to the work list.",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fbe84155_89f608b5",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "s/startwith/equals/",
+      "range": {
+        "startLine": 137,
+        "startChar": 47,
+        "endLine": 137,
+        "endChar": 57
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4c556172_ac7dcedf",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "curious why the DCE pass below did not take care of this.",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ca7c87dc_f8f8681e",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:18:16Z",
+      "side": 1,
+      "message": "same here, if all uses of the original global allocations are gone, why DCE decides to keep them?",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
