@@ -55,7 +55,7 @@ const char* rsuJoinStrings(int n, const char* const* strs) {
 #ifndef RS_COMPATIBILITY_LIB
 bool rsuExecuteCommand(const char *exe, int nArgs, const char * const *args) {
     std::unique_ptr<const char> joined(rsuJoinStrings(nArgs, args));
-    ALOGV("Invoking %s with args '%s'", exe, joined.get());
+    ALOGD("Invoking %s with args '%s'", exe, joined.get());
 
     pid_t pid = fork();
 

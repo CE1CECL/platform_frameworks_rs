@@ -153,18 +153,26 @@ uint32_t constructBuildChecksum(uint8_t const *bitcode, size_t bitcodeSize,
 
 } // namespace renderscript
 
-#ifdef __LP64__
-#define SYSLIBPATH "/system/lib64"
-#define SYSLIBPATH_BC "/system/lib64"
-#define SYSLIBPATH_VENDOR "/system/vendor/lib64"
-#elif defined(BUILD_ARM_FOR_X86) && defined(__arm__)
-#define SYSLIBPATH "/system/lib/arm"
-#define SYSLIBPATH_BC "/system/lib"
-#define SYSLIBPATH_VENDOR "/system/vendor/lib/arm"
+#ifndef RS_VENDOR_BUILD
+#define RS_SYSTEM_PATH(path) "/system/" path
+#define VENDOR_SUFFIX ""
 #else
-#define SYSLIBPATH "/system/lib"
-#define SYSLIBPATH_BC "/system/lib"
-#define SYSLIBPATH_VENDOR "/system/vendor/lib"
+#define RS_SYSTEM_PATH(path) "/system/vendor/" path
+#define VENDOR_SUFFIX "_vendor"
+#endif
+
+#ifdef __LP64__
+#define SYSLIBPATH           "/system/lib64"
+#define SYSLIBPATH_BC        RS_SYSTEM_PATH("lib64")
+#define SYSLIBPATH_VENDOR    "/system/vendor/lib64"
+#elif defined(BUILD_ARM_FOR_X86) && defined(__arm__)
+#define SYSLIBPATH           "/system/lib/arm"
+#define SYSLIBPATH_BC        RS_SYSTEM_PATH("lib")
+#define SYSLIBPATH_VENDOR    "/system/vendor/lib/arm"
+#else
+#define SYSLIBPATH           "/system/lib"
+#define SYSLIBPATH_BC        RS_SYSTEM_PATH("lib")
+#define SYSLIBPATH_VENDOR    "/system/vendor/lib"
 #endif
 
 } // namespace android

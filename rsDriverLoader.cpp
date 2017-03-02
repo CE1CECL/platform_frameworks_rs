@@ -258,7 +258,13 @@ bool Context::loadDriver(bool forceDefault, bool forceRSoV) {
 #endif  // OVERRIDE_RS_DRIVER
 
     if (loadDefault) {
-        if (!loadRuntime("libRSDriver.so")) {
+        bool loaded = false;
+#ifdef RS_VENDOR_BUILD
+        loaded = loadRuntime("libRSDriver_vendor.so");
+#else
+        loaded = loadRuntime("libRSDriver.so");
+#endif
+        if (!loaded) {
             ALOGE("Failed to load default runtime!");
             return false;
         }
