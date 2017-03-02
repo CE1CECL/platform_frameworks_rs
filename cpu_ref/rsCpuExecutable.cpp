@@ -80,7 +80,7 @@ static std::string findSharedObjectName(const char *cacheDir,
 
 }  // anonymous namespace
 
-const char* SharedLibraryUtils::LD_EXE_PATH = "/system/bin/ld.mc";
+const char* SharedLibraryUtils::LD_EXE_PATH = RS_SYSTEM_PATH("bin/ld.mc") VENDOR_SUFFIX;
 const char* SharedLibraryUtils::RS_CACHE_DIR = "com.android.renderscript.cache";
 
 #ifndef RS_COMPATIBILITY_LIB
@@ -122,7 +122,7 @@ bool SharedLibraryUtils::createSharedLibrary(const char *driverName,
 
 #endif  // RS_COMPATIBILITY_LIB
 
-const char* RsdCpuScriptImpl::BCC_EXE_PATH = "/system/bin/bcc";
+const char* RsdCpuScriptImpl::BCC_EXE_PATH = RS_SYSTEM_PATH("bin/bcc") VENDOR_SUFFIX;
 
 void* SharedLibraryUtils::loadSharedLibrary(const char *cacheDir,
                                             const char *resName,
