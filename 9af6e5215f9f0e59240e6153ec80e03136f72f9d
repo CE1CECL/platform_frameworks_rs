@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f0ad3320_f5b6b099",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T20:31:23Z",
+      "side": 1,
+      "message": "nit: Not GV. Call it Local or Alloca. This is the temp alloca\u0027ed before memcpy and bitcast. Not a global variable.",
+      "range": {
+        "startLine": 115,
+        "startChar": 19,
+        "endLine": 115,
+        "endChar": 25
+      },
+      "revId": "9af6e5215f9f0e59240e6153ec80e03136f72f9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "56c7ce9a_17403cd2",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T20:31:23Z",
+      "side": 1,
+      "message": "This seems wrong. Your original code in PS 3 was correct. (I guess my comment was confusing. Sorry about that.)\n\nYou have to add to the work list CopyDest-\u003eusers() instead of just casting itself to a User object.",
+      "revId": "9af6e5215f9f0e59240e6153ec80e03136f72f9d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
