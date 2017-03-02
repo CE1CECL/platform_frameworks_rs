@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "334eb00b_6398e531",
+        "filename": "rsov/compiler/InlinePreparationPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T23:22:16Z",
+      "side": 0,
+      "message": "operator\u003c\u003c(llvm::raw_ostream \u0026, char) is defined in raw_ostream.h.\nYou may have to include that before use this \u003c\u003c operator.",
+      "revId": "deddfda8c3e567c84b321372a84d336ab64b7ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
