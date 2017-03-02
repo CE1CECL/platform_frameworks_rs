@@ -84,6 +84,30 @@
     },
     {
       "key": {
+        "uuid": "a648ea8b_e04fd400",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:47:43Z",
+      "side": 1,
+      "message": "Shall we just say \"64-bit target\" then?",
+      "parentUuid": "e920e02e_e2a33bad",
+      "range": {
+        "startLine": 9,
+        "startChar": 3,
+        "endLine": 9,
+        "endChar": 10
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "85484366_178e55e4",
         "filename": "rsov/compiler/RSAllocationUtils.cpp",
         "patchSetId": 2
@@ -125,6 +149,47 @@
         "endLine": 111,
         "endChar": 30
       },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "15c53966_a0a1691a",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:47:43Z",
+      "side": 1,
+      "message": "Right.",
+      "parentUuid": "52f2ae78_fa81d56b",
+      "range": {
+        "startLine": 111,
+        "startChar": 20,
+        "endLine": 111,
+        "endChar": 30
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a841ebd_e7cbd566",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:47:43Z",
+      "side": 1,
+      "message": "This is acceptable for now. I am just curious if there is any possibility that the global is the destination, and the tmp is the source.",
       "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -213,6 +278,24 @@
     },
     {
       "key": {
+        "uuid": "0b998da3_5f29230f",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:47:43Z",
+      "side": 1,
+      "message": "Got you. I thought we could just fall through to the following checks on real allocation calls. I was wrong. This is fine.",
+      "parentUuid": "6a8bdc69_9be4ff1f",
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fbe84155_89f608b5",
         "filename": "rsov/compiler/RSAllocationUtils.cpp",
         "patchSetId": 2
@@ -248,6 +331,30 @@
       "side": 1,
       "message": "The demangled name has full prototype, so using startswith is more appropriate here.",
       "parentUuid": "fbe84155_89f608b5",
+      "range": {
+        "startLine": 137,
+        "startChar": 47,
+        "endLine": 137,
+        "endChar": 57
+      },
+      "revId": "7432bc3e4b66b4511a292f91b9c7d74803e54e66",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36ea81f8_ab00fc5f",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-02T19:47:43Z",
+      "side": 1,
+      "message": "right. maybe we should throw away the arguments in the demangled name first. I am just worrying that we might hit cases where functions share a common prefix.\nThis can be dealt with in separate CLs.",
+      "parentUuid": "23de01c5_2ce5e936",
       "range": {
         "startLine": 137,
         "startChar": 47,
