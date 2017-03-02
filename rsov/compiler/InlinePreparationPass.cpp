@@ -66,7 +66,7 @@ public:
 
       F.addFnAttr(Attribute::AlwaysInline);
       F.setLinkage(GlobalValue::InternalLinkage);
-      DEBUG(dbgs() << "Marked as alwaysinline:\t" << FName << '\n');
+      DEBUG(dbgs() << "Marked as alwaysinline:\t" << FName << "\n");
     }
 
     // Return true, as the pass modifies module.

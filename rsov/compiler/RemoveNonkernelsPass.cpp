@@ -72,7 +72,7 @@ public:
       F->replaceAllUsesWith(UndefValue::get((Type *)F->getType()));
       F->eraseFromParent();
 
-      DEBUG(dbgs() << "Removed:\t" << FName << '\n');
+      DEBUG(dbgs() << "Removed:\t" << FName << "\n");
     }
 
     // Return true, as the pass modifies module.
