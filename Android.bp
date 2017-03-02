@@ -1,1 +1,2 @@
-subdirs = ["cpp"]
+subdirs = ["cpp",
+           "vendor_lib/hidl_impl"]
