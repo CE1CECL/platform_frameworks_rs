@@ -78,6 +78,7 @@ LOCAL_CFLAGS += $(rs_base_CFLAGS)
 
 include $(BUILD_SHARED_LIBRARY)
 
+
 # Build rsg-generator ====================
 include $(CLEAR_VARS)
 
@@ -241,6 +242,8 @@ LOCAL_STATIC_LIBRARIES := \
 LOCAL_CFLAGS += $(rs_base_CFLAGS)
 
 LOCAL_LDFLAGS += -Wl,--version-script,${LOCAL_PATH}/libRS.map
+
+include frameworks/rs/vendor_lib/module_symlink.mk
 
 include $(BUILD_SHARED_LIBRARY)
 
