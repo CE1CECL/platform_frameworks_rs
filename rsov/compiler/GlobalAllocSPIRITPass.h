@@ -17,6 +17,8 @@
 #ifndef GLOBALALLOCSPIRITPASS_H
 #define GLOBALALLOCSPIRITPASS_H
 
+#include "llvm/ADT/SmallVector.h"
+
 namespace android {
 namespace spirit {
 
@@ -26,8 +28,9 @@ class Pass;
 } // namespace android
 
 namespace rs2spirv {
+struct RSAllocationInfo;
 
-android::spirit::Pass *CreateGAPass();
+android::spirit::Pass *CreateGAPass(void);
 
 } // namespace rs2spirv
 

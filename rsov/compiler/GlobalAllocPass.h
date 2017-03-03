@@ -17,11 +17,14 @@
 #ifndef RS2SPIRV_GLOBAL_ALLOC_PASS_H
 #define RS2SPIRV_GLOBAL_ALLOC_PASS_H
 
+#include "llvm/ADT/SmallVector.h"
+
 namespace llvm {
 class ModulePass;
 } // namespace llvm
 
 namespace rs2spirv {
+struct RSAllocationInfo;
 
 llvm::ModulePass *createGlobalAllocPass();
 llvm::ModulePass *createRemoveAllGlobalAllocPass();
