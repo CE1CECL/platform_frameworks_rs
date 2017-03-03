@@ -35,6 +35,9 @@ struct RSAllocationInfo {
   std::string VarName;
   llvm::Optional<std::string> RSElementType;
   llvm::GlobalVariable *GlobalVar;
+  int BindingNo;
+  bool isBound(void) const { return BindingNo >= 0; }
+  void Bind(int no) { BindingNo = no; }
 };
 
 enum class RSAllocAccessKind { GEA, SEA, DIMX };
