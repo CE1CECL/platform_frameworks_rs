@@ -31,6 +31,7 @@
 #include "GlobalAllocSPIRITPass.h"
 #include "GlobalMergePass.h"
 #include "InlinePreparationPass.h"
+#include "RSAllocationUtils.h"
 #include "RemoveNonkernelsPass.h"
 #include "SPIRVModule.h"
 #include "Wrapper.h"
@@ -69,7 +70,8 @@ static void HandleTargetTriple(llvm::Module &M) {
 }
 
 void addPassesForRS2SPIRV(llvm::legacy::PassManager &PassMgr,
-                          bcinfo::MetadataExtractor &Extractor) {
+                          bcinfo::MetadataExtractor &Extractor,
+                          llvm::SmallVectorImpl<RSAllocationInfo> &Allocs) {
   PassMgr.add(createInlinePreparationPass(Extractor));
   PassMgr.add(createAlwaysInlinerPass());
   PassMgr.add(createRemoveNonkernelsPass(Extractor));
@@ -81,7 +83,7 @@ void addPassesForRS2SPIRV(llvm::legacy::PassManager &PassMgr,
   PassMgr.add(createStripDeadPrototypesPass());
   PassMgr.add(createGlobalMergePass());
   // Transform global allocations and accessors (rs[GS]etElementAt)
-  PassMgr.add(createGlobalAllocPass());
+  PassMgr.add(createGlobalAllocPass(Allocs));
   // Removed dead MemCpys in 64-bit targets after global alloc pass
   PassMgr.add(createDeadStoreEliminationPass());
   PassMgr.add(createAggressiveDCEPass());
@@ -108,8 +110,12 @@ bool WriteSPIRV(llvm::Module *M, llvm::raw_ostream &OS, std::string &ErrMsg) {
   }
   DEBUG(dbgs() << "Metadata extracted\n");
 
+  // GlobalAllocs carries global variable -> Vulkan binding mapping
+  // from an LLVM pass to a SPIRIT pass
+  // TODO: move this side data structure into some context class
+  llvm::SmallVector<RSAllocationInfo, 8> GlobalAllocs;
   llvm::legacy::PassManager PassMgr;
-  addPassesForRS2SPIRV(PassMgr, ME);
+  addPassesForRS2SPIRV(PassMgr, ME, GlobalAllocs);
 
   PassMgr.add(createLLVMToSPIRV(BM.get()));
   PassMgr.run(*M);
@@ -131,7 +137,7 @@ bool WriteSPIRV(llvm::Module *M, llvm::raw_ostream &OS, std::string &ErrMsg) {
   android::spirit::PassQueue spiritPasses;
   spiritPasses.append(CreateWrapperPass(ME, *M));
   spiritPasses.append(CreateBuiltinPass());
-  spiritPasses.append(CreateGAPass());
+  spiritPasses.append(CreateGAPass(GlobalAllocs));
 
   int error;
   auto wordsOut = spiritPasses.run(words, &error);
@@ -141,7 +147,8 @@ bool WriteSPIRV(llvm::Module *M, llvm::raw_ostream &OS, std::string &ErrMsg) {
     return false;
   }
 
-  OS.write(reinterpret_cast<const char*>(wordsOut.data()), wordsOut.size() * 4);
+  OS.write(reinterpret_cast<const char *>(wordsOut.data()),
+           wordsOut.size() * 4);
 
   return true;
 }
