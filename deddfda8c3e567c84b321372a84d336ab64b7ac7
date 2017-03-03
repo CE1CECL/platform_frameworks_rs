@@ -34,6 +34,24 @@
       "revId": "deddfda8c3e567c84b321372a84d336ab64b7ac7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c51a9551_125e54ab",
+        "filename": "rsov/compiler/InlinePreparationPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-03T00:42:43Z",
+      "side": 0,
+      "message": "I wonder what the change was that exposed this problem?  Maybe that header was included in some other header included in this file before, but isn\u0027t now?",
+      "parentUuid": "f430b626_e99bf8c5",
+      "revId": "deddfda8c3e567c84b321372a84d336ab64b7ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
