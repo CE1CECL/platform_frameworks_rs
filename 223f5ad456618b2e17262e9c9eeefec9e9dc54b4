@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a8eba344_c4080625",
+        "filename": "rsDriverLoader.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T00:47:02Z",
+      "side": 1,
+      "message": "nit:VENDOR_SUFFIX?",
+      "range": {
+        "startLine": 263,
+        "startChar": 41,
+        "endLine": 263,
+        "endChar": 48
+      },
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3cffdc5f_f9863267",
+        "filename": "vendor_lib/bcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T00:47:02Z",
+      "side": 1,
+      "message": "nit: ill-formatted tabs",
+      "range": {
+        "startLine": 45,
+        "startChar": 16,
+        "endLine": 45,
+        "endChar": 18
+      },
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
