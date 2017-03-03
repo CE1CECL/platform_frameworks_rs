@@ -25,6 +25,23 @@
     },
     {
       "key": {
+        "uuid": "5c0c71e9_2ce4a261",
+        "filename": "vendor_lib/bcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "Are libdl, libutils, or libcutils required?",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3cffdc5f_f9863267",
         "filename": "vendor_lib/bcc/Android.mk",
         "patchSetId": 1
@@ -40,6 +57,154 @@
         "startLine": 45,
         "startChar": 16,
         "endLine": 45,
+        "endChar": 18
+      },
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6594e261_e6687f25",
+        "filename": "vendor_lib/ldmc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "nit: does this order matter?",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "138b7f74_630b6a56",
+        "filename": "vendor_lib/libRS/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "Did you miss the _vendor suffix here?",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c2a0a6ca_e786c1b7",
+        "filename": "vendor_lib/libRS/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "89e5eec0_90665b53",
+        "filename": "vendor_lib/libRS/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f27fcca0_2c530c05",
+        "filename": "vendor_lib/libRSCpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "if this is for a specific vendor, do we need all these target arch\u0027s? I guess vendors can trim this down to a subset, if not a single one.",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b03961a2_ab31167d",
+        "filename": "vendor_lib/libRSCpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "nit: maybe a blank line before this, so that there is a clear separation between shared libs and static libs.",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "55efb405_619bfc0e",
+        "filename": "vendor_lib/libbcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "Sorry if I am repeating myself, but are these three required here?",
+      "range": {
+        "startLine": 50,
+        "startChar": 51,
+        "endLine": 50,
+        "endChar": 75
+      },
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "95b81b15_c739b831",
+        "filename": "vendor_lib/libbcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:57:42Z",
+      "side": 1,
+      "message": "nit: weird-looking tabs",
+      "range": {
+        "startLine": 65,
+        "startChar": 16,
+        "endLine": 65,
         "endChar": 18
       },
       "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
