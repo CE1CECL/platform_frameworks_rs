@@ -52,6 +52,24 @@
       "revId": "deddfda8c3e567c84b321372a84d336ab64b7ac7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3c0f322f_0e3c8e32",
+        "filename": "rsov/compiler/InlinePreparationPass.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-03T05:50:59Z",
+      "side": 0,
+      "message": "yes, that\u0027s what I think. I did remove some unnecessary #include\u0027s in a previous CL, which may have indirectly included raw_stream.h.",
+      "parentUuid": "c51a9551_125e54ab",
+      "revId": "deddfda8c3e567c84b321372a84d336ab64b7ac7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
