@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0926a5d8_04b8274c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-03T19:23:06Z",
+      "side": 1,
+      "message": "Might want to say which targets were tested, since the interaction with other GPU drivers seems to be concerning to some of us.",
+      "revId": "480b347277fccf265c3a4c03623e107a1598a313",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
