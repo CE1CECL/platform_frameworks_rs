@@ -44,6 +44,7 @@ LOCAL_C_INCLUDES := \
     frameworks/native/vulkan/include \
     frameworks/rs \
     frameworks/rs/cpu_ref \
+    frameworks/av/include/ndk
 
 LOCAL_C_INCLUDES += \
 
