@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fda9ef20_8e327322",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-06T16:51:03Z",
+      "side": 1,
+      "message": "Added addString() method to Module",
+      "revId": "756b2c6e9ba5a55f1073743bafc7ac3e4101484b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a575c0af_500099c0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-06T16:51:03Z",
+      "side": 1,
+      "message": "MakeString() was in Builder. But Module does not have a method to conviniently to add a string.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 59
+      },
+      "revId": "756b2c6e9ba5a55f1073743bafc7ac3e4101484b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
