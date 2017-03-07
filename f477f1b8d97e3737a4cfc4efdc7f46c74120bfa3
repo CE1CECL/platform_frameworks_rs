@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ad4159f9_d2a3df7f",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-07T21:51:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "89490e00_fbbffecd",
+      "revId": "f477f1b8d97e3737a4cfc4efdc7f46c74120bfa3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1549ea49_0db093d5",
         "filename": "driver/rsdAllocation.cpp",
         "patchSetId": 6
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "16ba3f60_d6bd8b1e",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-07T21:51:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1549ea49_0db093d5",
+      "revId": "f477f1b8d97e3737a4cfc4efdc7f46c74120bfa3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "01ded877_64af6684",
         "filename": "driver/rsdAllocation.cpp",
         "patchSetId": 6
@@ -47,6 +83,24 @@
       "writtenOn": "2017-03-07T20:40:14Z",
       "side": 1,
       "message": "delete or nw-\u003edecStrong(nullptr)?\nThis could be a shared pointer, right?",
+      "revId": "f477f1b8d97e3737a4cfc4efdc7f46c74120bfa3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fc534d98_06682076",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-07T21:51:26Z",
+      "side": 1,
+      "message": "With the NDK api, the decStrong part is handled by ANativeWindow_release.\nANativeWindow *nw here is just used as a opaque handle.",
+      "parentUuid": "01ded877_64af6684",
       "revId": "f477f1b8d97e3737a4cfc4efdc7f46c74120bfa3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
