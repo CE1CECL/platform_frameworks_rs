@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e5bda5e6_0ac4b5e5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-07T23:19:20Z",
+      "side": 1,
+      "message": "Please update commit comment to indicate why we are doing this.\n\nAlso, are fields only consistently initialized, or are they also consistently copied?  (The bug mentions both of these as issues.)",
+      "revId": "796ccd4b51bb65474db1694b3db3575ab9ef74a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
