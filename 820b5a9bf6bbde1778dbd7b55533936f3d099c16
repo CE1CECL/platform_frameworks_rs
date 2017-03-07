@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "005979fd_83bd278e",
+        "filename": "driver/rsdBcc.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-07T23:07:51Z",
+      "side": 1,
+      "message": "extra blank line",
+      "revId": "820b5a9bf6bbde1778dbd7b55533936f3d099c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b86f6da3_dee8dfa0",
+        "filename": "driver/runtime/rs_element.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-07T23:07:51Z",
+      "side": 1,
+      "message": "extra blank line",
+      "revId": "820b5a9bf6bbde1778dbd7b55533936f3d099c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
