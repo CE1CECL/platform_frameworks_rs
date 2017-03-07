@@ -16,6 +16,24 @@
       "revId": "796ccd4b51bb65474db1694b3db3575ab9ef74a9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc34bbda_b088afdd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-07T23:29:19Z",
+      "side": 1,
+      "message": "The fields are not consistently copied in existing code. Will update the comments to reflect both.",
+      "parentUuid": "e5bda5e6_0ac4b5e5",
+      "revId": "796ccd4b51bb65474db1694b3db3575ab9ef74a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
