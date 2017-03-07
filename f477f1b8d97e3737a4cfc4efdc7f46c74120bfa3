@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "89490e00_fbbffecd",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-07T20:40:14Z",
+      "side": 1,
+      "message": "nit: is this necessary? since rsdAllocation.h must include this.",
+      "revId": "f477f1b8d97e3737a4cfc4efdc7f46c74120bfa3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1549ea49_0db093d5",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-07T20:40:14Z",
+      "side": 1,
+      "message": "this should go first.",
+      "revId": "f477f1b8d97e3737a4cfc4efdc7f46c74120bfa3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01ded877_64af6684",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-07T20:40:14Z",
+      "side": 1,
+      "message": "delete or nw-\u003edecStrong(nullptr)?\nThis could be a shared pointer, right?",
+      "revId": "f477f1b8d97e3737a4cfc4efdc7f46c74120bfa3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
