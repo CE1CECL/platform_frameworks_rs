@@ -411,16 +411,14 @@ Module *Module::addVariable(VariableInst *var) {
 }
 
 void Module::consolidateAnnotations() {
-  std::vector<Instruction *> annotations(mAnnotations->begin(),
-                                      mAnnotations->end());
   std::unique_ptr<IVisitor> v(
-      CreateInstructionVisitor([&annotations](Instruction *inst) -> void {
-        const auto &ann = inst->getAnnotations();
-        annotations.insert(annotations.end(), ann.begin(), ann.end());
+      CreateInstructionVisitor([this](Instruction *inst) -> void {
+        auto &ann = inst->mDecorations;
+        mAnnotations->addAnnotations(ann.begin(), ann.end());
+        ann.clear();
       }));
+
   v->visit(this);
-  mAnnotations->clear();
-  mAnnotations->addAnnotations(annotations.begin(), annotations.end());
 }
 
 EntryPointDefinition::EntryPointDefinition(Builder *builder,

@@ -365,7 +365,9 @@ public:
   void clear() { mAnnotations.clear(); }
 
 private:
-  std::vector<Instruction *> mAnnotations; // OpDecorate, etc.
+  // OpDecorate|OpMemberDecorate|OpGroupDecorate|OpGroupMemberDecorate|
+  // OpDecorationGroup
+  std::vector<Instruction *> mAnnotations;
 
   ContainerDeleter<std::vector<Instruction *>> mAnnotationsDeleter;
 };
