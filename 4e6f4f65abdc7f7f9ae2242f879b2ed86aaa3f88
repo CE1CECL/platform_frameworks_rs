@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1f1b307d_91293243",
+        "filename": "Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-08T23:26:29Z",
+      "side": 1,
+      "message": "nit: is this necessary?\ndoes libmediandk export its headers?",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10467681_0ccf7ff1",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-08T23:26:29Z",
+      "side": 1,
+      "message": "is this because NDK headers are picked up indirectly?\nno file under cpu_ref changed in this CL.",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2ed00040_83e1db6a",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-08T23:26:29Z",
+      "side": 1,
+      "message": "remove this line",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "501b34f7_89fb7379",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-08T23:26:29Z",
+      "side": 1,
+      "message": "remove this line",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
