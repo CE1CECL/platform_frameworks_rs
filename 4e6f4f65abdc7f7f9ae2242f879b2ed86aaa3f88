@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "9132fb16_0951e22d",
+        "filename": "Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-08T23:32:21Z",
+      "side": 1,
+      "message": "No, seems that libmediandk does not exports its headers. Removing this line will trigger header not found error.",
+      "parentUuid": "1f1b307d_91293243",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10467681_0ccf7ff1",
         "filename": "cpu_ref/Android.mk",
         "patchSetId": 6
@@ -30,6 +48,24 @@
       "writtenOn": "2017-03-08T23:26:29Z",
       "side": 1,
       "message": "is this because NDK headers are picked up indirectly?\nno file under cpu_ref changed in this CL.",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9070d755_ce235622",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-08T23:32:21Z",
+      "side": 1,
+      "message": "Correct, because rsAllocation.h includes the ndk headers. Let me see if I can refactor that a bit.",
+      "parentUuid": "10467681_0ccf7ff1",
       "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "374721a9_41aa4834",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-08T23:32:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ed00040_83e1db6a",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "501b34f7_89fb7379",
         "filename": "rsGrallocConsumer.cpp",
         "patchSetId": 6
@@ -64,6 +118,24 @@
       "writtenOn": "2017-03-08T23:26:29Z",
       "side": 1,
       "message": "remove this line",
+      "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "903a54bd_6eb8840c",
+        "filename": "rsGrallocConsumer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-08T23:32:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "501b34f7_89fb7379",
       "revId": "4e6f4f65abdc7f7f9ae2242f879b2ed86aaa3f88",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
