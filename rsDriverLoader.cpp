@@ -23,7 +23,6 @@
 
 #ifndef RS_COMPATIBILITY_LIB
 #include "rsMesh.h"
-#include <gui/DisplayEventReceiver.h>
 #endif
 
 #include <sys/types.h>
