@@ -66,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "6c735fd1_f10e4778",
+        "filename": "Android.mk",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-14T23:20:14Z",
+      "side": 1,
+      "message": "Yes they are. Only when we are building vendor specific libs, we could not depend on libutils.",
+      "parentUuid": "5e96b8e0_aa0ea31c",
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "96b03842_34c276e6",
         "filename": "cpu_ref/rsCpuScript.cpp",
         "patchSetId": 13
@@ -77,6 +95,30 @@
       "writtenOn": "2017-03-14T22:52:47Z",
       "side": 1,
       "message": "How does this differ from PROPERTY_VALUE_MAX?  (We still have one reference to the latter -- rsHidlAdaptation.cpp.)",
+      "range": {
+        "startLine": 61,
+        "startChar": 11,
+        "endLine": 61,
+        "endChar": 25
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ae12818_79dba010",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-14T23:20:14Z",
+      "side": 1,
+      "message": "This is defined in the NDK API (sys/system_properties.h), while PROPERTY_VALUE_MAX is the one defined in libutils. They are of the same value.",
+      "parentUuid": "96b03842_34c276e6",
       "range": {
         "startLine": 61,
         "startChar": 11,
@@ -112,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "b4fb4dc7_b426a520",
+        "filename": "driver/rsdMeshObj.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-14T23:20:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "480e3509_bfd8a2e0",
+      "range": {
+        "startLine": 121,
+        "startChar": 12,
+        "endLine": 121,
+        "endChar": 62
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "13faeee2_eef3fb45",
         "filename": "rsCppUtils.h",
         "patchSetId": 13
@@ -123,6 +189,30 @@
       "writtenOn": "2017-03-14T22:52:47Z",
       "side": 1,
       "message": "Was only #ifdef RS_COMPATIBILITY_LIB?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 24
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a9d51178_ee9a7155",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-14T23:20:14Z",
+      "side": 1,
+      "message": "We need to do it for native too, now. More explanations follow.",
+      "parentUuid": "13faeee2_eef3fb45",
       "range": {
         "startLine": 30,
         "startChar": 0,
@@ -158,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "f5ef0400_c5a090e0",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-14T23:20:14Z",
+      "side": 1,
+      "message": "Two different cases. The one you are referring to could use log/log.h which has these marcos defined, but that is not exposed in NDK. For NDK we only have android/log.h and we need to define the macros again.",
+      "parentUuid": "f4db3a0c_d614865d",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 0
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "84bd51f5_6300c06d",
         "filename": "rsCppUtils.h",
         "patchSetId": 13
@@ -181,6 +295,30 @@
     },
     {
       "key": {
+        "uuid": "3357705f_ceecd47d",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-14T23:20:14Z",
+      "side": 1,
+      "message": "They were ok to be in global namespace because they were only for the support lib. Now we need these APIs for the native RenderScript too. moving to android::renderscript to avoid collision.",
+      "parentUuid": "84bd51f5_6300c06d",
+      "range": {
+        "startLine": 60,
+        "startChar": 0,
+        "endLine": 94,
+        "endChar": 1
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2c2d51a7_46e437de",
         "filename": "rsFont.cpp",
         "patchSetId": 13
@@ -192,6 +330,30 @@
       "writtenOn": "2017-03-14T22:52:47Z",
       "side": 1,
       "message": "Why this change (and similar on subsequent lines)?",
+      "range": {
+        "startLine": 562,
+        "startChar": 16,
+        "endLine": 562,
+        "endChar": 18
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7100e025_45c9ce31",
+        "filename": "rsFont.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-14T23:20:14Z",
+      "side": 1,
+      "message": "They are doing equivalent things, right?",
+      "parentUuid": "2c2d51a7_46e437de",
       "range": {
         "startLine": 562,
         "startChar": 16,
