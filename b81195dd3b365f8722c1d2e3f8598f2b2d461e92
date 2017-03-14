@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "66a974c7_59377b3b",
+        "filename": "rsov/compiler/Context.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-14T23:18:48Z",
+      "side": 1,
+      "message": "order of #includes not following LLVM coding standard?",
+      "revId": "b81195dd3b365f8722c1d2e3f8598f2b2d461e92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "34a21234_ce5eca91",
+        "filename": "rsov/compiler/Context.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-14T23:18:48Z",
+      "side": 1,
+      "message": "Should we assert fail here instead of silently return?",
+      "revId": "b81195dd3b365f8722c1d2e3f8598f2b2d461e92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "758339bb_18386af1",
+        "filename": "rsov/compiler/Context.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-14T23:18:48Z",
+      "side": 1,
+      "message": "Is this function used in the entire CL?",
+      "revId": "b81195dd3b365f8722c1d2e3f8598f2b2d461e92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4418e6eb_7dffabd3",
+        "filename": "rsov/compiler/Wrapper.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-14T23:18:48Z",
+      "side": 1,
+      "message": "This is really part of the revised global variable handling code instead of part of this reorganization CL.",
+      "revId": "b81195dd3b365f8722c1d2e3f8598f2b2d461e92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c3ba0b9_4f398d81",
+        "filename": "rsov/compiler/tests/globals/mul.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-14T23:18:48Z",
+      "side": 1,
+      "message": "This test is good, but can we move this change to some other CL? New development and refactoring CLs should be separated.",
+      "revId": "b81195dd3b365f8722c1d2e3f8598f2b2d461e92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8ec07d08_fa42d574",
+        "filename": "rsov/compiler/tests/globals/mul2.ll",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-14T23:18:48Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "b81195dd3b365f8722c1d2e3f8598f2b2d461e92",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
