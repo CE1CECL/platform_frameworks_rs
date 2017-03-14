@@ -19,13 +19,6 @@
 
 #include "rsType.h"
 
-#ifndef RS_COMPATIBILITY_LIB
-#include "gui/CpuConsumer.h"
-#include "gui/GLConsumer.h"
-#else
-struct ANativeWindowBuffer;
-#endif
-
 #include <vector>
 
 // ---------------------------------------------------------------------------
@@ -72,7 +65,7 @@ public:
             bool hasReferences;
             void * userProvidedPtr;
             int32_t surfaceTextureID;
-            ANativeWindowBuffer *nativeBuffer;
+            void *nativeBuffer;
             int64_t timestamp;
 
             // Allocation adapter state
