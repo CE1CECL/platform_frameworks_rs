@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6abbbb86_0ff0f216",
+        "filename": "driver/rsdShaderCache.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 0,
+      "message": "Why is this deleted instead of replaced with a call to resize()?",
+      "range": {
+        "startLine": 31,
+        "startChar": 4,
+        "endLine": 31,
+        "endChar": 29
+      },
+      "revId": "ee2aeb32af1bba3da2dc97d203a36e1c91c1edd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ea36d39c_67f03386",
+        "filename": "rsScriptGroup.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 0,
+      "message": "yangni@ should review",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 117,
+        "endChar": 0
+      },
+      "revId": "ee2aeb32af1bba3da2dc97d203a36e1c91c1edd6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}

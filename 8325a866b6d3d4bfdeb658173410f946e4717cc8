@@ -22,6 +22,161 @@
       "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e96b8e0_aa0ea31c",
+        "filename": "Android.mk",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 1,
+      "message": "It looks like libRS and libRS_internal still depend on libutils -- as does libRScpp (./cpp/Android.mk).  Is that an acceptable dependency?",
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96b03842_34c276e6",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 1,
+      "message": "How does this differ from PROPERTY_VALUE_MAX?  (We still have one reference to the latter -- rsHidlAdaptation.cpp.)",
+      "range": {
+        "startLine": 61,
+        "startChar": 11,
+        "endLine": 61,
+        "endChar": 25
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "480e3509_bfd8a2e0",
+        "filename": "driver/rsdMeshObj.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 1,
+      "message": "Could this be\n\n mAttribs[userNum].name \u003d tmp;",
+      "range": {
+        "startLine": 121,
+        "startChar": 12,
+        "endLine": 121,
+        "endChar": 62
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "13faeee2_eef3fb45",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 1,
+      "message": "Was only #ifdef RS_COMPATIBILITY_LIB?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 24
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f4db3a0c_d614865d",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 1,
+      "message": "Was only #ifdef RS_COMPATIBILITY_LIB?\n\nAlso, we discussed this idiom elsewhere: https://googleplex-android-review.git.corp.google.com/#/c/1817027/44/rsGraphicsAdaptation.cpp@26, and I thought we decided we didn\u0027t need to define ALOGE (etc)?",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 0
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "84bd51f5_6300c06d",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 1,
+      "message": "Looks like this is in android::renderscript whereas it was in the global namespace before?",
+      "range": {
+        "startLine": 60,
+        "startChar": 0,
+        "endLine": 94,
+        "endChar": 1
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2c2d51a7_46e437de",
+        "filename": "rsFont.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-14T22:52:47Z",
+      "side": 1,
+      "message": "Why this change (and similar on subsequent lines)?",
+      "range": {
+        "startLine": 562,
+        "startChar": 16,
+        "endLine": 562,
+        "endChar": 18
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
