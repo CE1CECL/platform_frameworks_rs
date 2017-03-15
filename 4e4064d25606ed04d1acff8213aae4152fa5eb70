@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "19c749a6_91f8f24f",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T19:23:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99366aba_f6380774",
+      "range": {
+        "startLine": 84,
+        "startChar": 11,
+        "endLine": 84,
+        "endChar": 20
+      },
+      "revId": "4e4064d25606ed04d1acff8213aae4152fa5eb70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "22f724d5_b16fb387",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 2
@@ -36,6 +60,24 @@
       "writtenOn": "2017-03-15T18:44:51Z",
       "side": 1,
       "message": "nit: Apparently GetStringUTFChars may return a copy. And we might have a small leak here should that happens. See http://stackoverflow.com/questions/5859673/should-you-call-releasestringutfchars-if-getstringutfchars-returned-a-copy\n\nMaybe we need to call ReleaseStringUTFChars() later?",
+      "revId": "4e4064d25606ed04d1acff8213aae4152fa5eb70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4ccdf7bd_b5d6c311",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T19:23:46Z",
+      "side": 1,
+      "message": "great find. Just fixed it.",
+      "parentUuid": "22f724d5_b16fb387",
       "revId": "4e4064d25606ed04d1acff8213aae4152fa5eb70",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
