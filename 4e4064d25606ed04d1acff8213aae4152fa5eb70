@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "22f724d5_b16fb387",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-15T18:44:51Z",
+      "side": 1,
+      "message": "nit: Apparently GetStringUTFChars may return a copy. And we might have a small leak here should that happens. See http://stackoverflow.com/questions/5859673/should-you-call-releasestringutfchars-if-getstringutfchars-returned-a-copy\n\nMaybe we need to call ReleaseStringUTFChars() later?",
+      "revId": "4e4064d25606ed04d1acff8213aae4152fa5eb70",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
