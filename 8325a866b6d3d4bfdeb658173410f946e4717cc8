@@ -343,6 +343,30 @@
     },
     {
       "key": {
+        "uuid": "e48a5725_703640d7",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T01:55:38Z",
+      "side": 1,
+      "message": "As discussed offline. Let\u0027s keep them in android::renderscript::",
+      "parentUuid": "6ada8235_868bd822",
+      "range": {
+        "startLine": 60,
+        "startChar": 0,
+        "endLine": 94,
+        "endChar": 1
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2c2d51a7_46e437de",
         "filename": "rsFont.cpp",
         "patchSetId": 13
@@ -402,6 +426,30 @@
       "side": 1,
       "message": "Looks like it, upon inspection of CacheTextureLine.  This seems unrelated to the rest of the changes.",
       "parentUuid": "7100e025_45c9ce31",
+      "range": {
+        "startLine": 562,
+        "startChar": 16,
+        "endLine": 562,
+        "endChar": 18
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e04016bf_3a416505",
+        "filename": "rsFont.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T01:55:38Z",
+      "side": 1,
+      "message": "Yeah, I initially did that because android::renderscript::Vector does not have top() implemented. Let\u0027s keep it this way.",
+      "parentUuid": "d4bed768_6bbd2880",
       "range": {
         "startLine": 562,
         "startChar": 16,
