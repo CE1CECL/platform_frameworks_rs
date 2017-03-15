@@ -319,6 +319,30 @@
     },
     {
       "key": {
+        "uuid": "6ada8235_868bd822",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 13
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T01:21:58Z",
+      "side": 1,
+      "message": "Seems like it would be more appropriate to put them in anonymous namespace?",
+      "parentUuid": "3357705f_ceecd47d",
+      "range": {
+        "startLine": 60,
+        "startChar": 0,
+        "endLine": 94,
+        "endChar": 1
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2c2d51a7_46e437de",
         "filename": "rsFont.cpp",
         "patchSetId": 13
@@ -354,6 +378,30 @@
       "side": 1,
       "message": "They are doing equivalent things, right?",
       "parentUuid": "2c2d51a7_46e437de",
+      "range": {
+        "startLine": 562,
+        "startChar": 16,
+        "endLine": 562,
+        "endChar": 18
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4bed768_6bbd2880",
+        "filename": "rsFont.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T01:21:58Z",
+      "side": 1,
+      "message": "Looks like it, upon inspection of CacheTextureLine.  This seems unrelated to the rest of the changes.",
+      "parentUuid": "7100e025_45c9ce31",
       "range": {
         "startLine": 562,
         "startChar": 16,

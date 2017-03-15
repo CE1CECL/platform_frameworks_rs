@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d50227cc_acd2ed7c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 16
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T01:21:58Z",
+      "side": 1,
+      "message": "Should name the library or libraries we\u0027re removing it from.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 30
+      },
+      "revId": "24acd622b32a022fc196c14d184fd58441d77859",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "51f5c747_2989d84e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 16
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T01:21:58Z",
+      "side": 1,
+      "message": "Should elaborate on this: The bad sort was only for support lib; so there was a previously-unknown bug in support lib implementation of ScriptGroup.",
+      "range": {
+        "startLine": 22,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 18
+      },
+      "revId": "24acd622b32a022fc196c14d184fd58441d77859",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6e36f11f_f04a928c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 16
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T01:21:58Z",
+      "side": 1,
+      "message": "Should discuss property_get and timing functions, also?",
+      "range": {
+        "startLine": 26,
+        "startChar": 2,
+        "endLine": 26,
+        "endChar": 12
+      },
+      "revId": "24acd622b32a022fc196c14d184fd58441d77859",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
