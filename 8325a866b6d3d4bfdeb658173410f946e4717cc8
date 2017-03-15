@@ -483,6 +483,30 @@
       "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ab5a344b_974157bd",
+        "filename": "rsFont.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T17:05:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c239ad0_fbbea6a8",
+      "range": {
+        "startLine": 562,
+        "startChar": 16,
+        "endLine": 562,
+        "endChar": 18
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

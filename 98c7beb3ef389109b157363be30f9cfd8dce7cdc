@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "b8ac007c_cc5b1476",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T17:05:29Z",
+      "side": 1,
+      "message": "explained below",
+      "parentUuid": "ef901870_5f66c46a",
+      "range": {
+        "startLine": 8,
+        "startChar": 5,
+        "endLine": 8,
+        "endChar": 19
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8806aab4_67d1c7e0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T17:05:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "89f5626a_d77b9cfe",
+      "range": {
+        "startLine": 7,
+        "startChar": 65,
+        "endLine": 8,
+        "endChar": 4
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "46f10fcb_0ff0a994",
         "filename": "/COMMIT_MSG",
         "patchSetId": 17
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "6e2ba405_775d1aad",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T17:05:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "46f10fcb_0ff0a994",
+      "range": {
+        "startLine": 19,
+        "startChar": 52,
+        "endLine": 20,
+        "endChar": 16
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "67ae8939_e0370765",
         "filename": "/COMMIT_MSG",
         "patchSetId": 17
@@ -82,6 +154,30 @@
       "writtenOn": "2017-03-15T16:48:36Z",
       "side": 1,
       "message": "Refer back to which libraries make up native RS?",
+      "range": {
+        "startLine": 36,
+        "startChar": 38,
+        "endLine": 36,
+        "endChar": 47
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d195a4ad_f556f8bd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-15T17:05:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "67ae8939_e0370765",
       "range": {
         "startLine": 36,
         "startChar": 38,
