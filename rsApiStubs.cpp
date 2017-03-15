@@ -19,6 +19,8 @@
 #include "rsFallbackAdaptation.h"
 #include "cpp/rsDispatch.h"
 
+#include <android_runtime/AndroidRuntime.h>
+
 // TODO: Figure out how to use different declared types for the two interfaces
 //       to avoid the confusion. Currently, RsContext is used as the API type for
 //       both the client interface and the dispatch table interface, but at the
@@ -78,6 +80,26 @@ extern "C" RsContext rsContextCreate(RsDevice vdev, uint32_t version, uint32_t s
     }
 
     RsContextWrapper *ctxWrapper = new RsContextWrapper{context, instance.GetEntryFuncs()};
+
+    // Use reflection to set the default cache dir.
+    JNIEnv* env = android::AndroidRuntime::getJNIEnv();
+    if (env) {
+        jclass cacheDirClass = env->FindClass("android/renderscript/RenderScriptCacheDir");
+        jfieldID cacheDirID = env->GetStaticFieldID(cacheDirClass, "mCacheDir", "Ljava/io/File;");
+        jobject cache_dir = env->GetStaticObjectField(cacheDirClass, cacheDirID);
+
+        jclass fileClass = env->FindClass("java/io/File");
+        jmethodID getPath = env->GetMethodID(fileClass, "getPath", "()Ljava/lang/String;");
+        jstring path_string = (jstring)env->CallObjectMethod(cache_dir, getPath);
+        const char *path_chars = env->GetStringUTFChars(path_string, NULL);
+        jsize path_length = env->GetStringUTFLength(path_string);
+
+        rsContextSetCacheDir(ctxWrapper, path_chars, (size_t)path_length);
+        env->ReleaseStringUTFChars(path_string, path_chars);
+    } else {
+        ALOGE("Failed to set the default cache dir.");
+    }
+
     return (RsContext) ctxWrapper;
 }
 
