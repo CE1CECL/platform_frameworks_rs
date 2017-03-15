@@ -459,6 +459,30 @@
       "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c239ad0_fbbea6a8",
+        "filename": "rsFont.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 562,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T16:48:36Z",
+      "side": 1,
+      "message": "We could use vector\u003c\u003e::back(), I believe.  Then we wouldn\u0027t have the unnecessary change.",
+      "parentUuid": "e04016bf_3a416505",
+      "range": {
+        "startLine": 562,
+        "startChar": 16,
+        "endLine": 562,
+        "endChar": 18
+      },
+      "revId": "8325a866b6d3d4bfdeb658173410f946e4717cc8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }

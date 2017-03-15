@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ef901870_5f66c46a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T16:48:36Z",
+      "side": 1,
+      "message": "Why is it good to remove dependency from some but not all of libRS?",
+      "range": {
+        "startLine": 8,
+        "startChar": 5,
+        "endLine": 8,
+        "endChar": 19
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "89f5626a_d77b9cfe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T16:48:36Z",
+      "side": 1,
+      "message": "typo (doubled word)",
+      "range": {
+        "startLine": 7,
+        "startChar": 65,
+        "endLine": 8,
+        "endChar": 4
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "46f10fcb_0ff0a994",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T16:48:36Z",
+      "side": 1,
+      "message": "Are these in libRS?",
+      "range": {
+        "startLine": 19,
+        "startChar": 52,
+        "endLine": 20,
+        "endChar": 16
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "67ae8939_e0370765",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 17
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-15T16:48:36Z",
+      "side": 1,
+      "message": "Refer back to which libraries make up native RS?",
+      "range": {
+        "startLine": 36,
+        "startChar": 38,
+        "endLine": 36,
+        "endChar": 47
+      },
+      "revId": "98c7beb3ef389109b157363be30f9cfd8dce7cdc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
