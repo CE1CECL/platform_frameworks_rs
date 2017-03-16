@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25143cfc_6cf9f568",
+        "filename": "vendor_lib/bcc/Android.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T17:11:26Z",
+      "side": 1,
+      "message": "is libdl still needed?",
+      "range": {
+        "startLine": 26,
+        "startChar": 26,
+        "endLine": 26,
+        "endChar": 31
+      },
+      "revId": "6ab99845f1caa66b8e9127bb1b99aae521679e2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27667f39_e63c0068",
+        "filename": "vendor_lib/libbcc/Android.mk",
+        "patchSetId": 9
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T17:11:26Z",
+      "side": 1,
+      "message": "why would libbcc need libdl?",
+      "range": {
+        "startLine": 49,
+        "startChar": 51,
+        "endLine": 49,
+        "endChar": 56
+      },
+      "revId": "6ab99845f1caa66b8e9127bb1b99aae521679e2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
