@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "81e5d732_5bebd3ba",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-03-16T00:54:49Z",
+      "side": 1,
+      "message": "Don\u0027t need the comment.",
+      "range": {
+        "startLine": 279,
+        "startChar": 26,
+        "endLine": 279,
+        "endChar": 30
+      },
+      "revId": "750d1b81a6e7e48661170a13ca918697bbb9cb36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "853b489a_d4539ba5",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-03-16T00:54:49Z",
+      "side": 1,
+      "message": "Can we have a #ifdef in the header?",
+      "range": {
+        "startLine": 563,
+        "startChar": 17,
+        "endLine": 563,
+        "endChar": 28
+      },
+      "revId": "750d1b81a6e7e48661170a13ca918697bbb9cb36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ab8570f_91f9eab5",
+        "filename": "rsAllocation.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-03-16T00:54:49Z",
+      "side": 1,
+      "message": "We should have some comment about what this is.",
+      "range": {
+        "startLine": 68,
+        "startChar": 18,
+        "endLine": 68,
+        "endChar": 30
+      },
+      "revId": "750d1b81a6e7e48661170a13ca918697bbb9cb36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
