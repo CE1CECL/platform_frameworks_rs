@@ -42,6 +42,24 @@
     },
     {
       "key": {
+        "uuid": "acc467fc_55761929",
+        "filename": "vendor_lib/bcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "5c0c71e9_2ce4a261",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3cffdc5f_f9863267",
         "filename": "vendor_lib/bcc/Android.mk",
         "patchSetId": 1
@@ -53,6 +71,30 @@
       "writtenOn": "2017-03-03T00:47:02Z",
       "side": 1,
       "message": "nit: ill-formatted tabs",
+      "range": {
+        "startLine": 45,
+        "startChar": 16,
+        "endLine": 45,
+        "endChar": 18
+      },
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "147c26d4_f6f7c3a0",
+        "filename": "vendor_lib/bcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3cffdc5f_f9863267",
       "range": {
         "startLine": 45,
         "startChar": 16,
@@ -82,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "1b02e3be_694b9464",
+        "filename": "vendor_lib/ldmc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 133,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "removed the comments.",
+      "parentUuid": "6594e261_e6687f25",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "138b7f74_630b6a56",
         "filename": "vendor_lib/libRS/Android.mk",
         "patchSetId": 1
@@ -93,6 +153,24 @@
       "writtenOn": "2017-03-03T05:57:42Z",
       "side": 1,
       "message": "Did you miss the _vendor suffix here?",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e46bb38_0890c849",
+        "filename": "vendor_lib/libRS/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "138b7f74_630b6a56",
       "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -116,6 +194,24 @@
     },
     {
       "key": {
+        "uuid": "90dc37a2_f8a79bd5",
+        "filename": "vendor_lib/libRS/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2a0a6ca_e786c1b7",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "89e5eec0_90665b53",
         "filename": "vendor_lib/libRS/Android.mk",
         "patchSetId": 1
@@ -127,6 +223,24 @@
       "writtenOn": "2017-03-03T05:57:42Z",
       "side": 1,
       "message": "ditto",
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2bb0514c_a1aa283a",
+        "filename": "vendor_lib/libRS/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "89e5eec0_90665b53",
       "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -190,6 +304,30 @@
     },
     {
       "key": {
+        "uuid": "2f62787d_e81e30bc",
+        "filename": "vendor_lib/libbcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "55efb405_619bfc0e",
+      "range": {
+        "startLine": 50,
+        "startChar": 51,
+        "endLine": 50,
+        "endChar": 75
+      },
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "95b81b15_c739b831",
         "filename": "vendor_lib/libbcc/Android.mk",
         "patchSetId": 1
@@ -201,6 +339,30 @@
       "writtenOn": "2017-03-03T05:57:42Z",
       "side": 1,
       "message": "nit: weird-looking tabs",
+      "range": {
+        "startLine": 65,
+        "startChar": 16,
+        "endLine": 65,
+        "endChar": 18
+      },
+      "revId": "223f5ad456618b2e17262e9c9eeefec9e9dc54b4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "af9a8320_5ee5d611",
+        "filename": "vendor_lib/libbcc/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T06:36:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "95b81b15_c739b831",
       "range": {
         "startLine": 65,
         "startChar": 16,
