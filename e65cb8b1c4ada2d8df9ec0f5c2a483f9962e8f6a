@@ -1,0 +1,232 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c58c90b1_6f6c133f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "s/an/a/",
+      "range": {
+        "startLine": 10,
+        "startChar": 18,
+        "endLine": 10,
+        "endChar": 20
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e98ef55e_7538053c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "s/serves as/is/",
+      "range": {
+        "startLine": 11,
+        "startChar": 34,
+        "endLine": 11,
+        "endChar": 43
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7be61b71_cf68e236",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "say \"linked to the driver\" instead. If you say so, also mention that the compiler embed the string in the generated code.",
+      "range": {
+        "startLine": 16,
+        "startChar": 20,
+        "endLine": 16,
+        "endChar": 39
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "73571be0_959623c7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "for global allocation metadata.",
+      "range": {
+        "startLine": 19,
+        "startChar": 12,
+        "endLine": 19,
+        "endChar": 20
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "970e4bab_892d6aea",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "remove",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "275e6f8e_acaaaceb",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "ditto",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a296e554_d9cc0f4d",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "leak? Use a unique_ptr.\n\nYes, over provisioned. The number of global allocations can be another piece of meta data passed to the driver from the compiler.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0a942521_36d1f05a",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "We need to handle the case where a global allocation is not set. Do not assert. Simply ignore such variables here.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b269935e_7bd37a7c",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "unnecessary, since GA has the smae value as host_buf.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "db87bb8e_e066addb",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "Can you add dimY, dimZ, and others?\nIt should be straightforward.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "16e27025_74b3e387",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 597,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "as discussed offline, this should be its own module/library, shared by compiler and driver, and should be generalized to handle other metadata too.\n\nhowever, interface needs major design than this.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "712a32b9_4c2316f5",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 676,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "llvm::StringMap should be more efficient.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

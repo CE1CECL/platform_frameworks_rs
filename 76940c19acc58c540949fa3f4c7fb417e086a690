@@ -1,0 +1,387 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "68dd0065_d60679de",
+        "filename": "rsov/compiler/GlobalAllocPass.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "this code can go into the runOnModule() method, and Allocs can disappear from the class constructor interface.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b1af4587_7cde5c68",
+        "filename": "rsov/compiler/GlobalAllocPass.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "remove. not needed here anymore. move to the .cpp file.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5176e727_81162a21",
+        "filename": "rsov/compiler/GlobalAllocPass.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "remove",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fb53b1ba_82bae079",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "this code can go to where it is needed. \nremove Allocs from the class constructor.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6f139522_e4785a71",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "remove, and move to the .cpp file if needed.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "852e676e_3700c5c7",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "remove.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e91e95aa_3d554779",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "remove.",
+      "range": {
+        "startLine": 33,
+        "startChar": 36,
+        "endLine": 33,
+        "endChar": 40
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3eaf9ee3_9da98818",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "reword. This is not Binding as we usually understands it in SPIR-V.",
+      "range": {
+        "startLine": 66,
+        "startChar": 27,
+        "endLine": 66,
+        "endChar": 34
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "de14c58b_e2eb5598",
+        "filename": "rsov/compiler/RSAllocationUtils.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "ditto.",
+      "range": {
+        "startLine": 68,
+        "startChar": 14,
+        "endLine": 68,
+        "endChar": 21
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4667f712_e4f7352c",
+        "filename": "rsov/compiler/RSAllocationUtils.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "remove \"necessarily\"",
+      "range": {
+        "startLine": 39,
+        "startChar": 9,
+        "endLine": 39,
+        "endChar": 20
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "74222791_3432869f",
+        "filename": "rsov/driver/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "not needed, since importing the shared library of libspirit would import its exported headers too.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd3a62b2_0efadcfb",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "again. use a more precise name.\nAs I mentioned offline. This is really rsovType. But it would be fine to keep it independet and be its own class for this CL.",
+      "range": {
+        "startLine": 40,
+        "startChar": 7,
+        "endLine": 40,
+        "endChar": 15
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "42c23cbc_b1e42c41",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "don\u0027t call it \"Binding\".",
+      "range": {
+        "startLine": 136,
+        "startChar": 51,
+        "endLine": 136,
+        "endChar": 61
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "079e95a7_3d63bc50",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "We could set the corresponding entry in the global allocation metadata buffer here, so that we don\u0027t have to enumerate all globals before the kernel launch. I.e. mappedMetadata[i].x_size \u003d ((Allocation*)obj)-\u003egetType()-\u003egetDimX(), etc., where i is the index for the slot.\n\nAssignment in invokable functions can be similarly handled.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ccfed802_0dfb7482",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "mGAMapping-\u003e",
+      "range": {
+        "startLine": 399,
+        "startChar": 28,
+        "endLine": 399,
+        "endChar": 42
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "660d16e9_f331ee11",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "this is an iterator. not mapping. name it properly.",
+      "range": {
+        "startLine": 399,
+        "startChar": 11,
+        "endLine": 399,
+        "endChar": 25
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "38ce21ce_38a0da70",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "\"metadata\" is becoming an overloaded term. Please be more precise here. Consider something like dimension, size, etc. Or mGlobalAllocationMetadata.",
+      "range": {
+        "startLine": 135,
+        "startChar": 14,
+        "endLine": 135,
+        "endChar": 23
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed7f1e34_9503af52",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "not binding #",
+      "range": {
+        "startLine": 136,
+        "startChar": 37,
+        "endLine": 136,
+        "endChar": 44
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c5a53f50_57fe3e73",
+        "filename": "rsov/driver/rsovScript.h",
+        "patchSetId": 6
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-16T02:59:54Z",
+      "side": 1,
+      "message": "llvm::StringMap would be more efficient.",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
