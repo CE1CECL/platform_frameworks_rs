@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c353bb4f_d1980f0b",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T01:05:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81e5d732_5bebd3ba",
+      "range": {
+        "startLine": 279,
+        "startChar": 26,
+        "endLine": 279,
+        "endChar": 30
+      },
+      "revId": "750d1b81a6e7e48661170a13ca918697bbb9cb36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "853b489a_d4539ba5",
         "filename": "driver/rsdAllocation.cpp",
         "patchSetId": 9
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "3e9f46ae_ba244ee8",
+        "filename": "driver/rsdAllocation.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T01:05:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "853b489a_d4539ba5",
+      "range": {
+        "startLine": 563,
+        "startChar": 17,
+        "endLine": 563,
+        "endChar": 28
+      },
+      "revId": "750d1b81a6e7e48661170a13ca918697bbb9cb36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5ab8570f_91f9eab5",
         "filename": "rsAllocation.h",
         "patchSetId": 9
@@ -59,6 +107,30 @@
       "writtenOn": "2017-03-16T00:54:49Z",
       "side": 1,
       "message": "We should have some comment about what this is.",
+      "range": {
+        "startLine": 68,
+        "startChar": 18,
+        "endLine": 68,
+        "endChar": 30
+      },
+      "revId": "750d1b81a6e7e48661170a13ca918697bbb9cb36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7d1a2850_90f574f6",
+        "filename": "rsAllocation.h",
+        "patchSetId": 9
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-16T01:05:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ab8570f_91f9eab5",
       "range": {
         "startLine": 68,
         "startChar": 18,
