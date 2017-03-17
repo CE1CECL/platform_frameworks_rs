@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52104ffd_d3da5c5b",
+        "filename": "tests/java_api/RSTest_CompatLib/src/com/android/rs/test/apitest.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 1355,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-17T20:58:45Z",
+      "side": 1,
+      "message": "spaces?",
+      "range": {
+        "startLine": 1355,
+        "startChar": 0,
+        "endLine": 1355,
+        "endChar": 3
+      },
+      "revId": "c650c021548979d05045df658b6c2da19fe0b91a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
