@@ -22,6 +22,30 @@
       "revId": "c650c021548979d05045df658b6c2da19fe0b91a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8f24a6a_f830568f",
+        "filename": "tests/java_api/RSTest_CompatLib/src/com/android/rs/test/apitest.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 1355,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-17T22:02:59Z",
+      "side": 1,
+      "message": "Fixed in next PS",
+      "parentUuid": "52104ffd_d3da5c5b",
+      "range": {
+        "startLine": 1355,
+        "startChar": 0,
+        "endLine": 1355,
+        "endChar": 3
+      },
+      "revId": "c650c021548979d05045df658b6c2da19fe0b91a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
