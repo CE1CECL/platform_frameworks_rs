@@ -16,6 +16,10 @@ rs-prebuilts-full: \
     librsrt_x86.bc \
     librsrt_x86_64.bc
 
+# Not building RenderScript modules in PDK builds, as the
+# the libmediandk not available in PDK.
+ifneq ($(TARGET_BUILD_PDK), true)
+
 ifneq ($(HOST_OS),darwin)
 rs-prebuilts-full: \
     host_cross_llvm-rs-cc \
@@ -241,3 +245,5 @@ LOCAL_LDFLAGS += -Wl,--version-script,${LOCAL_PATH}/libRS.map
 include $(BUILD_SHARED_LIBRARY)
 
 include $(call all-makefiles-under,$(LOCAL_PATH))
+
+endif # TARGET_BUILD_PDK
