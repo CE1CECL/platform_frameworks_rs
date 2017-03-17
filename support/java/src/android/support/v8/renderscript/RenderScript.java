@@ -1253,6 +1253,7 @@ public class RenderScript {
         static final int RS_MESSAGE_TO_CLIENT_ERROR = 3;
 
         static final int RS_MESSAGE_TO_CLIENT_USER = 4;
+        static final int RS_ERROR_FATAL_DEBUG = 0x800;
         static final int RS_ERROR_FATAL_UNKNOWN = 0x1000;
 
         MessageThread(RenderScript rs) {
@@ -1295,7 +1296,8 @@ public class RenderScript {
                 if (msg == RS_MESSAGE_TO_CLIENT_ERROR) {
                     String e = mRS.nContextGetErrorMessage(mRS.mContext);
 
-                    if (subID >= RS_ERROR_FATAL_UNKNOWN) {
+                    if (subID >= RS_ERROR_FATAL_DEBUG) {
+                        android.util.Log.e(LOG_TAG, "fatal RS error, " + e);
                         throw new RSRuntimeException("Fatal error " + subID + ", details: " + e);
                     }
 
