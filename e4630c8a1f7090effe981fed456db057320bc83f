@@ -22,6 +22,30 @@
       "revId": "e4630c8a1f7090effe981fed456db057320bc83f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b06fdd8_c30a783b",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-17T19:50:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec06318e_f86f2341",
+      "range": {
+        "startLine": 107,
+        "startChar": 26,
+        "endLine": 107,
+        "endChar": 37
+      },
+      "revId": "e4630c8a1f7090effe981fed456db057320bc83f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
