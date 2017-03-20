@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "15088e53_f7eda9cb",
+        "filename": "support/java/src/android/support/v8/renderscript/RenderScript.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 1299,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-03-20T21:10:15Z",
+      "side": 1,
+      "message": "Maybe we should follow the same conditional as the android.renderscript.RenderScript.java?\nhttps://cs.corp.google.com/android/frameworks/base/rs/java/android/renderscript/RenderScript.java?q\u003dRS_ERROR_FATAL_DEBUG\u0026sq\u003dpackage:android\u0026l\u003d1315",
+      "range": {
+        "startLine": 1299,
+        "startChar": 24,
+        "endLine": 1299,
+        "endChar": 53
+      },
+      "revId": "d3502a5c32112fd09281e343b44933678c858321",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
