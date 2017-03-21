@@ -458,6 +458,47 @@
     },
     {
       "key": {
+        "uuid": "986618f6_367620ce",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-21T18:29:51Z",
+      "side": 1,
+      "message": "a more precise name to the struct?",
+      "parentUuid": "cd3a62b2_0efadcfb",
+      "range": {
+        "startLine": 40,
+        "startChar": 7,
+        "endLine": 40,
+        "endChar": 15
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ce68d204_a51bd3cc",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-21T18:29:51Z",
+      "side": 1,
+      "message": "If you don\u0027t plan to implement this in this CL, perhaps delete them and only keep the x_size field for now?",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "42c23cbc_b1e42c41",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 6
@@ -469,6 +510,30 @@
       "writtenOn": "2017-03-16T02:59:54Z",
       "side": 1,
       "message": "don\u0027t call it \"Binding\".",
+      "range": {
+        "startLine": 136,
+        "startChar": 51,
+        "endLine": 136,
+        "endChar": 61
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8a24a3ed_05b0b571",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-21T18:29:51Z",
+      "side": 1,
+      "message": "?",
+      "parentUuid": "42c23cbc_b1e42c41",
       "range": {
         "startLine": 136,
         "startChar": 51,
@@ -516,6 +581,24 @@
     },
     {
       "key": {
+        "uuid": "ece1651d_35a4e8a2",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-21T18:29:51Z",
+      "side": 1,
+      "message": "OK. We should consider the other option for follow-up CLs.",
+      "parentUuid": "cf812916_c65401d2",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ccfed802_0dfb7482",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 6
@@ -550,6 +633,30 @@
       "writtenOn": "2017-03-16T02:59:54Z",
       "side": 1,
       "message": "this is an iterator. not mapping. name it properly.",
+      "range": {
+        "startLine": 399,
+        "startChar": 11,
+        "endLine": 399,
+        "endChar": 25
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c871bda_92341a49",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-21T18:29:51Z",
+      "side": 1,
+      "message": "?",
+      "parentUuid": "660d16e9_f331ee11",
       "range": {
         "startLine": 399,
         "startChar": 11,
