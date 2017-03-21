@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "20d09d61_94bd185e",
+        "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/UT_global_query.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-21T23:11:27Z",
+      "side": 1,
+      "message": "2017",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "3cdfa8029386c14171fd6e990e3d798e41a13c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "85537045_33a1fd42",
+        "filename": "rsov/tests/RSoVTest/src/com/android/rs/rsov/test/global_query.rs",
+        "patchSetId": 11
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-21T23:11:27Z",
+      "side": 1,
+      "message": "2017",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "3cdfa8029386c14171fd6e990e3d798e41a13c16",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
