@@ -241,6 +241,24 @@
     },
     {
       "key": {
+        "uuid": "f9b10f01_ad91d2f5",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:48:20Z",
+      "side": 1,
+      "message": "Fixed. Changed to unique_ptr, and also used the # of used global allocations in mGAMapping.size() instead.",
+      "parentUuid": "a296e554_d9cc0f4d",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0a942521_36d1f05a",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 5
@@ -252,6 +270,24 @@
       "writtenOn": "2017-03-16T02:59:54Z",
       "side": 1,
       "message": "We need to handle the case where a global allocation is not set. Do not assert. Simply ignore such variables here.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "06f82aa2_04697305",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 392,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:48:20Z",
+      "side": 1,
+      "message": "Fixed. Thanks.",
+      "parentUuid": "0a942521_36d1f05a",
       "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -275,6 +311,24 @@
     },
     {
       "key": {
+        "uuid": "6352af42_e4e9264a",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 395,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:48:20Z",
+      "side": 1,
+      "message": "Fixed.",
+      "parentUuid": "b269935e_7bd37a7c",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "db87bb8e_e066addb",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 5
@@ -286,6 +340,24 @@
       "writtenOn": "2017-03-16T02:59:54Z",
       "side": 1,
       "message": "Can you add dimY, dimZ, and others?\nIt should be straightforward.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9626dabc_ca48ab97",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:48:20Z",
+      "side": 1,
+      "message": "Yea just fixed this.",
+      "parentUuid": "db87bb8e_e066addb",
       "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -309,6 +381,24 @@
     },
     {
       "key": {
+        "uuid": "8bebc0a7_5646cfe2",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 597,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:48:20Z",
+      "side": 1,
+      "message": "Yes I agree. Will separate it out in next CL as the first step.",
+      "parentUuid": "16e27025_74b3e387",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "712a32b9_4c2316f5",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 5
@@ -320,6 +410,24 @@
       "writtenOn": "2017-03-16T02:59:54Z",
       "side": 1,
       "message": "llvm::StringMap should be more efficient.",
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0619ff90_2a8ce323",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 676,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:48:20Z",
+      "side": 1,
+      "message": "I am trying to avoid LLVM dependency here in the driver if that makes sense to you",
+      "parentUuid": "712a32b9_4c2316f5",
       "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
