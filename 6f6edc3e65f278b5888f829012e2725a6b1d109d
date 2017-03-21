@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "1a9d5779_5e406913",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:34:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfaea2f4_8fa508c1",
+      "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "14995ae4_cff5f2ce",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 7
@@ -30,6 +48,24 @@
       "writtenOn": "2017-03-21T18:29:51Z",
       "side": 1,
       "message": "We should have this information in MetadataExtractor, which BTW is the source of such information in CpuScript. Please avoid unnecessary dependences on CpuScript.",
+      "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "27b9bdfb_a17881d5",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:34:46Z",
+      "side": 1,
+      "message": "Changed to mGAMapping.size() instead. CpuScript however *cs still needed below on the global properties. Any suggestions?",
+      "parentUuid": "14995ae4_cff5f2ce",
       "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -59,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "ecebdd97_3f0c544d",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:34:46Z",
+      "side": 1,
+      "message": "Fixed.",
+      "parentUuid": "2bd675c9_df25f6f6",
+      "range": {
+        "startLine": 382,
+        "startChar": 7,
+        "endLine": 382,
+        "endChar": 12
+      },
+      "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2a6f39a7_b49966d2",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 7
@@ -70,6 +130,24 @@
       "writtenOn": "2017-03-21T18:29:51Z",
       "side": 1,
       "message": "remove. GA\u003d\u003dhost_buf, which is asserted non-null in line 394.",
+      "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "822d92dc_502e8431",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:34:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2a6f39a7_b49966d2",
       "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -122,6 +200,30 @@
     },
     {
       "key": {
+        "uuid": "8426485c_87bf851d",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:34:46Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "7035dd0f_8cc72944",
+      "range": {
+        "startLine": 401,
+        "startChar": 11,
+        "endLine": 401,
+        "endChar": 25
+      },
+      "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8b2c64de_f5ac29a8",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 7
@@ -145,6 +247,30 @@
     },
     {
       "key": {
+        "uuid": "f3e70658_66efa824",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:34:46Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "8b2c64de_f5ac29a8",
+      "range": {
+        "startLine": 403,
+        "startChar": 10,
+        "endLine": 403,
+        "endChar": 20
+      },
+      "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "74b02a63_7e21244e",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 7
@@ -156,6 +282,30 @@
       "writtenOn": "2017-03-21T18:29:51Z",
       "side": 1,
       "message": "s/is mapped to binding %d/has index %d in the global allocation metadata buffer/",
+      "range": {
+        "startLine": 404,
+        "startChar": 34,
+        "endLine": 404,
+        "endChar": 54
+      },
+      "revId": "6f6edc3e65f278b5888f829012e2725a6b1d109d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3381780_80e75694",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:34:46Z",
+      "side": 1,
+      "message": "fixed.",
+      "parentUuid": "74b02a63_7e21244e",
       "range": {
         "startLine": 404,
         "startChar": 34,
