@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3924e444_f8ae291c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "done. somehow I missed this one in PS7.",
+      "parentUuid": "c58c90b1_6f6c133f",
+      "range": {
+        "startLine": 10,
+        "startChar": 18,
+        "endLine": 10,
+        "endChar": 20
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e98ef55e_7538053c",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -36,6 +60,30 @@
       "writtenOn": "2017-03-16T02:59:54Z",
       "side": 1,
       "message": "s/serves as/is/",
+      "range": {
+        "startLine": 11,
+        "startChar": 34,
+        "endLine": 11,
+        "endChar": 43
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f9bfaf96_9a8f6615",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "done. somehow I missed this one in PS7.",
+      "parentUuid": "e98ef55e_7538053c",
       "range": {
         "startLine": 11,
         "startChar": 34,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "82d3826e_4f92d8d6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "done. somehow I missed this one in PS7.",
+      "parentUuid": "7be61b71_cf68e236",
+      "range": {
+        "startLine": 16,
+        "startChar": 20,
+        "endLine": 16,
+        "endChar": 39
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "73571be0_959623c7",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -82,6 +154,30 @@
       "writtenOn": "2017-03-16T02:59:54Z",
       "side": 1,
       "message": "for global allocation metadata.",
+      "range": {
+        "startLine": 19,
+        "startChar": 12,
+        "endLine": 19,
+        "endChar": 20
+      },
+      "revId": "e65cb8b1c4ada2d8df9ec0f5c2a483f9962e8f6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01bd2c44_d2b32da2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "done. somehow I missed this one in PS7.",
+      "parentUuid": "73571be0_959623c7",
       "range": {
         "startLine": 19,
         "startChar": 12,

@@ -482,6 +482,30 @@
     },
     {
       "key": {
+        "uuid": "2ae24b0d_5f53c9e7",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "done. somehow I missed this one in PS7.",
+      "parentUuid": "cd3a62b2_0efadcfb",
+      "range": {
+        "startLine": 40,
+        "startChar": 7,
+        "endLine": 40,
+        "endChar": 15
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ce68d204_a51bd3cc",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 6
@@ -493,6 +517,24 @@
       "writtenOn": "2017-03-21T18:29:51Z",
       "side": 1,
       "message": "If you don\u0027t plan to implement this in this CL, perhaps delete them and only keep the x_size field for now?",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e8857cf6_f3873b8f",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "The layout is hardcoded in the compiler and will very soon be used (at least x_size and element_size)",
+      "parentUuid": "ce68d204_a51bd3cc",
       "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -534,6 +576,30 @@
       "side": 1,
       "message": "?",
       "parentUuid": "42c23cbc_b1e42c41",
+      "range": {
+        "startLine": 136,
+        "startChar": 51,
+        "endLine": 136,
+        "endChar": 61
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e1163ff4_790ababa",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "done. somehow I missed this one in PS7.",
+      "parentUuid": "8a24a3ed_05b0b571",
       "range": {
         "startLine": 136,
         "startChar": 51,
@@ -599,6 +665,24 @@
     },
     {
       "key": {
+        "uuid": "44fb5a50_4190cb24",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "Thanks.",
+      "parentUuid": "ece1651d_35a4e8a2",
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ccfed802_0dfb7482",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 6
@@ -657,6 +741,30 @@
       "side": 1,
       "message": "?",
       "parentUuid": "660d16e9_f331ee11",
+      "range": {
+        "startLine": 399,
+        "startChar": 11,
+        "endLine": 399,
+        "endChar": 25
+      },
+      "revId": "76940c19acc58c540949fa3f4c7fb417e086a690",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1c17c097_8b96784f",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 399,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-21T22:15:22Z",
+      "side": 1,
+      "message": "done. somehow I missed this one in PS7.",
+      "parentUuid": "1c871bda_92341a49",
       "range": {
         "startLine": 399,
         "startChar": 11,
