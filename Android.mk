@@ -222,7 +222,7 @@ LOCAL_SRC_FILES:= \
 	rsFallbackAdaptation.cpp
 
 # Default CPU fallback
-LOCAL_REQUIRED_MODULES := libRS_internal libRSDriver
+LOCAL_REQUIRED_MODULES := libRS_internal libRSDriver libRSDriver_RSoV
 
 # Treble configuration
 LOCAL_SHARED_LIBRARIES += libhidlbase libhidltransport libhwbinder libutils android.hardware.renderscript@1.0

@@ -32,7 +32,7 @@ namespace rsov {
 
 namespace {
 
-const char *COMPILER_EXE_PATH = "/system/bin/bcc_rsov";
+const char *COMPILER_EXE_PATH = "/system/bin/rs2spirv";
 
 std::vector<const char *> setCompilerArgs(const char *bcFileName,
                                           const char *cacheDir) {
