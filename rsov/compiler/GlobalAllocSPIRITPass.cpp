@@ -149,17 +149,25 @@ public:
     Instruction *inst = nullptr;
     // Maps name into a SPIR-V instruction
     // TODO: generalize it to support more accessors
-    if (!strcmp(name, "__rsov_rsAllocationGetDimX")) {
+    if (!strcmp(name, "__rsov_rsAllocationGetDimX") ||
+        !strcmp(name, "__rsov_rsAllocationGetDimY")) {
       TypeIntInst *UInt32Ty = getModule()->getUnsignedIntType(32);
-      // TODO: hardcoded layout
       auto ConstZero = getModule()->getConstant(UInt32Ty, 0U);
-      auto ConstOne = getModule()->getConstant(UInt32Ty, 1U);
+      // TODO: hardcoded layout
+      int32_t TypeInfoOffset;
+      if (!strcmp(name, "__rsov_rsAllocationGetDimX")) {
+        TypeInfoOffset = 1U;
+      } else {
+        TypeInfoOffset = 2U;
+      }
+      auto ConstTypeInfoOffset = getModule()->getConstant(UInt32Ty,
+                                                          TypeInfoOffset);
 
       // TODO: Use constant memory later
       auto resultPtrType =
           getModule()->getPointerType(StorageClass::Uniform, UInt32Ty);
       AccessChainInst *LoadPtr = mBuilder.MakeAccessChain(
-          resultPtrType, mMetadata, {ConstZero, ConstZero, ConstOne});
+          resultPtrType, mMetadata, {ConstZero, ConstZero, ConstTypeInfoOffset});
       insert(LoadPtr);
 
       inst = mBuilder.MakeLoad(UInt32Ty, LoadPtr);

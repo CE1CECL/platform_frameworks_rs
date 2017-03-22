@@ -21,5 +21,5 @@
 rs_allocation g;
 
 int32_t RS_KERNEL getDim(int32_t dummy) {
-    return rsAllocationGetDimX(g);
+    return rsAllocationGetDimX(g) * 10000 + rsAllocationGetDimY(g) * 100;
 }

@@ -29,6 +29,8 @@ public class UT_global_query extends UnitTest {
     }
 
     private boolean Test(int width, int height, int depth) {
+        int adjusted_height = height;
+        int adjusted_depth = depth;
         RenderScript pRS = RenderScript.create(mCtx);
         ScriptC_global_query s = new ScriptC_global_query(pRS);
 
@@ -42,24 +44,24 @@ public class UT_global_query extends UnitTest {
         }
 
         if (depth < 1) {
-            depth = 1;
+            adjusted_depth = 1;
         }
 
         if (height < 1) {
-            height = 1;
+            adjusted_height = 1;
         }
 
         Allocation G = Allocation.createTyped(pRS, typeBuilder.create());
         Allocation dummy = Allocation.createTyped(pRS, typeBuilder.create());
         Allocation R = Allocation.createTyped(pRS, typeBuilder.create());
 
-        int g[] = new int[width * height * depth];
-        int d[] = new int[width * height * depth];
-        int r[] = new int[width * height * depth];
+        int g[] = new int[width * adjusted_height * adjusted_depth];
+        int d[] = new int[width * adjusted_height * adjusted_depth];
+        int r[] = new int[width * adjusted_height * adjusted_depth];
 
         java.util.Random rand = new java.util.Random();
 
-        for (int i = 0; i < width * height * depth; i++) {
+        for (int i = 0; i < width * adjusted_height * adjusted_depth; i++) {
             g[i] = rand.nextInt(123456);
             d[i] = rand.nextInt(123456);
         }
@@ -81,9 +83,10 @@ public class UT_global_query extends UnitTest {
         pRS.destroy();
 
         boolean failed = false;
-        for (int i = 0; i < width * height * depth; i++) {
-            if (r[i] != width) {
-                Log.e(name, "expects " + width + " for element " + i +
+        for (int i = 0; i < width * adjusted_height * adjusted_depth; i++) {
+            int expected = width * 10000 + height * 100 + depth;
+            if (r[i] != expected) {
+                Log.e(name, "expects " + expected + " for element " + i +
                       ". got " + r[i]);
                 failed = true;
                 break;
@@ -95,12 +98,17 @@ public class UT_global_query extends UnitTest {
 
     public void run() {
         final int X = 96;
+        final int Y = 42;
 
-        if (Test(X, 0, 0)) {
-            passTest();
+        if (!Test(X, 0, 0)) {
+            failTest();
+            return;
+        }
+        if (!Test(X, Y, 0)) {
+            failTest();
             return;
         }
 
-        failTest();
+        passTest();
     }
 }

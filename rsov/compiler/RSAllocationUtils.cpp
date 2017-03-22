@@ -134,13 +134,15 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
           const StringRef GEAPrefix = "rsGetElementAt_";
           const StringRef SEAPrefix = "rsSetElementAt_";
           const StringRef DIMXPrefix = "rsAllocationGetDimX";
+          const StringRef DIMYPrefix = "rsAllocationGetDimY";
           assert(GEAPrefix.size() == SEAPrefix.size());
 
           const bool IsGEA = DemangledNameRef.startswith(GEAPrefix);
           const bool IsSEA = DemangledNameRef.startswith(SEAPrefix);
           const bool IsDIMX = DemangledNameRef.startswith(DIMXPrefix);
+          const bool IsDIMY = DemangledNameRef.startswith(DIMYPrefix);
 
-          assert(IsGEA || IsSEA || IsDIMX);
+          assert(IsGEA || IsSEA || IsDIMX || IsDIMY);
           if (!A.hasID()) {
             A.assignID(id_assigned++);
           }
@@ -161,9 +163,10 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
             errs() << "Untyped accesses to global rs_allocations are not "
                       "supported.\n";
             return false;
-          } else if (IsDIMX) {
-            DEBUG(dbgs() << "Found rsAllocationGetDimX function!\n");
-            const auto Kind = RSAllocAccessKind::DIMX;
+          } else if (IsDIMX || IsDIMY) {
+            DEBUG(dbgs() << "Found rsAllocationGetDimX/Y function!\n");
+            const auto Kind = IsDIMX?RSAllocAccessKind::DIMX:
+                RSAllocAccessKind::DIMY;
             Calls.push_back({A, FCall, Kind, ""});
           }
         }
@@ -206,19 +209,22 @@ bool solidifyRSAllocAccess(Module &M, RSAllocationCallInfo CallInfo) {
   StringRef FName;
   if (CallInfo.Kind == RSAllocAccessKind::DIMX)
     FName = "rsAllocationGetDimX";
+  else if (CallInfo.Kind == RSAllocAccessKind::DIMY)
+    FName = "rsAllocationGetDimY";
   else
     FName = Fun->getName();
 
   std::ostringstream OSS;
   OSS << "__rsov_" << FName.str();
-  // Make up uint32_t F(uint32_t)
+  // Make up uint32_t F(uint32_t ID)
   Type *UInt32Ty = IntegerType::get(M.getContext(), 32);
   auto *NewFT = FunctionType::get(UInt32Ty, ArrayRef<Type *>(UInt32Ty), false);
 
   auto *NewF = Function::Create(NewFT, // Fun->getFunctionType(),
                                 Function::ExternalLinkage, OSS.str(), &M);
   FCall->setCalledFunction(NewF);
-  FCall->setArgOperand(0, ConstantInt::get(UInt32Ty, 0, false));
+  FCall->setArgOperand(0, ConstantInt::get(UInt32Ty,
+                                           CallInfo.RSAlloc.ID, false));
   NewF->setAttributes(Fun->getAttributes());
 
   DEBUG(M.dump());

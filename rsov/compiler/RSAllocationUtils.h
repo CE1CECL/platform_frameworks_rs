@@ -44,7 +44,7 @@ struct RSAllocationInfo {
   void assignID(int no) { ID = no; }
 };
 
-enum class RSAllocAccessKind { GEA, SEA, DIMX };
+enum class RSAllocAccessKind { GEA, SEA, DIMX, DIMY };
 
 struct RSAllocationCallInfo {
   RSAllocationInfo &RSAlloc;

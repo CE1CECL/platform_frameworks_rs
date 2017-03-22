@@ -81,7 +81,10 @@ public:
 
     // Lower the found accessors
     for (auto &C : Calls) {
-      assert(C.Kind == RSAllocAccessKind::DIMX &&
+      assert((
+          C.Kind == RSAllocAccessKind::DIMX ||
+          C.Kind == RSAllocAccessKind::DIMY )
+             &&
              "Unsupported type of accessor call types");
       solidifyRSAllocAccess(M, C);
     }
