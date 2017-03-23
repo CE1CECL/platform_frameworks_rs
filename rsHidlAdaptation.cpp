@@ -909,7 +909,7 @@ void RsHidlAdaptation::ScriptSetVarVE (RsContext context, RsScript script, uint3
     uint64_t _ve = (uint64_t)(uintptr_t)ve;
 
     hidl_vec<uint32_t> _dims;
-    _dims.setToExternal(const_cast<uint32_t *>(dims), len);
+    _dims.setToExternal(const_cast<uint32_t *>(dims), dimLen / sizeof(uint32_t));
 
     GetIContextHandle(context)->scriptSetVarVE(_script, slot, _data, _ve, _dims);
 }
@@ -971,20 +971,20 @@ RsScriptGroup RsHidlAdaptation::ScriptGroupCreate (RsContext context, RsScriptKe
     std::vector<ScriptFieldID> _dstF(dstFSize);
     std::vector<Type> _type(typeSize);
 
-    for (size_t i = 0; i < kernelsSize; i++) {
+    for (size_t i = 0; i < kernelsSize / sizeof(RsScriptKernelID); i++) {
         _kernels[i] = (ScriptKernelID)(uintptr_t)kernels[i];
     }
-    for (size_t i = 0; i < srcSize; i++) {
+    for (size_t i = 0; i < srcSize / sizeof(RsScriptKernelID); i++) {
         _src[i] = (ScriptKernelID)(uintptr_t)src[i];
     }
-    for (size_t i = 0; i < dstKSize; i++) {
+    for (size_t i = 0; i < dstKSize / sizeof(RsScriptKernelID); i++) {
         _dstK[i] = (ScriptKernelID)(uintptr_t)dstK[i];
     }
-    for (size_t i = 0; i < dstFSize; i++) {
-        _dstF[i] = (ScriptKernelID)(uintptr_t)dstF[i];
+    for (size_t i = 0; i < dstFSize / sizeof(RsScriptFieldID); i++) {
+        _dstF[i] = (ScriptFieldID)(uintptr_t)dstF[i];
     }
-    for (size_t i = 0; i < typeSize; i++) {
-        _type[i] = (ScriptKernelID)(uintptr_t)type[i];
+    for (size_t i = 0; i < typeSize / sizeof(RsType); i++) {
+        _type[i] = (Type)(uintptr_t)type[i];
     }
 
     uint64_t scriptGroup = GetIContextHandle(context)->scriptGroupCreate(_kernels, _src, _dstK, _dstF, _type);
@@ -1091,7 +1091,7 @@ void RsHidlAdaptation::AllocationAdapterOffset (RsContext context, RsAllocation 
     uint64_t _alloc = (uint64_t)(uintptr_t)alloc;
 
     hidl_vec<uint32_t> _offsets;
-    _offsets.setToExternal(const_cast<uint32_t *>(offsets), offsets_length);
+    _offsets.setToExternal(const_cast<uint32_t *>(offsets), offsets_length / sizeof(uint32_t));
 
     GetIContextHandle(context)->allocationAdapterOffset(_alloc, _offsets);
 }
