@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "528011fd_41f8e85e",
+        "filename": "Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-03-23T17:16:00Z",
+      "side": 1,
+      "message": "You can use:\n\n  ifdef IS_AT_LEAST_PPR1\n    LOCAL_REQUIRED_MODULES +\u003d libRSDriver_RSoV\n  endif\n\nand then test with m -j TARGET_PLATFORM_VERSION\u003dPPR1",
+      "revId": "d93de685fe9da71c0be6ad7d9efea54bc928216b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
