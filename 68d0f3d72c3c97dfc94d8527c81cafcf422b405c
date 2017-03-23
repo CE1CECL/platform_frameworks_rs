@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ed9397e1_4175917f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-23T22:56:39Z",
+      "side": 1,
+      "message": "I don\u0027t completely understand this explanation.  There are several levels of API/HAL/Implementation -- it would be helpful to clarify the representation (bytecount or objectcount) we\u0027ve decided is correct at each level, and then point out where the representation is incorrect for the listed APIs.\n\nI guess we have something like the following (may not be the best way to describe this):\n\nAPI-\u003eAPI_TO_HAL_translator-\u003eHAL_client-\u003eHAL_server-\u003eHAL_TO_Implementation_translator-\u003eImplementation\n\nAre we changing HAL_TO_Implementation_translator so that it multiplies objectcount by objectsize when calling Implementation?",
+      "revId": "68d0f3d72c3c97dfc94d8527c81cafcf422b405c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
