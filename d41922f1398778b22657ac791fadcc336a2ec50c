@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9af7558a_6f147a5a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-27T23:10:42Z",
+      "side": 1,
+      "message": "constructor. Thanks for catching that. Will fix in next PS.",
+      "parentUuid": "396b9fcb_5928cb12",
+      "range": {
+        "startLine": 15,
+        "startChar": 15,
+        "endLine": 15,
+        "endChar": 42
+      },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "06d7a9eb_90cbbfb6",
         "filename": "rsov/compiler/Context.h",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-03-27T22:53:20Z",
       "side": 1,
       "message": "(old code) confusing name for method and for field: \"Metadata\", even though this is a MetadataExtractor rather than metadata.",
+      "range": {
+        "startLine": 99,
+        "startChar": 2,
+        "endLine": 99,
+        "endChar": 77
+      },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cacc2ab2_4f2d3f3b",
+        "filename": "rsov/compiler/Context.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-03-27T23:10:42Z",
+      "side": 1,
+      "message": "Could rename it to getMetadataExtractor in a separate CL.",
+      "parentUuid": "06d7a9eb_90cbbfb6",
       "range": {
         "startLine": 99,
         "startChar": 2,
