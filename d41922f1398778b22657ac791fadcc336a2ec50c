@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "396b9fcb_5928cb12",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-27T22:53:20Z",
+      "side": 1,
+      "message": "\"different MetadataExtractor\" or \"different MetadataExtractor constructor\"?",
+      "range": {
+        "startLine": 15,
+        "startChar": 15,
+        "endLine": 15,
+        "endChar": 42
+      },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "06d7a9eb_90cbbfb6",
+        "filename": "rsov/compiler/Context.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-03-27T22:53:20Z",
+      "side": 1,
+      "message": "(old code) confusing name for method and for field: \"Metadata\", even though this is a MetadataExtractor rather than metadata.",
+      "range": {
+        "startLine": 99,
+        "startChar": 2,
+        "endLine": 99,
+        "endChar": 77
+      },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
