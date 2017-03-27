@@ -49,6 +49,46 @@
     },
     {
       "key": {
+        "uuid": "7e40695d_7ee27732",
+        "filename": "rsov/compiler/Context.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-27T23:37:14Z",
+      "side": 1,
+      "message": "just pass-by-value. no need for r-value reference here for a unique_ptr.",
+      "range": {
+        "startLine": 32,
+        "startChar": 25,
+        "endLine": 32,
+        "endChar": 72
+      },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ced15bcd_10677caa",
+        "filename": "rsov/compiler/Context.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-27T23:37:14Z",
+      "side": 1,
+      "message": "if ME is a l-value unique_ptr. just use std::move here.",
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "06d7a9eb_90cbbfb6",
         "filename": "rsov/compiler/Context.h",
         "patchSetId": 1
@@ -90,6 +130,70 @@
         "endLine": 99,
         "endChar": 77
       },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8dde2acc_62eddbfe",
+        "filename": "rsov/compiler/Context.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-27T23:37:14Z",
+      "side": 1,
+      "message": "I was not a fan of the class name in the old old code: MetadataExtractor.  Why Extractor?\n\nThe field name here is not try to match the class name, but simply to indicate what it contains, the RS bitcode metadata.\n\nHaving said that, I am fine either way. Unless we rename MetadataExtractor to something else, rename the variable accordingly with its class is not outrageous.",
+      "parentUuid": "cacc2ab2_4f2d3f3b",
+      "range": {
+        "startLine": 99,
+        "startChar": 2,
+        "endLine": 99,
+        "endChar": 77
+      },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0e8cf5a0_20c1bb60",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-27T23:37:14Z",
+      "side": 1,
+      "message": "same here. l-value is good enough, and simpler code.",
+      "range": {
+        "startLine": 104,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 64
+      },
+      "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4c65092e_3f51a6c5",
+        "filename": "rsov/compiler/RSSPIRVWriter.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-03-27T23:37:14Z",
+      "side": 1,
+      "message": "no need for foward, just move(ME).",
       "revId": "d41922f1398778b22657ac791fadcc336a2ec50c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
