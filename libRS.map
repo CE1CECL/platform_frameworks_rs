@@ -1,6 +1,7 @@
 libRS {
   global:
     gDebuggerPresent;
+    rsDebugGetContextWrapper;
     rsaAllocationGetType;
     rsaContextSetNativeLibDir;
     rsaElementGetNativeData;
