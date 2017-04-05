@@ -59,6 +59,7 @@ libRS {
     rsContextSetCacheDir;
     rsContextSetPriority;
     rsContextSetSurface;
+    rsDebugGetContextHandle;
     rsDeviceCreate;
     rsDeviceDestroy;
     rsDeviceSetConfig;
