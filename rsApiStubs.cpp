@@ -45,6 +45,23 @@ struct RsContextWrapper {
       return wrapper->dispatch->func(context, ##__VA_ARGS__); \
     }()
 
+
+// contextMap Maps RsContext to the corresponding RsContextWrapper pointer.
+static std::map<RsContext, RsContextWrapper* > contextMap;
+
+// contextMap is used to protect concurrent access of the contextMap.
+// std::mutex is safe for pthreads on Android. Since other threading model
+// supported on Android are built on top of pthread, std::mutex is safe for them.
+static std::mutex contextMapMutex;
+
+// API to query RsContextWrapper pointer given RsContext handle.
+// This API is only intended to use by RenderScript debugger.
+extern "C" RsContextWrapper* rsDebugGetContextWrapper(RsContext context) {
+    std::unique_lock<std::mutex> lock(contextMapMutex);
+    return contextMap.at(context);
+}
+
+
 // Device
 // These API stubs are kept here to maintain backward compatibility,
 // but they are not actually doing anything.
@@ -88,34 +105,36 @@ extern "C" RsContext rsContextCreate(RsDevice vdev, uint32_t version, uint32_t s
 
     RsContextWrapper *ctxWrapper = new RsContextWrapper{context, instance.GetEntryFuncs()};
 
-    std::unique_lock<std::mutex> lock(reflectionMutex);
-    if (defaultCacheDir.size() == 0) {
-        // Use reflection to query the default cache dir.
-        // First check if we have JavaVM running in this process.
-        if (android::AndroidRuntime::getJavaVM()) {
-            JNIEnv* env = android::AndroidRuntime::getJNIEnv();
-            if (env) {
-                jclass cacheDirClass = env->FindClass("android/renderscript/RenderScriptCacheDir");
-                jfieldID cacheDirID = env->GetStaticFieldID(cacheDirClass, "mCacheDir", "Ljava/io/File;");
-                jobject cache_dir = env->GetStaticObjectField(cacheDirClass, cacheDirID);
+    {
+        std::unique_lock<std::mutex> lock(reflectionMutex);
+        if (defaultCacheDir.size() == 0) {
+            // Use reflection to query the default cache dir.
+            // First check if we have JavaVM running in this process.
+            if (android::AndroidRuntime::getJavaVM()) {
+                JNIEnv* env = android::AndroidRuntime::getJNIEnv();
+                if (env) {
+                    jclass cacheDirClass = env->FindClass("android/renderscript/RenderScriptCacheDir");
+                    jfieldID cacheDirID = env->GetStaticFieldID(cacheDirClass, "mCacheDir", "Ljava/io/File;");
+                    jobject cache_dir = env->GetStaticObjectField(cacheDirClass, cacheDirID);
 
-                if (cache_dir) {
-                    jclass fileClass = env->FindClass("java/io/File");
-                    jmethodID getPath = env->GetMethodID(fileClass, "getPath", "()Ljava/lang/String;");
-                    jstring path_string = (jstring)env->CallObjectMethod(cache_dir, getPath);
-                    const char *path_chars = env->GetStringUTFChars(path_string, NULL);
+                    if (cache_dir) {
+                        jclass fileClass = env->FindClass("java/io/File");
+                        jmethodID getPath = env->GetMethodID(fileClass, "getPath", "()Ljava/lang/String;");
+                        jstring path_string = (jstring)env->CallObjectMethod(cache_dir, getPath);
+                        const char *path_chars = env->GetStringUTFChars(path_string, NULL);
 
-                    ALOGD("Successfully queried cache dir: %s", path_chars);
-                    defaultCacheDir = std::string(path_chars);
-                    env->ReleaseStringUTFChars(path_string, path_chars);
+                        ALOGD("Successfully queried cache dir: %s", path_chars);
+                        defaultCacheDir = std::string(path_chars);
+                        env->ReleaseStringUTFChars(path_string, path_chars);
+                    } else {
+                        ALOGD("Cache dir not initialized");
+                    }
                 } else {
-                    ALOGD("Cache dir not initialized");
+                    ALOGD("Failed to query the default cache dir.");
                 }
             } else {
-                ALOGD("Failed to query the default cache dir.");
+                ALOGD("Non JavaVM found in the process.");
             }
-        } else {
-            ALOGD("Non JavaVM found in the process.");
         }
     }
 
@@ -125,12 +144,21 @@ extern "C" RsContext rsContextCreate(RsDevice vdev, uint32_t version, uint32_t s
                              defaultCacheDir.c_str(),
                              defaultCacheDir.size());
     }
+
+    // Lock contextMap when adding new entries.
+    std::unique_lock<std::mutex> lock(contextMapMutex);
+    contextMap.insert(std::pair<RsContext, RsContextWrapper*>(context, ctxWrapper));
+
     return (RsContext) ctxWrapper;
 }
 
 extern "C" void rsContextDestroy (RsContext ctxWrapper)
 {
     RS_DISPATCH(ctxWrapper, ContextDestroy);
+
+    // Lock contextMap when deleting an existing entry.
+    std::unique_lock<std::mutex> lock(contextMapMutex);
+    contextMap.erase(reinterpret_cast< RsContextWrapper* >(ctxWrapper)->context);
 
     delete (RsContextWrapper *)ctxWrapper;
 }
