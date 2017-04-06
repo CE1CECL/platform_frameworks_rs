@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "da6f4149_a3ebc1e1",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-06T00:32:44Z",
+      "side": 1,
+      "message": "contextMapMutex",
+      "range": {
+        "startLine": 52,
+        "startChar": 3,
+        "endLine": 52,
+        "endChar": 13
+      },
+      "revId": "13acc373275c42a783f05248a8b4f1f95886b611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d6c76b4_88612aa3",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-06T00:32:44Z",
+      "side": 1,
+      "message": "Nit: Unnecessary blank line?",
+      "revId": "13acc373275c42a783f05248a8b4f1f95886b611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a53b8f11_9fb12cc3",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-06T00:32:44Z",
+      "side": 1,
+      "message": "Could replace with std::make_pair and no explicit template arguments?",
+      "range": {
+        "startLine": 150,
+        "startChar": 22,
+        "endLine": 150,
+        "endChar": 61
+      },
+      "revId": "13acc373275c42a783f05248a8b4f1f95886b611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
