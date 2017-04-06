@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1f869be3_0a1db975",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-06T01:03:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "da6f4149_a3ebc1e1",
+      "range": {
+        "startLine": 52,
+        "startChar": 3,
+        "endLine": 52,
+        "endChar": 13
+      },
+      "revId": "13acc373275c42a783f05248a8b4f1f95886b611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d6c76b4_88612aa3",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 2
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "dbf7fe46_9a253b96",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-06T01:03:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d6c76b4_88612aa3",
+      "revId": "13acc373275c42a783f05248a8b4f1f95886b611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a53b8f11_9fb12cc3",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 2
@@ -53,6 +95,30 @@
       "writtenOn": "2017-04-06T00:32:44Z",
       "side": 1,
       "message": "Could replace with std::make_pair and no explicit template arguments?",
+      "range": {
+        "startLine": 150,
+        "startChar": 22,
+        "endLine": 150,
+        "endChar": 61
+      },
+      "revId": "13acc373275c42a783f05248a8b4f1f95886b611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3394de89_5db80877",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-06T01:03:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a53b8f11_9fb12cc3",
       "range": {
         "startLine": 150,
         "startChar": 22,
