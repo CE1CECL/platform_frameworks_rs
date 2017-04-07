@@ -71,6 +71,24 @@
     },
     {
       "key": {
+        "uuid": "3cefeb7f_3997994e",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-07T16:04:08Z",
+      "side": 1,
+      "message": "This is the same hack done during the initial implementation of all this \"Contexts\" related code.\nIt was temporarily fixed with the \"wrapper\" class, but not well designed at the time and left with a TODO.\n\nHere is the same situation. Because the class hierarchy is not properly designed, a map is used and a lock is introduced to provide thread safety for accessing the map.\n\nWe should design the context classes right, and avoid this map and lock all together.\n\nAs I told Miao before, you can add as many maps and locks like this and still pass all the tests, but that is simply not the right thing to do.",
+      "parentUuid": "18a4a971_b50876b4",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0504a90b_0c4071dc",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3
