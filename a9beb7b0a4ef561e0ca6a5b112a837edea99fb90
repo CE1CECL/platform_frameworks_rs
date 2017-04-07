@@ -36,6 +36,23 @@
     },
     {
       "key": {
+        "uuid": "bd279b8b_041264fb",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-07T01:57:16Z",
+      "side": 1,
+      "message": "Please finish the TODO in line 31 before introducing this map.\nThe map and the associated lock are unnecessary. Worse, the lock may introduce unnecessary locking issues down the road.",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0504a90b_0c4071dc",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3
@@ -76,6 +93,23 @@
         "endLine": 59,
         "endChar": 53
       },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3203e7c5_9cfeeda5",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-07T01:57:16Z",
+      "side": 1,
+      "message": "This changed the scope of the lock. Intended?",
       "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
