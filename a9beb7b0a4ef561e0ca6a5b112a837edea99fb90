@@ -1,0 +1,107 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2575fd5c_3f11e707",
+        "filename": "libRS.map",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-07T00:35:23Z",
+      "side": 1,
+      "message": "Nit: looks like we alphabetize these symbols?",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d89fecc_ad06eca1",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-07T00:35:23Z",
+      "side": 1,
+      "message": "Should we explicitly #include \u003cmutex\u003e and \u003cmap\u003e?",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0504a90b_0c4071dc",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-07T00:35:23Z",
+      "side": 1,
+      "message": "Nit: \"be used\"",
+      "range": {
+        "startLine": 58,
+        "startChar": 32,
+        "endLine": 58,
+        "endChar": 35
+      },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "faf83bf9_2484b948",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-07T00:35:23Z",
+      "side": 1,
+      "message": "I think everywhere else in this API we hide RsContextWrapper*, so we should probably do so here, both in return type and in name.  Maybe something like\n\n  RsContext rsDebugConvertContextFrom\u003cX\u003eTo\u003cY\u003e\n\nbut I\u0027m not sure what \u003cX\u003e and \u003cY\u003e should be.  Maybe \"Driver\" and \"API\"?  Or maybe you can come up with something better, either for \u003cX\u003e and \u003cY\u003e or for the full name.",
+      "range": {
+        "startLine": 59,
+        "startChar": 11,
+        "endLine": 59,
+        "endChar": 53
+      },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e54217e2_7082a1a5",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-07T00:35:23Z",
+      "side": 1,
+      "message": "Should we do this in rsContextCreateGL() also?",
+      "range": {
+        "startLine": 158,
+        "startChar": 0,
+        "endLine": 160,
+        "endChar": 81
+      },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
