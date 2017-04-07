@@ -53,6 +53,24 @@
     },
     {
       "key": {
+        "uuid": "18a4a971_b50876b4",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-07T15:59:20Z",
+      "side": 1,
+      "message": "Please explain further what \"unnecessary locking issues\" you are thinking of.",
+      "parentUuid": "bd279b8b_041264fb",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0504a90b_0c4071dc",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3
