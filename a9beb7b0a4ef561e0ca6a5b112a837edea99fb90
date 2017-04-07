@@ -89,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "b288fae6_edc0698a",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-07T17:44:19Z",
+      "side": 1,
+      "message": "This current CL doesn\u0027t make the existing issue materially worse.  Fixing the driver/debugger interface should not be blocked by the TODO for rearchitecting the way we handle context.\n\nAs for code complexity, the added map and lock are very straightforward.\n\nAs for performance, the locking occurs only at context creation and context destruction (infrequent enough that the performance impact is insignificant) and at debugger query (where performance doesn\u0027t matter).",
+      "parentUuid": "3cefeb7f_3997994e",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0504a90b_0c4071dc",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3
