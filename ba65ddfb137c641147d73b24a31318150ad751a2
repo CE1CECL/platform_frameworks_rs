@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "80ade32d_0c9d87b0",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/test_backward/RSBackwardCompatibilityTests.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-04-10T22:26:11Z",
+      "side": 1,
+      "message": "This way we never instantiate the objects that don\u0027t belong in the current API version.\nAlso, the parameters to the UnitTest (e.g. Context) can be created during the test itself, rather than before. This point doesn\u0027t currently hold, but maybe the Context can be different in the future.\n\nOne con is that we can\u0027t check at compile time if a constructor with the right parameters exist, so we have to rely on convention. These types of errors will be picked up when running the tests, of course.\nAlso, adding a new parameter to a specific test class\u0027s constructor would be painful the current way.\n\nSo no, currently there is no extra features that giving a list of classes has over simply returning the unit tests, but I like it for potential future-proofing.\n\nThese arguments are kind of flimsy and I\u0027m still undecided as to whether Class\u003c\u003e or UnitTest is better. I\u0027d like to hear your thoughts after seeing the arguments above and I\u0027ll change it if you still think that\u0027s better.",
+      "parentUuid": "5063600c_68c3a47f",
+      "range": {
+        "startLine": 51,
+        "startChar": 23,
+        "endLine": 51,
+        "endChar": 48
+      },
+      "revId": "ba65ddfb137c641147d73b24a31318150ad751a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "88c29760_7b30956b",
         "filename": "tests/java_api/RSTestBackward/src/com/android/rs/test_backward/RSBackwardCompatibilityTests.java",
         "patchSetId": 5
