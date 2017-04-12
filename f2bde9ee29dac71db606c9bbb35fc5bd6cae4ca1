@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "91111550_ce21de26",
+        "filename": "tests/lldb/tests/harness/test_base.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-12T03:17:24Z",
+      "side": 1,
+      "message": "nit: you may also concatenate the two. doesn\u0027t have to be one or the other.",
+      "revId": "f2bde9ee29dac71db606c9bbb35fc5bd6cae4ca1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "355e7384_cf85afbb",
+        "filename": "tests/lldb/tests/harness/test_base.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-12T03:17:24Z",
+      "side": 1,
+      "message": "This is no longer necessarily an error, but simply the output.",
+      "range": {
+        "startLine": 182,
+        "startChar": 67,
+        "endLine": 182,
+        "endChar": 72
+      },
+      "revId": "f2bde9ee29dac71db606c9bbb35fc5bd6cae4ca1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5ad85f95_3d758c96",
+        "filename": "tests/lldb/tests/harness/util_bundle.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-12T03:17:24Z",
+      "side": 0,
+      "message": "nice!",
+      "revId": "588f7ed70496a440ba69ea2991ea52b63c50d333",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
