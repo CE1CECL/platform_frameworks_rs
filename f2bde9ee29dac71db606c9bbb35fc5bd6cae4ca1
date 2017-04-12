@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "e8ebaa5f_a3b540cd",
+        "filename": "tests/lldb/tests/harness/test_base.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-12T16:17:28Z",
+      "side": 1,
+      "message": "I choose to minimize differences from existing behavior, by only injecting stdout if there is no stderr.",
+      "parentUuid": "91111550_ce21de26",
+      "revId": "f2bde9ee29dac71db606c9bbb35fc5bd6cae4ca1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "355e7384_cf85afbb",
         "filename": "tests/lldb/tests/harness/test_base.py",
         "patchSetId": 1
@@ -30,6 +48,30 @@
       "writtenOn": "2017-04-12T03:17:24Z",
       "side": 1,
       "message": "This is no longer necessarily an error, but simply the output.",
+      "range": {
+        "startLine": 182,
+        "startChar": 67,
+        "endLine": 182,
+        "endChar": 72
+      },
+      "revId": "f2bde9ee29dac71db606c9bbb35fc5bd6cae4ca1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3d0c080e_cd6bc2e9",
+        "filename": "tests/lldb/tests/harness/test_base.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-12T16:17:28Z",
+      "side": 1,
+      "message": "We only reach this point if the command failed (line 179), so I think of all output (whether stderr or stdout) as an error message.  The motivation for this change was that an error notification was going to stdout and hence not being reported by the harness (that is, we recognized an error condition, but reported an empty error message).",
+      "parentUuid": "355e7384_cf85afbb",
       "range": {
         "startLine": 182,
         "startChar": 67,
