@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "44ccab50_6bcaaf80",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-04-13T19:53:37Z",
+      "side": 1,
+      "message": "Looking more closely at the internals of the lambda, I think you could just capture mForCPU as well, and make this a lot cleaner. There will only be like ~1 line difference between both. This does look a lot better than the original version, though, so thanks for starting to refactor.",
+      "revId": "edf1a3d62b98daee618d90dd3b3c133b83b4907c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3771abe5_38137cb9",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-04-13T19:53:37Z",
+      "side": 1,
+      "message": "Nice. Very clean. :)",
+      "revId": "edf1a3d62b98daee618d90dd3b3c133b83b4907c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

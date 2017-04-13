@@ -635,6 +635,24 @@
     },
     {
       "key": {
+        "uuid": "ca303c88_43095823",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-04-13T19:53:37Z",
+      "side": 1,
+      "message": "\"return str.find(prefix) \u003d\u003d 0;\" should be the result in that case. I\u0027m sorry my original code was looking for just a substring.",
+      "parentUuid": "649fa835_e8295b08",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1a265dab_27af2683",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 2
