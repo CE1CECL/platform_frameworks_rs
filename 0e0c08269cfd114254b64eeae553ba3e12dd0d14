@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2811541a_cd692507",
+        "filename": "rsov/compiler/Builtin.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ef19d2c_4d477f0d",
+      "range": {
+        "startLine": 307,
+        "startChar": 29,
+        "endLine": 307,
+        "endChar": 35
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b6ccb006_cc1c3ee9",
         "filename": "rsov/compiler/Context.cpp",
         "patchSetId": 2
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "4481e3e8_f49ad500",
+        "filename": "rsov/compiler/Context.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "no. it\u0027s fine. we may call this on non-exported globals, e.g., static global variables.",
+      "parentUuid": "b6ccb006_cc1c3ee9",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8369a8f6_c5b6a2a6",
         "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
         "patchSetId": 2
@@ -53,6 +95,30 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "This seems unrelated to the base CL, but I just wanted to confirm that you want this bugfix as part of this CL.",
+      "range": {
+        "startLine": 63,
+        "startChar": 62,
+        "endLine": 63,
+        "endChar": 63
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "515af4e4_3e634795",
+        "filename": "rsov/compiler/GlobalAllocSPIRITPass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "This is the buffer bindings that have to get adjusted in this CL to make tests pass. Ray and I have plan to further clean this up, but in a separate CL.",
+      "parentUuid": "8369a8f6_c5b6a2a6",
       "range": {
         "startLine": 63,
         "startChar": 62,
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "bac9d836_2804ff39",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c15006cd_c9d69b5d",
+      "range": {
+        "startLine": 2,
+        "startChar": 16,
+        "endLine": 2,
+        "endChar": 17
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "af26148a_f549046f",
         "filename": "rsov/compiler/GlobalMergePass.cpp",
         "patchSetId": 2
@@ -99,6 +189,30 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "Did this have to become explict? The prior code used auto (and I might even suggest just rolling this call into the push_back directly).",
+      "range": {
+        "startLine": 63,
+        "startChar": 6,
+        "endLine": 63,
+        "endChar": 10
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5d8bb829_9742e62d",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "af26148a_f549046f",
       "range": {
         "startLine": 63,
         "startChar": 6,
@@ -134,6 +248,30 @@
     },
     {
       "key": {
+        "uuid": "6e0eff38_fafa774b",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "327a4c97_f452058c",
+      "range": {
+        "startLine": 80,
+        "startChar": 24,
+        "endLine": 80,
+        "endChar": 25
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3402c18a_4c23bcb0",
         "filename": "rsov/compiler/GlobalMergePass.cpp",
         "patchSetId": 2
@@ -145,6 +283,30 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "values",
+      "range": {
+        "startLine": 87,
+        "startChar": 53,
+        "endLine": 87,
+        "endChar": 59
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "12023bd5_cd183530",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3402c18a_4c23bcb0",
       "range": {
         "startLine": 87,
         "startChar": 53,
@@ -174,6 +336,24 @@
     },
     {
       "key": {
+        "uuid": "6f6f1816_6fcaf047",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72552133_42cf052d",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1c9d520d_1729ad42",
         "filename": "rsov/compiler/GlobalMergePass.cpp",
         "patchSetId": 2
@@ -185,6 +365,30 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "This formatting looks awkward. Is this with clang-format?",
+      "range": {
+        "startLine": 167,
+        "startChar": 0,
+        "endLine": 168,
+        "endChar": 68
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "be7d66ed_3d4353f6",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "blame clang-format. I adjusted this to make it look better in PS3.",
+      "parentUuid": "1c9d520d_1729ad42",
       "range": {
         "startLine": 167,
         "startChar": 0,
@@ -214,6 +418,24 @@
     },
     {
       "key": {
+        "uuid": "1fe8c2dd_e1f067b3",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Good catch. I forgot init() is user-defined. Fixed by adding a call to this generated initialization code form a possible user-defined init()",
+      "parentUuid": "da6e3fe5_be476861",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "90d335e4_4ff8c894",
         "filename": "rsov/compiler/GlobalMergePass.cpp",
         "patchSetId": 2
@@ -225,6 +447,30 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "Comdat",
+      "range": {
+        "startLine": 216,
+        "startChar": 55,
+        "endLine": 216,
+        "endChar": 66
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aa3a3db8_33a06277",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "90d335e4_4ff8c894",
       "range": {
         "startLine": 216,
         "startChar": 55,
@@ -260,6 +506,30 @@
     },
     {
       "key": {
+        "uuid": "a1b56d6c_34054081",
+        "filename": "rsov/compiler/GlobalMergePass.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f7a9f98a_f0f2726b",
+      "range": {
+        "startLine": 218,
+        "startChar": 63,
+        "endLine": 218,
+        "endChar": 73
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dc896648_a12b5108",
         "filename": "rsov/compiler/spirit/module.cpp",
         "patchSetId": 2
@@ -271,6 +541,24 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "Leftover debugging?",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2f9f6fd7_087bde51",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 545,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dc896648_a12b5108",
       "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -294,6 +582,24 @@
     },
     {
       "key": {
+        "uuid": "1a1d6a60_662e4b87",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 548,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2c19882_8d42e41d",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "cb97e11c_b6cbeb54",
         "filename": "rsov/compiler/spirit/module.cpp",
         "patchSetId": 2
@@ -305,6 +611,24 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "Why not just \"return str.find(prefix) !\u003d std::string::npos);\"?",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "649fa835_e8295b08",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "This is checking prefix is strictly the prefix of str, but not just a substr.",
+      "parentUuid": "cb97e11c_b6cbeb54",
       "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -328,6 +652,24 @@
     },
     {
       "key": {
+        "uuid": "4b39057e_2c835459",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1a265dab_27af2683",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b43f3e24_8cea3b2a",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 2
@@ -345,6 +687,24 @@
     },
     {
       "key": {
+        "uuid": "73733d20_e5da9475",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b43f3e24_8cea3b2a",
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "10522169_4406983a",
         "filename": "rsov/driver/rsovScript.cpp",
         "patchSetId": 2
@@ -356,6 +716,30 @@
       "writtenOn": "2017-04-12T04:59:31Z",
       "side": 1,
       "message": "Unnecessary?",
+      "range": {
+        "startLine": 261,
+        "startChar": 9,
+        "endLine": 261,
+        "endChar": 17
+      },
+      "revId": "0e0c08269cfd114254b64eeae553ba3e12dd0d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ef6b4a91_08660ed9",
+        "filename": "rsov/driver/rsovScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-04-13T04:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10522169_4406983a",
       "range": {
         "startLine": 261,
         "startChar": 9,
