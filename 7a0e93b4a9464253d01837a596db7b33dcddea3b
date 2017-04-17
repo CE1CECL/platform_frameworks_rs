@@ -22,6 +22,30 @@
       "revId": "7a0e93b4a9464253d01837a596db7b33dcddea3b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "50ead30f_db630b21",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-17T18:33:15Z",
+      "side": 1,
+      "message": "Had some offline discussion about this.\n\nIt appears that the relevant LLVM optimization is DeadArgumentElimination.  In that optimization, it appears that there are two separate transformations: One actually removes arguments from the definition, and the other replaces callers\u0027 arguments with undef.  Caller argument replacement applies even when the callee is not internal.  So that\u0027s probably what\u0027s going on here.  Disabling this transformation by marking the callee weak seems like a hack.  I wonder if there\u0027s a more elegant way to do this?  The only conditions that seem to govern whether or not the transformation takes place are linkage conditions, so maybe not.  The only other alternative seems to be to create some kind of dummy use of the arguments that could not be optimized away.\n\nTheoretically, the compiler could get aggressive enough with link-time optimization that even marking the entry point as a weak definition wouldn\u0027t solve the problem.",
+      "parentUuid": "060a277f_7d211183",
+      "range": {
+        "startLine": 29,
+        "startChar": 48,
+        "endLine": 29,
+        "endChar": 66
+      },
+      "revId": "7a0e93b4a9464253d01837a596db7b33dcddea3b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
