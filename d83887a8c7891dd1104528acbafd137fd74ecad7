@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1af487c4_9e73cd8e",
+        "filename": "tests/java_api/RSTest_CompatLib/src/com/android/rs/test/UT_blur_validation.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-19T01:33:49Z",
+      "side": 1,
+      "message": "Is this variable used/needed?",
+      "range": {
+        "startLine": 28,
+        "startChar": 29,
+        "endLine": 28,
+        "endChar": 39
+      },
+      "revId": "d83887a8c7891dd1104528acbafd137fd74ecad7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
