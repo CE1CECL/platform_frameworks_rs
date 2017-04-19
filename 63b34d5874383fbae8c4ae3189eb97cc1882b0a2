@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "85dad2a3_c0de7951",
+        "filename": "tests/java_api/RsTest/src/com/android/rs/test/UT_blur_validation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-04-19T04:20:37Z",
+      "side": 1,
+      "message": "Good to have that test.  Please add a comment of what is being tested.  At first, I thought we were adding a test that validates whether the output of the blur is valid.",
+      "range": {
+        "startLine": 26,
+        "startChar": 13,
+        "endLine": 26,
+        "endChar": 31
+      },
+      "revId": "63b34d5874383fbae8c4ae3189eb97cc1882b0a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b21b4dd_11e47ace",
+        "filename": "tests/java_api/RsTest/src/com/android/rs/test/UT_blur_validation.java",
+        "patchSetId": 3
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-04-19T04:20:37Z",
+      "side": 1,
+      "message": "It would be nice to have the destroy() calls in another method.  Makes it more obvious what is tested.",
+      "range": {
+        "startLine": 90,
+        "startChar": 8,
+        "endLine": 90,
+        "endChar": 15
+      },
+      "revId": "63b34d5874383fbae8c4ae3189eb97cc1882b0a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

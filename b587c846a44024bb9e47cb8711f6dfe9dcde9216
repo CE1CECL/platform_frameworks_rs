@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5ddf16ca_cc10754d",
+        "filename": "tests/java_api/RsTest/src/com/android/rs/test/UT_blur_validation.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-04-19T04:20:37Z",
+      "side": 1,
+      "message": "2017",
+      "revId": "b587c846a44024bb9e47cb8711f6dfe9dcde9216",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
