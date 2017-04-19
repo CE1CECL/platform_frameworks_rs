@@ -18,6 +18,8 @@
 #include "rsContext.h"
 #include "rsDebugHelper.h"
 
+#include <strings.h>
+
 namespace android {
 namespace renderscript {
 
@@ -123,7 +125,10 @@ bool ObjectBase::checkDelete(const ObjectBase *ref) {
     // for another thread to reference this object.
     ref->preDestroy();
     asyncUnlock();
-    delete ref;
+    //delete ref;
+    //*ref={0};
+    //memset(ref, 0, sizeof(*ref));
+    bzero((void*)ref, sizeof(*ref));
     return true;
 }
 

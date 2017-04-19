@@ -53,7 +53,8 @@ public class RSTestCore {
         stopTesting = false;
 
         unitTests = new ArrayList<UnitTest>();
-
+        unitTests.add(new UT_param_ref_count(this, mCtx));
+        /*
         unitTests.add(new UT_primitives(this, mCtx));
         unitTests.add(new UT_constant(this, mCtx));
         unitTests.add(new UT_vector(this, mCtx));
@@ -110,7 +111,9 @@ public class RSTestCore {
         unitTests.add(new UT_struct_field(this, mCtx));
         unitTests.add(new UT_struct_field_simple(this, mCtx));
         unitTests.add(new UT_bitfield(this, mCtx));
+        */
 
+        //unitTests.add(new UT_param_ref_count(this, mCtx));
         /*
         unitTests.add(new UnitTest(null, "<Pass>", 1));
         unitTests.add(new UnitTest());
