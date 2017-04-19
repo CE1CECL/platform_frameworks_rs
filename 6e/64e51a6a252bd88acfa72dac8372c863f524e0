@@ -1,0 +1,9 @@
+Verified+1: David Gross <dgross@google.com>
+Code-Review+1: David Gross <dgross@google.com>
+Code-Review+2: Stephen Hines <srhines@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: David Gross <dgross@google.com>
+Submitted-at: Wed, 19 Apr 2017 16:41:30 +0000
+Reviewed-on: https://android-review.googlesource.com/317049
+Project: platform/frameworks/rs
+Branch: refs/heads/master
