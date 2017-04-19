@@ -18,6 +18,8 @@
 #include "rsContext.h"
 #include "rsDebugHelper.h"
 
+#include <strings.h>
+
 namespace android {
 namespace renderscript {
 
@@ -109,6 +111,10 @@ bool ObjectBase::checkDelete(const ObjectBase *ref) {
         return false;
     }
 
+    if (gDebugReferences) {
+        ALOGV("Deleting %p", ref);
+    }
+
     asyncLock();
     // This lock protects us against the non-RS threads changing
     // the ref counts.  At this point we should be the only thread
@@ -123,7 +129,10 @@ bool ObjectBase::checkDelete(const ObjectBase *ref) {
     // for another thread to reference this object.
     ref->preDestroy();
     asyncUnlock();
-    delete ref;
+    //delete ref;
+    //*ref={0};
+    //memset(ref, 0, sizeof(*ref));
+    bzero((void*)ref, sizeof(*ref));
     return true;
 }
 
