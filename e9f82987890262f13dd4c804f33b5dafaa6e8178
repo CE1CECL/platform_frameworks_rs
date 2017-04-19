@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b3023ef0_3da33a11",
+        "filename": "tests/java_api/RSTest_CompatLib/src/com/android/rs/test/UT_blur_validation.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-04-19T17:24:55Z",
+      "side": 1,
+      "message": "You need to remove \"Allocation \" here and elsewhere.",
+      "range": {
+        "startLine": 56,
+        "startChar": 19,
+        "endLine": 56,
+        "endChar": 26
+      },
+      "revId": "e9f82987890262f13dd4c804f33b5dafaa6e8178",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
