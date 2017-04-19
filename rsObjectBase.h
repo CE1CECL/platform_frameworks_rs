@@ -30,10 +30,10 @@ class OStream;
 // An element is a group of Components that occupies one cell in a structure.
 class ObjectBase {
 public:
-    static const bool gDebugStacks = false;
-    static const bool gDebugReferences = false;
-    static const bool gDebugLeaks = false;
-    static const bool gDebugLifetime = false;
+    static const bool gDebugStacks = true;
+    static const bool gDebugReferences = true;
+    static const bool gDebugLeaks = true;
+    static const bool gDebugLifetime = true;
 
     ObjectBase(Context *rsc);  // NOLINT, implicit
 
