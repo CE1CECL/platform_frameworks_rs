@@ -17,6 +17,7 @@
 package com.android.rs.unittest;
 
 import android.content.Context;
+import android.renderscript.RenderScript;
 import android.renderscript.RenderScript.RSMessageHandler;
 import android.util.Log;
 
@@ -30,18 +31,23 @@ public abstract class UnitTest {
 
     private final static String TAG = "RSUnitTest";
 
-    public String name;
-    private UnitTestResult result;
-    protected Context mCtx;
+    private String mName;
+    private UnitTestResult mResult;
+    private Context mCtx;
+    /* Necessary to avoid race condition on pass/fail message. */
+    private boolean mExpectMessage;
+    private boolean mGotMessage;
 
     /* These constants must match those in shared.rsh */
     public static final int RS_MSG_TEST_PASSED = 100;
     public static final int RS_MSG_TEST_FAILED = 101;
 
     public UnitTest(String n, Context ctx) {
-        name = n;
+        mName = n;
         mCtx = ctx;
-        result = UnitTestResult.UT_NOT_STARTED;
+        mResult = UnitTestResult.UT_NOT_STARTED;
+        mExpectMessage = false;
+        mGotMessage = false;
     }
 
     protected void _RS_ASSERT(String message, boolean b) {
@@ -51,57 +57,72 @@ public abstract class UnitTest {
         }
     }
 
-    protected RSMessageHandler mRsMessage =
-            new RSMessageHandler() {
+    /**
+     * Returns a RenderScript instance created from mCtx.
+     *
+     * @param enableMessages
+     * true if expecting exactly one pass/fail message from the RenderScript instance.
+     * false if no messages expected.
+     * Any other messages are not supported.
+     */
+    protected RenderScript createRenderScript(boolean messages) {
+        RenderScript rs = RenderScript.create(mCtx);
+        if (messages) {
+            RSMessageHandler handler = new RSMessageHandler() {
                 public void run() {
-                    if (result == UnitTestResult.UT_RUNNING) {
-                        switch (mID) {
-                            case RS_MSG_TEST_PASSED:
-                                result = UnitTestResult.UT_SUCCESS;
-                                break;
-                            case RS_MSG_TEST_FAILED:
-                                result = UnitTestResult.UT_FAIL;
-                                break;
-                            default:
-                                Log.v(TAG, "Unit test got unexpected message");
-                                break;
-                        }
+                    switch (mID) {
+                        case RS_MSG_TEST_PASSED:
+                            passTest();
+                            break;
+                        case RS_MSG_TEST_FAILED:
+                            failTest();
+                            break;
+                        default:
+                            Log.v(TAG, String.format("Unit test %s got unexpected message %d",
+                                    UnitTest.this.toString(), mID));
+                            break;
                     }
+                    mGotMessage = true;
                 }
             };
-
-    protected void failTest() {
-        result = UnitTestResult.UT_FAIL;
+            rs.setMessageHandler(handler);
+            mExpectMessage = true;
+        }
+        return rs;
     }
 
-    protected void passTest() {
-        if (result != UnitTestResult.UT_FAIL) {
-            result = UnitTestResult.UT_SUCCESS;
-        }
+    protected synchronized void failTest() {
+        mResult = UnitTestResult.UT_FAIL;
     }
 
-    public String toString() {
-        String out = name;
-        if (result == UnitTestResult.UT_SUCCESS) {
-            out += " - PASSED";
-        } else if (result == UnitTestResult.UT_FAIL) {
-            out += " - FAILED";
+    protected synchronized void passTest() {
+        if (mResult != UnitTestResult.UT_FAIL) {
+            mResult = UnitTestResult.UT_SUCCESS;
         }
-        return out;
     }
 
     public UnitTestResult getResult() {
-        return result;
+        return mResult;
     }
 
     public boolean getSuccess() {
-        return result == UnitTestResult.UT_SUCCESS;
+        return mResult == UnitTestResult.UT_SUCCESS;
     }
 
     public void runTest() {
-        result = UnitTestResult.UT_RUNNING;
+        mResult = UnitTestResult.UT_RUNNING;
         run();
+        if (mExpectMessage) {
+            while (!mGotMessage) {
+                Thread.currentThread().yield();
+            }
+        }
     }
 
     abstract protected void run();
+
+    @Override
+    public String toString() {
+        return mName;
+    }
 }
