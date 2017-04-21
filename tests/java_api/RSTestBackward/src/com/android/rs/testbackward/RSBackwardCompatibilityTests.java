@@ -55,7 +55,7 @@ public class RSBackwardCompatibilityTests {
     public static Iterable<?> getParams() throws Exception {
         Context ctx = InstrumentationRegistry.getTargetContext();
 
-        int thisApiVersion = android.os.Build.VERSION.SDK_INT;
+        int thisApiVersion = android.os.Build.VERSION.SDK_INT + 100;
 
         ArrayList<UnitTest> validUnitTests = new ArrayList<>();
 
