@@ -1,0 +1,8 @@
+Code-Review+2: David Gross <dgross@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Yang Ni <yangni@google.com>
+Submitted-by: Yang Ni <yangni@google.com>
+Submitted-at: Mon, 24 Apr 2017 15:31:31 +0000
+Reviewed-on: https://android-review.googlesource.com/375754
+Project: platform/frameworks/rs
+Branch: refs/heads/master
