@@ -65,6 +65,7 @@ public class RSBackwardCompatibilityTests {
             validUnitTests.add(new UT_array_init(ctx));
             validUnitTests.add(new UT_atomic(ctx));
             validUnitTests.add(new UT_bitfield(ctx));
+            validUnitTests.add(new UT_blur_validation(ctx));
             validUnitTests.add(new UT_bug_char(ctx));
             validUnitTests.add(new UT_check_dims(ctx));
             validUnitTests.add(new UT_clamp(ctx));
@@ -105,6 +106,7 @@ public class RSBackwardCompatibilityTests {
             validUnitTests.add(new UT_kernel2d(ctx));
             validUnitTests.add(new UT_kernel2d_oldstyle(ctx));
             validUnitTests.add(new UT_kernel3d(ctx));
+            validUnitTests.add(new UT_rsdebug_23(ctx));
             validUnitTests.add(new UT_script_group2_gatherscatter(ctx));
             validUnitTests.add(new UT_script_group2_nochain(ctx));
             validUnitTests.add(new UT_script_group2_pointwise(ctx));
@@ -135,11 +137,16 @@ public class RSBackwardCompatibilityTests {
     @Test
     @MediumTest
     public void testRSUnitTest() throws Exception {
+        String thisDeviceName = android.os.Build.DEVICE;
+        int thisApiVersion = android.os.Build.VERSION.SDK_INT;
+        Log.i(TAG, String.format("RenderScript backward compatibility testing (%s) "
+                + "on device %s, API version %d", mTest.toString(), thisDeviceName, thisApiVersion));
         mTest.runTest();
         switch (mTest.getResult()) {
             case UT_NOT_STARTED:
             case UT_RUNNING:
-                Log.w(TAG, "unexpected unit test result: " + mTest.getResult().toString());
+                Log.w(TAG, String.format("unexpected unit test result for test %s: %s",
+                        mTest, mTest.getResult().toString()));
                 break;
         }
         Assert.assertTrue(mTest.getSuccess());
