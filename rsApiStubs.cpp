@@ -57,6 +57,27 @@ static std::map<RsContext, RsContextWrapper* > contextMap;
 // supported on Android are built on top of pthread, std::mutex is safe for them.
 static std::mutex contextMapMutex;
 
+// globalObjAlive is a global flag indicating whether the global objects,
+// contextMap & contextMapMutex, are still alive. 
+// For the protected functions during application teardown, this
+// flag will be checked before accessing the global objects.
+static bool globalObjAlive;
+
+// GlobalObjGuard manipulates the globalObjAlive flag during construction and
+// destruction. If the guard object is destroyed, globalObjAlive will be set
+// to false, which will make the protected functions NO-OP.
+class GlobalObjGuard {
+  public:
+    GlobalObjGuard() {
+        globalObjAlive = true;
+    };
+
+    ~GlobalObjGuard() {
+        globalObjAlive = false;
+    };
+};
+static GlobalObjGuard guard;
+
 // API to query RsContextWrapper pointer given RsContext handle.
 // This API is only intended to be used by RenderScript debugger.
 extern "C" RsContextWrapper* rsDebugGetContextHandle(RsContext context) {
@@ -155,6 +176,10 @@ extern "C" RsContext rsContextCreate(RsDevice vdev, uint32_t version, uint32_t s
 
 extern "C" void rsContextDestroy (RsContext ctxWrapper)
 {
+    if (!globalObjAlive) {
+        return;
+    }
+
     RS_DISPATCH(ctxWrapper, ContextDestroy);
 
     // Lock contextMap when deleting an existing entry.
@@ -239,6 +264,10 @@ extern "C" void rsaGetName(RsContext ctxWrapper, void * obj, const char **name)
 
 extern "C" void rsObjDestroy (RsContext ctxWrapper, RsAsyncVoidPtr objPtr)
 {
+    if (!globalObjAlive) {
+        return;
+    }
+
     RS_DISPATCH(ctxWrapper, ObjDestroy, objPtr);
 }
 
