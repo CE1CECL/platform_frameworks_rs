@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4578e82f_eaa1dd2b",
+        "filename": "libRS.map",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-25T22:29:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2575fd5c_3f11e707",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8d89fecc_ad06eca1",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3
@@ -30,6 +48,24 @@
       "writtenOn": "2017-04-07T00:35:23Z",
       "side": 1,
       "message": "Should we explicitly #include \u003cmutex\u003e and \u003cmap\u003e?",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3e16266c_1d91e2d6",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-25T22:29:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d89fecc_ad06eca1",
       "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
@@ -130,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "80f5e136_a2e3bb29",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-25T22:29:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0504a90b_0c4071dc",
+      "range": {
+        "startLine": 58,
+        "startChar": 32,
+        "endLine": 58,
+        "endChar": 35
+      },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "faf83bf9_2484b948",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3
@@ -141,6 +201,30 @@
       "writtenOn": "2017-04-07T00:35:23Z",
       "side": 1,
       "message": "I think everywhere else in this API we hide RsContextWrapper*, so we should probably do so here, both in return type and in name.  Maybe something like\n\n  RsContext rsDebugConvertContextFrom\u003cX\u003eTo\u003cY\u003e\n\nbut I\u0027m not sure what \u003cX\u003e and \u003cY\u003e should be.  Maybe \"Driver\" and \"API\"?  Or maybe you can come up with something better, either for \u003cX\u003e and \u003cY\u003e or for the full name.",
+      "range": {
+        "startLine": 59,
+        "startChar": 11,
+        "endLine": 59,
+        "endChar": 53
+      },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c0799c53_46b128f4",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-25T22:29:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "faf83bf9_2484b948",
       "range": {
         "startLine": 59,
         "startChar": 11,
@@ -170,6 +254,24 @@
     },
     {
       "key": {
+        "uuid": "98357151_288263df",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-25T22:29:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3203e7c5_9cfeeda5",
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e54217e2_7082a1a5",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3
@@ -181,6 +283,30 @@
       "writtenOn": "2017-04-07T00:35:23Z",
       "side": 1,
       "message": "Should we do this in rsContextCreateGL() also?",
+      "range": {
+        "startLine": 158,
+        "startChar": 0,
+        "endLine": 160,
+        "endChar": 81
+      },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d898c403_6a47037d",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 160,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-25T22:29:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e54217e2_7082a1a5",
       "range": {
         "startLine": 158,
         "startChar": 0,
