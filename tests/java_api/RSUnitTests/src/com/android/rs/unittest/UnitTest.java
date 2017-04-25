@@ -71,6 +71,7 @@ public abstract class UnitTest {
         if (enableMessages) {
             RSMessageHandler handler = new RSMessageHandler() {
                 public void run() {
+                    Log.i(TAG, "RSMessageHandler run() for unit test %s", UnitTest.this.toString());
                     switch (mID) {
                         case RS_MSG_TEST_PASSED:
                             passTest();
@@ -93,10 +94,12 @@ public abstract class UnitTest {
     }
 
     protected synchronized void failTest() {
+        Log.i(TAG, "%s failTest()", toString());
         mResult = UnitTestResult.UT_FAIL;
     }
 
     protected synchronized void passTest() {
+        Log.i(TAG, "%s passTest()", toString());
         if (mResult != UnitTestResult.UT_FAIL) {
             mResult = UnitTestResult.UT_SUCCESS;
         }
