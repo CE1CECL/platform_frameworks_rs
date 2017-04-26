@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "8d827227_6e294ee1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac81fa68_25fc4b04",
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ebd92c0_d4643eaa",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -30,6 +48,30 @@
       "writtenOn": "2017-04-26T22:47:43Z",
       "side": 1,
       "message": "What about the RsHidlAdaptation static data members, and the RsHidlAdaptation function-scoped static instance?",
+      "range": {
+        "startLine": 7,
+        "startChar": 8,
+        "endLine": 7,
+        "endChar": 21
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ccf1e5db_2e164f68",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "Actually, we don\u0027t need to protect the static members of RsHidlAdaptation.\n1. RsHidlAdaptation::mContextsMutex and RsHidlAdaptation::mContexts are only used in ContextCreate and ContextDestroy. ContextDestroy is already covered here. Calling ContextCreate during application teardown is incorrect anyway.\n2. RsHidlAdaptation::mEntryFuncs does not have a destructor, so it will remain accessible. Similar argument applies to RsHidlAdaptation::mHidl, the Device HIDL interface struct don\u0027t have a destructor that makes unable to access the HAL.",
+      "parentUuid": "8ebd92c0_d4643eaa",
       "range": {
         "startLine": 7,
         "startChar": 8,
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "32422f92_324f37c8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "No, they are still active. see my comments above. And we probably don\u0027t even need to protect rsObjDestroy.",
+      "parentUuid": "b7d5d1be_7bbb1b52",
+      "range": {
+        "startLine": 11,
+        "startChar": 4,
+        "endLine": 11,
+        "endChar": 22
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "acd906d3_c5b6ac81",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -76,6 +142,30 @@
       "writtenOn": "2017-04-26T22:47:43Z",
       "side": 1,
       "message": "Nit: \"passes\"",
+      "range": {
+        "startLine": 21,
+        "startChar": 51,
+        "endLine": 21,
+        "endChar": 55
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9349521a_12a08d0b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "acd906d3_c5b6ac81",
       "range": {
         "startLine": 21,
         "startChar": 51,
@@ -111,6 +201,30 @@
     },
     {
       "key": {
+        "uuid": "adb2ec34_cd7c525b",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9a0295b5_5afefa17",
+      "range": {
+        "startLine": 60,
+        "startChar": 54,
+        "endLine": 60,
+        "endChar": 72
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6e9a6e3a_05b1183e",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 5
@@ -122,6 +236,30 @@
       "writtenOn": "2017-04-26T22:47:43Z",
       "side": 1,
       "message": "functions?",
+      "range": {
+        "startLine": 61,
+        "startChar": 34,
+        "endLine": 61,
+        "endChar": 42
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2064772d_21678426",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6e9a6e3a_05b1183e",
       "range": {
         "startLine": 61,
         "startChar": 34,
@@ -157,6 +295,30 @@
     },
     {
       "key": {
+        "uuid": "cda7e51c_b56414b4",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "I think the position of guard relative to contextMapMutex \u0026 contextMap are not important.\n\nAll the global objects defined in this file will be initiated during dlopen(), which is after the global objects of the calling module.\nDuring application termination, the destruction will be in the reverse order. So before the global objects of the calling module got destroyed, all global objects in this file are already \"gone\".\nSo I think treating them as a whole should work well, though it is indeed better to have the guard defined last.",
+      "parentUuid": "32b8a0e9_20960f5c",
+      "range": {
+        "startLine": 78,
+        "startChar": 22,
+        "endLine": 78,
+        "endChar": 27
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "88c7266a_345234d0",
         "filename": "tests/cpp_api/cpp-globalguard/compute.cpp",
         "patchSetId": 5
@@ -174,6 +336,24 @@
     },
     {
       "key": {
+        "uuid": "abe2c6c5_afecd45b",
+        "filename": "tests/cpp_api/cpp-globalguard/compute.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "88c7266a_345234d0",
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dff71226_57e124e7",
         "filename": "tests/cpp_api/cpp-globalguard/compute.cpp",
         "patchSetId": 5
@@ -185,6 +365,24 @@
       "writtenOn": "2017-04-26T22:47:43Z",
       "side": 1,
       "message": "Nit: Unneeded blank line",
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "86abac03_5621ccd0",
+        "filename": "tests/cpp_api/cpp-globalguard/compute.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-04-26T23:23:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dff71226_57e124e7",
       "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
