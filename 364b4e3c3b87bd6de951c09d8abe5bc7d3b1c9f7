@@ -1,0 +1,193 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ac81fa68_25fc4b04",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "Commit comment should link to our investigation document.",
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8ebd92c0_d4643eaa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "What about the RsHidlAdaptation static data members, and the RsHidlAdaptation function-scoped static instance?",
+      "range": {
+        "startLine": 7,
+        "startChar": 8,
+        "endLine": 7,
+        "endChar": 21
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7d5d1be_7bbb1b52",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "Then all the other APIs will break.  Is the plan to specify that they cannot be used during application teardown?",
+      "range": {
+        "startLine": 11,
+        "startChar": 4,
+        "endLine": 11,
+        "endChar": 22
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "acd906d3_c5b6ac81",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "Nit: \"passes\"",
+      "range": {
+        "startLine": 21,
+        "startChar": 51,
+        "endLine": 21,
+        "endChar": 55
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9a0295b5_5afefa17",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "Should specify which objects we\u0027re speaking of.",
+      "range": {
+        "startLine": 60,
+        "startChar": 54,
+        "endLine": 60,
+        "endChar": 72
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6e9a6e3a_05b1183e",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "functions?",
+      "range": {
+        "startLine": 61,
+        "startChar": 34,
+        "endLine": 61,
+        "endChar": 42
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "32b8a0e9_20960f5c",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "Need a comment indicating that this must be defined after the definitions of all the guarded objects, so that it will be constructed after them and destructed before them.  Maybe to help ensure no one violates this, we should bracket all of the globals with comments?\n\nThen before line 51 something like\n\n ///////////////////////////////////////////\n // All global and static data must go here.\n //\n // \"guard\" must be defined last so that it\n // is constructed last and destroyed first.\n ///////////////////////////////////////////\n\nand after line 79 something like\n\n ///////////////////////////////////////////",
+      "range": {
+        "startLine": 78,
+        "startChar": 22,
+        "endLine": 78,
+        "endChar": 27
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "88c7266a_345234d0",
+        "filename": "tests/cpp_api/cpp-globalguard/compute.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "If this is based on another file, it would be helpful to point that out.  Maybe\n\n frameworks/rs/tests/cpp_api/cppallocation/compute.cpp ?",
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dff71226_57e124e7",
+        "filename": "tests/cpp_api/cpp-globalguard/compute.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:47:43Z",
+      "side": 1,
+      "message": "Nit: Unneeded blank line",
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
