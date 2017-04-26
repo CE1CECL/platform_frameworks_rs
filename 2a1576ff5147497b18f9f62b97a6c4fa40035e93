@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "52b83e62_65d3c813",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:59:16Z",
+      "side": 1,
+      "message": "I think we may not be talking about the same thing.  I don\u0027t mean to suggest renaming the class -- I mean to suggest replacing the expression \"sizeof(FormatBuf)\" with the expression \"sizeof(*outBuf)\", which (IMO) is clearer because it matches the first argument to strlcpy \"*outBuf\".",
+      "parentUuid": "fed7fa5d_ec0339bf",
+      "range": {
+        "startLine": 486,
+        "startChar": 32,
+        "endLine": 486,
+        "endChar": 41
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f18e721_10df6826",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 1
@@ -84,6 +108,30 @@
       "side": 1,
       "message": "I named it \"duplicateString\" based on Jean-Luc\u0027s suggestion of \"copyString\". I didn\u0027t think copy conveyed well enough that a new buffer was being allocated. I also am hesitant to name it something like \"strndup\" because that sounds more like a standardized c function call, which this isn\u0027t.",
       "parentUuid": "3f18e721_10df6826",
+      "range": {
+        "startLine": 307,
+        "startChar": 13,
+        "endLine": 307,
+        "endChar": 28
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "638aa36a_052c9511",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:59:16Z",
+      "side": 1,
+      "message": "I believe strndup() exists on Android.  I am suggesting to use that rather than creating our own function.",
+      "parentUuid": "78ffc488_e55b5b31",
       "range": {
         "startLine": 307,
         "startChar": 13,
@@ -143,6 +191,30 @@
     },
     {
       "key": {
+        "uuid": "1c952e29_1bd55d33",
+        "filename": "rsFont.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:59:16Z",
+      "side": 1,
+      "message": "I wasn\u0027t looking at the assert :-)  We\u0027d be OK if the assert terminates the process, but I don\u0027t think it does, does it?\n\nI think your proposed following line does fix the problem.",
+      "parentUuid": "d8e12585_868692f8",
+      "range": {
+        "startLine": 759,
+        "startChar": 12,
+        "endLine": 759,
+        "endChar": 19
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "62be4d08_f8f718a7",
         "filename": "rsg_generator.c",
         "patchSetId": 1
@@ -178,6 +250,30 @@
       "side": 1,
       "message": "For whatever reason, strlcpy wasn\u0027t found for code generated on the host, so I had to use strncpy instead. According to b/37521951, this block should be removed in a future CL, so it shouldn\u0027t matter.",
       "parentUuid": "62be4d08_f8f718a7",
+      "range": {
+        "startLine": 123,
+        "startChar": 0,
+        "endLine": 124,
+        "endChar": 30
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8b07e758_5cfac5e9",
+        "filename": "rsg_generator.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T22:59:16Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8d21426f_346a083b",
       "range": {
         "startLine": 123,
         "startChar": 0,
