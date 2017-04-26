@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4350a5a1_14fa864a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-26T00:08:48Z",
+      "side": 1,
+      "message": "Can we add a cpp test case like the one that caused this problem in the first place -- where a global sp\u003cRS\u003e variable holds on to a context, which then gets destroyed after main()?",
+      "range": {
+        "startLine": 19,
+        "startChar": 6,
+        "endLine": 19,
+        "endChar": 8
+      },
+      "revId": "de2d35ada9cddc1c91bbaaf3aaf9ba9c6665c858",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
