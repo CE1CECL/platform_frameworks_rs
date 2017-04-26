@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fed7fa5d_ec0339bf",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-26T22:45:23Z",
+      "side": 1,
+      "message": "The output buffer is the formatted buffer, so I liked how it was called FormatBuf. I would prefer OutBuf more if InBuf was similarly typedef\u0027d. What do you think?",
+      "parentUuid": "006b53e4_89a6b047",
+      "range": {
+        "startLine": 486,
+        "startChar": 32,
+        "endLine": 486,
+        "endChar": 41
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f18e721_10df6826",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-04-26T22:12:09Z",
       "side": 1,
       "message": "Could we use strndup() instead (although this would mean free() rather than delete[])?",
+      "range": {
+        "startLine": 307,
+        "startChar": 13,
+        "endLine": 307,
+        "endChar": 28
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "78ffc488_e55b5b31",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-26T22:45:23Z",
+      "side": 1,
+      "message": "I named it \"duplicateString\" based on Jean-Luc\u0027s suggestion of \"copyString\". I didn\u0027t think copy conveyed well enough that a new buffer was being allocated. I also am hesitant to name it something like \"strndup\" because that sounds more like a standardized c function call, which this isn\u0027t.",
+      "parentUuid": "3f18e721_10df6826",
       "range": {
         "startLine": 307,
         "startChar": 13,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "d8e12585_868692f8",
+        "filename": "rsFont.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-26T22:45:23Z",
+      "side": 1,
+      "message": "I think you\u0027re right. I was assuming root was at most 256 bytes because of the rsAssert line, but that may not always be the case. I think I\u0027ll create a new CL with the following line added:\nfullPath[sizeof(fullPath)-1] \u003d \u0027\\0\u0027;",
+      "parentUuid": "a28e439b_5382558d",
+      "range": {
+        "startLine": 759,
+        "startChar": 12,
+        "endLine": 759,
+        "endChar": 19
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "62be4d08_f8f718a7",
         "filename": "rsg_generator.c",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2017-04-26T22:12:09Z",
       "side": 1,
       "message": "Can we replace with\n\n strlcpy(t, api-\u003ename, sizeof(t));",
+      "range": {
+        "startLine": 123,
+        "startChar": 0,
+        "endLine": 124,
+        "endChar": 30
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d21426f_346a083b",
+        "filename": "rsg_generator.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-26T22:45:23Z",
+      "side": 1,
+      "message": "For whatever reason, strlcpy wasn\u0027t found for code generated on the host, so I had to use strncpy instead. According to b/37521951, this block should be removed in a future CL, so it shouldn\u0027t matter.",
+      "parentUuid": "62be4d08_f8f718a7",
       "range": {
         "startLine": 123,
         "startChar": 0,
