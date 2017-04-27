@@ -192,6 +192,30 @@
     },
     {
       "key": {
+        "uuid": "9ec88ac9_ab3d0599",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-27T04:12:51Z",
+      "side": 1,
+      "message": "Ok.  Although the alternative would be to free() those strings.",
+      "parentUuid": "71ba1a8a_a526c83f",
+      "range": {
+        "startLine": 307,
+        "startChar": 13,
+        "endLine": 307,
+        "endChar": 28
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a28e439b_5382558d",
         "filename": "rsFont.cpp",
         "patchSetId": 1
@@ -275,6 +299,30 @@
       "side": 1,
       "message": "Fixed in aosp/381753",
       "parentUuid": "1c952e29_1bd55d33",
+      "range": {
+        "startLine": 759,
+        "startChar": 12,
+        "endLine": 759,
+        "endChar": 19
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b6d10c42_980f213b",
+        "filename": "rsFont.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-27T04:12:51Z",
+      "side": 1,
+      "message": "Ok.",
+      "parentUuid": "b8ecb9a4_a9e63199",
       "range": {
         "startLine": 759,
         "startChar": 12,
