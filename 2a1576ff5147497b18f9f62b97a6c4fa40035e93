@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "3944f7c0_d872c966",
+        "filename": "cpu_ref/rsCpuCore.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-27T01:33:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "52b83e62_65d3c813",
+      "range": {
+        "startLine": 486,
+        "startChar": 32,
+        "endLine": 486,
+        "endChar": 41
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3f18e721_10df6826",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 1
@@ -144,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "71ba1a8a_a526c83f",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-27T01:33:38Z",
+      "side": 1,
+      "message": "I\u0027d prefer to leave it as-is because the strings created for this are delete[]\u0027d later.",
+      "parentUuid": "638aa36a_052c9511",
+      "range": {
+        "startLine": 307,
+        "startChar": 13,
+        "endLine": 307,
+        "endChar": 28
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a28e439b_5382558d",
         "filename": "rsFont.cpp",
         "patchSetId": 1
@@ -203,6 +251,30 @@
       "side": 1,
       "message": "I wasn\u0027t looking at the assert :-)  We\u0027d be OK if the assert terminates the process, but I don\u0027t think it does, does it?\n\nI think your proposed following line does fix the problem.",
       "parentUuid": "d8e12585_868692f8",
+      "range": {
+        "startLine": 759,
+        "startChar": 12,
+        "endLine": 759,
+        "endChar": 19
+      },
+      "revId": "2a1576ff5147497b18f9f62b97a6c4fa40035e93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b8ecb9a4_a9e63199",
+        "filename": "rsFont.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-04-27T01:33:38Z",
+      "side": 1,
+      "message": "Fixed in aosp/381753",
+      "parentUuid": "1c952e29_1bd55d33",
       "range": {
         "startLine": 759,
         "startChar": 12,
