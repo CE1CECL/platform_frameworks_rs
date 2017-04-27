@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "cbbbc615_f63db9ab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-27T19:28:33Z",
+      "side": 1,
+      "message": "Per offline discussion, we should link to our investigation document from the source, also (maybe every place we define an implementation static).",
+      "parentUuid": "8d827227_6e294ee1",
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8ebd92c0_d4643eaa",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -84,6 +102,30 @@
     },
     {
       "key": {
+        "uuid": "369c22b1_7863eb04",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-27T19:28:33Z",
+      "side": 1,
+      "message": "Per offline discussion, we don\u0027t need to protect them because they\u0027re only reachable through guarded calls in rsApiStubs.cpp.",
+      "parentUuid": "ccf1e5db_2e164f68",
+      "range": {
+        "startLine": 7,
+        "startChar": 8,
+        "endLine": 7,
+        "endChar": 21
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b7d5d1be_7bbb1b52",
         "filename": "/COMMIT_MSG",
         "patchSetId": 5
@@ -119,6 +161,30 @@
       "side": 1,
       "message": "No, they are still active. see my comments above. And we probably don\u0027t even need to protect rsObjDestroy.",
       "parentUuid": "b7d5d1be_7bbb1b52",
+      "range": {
+        "startLine": 11,
+        "startChar": 4,
+        "endLine": 11,
+        "endChar": 22
+      },
+      "revId": "364b4e3c3b87bd6de951c09d8abe5bc7d3b1c9f7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed297c7a_0d17167d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-27T19:28:33Z",
+      "side": 1,
+      "message": "Per offline discussion, let\u0027s remove protection from rsObjectDestroy, and add protection to the context creation function(s): Return null, maybe assert, must document for users not to do that.",
+      "parentUuid": "32422f92_324f37c8",
       "range": {
         "startLine": 11,
         "startChar": 4,
