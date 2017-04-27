@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7d4a17e1_bd077d1a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-27T20:54:46Z",
+      "side": 1,
+      "message": "\"sizeof(*name)\"?  \"sizeof(expr)\"?",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 12
+      },
+      "revId": "94979da78cf5762c609a04dd42527edae03719a8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
