@@ -237,6 +237,30 @@
     },
     {
       "key": {
+        "uuid": "b08e80fb_4dc4631f",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-28T21:23:31Z",
+      "side": 1,
+      "message": "Should return type be RsContext?",
+      "parentUuid": "c0799c53_46b128f4",
+      "range": {
+        "startLine": 59,
+        "startChar": 11,
+        "endLine": 59,
+        "endChar": 53
+      },
+      "revId": "a9beb7b0a4ef561e0ca6a5b112a837edea99fb90",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "3203e7c5_9cfeeda5",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 3

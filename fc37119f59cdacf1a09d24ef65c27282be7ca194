@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b1b99065_ce5a1690",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-28T21:23:31Z",
+      "side": 1,
+      "message": "I don\u0027t think we\u0027ve defined \"wrapper object\" and \"handle\".  Abstractly, these are two different RsContext representations at two different interfaces.  In https://reviews.llvm.org/D32184 I called them \"high-level\" and \"low-level\" representations.  Would it make sense to adopt similar terminology here, and in the name of the new API?",
+      "range": {
+        "startLine": 7,
+        "startChar": 32,
+        "endLine": 8,
+        "endChar": 17
+      },
+      "revId": "fc37119f59cdacf1a09d24ef65c27282be7ca194",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
