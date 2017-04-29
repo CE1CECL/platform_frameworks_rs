@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2f5d3b06_a9b8d083",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-29T00:03:07Z",
+      "side": 1,
+      "message": "Suggestion: \"find\"",
+      "range": {
+        "startLine": 7,
+        "startChar": 32,
+        "endLine": 7,
+        "endChar": 37
+      },
+      "revId": "664efaa50195a0ab707cedad5c9e7fda3ba418e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "523ecd9f_e6fa1085",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-04-29T00:03:07Z",
+      "side": 1,
+      "message": "Suggestion: \"find\"",
+      "range": {
+        "startLine": 60,
+        "startChar": 10,
+        "endLine": 60,
+        "endChar": 15
+      },
+      "revId": "664efaa50195a0ab707cedad5c9e7fda3ba418e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
