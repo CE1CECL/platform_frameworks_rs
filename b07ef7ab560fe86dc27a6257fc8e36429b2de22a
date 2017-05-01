@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "77f5ac55_512ea3c8",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
+        "patchSetId": 5
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-01T22:33:49Z",
+      "side": 1,
+      "message": "Can you put some kind of warning or log message if the ApiVersion is less than 19?",
+      "range": {
+        "startLine": 63,
+        "startChar": 8,
+        "endLine": 63,
+        "endChar": 35
+      },
+      "revId": "b07ef7ab560fe86dc27a6257fc8e36429b2de22a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
