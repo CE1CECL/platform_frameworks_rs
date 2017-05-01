@@ -1,0 +1,105 @@
+/*
+ * Copyright (C) 2017 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.rs.testbackward19;
+
+import com.android.rs.unittest.*;
+
+import android.content.Context;
+import android.support.test.InstrumentationRegistry;
+import android.support.test.filters.MediumTest;
+import android.util.Log;
+
+import org.junit.Assert;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.junit.runners.Parameterized;
+import org.junit.runners.Parameterized.Parameter;
+import org.junit.runners.Parameterized.Parameters;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+
+/**
+ * RSTestBackward, functional test for platform RenderScript APIs.
+ * To run the test, please use command
+ *
+ * adb shell am instrument -w com.android.rs.testbackward19/android.support.test.runner.AndroidJUnitRunner
+ */
+@RunWith(Parameterized.class)
+public class RSBackwardCompatibilityTests {
+    private static final String TAG = "RSBackwardCompatibility19Tests";
+
+    /**
+      * Returns the list of subclasses of UnitTest to run.
+      *
+      * Filters out any tests with API version greater than current API version.
+      */
+    @Parameters(name = "{0}")
+    public static Iterable<?> getParams() throws Exception {
+        Context ctx = InstrumentationRegistry.getTargetContext();
+
+        ArrayList<UnitTest> validUnitTests = new ArrayList<>();
+
+        for (Class<? extends UnitTest> testClass : RSTests.getTestClassesForCurrentAPIVersion()) {
+            UnitTest test = testClass.getDeclaredConstructor(Context.class).newInstance(ctx);
+            validUnitTests.add(test);
+        }
+
+        checkDuplicateNames(validUnitTests);
+
+        return validUnitTests;
+    }
+
+    /**
+      * Throws RuntimeException if any tests have the same name.
+      */
+    private static void checkDuplicateNames(List<UnitTest> tests) {
+        Set<String> names = new HashSet<>();
+        for (UnitTest test : tests) {
+            String name = test.toString();
+            if (names.contains(name)) {
+                throw new RuntimeException("duplicate name: " + name);
+            }
+            names.add(name);
+        }
+    }
+
+    @Parameter(0)
+    public UnitTest mTest;
+
+    @Test
+    @MediumTest
+    public void testRSUnitTest() throws Exception {
+        String thisDeviceName = android.os.Build.DEVICE;
+        int thisApiVersion = android.os.Build.VERSION.SDK_INT;
+        Log.i(TAG, String.format("RenderScript backward compatibility testing (%s) "
+                + "on device %s, API version %d",
+                mTest.toString(), thisDeviceName, thisApiVersion));
+        mTest.runTest();
+        switch (mTest.getResult()) {
+            case UT_NOT_STARTED:
+            case UT_RUNNING:
+                Log.w(TAG, String.format("unexpected unit test result for test %s: %s",
+                        mTest, mTest.getResult().toString()));
+                break;
+        }
+        Assert.assertTrue(mTest.getSuccess());
+    }
+}
