@@ -41,7 +41,7 @@ import java.util.List;
  */
 @RunWith(Parameterized.class)
 public class RSBackwardCompatibilityTests {
-    private static final String TAG = "RSBackwardCompatibilityTests";
+    private static final String TAG = RSBackwardCompatibilityTests.class.getSimpleName();
 
     /**
      * Returns the list of subclasses of UnitTest to run.
