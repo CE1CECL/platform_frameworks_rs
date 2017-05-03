@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ef6e4e31_f0fa9c67",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T23:38:49Z",
+      "side": 1,
+      "message": "I\u0027m going to create a separate APK under a different directory for 19 (and maybe 17 and 18), so this one is 21. I\u0027ve also updated the design doc to reflect this.",
+      "parentUuid": "0a0a279d_6cb4992b",
+      "range": {
+        "startLine": 58,
+        "startChar": 29,
+        "endLine": 58,
+        "endChar": 31
+      },
+      "revId": "b17d52d843ba6698b427d33e83e711f99df4178a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "95f1d86c_1b167ff4",
         "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
         "patchSetId": 4
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "93638113_4ddb2e6c",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T23:38:49Z",
+      "side": 1,
+      "message": "Done.\nOnly difference is in forward compatibility testing, no need to test the current API version because it\u0027ll always run on the latest version.",
+      "parentUuid": "95f1d86c_1b167ff4",
+      "range": {
+        "startLine": 50,
+        "startChar": 30,
+        "endLine": 50,
+        "endChar": 39
+      },
+      "revId": "b17d52d843ba6698b427d33e83e711f99df4178a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "10b54e13_e4ce1c51",
         "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
         "patchSetId": 4
@@ -59,6 +107,30 @@
       "writtenOn": "2017-05-03T21:58:40Z",
       "side": 1,
       "message": "In BackwardCompatibilityTest, you check if there are any duplicate names. Do you need to do that here as well?",
+      "range": {
+        "startLine": 59,
+        "startChar": 15,
+        "endLine": 59,
+        "endChar": 18
+      },
+      "revId": "b17d52d843ba6698b427d33e83e711f99df4178a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "42689cdc_783e97d8",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T23:38:49Z",
+      "side": 1,
+      "message": "Done.\nI\u0027ve factored that (and some other stuff) out into UnitTest.java.",
+      "parentUuid": "10b54e13_e4ce1c51",
       "range": {
         "startLine": 59,
         "startChar": 15,
