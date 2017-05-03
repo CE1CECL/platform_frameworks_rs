@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c08b1f9f_0060a528",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "01efaf8d_61ab4361",
+      "range": {
+        "startLine": 15,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 74
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5d6d709e_03398e87",
         "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-03T01:07:16Z",
       "side": 1,
       "message": "Is there an extra space on this line, or is this intentional?\n/**\n *\nvs\n/**\n  *",
+      "range": {
+        "startLine": 50,
+        "startChar": 5,
+        "endLine": 50,
+        "endChar": 7
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9c19291_b4533d53",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5d6d709e_03398e87",
       "range": {
         "startLine": 50,
         "startChar": 5,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "71056d4e_e2c1f8a7",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05e967ca_d07c74c4",
+      "range": {
+        "startLine": 58,
+        "startChar": 29,
+        "endLine": 58,
+        "endChar": 31
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3499e56a_021d833e",
         "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
         "patchSetId": 2
@@ -82,6 +154,30 @@
       "writtenOn": "2017-05-03T01:07:16Z",
       "side": 1,
       "message": "Ditto",
+      "range": {
+        "startLine": 77,
+        "startChar": 5,
+        "endLine": 77,
+        "endChar": 7
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6eff6098_9cfaea66",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3499e56a_021d833e",
       "range": {
         "startLine": 77,
         "startChar": 5,
@@ -117,6 +213,30 @@
     },
     {
       "key": {
+        "uuid": "2be3573c_f2d9b5aa",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "See RSUnitTests.py",
+      "parentUuid": "36d7f88d_c6a1b4fc",
+      "range": {
+        "startLine": 33,
+        "startChar": 30,
+        "endLine": 33,
+        "endChar": 32
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a0dc9bad_add50adc",
         "filename": "tests/java_api/RSTestForward/Android.mk",
         "patchSetId": 2
@@ -128,6 +248,30 @@
       "writtenOn": "2017-05-03T01:07:16Z",
       "side": 1,
       "message": "This value is either present or not; the actual number doesn\u0027t matter. To clarify this, could you change this to \"true\" or something similar? Same for COMPATIBILITY below.",
+      "range": {
+        "startLine": 33,
+        "startChar": 36,
+        "endLine": 33,
+        "endChar": 38
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55572eb8_5b618100",
+        "filename": "tests/java_api/RSTestForward/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0dc9bad_add50adc",
       "range": {
         "startLine": 33,
         "startChar": 36,
@@ -163,6 +307,30 @@
     },
     {
       "key": {
+        "uuid": "965224e3_210f6631",
+        "filename": "tests/java_api/RSTestForward/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9498a576_ac3eac72",
+      "range": {
+        "startLine": 40,
+        "startChar": 4,
+        "endLine": 40,
+        "endChar": 46
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "52695d30_e4e0ca1a",
         "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
         "patchSetId": 2
@@ -174,6 +342,30 @@
       "writtenOn": "2017-05-03T01:07:16Z",
       "side": 1,
       "message": "nit: delete extra line",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 2
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b5902e5_9f0da693",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "52695d30_e4e0ca1a",
       "range": {
         "startLine": 39,
         "startChar": 0,
@@ -209,6 +401,30 @@
     },
     {
       "key": {
+        "uuid": "3a4fb2ec_f1aec35a",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "51b8e7c5_7492f41a",
+      "range": {
+        "startLine": 46,
+        "startChar": 5,
+        "endLine": 46,
+        "endChar": 7
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "80dee039_82bf3ddd",
         "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
         "patchSetId": 2
@@ -220,6 +436,30 @@
       "writtenOn": "2017-05-03T01:07:16Z",
       "side": 1,
       "message": "Can you make this block more similar to the equivalent block in RSBackwardCompatibilityTests.java?",
+      "range": {
+        "startLine": 59,
+        "startChar": 8,
+        "endLine": 66,
+        "endChar": 22
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb2c42f3_f013431c",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80dee039_82bf3ddd",
       "range": {
         "startLine": 59,
         "startChar": 8,
@@ -255,6 +495,30 @@
     },
     {
       "key": {
+        "uuid": "6dc10d52_6de0d9d7",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSUtils.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e4dee0d3_b07e3d1b",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "de909593_8af4b775",
         "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
         "patchSetId": 2
@@ -266,6 +530,30 @@
       "writtenOn": "2017-05-03T01:07:16Z",
       "side": 1,
       "message": "Should this be 19?",
+      "range": {
+        "startLine": 40,
+        "startChar": 4,
+        "endLine": 40,
+        "endChar": 6
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7c6f7f9c_f4b7da57",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "I\u0027ve split this into 19 and kept some in 21.",
+      "parentUuid": "de909593_8af4b775",
       "range": {
         "startLine": 40,
         "startChar": 4,
@@ -301,6 +589,30 @@
     },
     {
       "key": {
+        "uuid": "e04ab055_d5d5daf2",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "I\u0027m having trouble with the 19.1.0 release version of llvm-rs-cc. It doesn\u0027t have #define RS_KERNEL, which many of the unit tests use, so it can\u0027t compile a vast majority of the unit tests, even though those tests should pass on a device running API 19. I forgot to file a bug to ask how to get around this, will do that now.",
+      "parentUuid": "d20a5c4f_4bbe338b",
+      "range": {
+        "startLine": 129,
+        "startChar": 4,
+        "endLine": 129,
+        "endChar": 18
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "41755955_4ed010da",
         "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
         "patchSetId": 2
@@ -312,6 +624,30 @@
       "writtenOn": "2017-05-03T01:07:16Z",
       "side": 1,
       "message": "As mentioned in the auto-generated Makefile, it might be better to have the path as a variable, but I\u0027ll leave it up to you.",
+      "range": {
+        "startLine": 230,
+        "startChar": 15,
+        "endLine": 230,
+        "endChar": 57
+      },
+      "revId": "5f90c763c9a1f66c5261c867044de1a8b0f52ea7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "71219dd3_406bdd7e",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-05-03T17:59:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "41755955_4ed010da",
       "range": {
         "startLine": 230,
         "startChar": 15,
