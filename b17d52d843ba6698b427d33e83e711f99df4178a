@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0a0a279d_6cb4992b",
+        "filename": "tests/java_api/RSTestBackward/src/com/android/rs/testbackward/RSBackwardCompatibilityTests.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-03T21:58:40Z",
+      "side": 1,
+      "message": "Sorry, maybe I\u0027m being a bit too nit-picky here, but since you split 19 into 19 and 21, should this check still be for 19? To put it more simply, can the testing framework run API version 19?",
+      "range": {
+        "startLine": 58,
+        "startChar": 29,
+        "endLine": 58,
+        "endChar": 31
+      },
+      "revId": "b17d52d843ba6698b427d33e83e711f99df4178a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "95f1d86c_1b167ff4",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-03T21:58:40Z",
+      "side": 1,
+      "message": "Nit: For consistency, it might be helpful to make the layout of this \"getParams\" more similar to BackwardCompatibilityTests\u0027s, but it\u0027s up to you.",
+      "range": {
+        "startLine": 50,
+        "startChar": 30,
+        "endLine": 50,
+        "endChar": 39
+      },
+      "revId": "b17d52d843ba6698b427d33e83e711f99df4178a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "10b54e13_e4ce1c51",
+        "filename": "tests/java_api/RSTestForward/src/com/android/rs/testforward/RSForwardCompatibilityTests.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-03T21:58:40Z",
+      "side": 1,
+      "message": "In BackwardCompatibilityTest, you check if there are any duplicate names. Do you need to do that here as well?",
+      "range": {
+        "startLine": 59,
+        "startChar": 15,
+        "endLine": 59,
+        "endChar": 18
+      },
+      "revId": "b17d52d843ba6698b427d33e83e711f99df4178a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
