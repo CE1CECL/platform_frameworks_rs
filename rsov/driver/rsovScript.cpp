@@ -160,6 +160,50 @@ void splitOffsets(const std::string &str, char delimiter,
   }
 }
 
+// Assuming all input Allocations and the output Allocation are of the same
+// dimensions
+bool getWorkSize(const std::vector<const RSoVAllocation *> &inputs,
+                 const RSoVAllocation *output,
+                 uint32_t work_size[]) {
+  if (output) {
+    work_size[0] = output->getWidth();
+    work_size[1] = rsMax(output->getHeight(), 1U);
+    work_size[2] = rsMax(output->getDepth(), 1U);
+    return true;
+  }
+
+  if (!inputs.empty()) {
+    work_size[0] = inputs[0]->getWidth();
+    work_size[1] = rsMax(inputs[0]->getHeight(), 1U);
+    work_size[2] = rsMax(inputs[0]->getDepth(), 1U);
+    return true;
+  }
+
+  work_size[0] = work_size[1] = work_size[2] = 0;
+
+  return false;
+}
+
+void getWorkgroupSize(VkPhysicalDevice gpu, const uint32_t work_size[3],
+                      uint32_t workgroup_size[3], uint32_t workgroup_count[3]) {
+  VkPhysicalDeviceProperties props;
+  vkGetPhysicalDeviceProperties(gpu, &props);
+
+  for (int i = 0; i < 3; i++) {
+    const uint32_t size = work_size[i];
+    const uint32_t max_group_size = props.limits.maxComputeWorkGroupSize[i];
+    // TODO: skip c's that contains a factor that is known not to divide size
+    for (uint32_t c = 1; c <= size; c++) {
+      const uint32_t group_size = size / c;
+      if (group_size * c == size && group_size < max_group_size) {
+        workgroup_size[i] = group_size;
+        workgroup_count[i] = c;
+        break;
+      }
+    }
+  }
+}
+
 }  // anonymous namespace
 
 bool RSoVScript::isScriptCpuBacked(const Script *s) {
@@ -185,6 +229,7 @@ RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
                        bcinfo::MetadataExtractor *ME,
                        std::map<std::string, int> *GA2ID)
     : mRSoV(context),
+      mPhysicalDevice(context->getPhysicalDevice()),
       mDevice(context->getDevice()),
       mSPIRVWords(std::move(spvWords)),
       mME(ME),
@@ -230,9 +275,8 @@ void RSoVScript::invokeForEach(uint32_t slot, const Allocation **ains,
                                uint32_t inLen, Allocation *aout,
                                const void *usr, uint32_t usrLen,
                                const RsScriptCall *sc) {
-  // TODO: Handle kernel without input Allocation
-  rsAssert(ains);
-  std::vector<RSoVAllocation *> inputAllocations(inLen);
+  rsAssert(ains || inLen == 0 || aout);
+  std::vector<const RSoVAllocation *> inputAllocations(inLen);
   for (uint32_t i = 0; i < inLen; ++i) {
     inputAllocations[i] = static_cast<RSoVAllocation *>(ains[i]->mHal.drv);
   }
@@ -389,38 +433,6 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen) {
   rsAssert(res == VK_SUCCESS);
 }
 
-void RSoVScript::InitShader(uint32_t slot) {
-  VkResult res;
-
-  mShaderStage.sType = VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO;
-  mShaderStage.pNext = nullptr;
-  mShaderStage.pSpecializationInfo = nullptr;
-  mShaderStage.flags = 0;
-  mShaderStage.stage = VK_SHADER_STAGE_COMPUTE_BIT;
-
-  const char **RSKernelNames = mME->getExportForEachNameList();
-  size_t RSKernelNum = mME->getExportForEachSignatureCount();
-  rsAssert(slot < RSKernelNum);
-  rsAssert(RSKernelNames);
-  rsAssert(RSKernelNames[slot]);
-  // ALOGV("slot = %d kernel name = %s", slot, RSKernelNames[slot]);
-  std::string entryName("entry_");
-  entryName.append(RSKernelNames[slot]);
-
-  mShaderStage.pName = strndup(entryName.c_str(), entryName.size());
-
-  VkShaderModuleCreateInfo moduleCreateInfo = {
-      .sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO,
-      .pNext = nullptr,
-      .flags = 0,
-      .codeSize = mSPIRVWords.size() * sizeof(unsigned int),
-      .pCode = mSPIRVWords.data(),
-  };
-  res = vkCreateShaderModule(mDevice, &moduleCreateInfo, NULL,
-                             &mShaderStage.module);
-  rsAssert(res == VK_SUCCESS);
-}
-
 void RSoVScript::InitDescriptorPool(uint32_t inLen) {
   VkResult res;
   // 1 global buffer, 1 global allocation metadata buffer, 1 output allocation,
@@ -479,7 +491,7 @@ void RSoVScript::MarshalTypeInfo(void) {
 }
 
 void RSoVScript::InitDescriptorSet(
-    const std::vector<RSoVAllocation *> &inputAllocations,
+    const std::vector<const RSoVAllocation *> &inputAllocations,
     RSoVAllocation *outputAllocation) {
   VkResult res;
 
@@ -544,20 +556,74 @@ void RSoVScript::InitDescriptorSet(
   vkUpdateDescriptorSets(mDevice, writes.size(), writes.data(), 0, NULL);
 }
 
-void RSoVScript::InitPipeline() {
-  // DEPENDS on mShaderStage, i.e., InitShader()
+void RSoVScript::InitShaderModule(VkShaderModule *module) {
+  VkShaderModuleCreateInfo moduleCreateInfo = {
+    .sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO,
+    .pNext = nullptr,
+    .flags = 0,
+    .codeSize = mSPIRVWords.size() * sizeof(unsigned int),
+    .pCode = mSPIRVWords.data(),
+  };
+  VkResult res;
+  res = vkCreateShaderModule(mDevice, &moduleCreateInfo, NULL, module);
+  rsAssert(res == VK_SUCCESS);
+}
 
+void RSoVScript::InitPipeline(uint32_t slot, const uint32_t workgroup_size[]) {
   VkResult res;
 
   VkComputePipelineCreateInfo pipeline_info = {
-      .sType = VK_STRUCTURE_TYPE_COMPUTE_PIPELINE_CREATE_INFO,
-      .pNext = nullptr,
-      .layout = mPipelineLayout,
-      .basePipelineHandle = VK_NULL_HANDLE,
-      .basePipelineIndex = 0,
-      .flags = 0,
-      .stage = mShaderStage,
+    .sType = VK_STRUCTURE_TYPE_COMPUTE_PIPELINE_CREATE_INFO,
+    .pNext = nullptr,
+    .layout = mPipelineLayout,
+    .basePipelineHandle = VK_NULL_HANDLE,
+    .basePipelineIndex = 0,
+    .flags = 0,
   };
+
+  static const VkSpecializationMapEntry entries[] = {
+    {
+      .constantID = 101,
+      .offset = 0 * sizeof(uint32_t),
+      .size = sizeof(uint32_t)
+    },
+    {
+      .constantID = 102,
+      .offset = 1 * sizeof(uint32_t),
+      .size = sizeof(uint32_t)
+    },
+    {
+      .constantID = 103,
+      .offset = 2 * sizeof(uint32_t),
+      .size = sizeof(uint32_t)
+    }
+  };
+
+  static VkSpecializationInfo spec_info = {
+    .mapEntryCount = 3,
+    .pMapEntries = entries,
+    .dataSize = 3 * sizeof(uint32_t),
+  };
+
+  spec_info.pData = workgroup_size;
+
+  const char **RSKernelNames = mME->getExportForEachNameList();
+  size_t RSKernelNum = mME->getExportForEachSignatureCount();
+  rsAssert(slot < RSKernelNum);
+  rsAssert(RSKernelNames);
+  rsAssert(RSKernelNames[slot]);
+  std::string entryName("entry_");
+  entryName.append(RSKernelNames[slot]);
+
+  pipeline_info.stage.sType = VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO;
+  pipeline_info.stage.pNext = nullptr;
+  pipeline_info.stage.pSpecializationInfo = &spec_info;
+  pipeline_info.stage.flags = 0;
+  pipeline_info.stage.stage = VK_SHADER_STAGE_COMPUTE_BIT;
+  pipeline_info.stage.pName = entryName.c_str();
+
+  InitShaderModule(&pipeline_info.stage.module);
+
   res = vkCreateComputePipelines(mDevice, VK_NULL_HANDLE, 1, &pipeline_info,
                                  NULL, &mComputePipeline);
   rsAssert(res == VK_SUCCESS);
@@ -565,17 +631,24 @@ void RSoVScript::InitPipeline() {
 
 void RSoVScript::runForEach(
     uint32_t slot, uint32_t inLen,
-    const std::vector<RSoVAllocation *> &inputAllocations,
+    const std::vector<const RSoVAllocation *> &inputAllocations,
     RSoVAllocation *outputAllocation) {
   VkResult res;
 
-  InitShader(slot);
   InitDescriptorPool(inLen);
   InitDescriptorAndPipelineLayouts(inLen);
   MarshalTypeInfo();
   InitDescriptorSet(inputAllocations, outputAllocation);
+
+  uint32_t work_size[3];
+  uint32_t workgroup_size[3];
+  uint32_t workgroup_count[3];
+
+  getWorkSize(inputAllocations, outputAllocation, work_size);
+  getWorkgroupSize(mPhysicalDevice, work_size, workgroup_size, workgroup_count);
+
   // InitPipelineCache();
-  InitPipeline();
+  InitPipeline(slot, workgroup_size);
 
   VkCommandBuffer cmd;
 
@@ -604,11 +677,8 @@ void RSoVScript::runForEach(
 
   vkCmdBindDescriptorSets(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mPipelineLayout,
                           0, mDescSet.size(), mDescSet.data(), 0, nullptr);
-  // Assuming all input allocations are of the same dimensionality
-  const uint32_t width = inputAllocations[0]->getWidth();
-  const uint32_t height = rsMax(inputAllocations[0]->getHeight(), 1U);
-  const uint32_t depth = rsMax(inputAllocations[0]->getDepth(), 1U);
-  vkCmdDispatch(cmd, width, height, depth);
+
+  vkCmdDispatch(cmd, workgroup_count[0], workgroup_count[1], workgroup_count[2]);
 
   res = vkEndCommandBuffer(cmd);
   assert(res == VK_SUCCESS);
@@ -651,8 +721,6 @@ void RSoVScript::runForEach(
   vkFreeDescriptorSets(mDevice, mDescPool, NUM_DESCRIPTOR_SETS,
                        mDescSet.data());
   vkDestroyDescriptorPool(mDevice, mDescPool, nullptr);
-  free((void *)mShaderStage.pName);
-  vkDestroyShaderModule(mDevice, mShaderStage.module, nullptr);
 }
 
 }  // namespace rsov

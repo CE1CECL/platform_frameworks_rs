@@ -211,6 +211,13 @@ public:
                                               ConstantInst *comp2,
                                               ConstantInst *comp3);
 
+  SpecConstantInst *addSpecConstant(TypeIntInst *type, int32_t value);
+  SpecConstantCompositeInst *addSpecConstantComposite(
+      TypeVectorInst *type, SpecConstantInst *components[], size_t width);
+  SpecConstantCompositeInst *addSpecConstantComposite(
+      TypeVectorInst *type, SpecConstantInst *comp0, SpecConstantInst *comp1,
+      SpecConstantInst *comp2);
+
   Module *addFunctionDefinition(FunctionDefinition *func);
 
   void consolidateAnnotations();
@@ -406,6 +413,10 @@ public:
   ConstantCompositeInst *getConstantComposite(TypeVectorInst *type,
                                               ConstantInst *components[],
                                               size_t width);
+
+  SpecConstantInst *addSpecConstant(TypeIntInst *type, int32_t value);
+  SpecConstantCompositeInst *addSpecConstantComposite(
+      TypeVectorInst *type, SpecConstantInst *components[], size_t width);
 
   // Methods to look up types. Create them if not found.
   TypeVoidInst *getVoidType();

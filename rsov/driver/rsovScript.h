@@ -104,15 +104,15 @@ class RSoVScript : RsdCpuReference::CpuScript {
 
  private:
   void InitDescriptorAndPipelineLayouts(uint32_t inLen);
-  void InitShader(uint32_t slot);
   void InitDescriptorPool(uint32_t inLen);
-  void InitDescriptorSet(const std::vector<RSoVAllocation *> &inputAllocations,
+  void InitDescriptorSet(const std::vector<const RSoVAllocation *> &inputAllocations,
                          RSoVAllocation *outputAllocation);
+  void InitShaderModule(VkShaderModule *module);
   void InitPipelineCache();
-  void InitPipeline();
+  void InitPipeline(uint32_t slot, const uint32_t workgroup_size[]);
   void MarshalTypeInfo();
   void runForEach(uint32_t slot, uint32_t inLen,
-                  const std::vector<RSoVAllocation *> &input,
+                  const std::vector<const RSoVAllocation *> &input,
                   RSoVAllocation *output);
 
   // Gets the offset for the global variable with the given slot number in
@@ -125,6 +125,7 @@ class RSoVScript : RsdCpuReference::CpuScript {
   static constexpr int CPU_SCRIPT_MAGIC_NUMBER = 0x60000;
 
   RSoVContext *mRSoV;
+  VkPhysicalDevice mPhysicalDevice;
   VkDevice mDevice;
   std::vector<uint32_t> mSPIRVWords;
   RsdCpuReference::CpuScript *mCpuScript;

@@ -123,10 +123,22 @@ bool AddWrapper(const char *name, const uint32_t signature,
     ZValue = b.MakeCompositeExtract(UIntTy, IID, {2});
     Blk->addInstruction(ZValue);
 
-    // TODO: Use SpecConstant for workgroup size
-    auto ConstOne = m->getConstant(UIntTy, 1U);
-    auto GroupSize =
-        m->getConstantComposite(V3UIntTy, ConstOne, ConstOne, ConstOne);
+    // SpecConstant for workgroup size
+    // The default value has to be 2 due to a Vulkan bug.
+    auto ConstX = m->addSpecConstant(UIntTy, 2);
+    auto ConstY = m->addSpecConstant(UIntTy, 2);
+    auto ConstZ = m->addSpecConstant(UIntTy, 2);
+    auto GroupSize = m->addSpecConstantComposite(V3UIntTy,
+                                                 ConstX, ConstY, ConstZ);
+
+    // Make 101, 102, 103 the specialized constant Id's for workgroups sizes
+    // along axis x, y, and z.
+    // TODO: define constants for these instead of hard-coding.
+    ConstX->decorate(Decoration::SpecId)->addExtraOperand(101);
+    ConstY->decorate(Decoration::SpecId)->addExtraOperand(102);
+    ConstZ->decorate(Decoration::SpecId)->addExtraOperand(103);
+    GroupSize->decorate(Decoration::BuiltIn)->
+        addExtraOperand(static_cast<uint32_t>(BuiltIn::WorkgroupSize));
 
     auto GroupSizeX = b.MakeCompositeExtract(UIntTy, GroupSize, {0});
     Blk->addInstruction(GroupSizeX);
@@ -217,8 +229,6 @@ bool AddWrapper(const char *name, const uint32_t signature,
 
   EntryPointDefinition *entry = b.MakeEntryPointDefinition(
       ExecutionModel::GLCompute, Func, wrapperName.c_str());
-
-  entry->setLocalSize(1, 1, 1);
 
   if (Index != nullptr) {
     entry->addToInterface(InvocationId);

@@ -447,7 +447,7 @@ def print_type_inst_dispatches(insts):
 def print_const_inst_dispatches(insts):
     for inst in insts:
         opname = inst['opname']
-        if opname[:10] == "OpConstant":
+        if opname[:10] == "OpConstant" or opname[:6] == "OpSpec":
             print "HANDLE_INSTRUCTION(%s, %s)" % (opname, class_name(opname))
 
 def print_enum_dispatches(operand_kinds):

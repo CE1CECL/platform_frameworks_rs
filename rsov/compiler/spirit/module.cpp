@@ -283,6 +283,26 @@ ConstantCompositeInst *Module::getConstantComposite(TypeVectorInst *type,
   return getConstantComposite(type, comps, 4);
 }
 
+SpecConstantInst *Module::addSpecConstant(TypeIntInst *type, int32_t value) {
+  return getGlobalSection()->addSpecConstant(type, value);
+}
+
+SpecConstantCompositeInst *Module::addSpecConstantComposite(
+    TypeVectorInst *type,
+    SpecConstantInst *components[],
+    size_t width) {
+  return getGlobalSection()->addSpecConstantComposite(type, components, width);
+}
+
+SpecConstantCompositeInst *Module::addSpecConstantComposite(
+    TypeVectorInst *type, SpecConstantInst *comp0, SpecConstantInst *comp1,
+    SpecConstantInst *comp2) {
+  // TODO: verify that component types are the same and consistent with the
+  // resulting vector type
+  SpecConstantInst *comps[] = {comp0, comp1, comp2};
+  return addSpecConstantComposite(type, comps, 3);
+}
+
 TypeVoidInst *Module::getVoidType() {
   return getGlobalSection()->getVoidType();
 }
@@ -719,6 +739,25 @@ GlobalSection::getConstantComposite(TypeVectorInst *type,
         return c;
       },
       &mGlobalDefs);
+}
+
+SpecConstantInst *GlobalSection::addSpecConstant(TypeIntInst *type,
+                                                 int32_t value) {
+  LiteralContextDependentNumber cdn = {.intValue = value};
+  SpecConstantInst *c = mBuilder->MakeSpecConstant(type, cdn);
+  mGlobalDefs.push_back(c);
+  return c;
+}
+
+SpecConstantCompositeInst *
+GlobalSection::addSpecConstantComposite(TypeVectorInst *type,
+                                        SpecConstantInst *components[],
+                                        size_t width) {
+  SpecConstantCompositeInst *c =
+      mBuilder->MakeSpecConstantComposite(type);
+  c->mOperand1.insert(c->mOperand1.end(), components, components + width);
+  mGlobalDefs.push_back(c);
+  return c;
 }
 
 TypeVoidInst *GlobalSection::getVoidType() {

@@ -30,6 +30,7 @@ class RSoVContext {
   static RSoVContext* create();
   ~RSoVContext();
 
+  VkPhysicalDevice getPhysicalDevice() const { return mGPU; }
   VkDevice getDevice() const { return mDevice; }
   VkQueue getQueue() const { return mQueue; }
   VkCommandPool getCmdPool() const { return mCmdPool; }
