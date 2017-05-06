@@ -22,6 +22,52 @@
       "revId": "2d39a282d09daaffbd45210ac5900025a7329213",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9f312e32_703f7032",
+        "filename": "support/jni/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-05-06T04:17:43Z",
+      "side": 1,
+      "message": "cpp_std: \"c++11\",",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 21
+      },
+      "revId": "2d39a282d09daaffbd45210ac5900025a7329213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "31ea69aa_fd5e742a",
+        "filename": "support/jni/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-05-06T04:17:43Z",
+      "side": 1,
+      "message": "same",
+      "range": {
+        "startLine": 62,
+        "startChar": 1,
+        "endLine": 62,
+        "endChar": 21
+      },
+      "revId": "2d39a282d09daaffbd45210ac5900025a7329213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
