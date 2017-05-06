@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "259c9814_e4b51fbc",
+        "filename": "cpu_ref/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-06T04:34:27Z",
+      "side": 0,
+      "message": "Yeah, this is not used any more.",
+      "parentUuid": "c578c066_a0755f39",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 5
+      },
+      "revId": "7a3e78aac098327978a6309c0e8fcc8bebb2cea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0733a5c5_7d54bb86",
         "filename": "support/rs_support/Android.mk",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-05-06T04:17:43Z",
       "side": 0,
       "message": "This is missing",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 15,
+        "endChar": 5
+      },
+      "revId": "7a3e78aac098327978a6309c0e8fcc8bebb2cea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c062edd1_197fd98a",
+        "filename": "support/rs_support/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-06T04:34:27Z",
+      "side": 0,
+      "message": "This is also obsolete.",
+      "parentUuid": "0733a5c5_7d54bb86",
       "range": {
         "startLine": 13,
         "startChar": 0,
