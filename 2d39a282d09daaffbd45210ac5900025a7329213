@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d4e131e8_d416ce29",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-06T03:44:26Z",
+      "side": 1,
+      "message": "internal master has different dependencies not depend on libui and libgui any more: https://cs.corp.google.com/android/frameworks/rs/Android.mk?type\u003dcs\u0026sq\u003dpackage:android\u0026l\u003d69\n\nBut I believe that need to be resolved in a different CL.",
+      "range": {
+        "startLine": 53,
+        "startChar": 0,
+        "endLine": 53,
+        "endChar": 16
+      },
+      "revId": "2d39a282d09daaffbd45210ac5900025a7329213",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
