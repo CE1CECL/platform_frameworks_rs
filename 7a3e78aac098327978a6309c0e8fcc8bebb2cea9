@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3bdc3593_079c8028",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-05-06T03:58:49Z",
+      "side": 1,
+      "message": "We still pull it from the BoardConfig.mk:\n\nhttps://android-review.googlesource.com/#/c/390375/\nhttps://android-review.googlesource.com/#/c/389733/",
+      "parentUuid": "a109d03e_5cf81810",
+      "range": {
+        "startLine": 50,
+        "startChar": 8,
+        "endLine": 50,
+        "endChar": 26
+      },
+      "revId": "7a3e78aac098327978a6309c0e8fcc8bebb2cea9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "52449bd9_f8ad0f96",
         "filename": "Android.mk",
         "patchSetId": 1
