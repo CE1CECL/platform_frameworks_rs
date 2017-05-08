@@ -24,19 +24,17 @@ LOCAL_SRC_FILES := $(call all-java-files-under, src) $(call all-renderscript-fil
 LOCAL_PACKAGE_NAME := RSTest_Compat
 
 LOCAL_STATIC_JAVA_LIBRARIES := \
-    android-support-v8-renderscript \
-    legacy-android-test
+    android-support-test \
+    android-support-v8-renderscript
 
-LOCAL_SDK_VERSION := 8
 LOCAL_RENDERSCRIPT_TARGET_API := 0
-LOCAL_RENDERSCRIPT_COMPATIBILITY := 23
-
-LOCAL_RENDERSCRIPT_CC := $(LLVM_RS_CC)
-LOCAL_RENDERSCRIPT_INCLUDES_OVERRIDE := \
-    $(TOPDIR)external/clang/lib/Headers \
-    $(TOPDIR)frameworks/rs/script_api/include
+LOCAL_RENDERSCRIPT_COMPATIBILITY := true
+LOCAL_MIN_SDK_VERSION := 8
 
 LOCAL_RENDERSCRIPT_FLAGS := -rs-package-name=android.support.v8.renderscript
-LOCAL_JNI_SHARED_LIBRARIES := librsjni
 
 include $(BUILD_PACKAGE)
+
+# Allows RSTest_Compat.apk to be added to DIST_DIR when "m dist RSTest_Compat"
+$(call dist-for-goals,$(LOCAL_PACKAGE_NAME),\
+    $(LOCAL_BUILT_MODULE):$(LOCAL_PACKAGE_NAME).apk)
