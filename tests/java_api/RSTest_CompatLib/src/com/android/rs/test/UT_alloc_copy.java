@@ -22,15 +22,13 @@ import android.support.v8.renderscript.*;
 import java.util.Random;
 
 public class UT_alloc_copy extends UnitTest {
-    private Resources mRes;
 
-    protected UT_alloc_copy(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Allocation CopyTo", ctx);
-        mRes = res;
+    protected UT_alloc_copy(Context ctx) {
+        super("Allocation CopyTo", ctx);
     }
 
     public void run() {
-        RenderScript mRS = RenderScript.create(mCtx);
+        RenderScript mRS = createRenderScript(false);
 
         allocation_copy1DRangeTo_Byte(mRS);
         allocation_copy1DRangeTo_Short(mRS);

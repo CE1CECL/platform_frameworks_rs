@@ -22,15 +22,13 @@ import android.support.v8.renderscript.*;
 import java.util.Random;
 
 public class UT_alloc_copyPadded extends UnitTest {
-    private Resources mRes;
 
-    protected UT_alloc_copyPadded(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Allocation CopyTo Padded", ctx);
-        mRes = res;
+    protected UT_alloc_copyPadded(Context ctx) {
+        super("Allocation CopyTo Padded", ctx);
     }
 
     public void run() {
-        RenderScript mRS = RenderScript.create(mCtx);
+        RenderScript mRS = createRenderScript(false);
 
         testAllocation_Byte3_1D(mRS);
         testAllocation_Byte3_2D(mRS);

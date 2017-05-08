@@ -33,8 +33,8 @@ public class UT_blur_validation extends UnitTest {
     private Allocation input2D, output2D;
     private ScriptIntrinsicBlur scriptBlur;
 
-    protected UT_blur_validation(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, TAG, ctx);
+    protected UT_blur_validation(Context ctx) {
+        super(TAG, ctx);
     }
 
     private void cleanup() {
@@ -48,7 +48,7 @@ public class UT_blur_validation extends UnitTest {
     }
 
     public void run() {
-        RS = RenderScript.create(mCtx);
+        RS = createRenderScript(false);
 
         final int width  = 100;
         final int height = 100;

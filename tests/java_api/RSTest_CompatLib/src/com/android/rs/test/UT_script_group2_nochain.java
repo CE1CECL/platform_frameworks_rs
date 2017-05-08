@@ -24,23 +24,20 @@ import java.lang.Thread;
 import java.util.HashMap;
 
 public class UT_script_group2_nochain extends UnitTest {
-    private Resources mRes;
 
     private static final int ARRAY_SIZE = 256;
 
     private static final String TAG = "ScritGroup2 (nochain)";
 
-    protected UT_script_group2_nochain(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, TAG, ctx);
-        mRes = res;
+    protected UT_script_group2_nochain(Context ctx) {
+        super(TAG, ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(false);
         ScriptC_increment s_inc = new ScriptC_increment(pRS);
         ScriptC_increment2 s_inc2 = new ScriptC_increment2(pRS);
         ScriptC_double s_double = new ScriptC_double(pRS);
-        pRS.setMessageHandler(mRsMessage);
 
         int[] array = new int[ARRAY_SIZE * 4];
 

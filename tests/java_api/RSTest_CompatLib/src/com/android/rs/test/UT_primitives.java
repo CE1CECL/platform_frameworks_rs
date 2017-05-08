@@ -21,11 +21,9 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_primitives extends UnitTest {
-    private Resources mRes;
 
-    protected UT_primitives(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Primitives", ctx);
-        mRes = res;
+    protected UT_primitives(Context ctx) {
+        super("Primitives", ctx);
     }
 
     private boolean initializeGlobals(ScriptC_primitives s) {
@@ -88,15 +86,13 @@ public class UT_primitives extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_primitives s = new ScriptC_primitives(pRS);
-        pRS.setMessageHandler(mRsMessage);
         if (!initializeGlobals(s)) {
             failTest();
         } else {
             s.invoke_primitives_test(0, 0);
             pRS.finish();
-            waitForMessage();
         }
         pRS.destroy();
     }

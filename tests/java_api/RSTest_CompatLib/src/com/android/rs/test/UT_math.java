@@ -21,20 +21,16 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_math extends UnitTest {
-    private Resources mRes;
 
-    protected UT_math(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Math", ctx);
-        mRes = res;
+    protected UT_math(Context ctx) {
+        super("Math", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_math s = new ScriptC_math(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.invoke_math_test(0, 0);
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

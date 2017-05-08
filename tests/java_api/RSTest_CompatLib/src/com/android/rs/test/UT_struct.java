@@ -21,17 +21,14 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_struct extends UnitTest {
-    private Resources mRes;
 
-    protected UT_struct(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Struct", ctx);
-        mRes = res;
+    protected UT_struct(Context ctx) {
+        super("Struct", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_struct s = new ScriptC_struct(pRS);
-        pRS.setMessageHandler(mRsMessage);
 
         ScriptField_Point2 p = new ScriptField_Point2(pRS, 1);
         ScriptField_Point2.Item i = new ScriptField_Point2.Item();
@@ -42,14 +39,12 @@ public class UT_struct extends UnitTest {
         s.bind_point2(p);
         s.invoke_struct_test(val);
         pRS.finish();
-        waitForMessage();
 
         val = 200;
         p.set_x(0, val, true);
         p.set_y(0, val, true);
         s.invoke_struct_test(val);
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

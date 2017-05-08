@@ -32,8 +32,8 @@ import java.util.Random;
 public class UT_reduce_backward extends UnitTest {
     private static final String TAG = "reduce_backward";
 
-    protected UT_reduce_backward(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "reduce_backward", ctx);
+    protected UT_reduce_backward(Context ctx) {
+        super("reduce_backward", ctx);
     }
 
     private byte[] createInputArrayByte(int len, int seed) {
@@ -281,7 +281,7 @@ public class UT_reduce_backward extends UnitTest {
     ///////////////////////////////////////////////////////////////////
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(false);
         ScriptC_reduce_backward s = new ScriptC_reduce_backward(pRS);
         s.set_negInf(Float.NEGATIVE_INFINITY);
         s.set_posInf(Float.POSITIVE_INFINITY);

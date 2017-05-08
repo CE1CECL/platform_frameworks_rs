@@ -21,11 +21,9 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_array_init extends UnitTest {
-    private Resources mRes;
 
-    protected UT_array_init(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Array Init", ctx);
-        mRes = res;
+    protected UT_array_init(Context ctx) {
+        super("Array Init", ctx);
     }
 
     private void checkInit(ScriptC_array_init s) {
@@ -82,13 +80,11 @@ public class UT_array_init extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_array_init s = new ScriptC_array_init(pRS);
-        pRS.setMessageHandler(mRsMessage);
         checkInit(s);
         s.invoke_array_init_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
         passTest();
     }

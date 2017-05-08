@@ -21,12 +21,10 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_single_source_script extends UnitTest {
-    private Resources mRes;
     private Allocation testAllocation1, testAllocation2;
 
-    protected UT_single_source_script(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "SingleSourceScript", ctx);
-        mRes = res;
+    protected UT_single_source_script(Context ctx) {
+        super("SingleSourceScript", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_single_source_script s) {
@@ -41,9 +39,8 @@ public class UT_single_source_script extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_single_source_script s = new ScriptC_single_source_script(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
 
         s.invoke_entrypoint(testAllocation1, testAllocation2);
@@ -52,7 +49,6 @@ public class UT_single_source_script extends UnitTest {
         s.invoke_validate(testAllocation2);
 
         pRS.finish();
-        waitForMessage();
         s.destroy();
         testAllocation1.getType().destroy();
         testAllocation1.destroy();

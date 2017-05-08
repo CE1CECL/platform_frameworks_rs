@@ -24,12 +24,10 @@ import java.util.Arrays;
 import java.util.Random;
 
 public class UT_math_agree extends UnitTest {
-    private Resources mRes;
     private Random rand;
 
-    protected UT_math_agree(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Math Agreement", ctx);
-        mRes = res;
+    protected UT_math_agree(Context ctx) {
+        super("Math Agreement", ctx);
         rand = new Random();
     }
 
@@ -515,13 +513,11 @@ public class UT_math_agree extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_math_agree s = new ScriptC_math_agree(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeValues(s);
         s.invoke_math_agree_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

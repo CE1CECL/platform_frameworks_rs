@@ -22,12 +22,10 @@ import android.support.v8.renderscript.*;
 import android.util.Log;
 
 public class UT_copy_test extends UnitTest {
-    private Resources mRes;
     boolean pass = true;
 
-    protected UT_copy_test(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Copy", ctx);
-        mRes = res;
+    protected UT_copy_test(Context ctx) {
+        super("Copy", ctx);
     }
 
     void testFloat2(RenderScript rs, ScriptC_copy_test s) {
@@ -103,9 +101,8 @@ public class UT_copy_test extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_copy_test s = new ScriptC_copy_test(pRS);
-        pRS.setMessageHandler(mRsMessage);
 
         testFloat2(pRS, s);
         testFloat3(pRS, s);
@@ -113,7 +110,6 @@ public class UT_copy_test extends UnitTest {
         s.invoke_sendResult(true);
 
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

@@ -21,21 +21,17 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_math_conformance extends UnitTest {
-    private Resources mRes;
 
-    protected UT_math_conformance(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Math Conformance", ctx);
-        mRes = res;
+    protected UT_math_conformance(Context ctx) {
+        super("Math Conformance", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_math_conformance s =
                 new ScriptC_math_conformance(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.invoke_math_conformance_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
         passTest();
     }

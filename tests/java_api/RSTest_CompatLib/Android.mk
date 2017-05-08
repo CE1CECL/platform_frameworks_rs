@@ -25,7 +25,7 @@ LOCAL_PACKAGE_NAME := RSTest_Compat
 
 LOCAL_STATIC_JAVA_LIBRARIES := \
     android-support-v8-renderscript \
-    legacy-android-test
+    android-support-test
 
 LOCAL_SDK_VERSION := 8
 LOCAL_RENDERSCRIPT_TARGET_API := 0

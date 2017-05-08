@@ -21,21 +21,17 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_clamp_relaxed extends UnitTest {
-    private Resources mRes;
 
-    protected UT_clamp_relaxed(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Clamp (Relaxed)", ctx);
-        mRes = res;
+    protected UT_clamp_relaxed(Context ctx) {
+        super("Clamp (Relaxed)", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_clamp_relaxed s =
                 new ScriptC_clamp_relaxed(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.invoke_clamp_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

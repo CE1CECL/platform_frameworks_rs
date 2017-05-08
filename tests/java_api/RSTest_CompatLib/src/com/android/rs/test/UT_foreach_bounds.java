@@ -21,12 +21,10 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_foreach_bounds extends UnitTest {
-    private Resources mRes;
     private Allocation A;
 
-    protected UT_foreach_bounds(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "ForEach (bounds)", ctx);
-        mRes = res;
+    protected UT_foreach_bounds(Context ctx) {
+        super("ForEach (bounds)", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_foreach_bounds s) {
@@ -51,13 +49,11 @@ public class UT_foreach_bounds extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_foreach_bounds s = new ScriptC_foreach_bounds(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
         s.invoke_foreach_bounds_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

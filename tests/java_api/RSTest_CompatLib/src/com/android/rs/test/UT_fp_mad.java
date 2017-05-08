@@ -21,20 +21,16 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_fp_mad extends UnitTest {
-    private Resources mRes;
 
-    protected UT_fp_mad(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Fp_Mad", ctx);
-        mRes = res;
+    protected UT_fp_mad(Context ctx) {
+        super("Fp_Mad", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_fp_mad s = new ScriptC_fp_mad(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.invoke_fp_mad_test(0, 0);
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

@@ -21,11 +21,9 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_constant extends UnitTest {
-    private Resources mRes;
 
-    protected UT_constant(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Const", ctx);
-        mRes = res;
+    protected UT_constant(Context ctx) {
+        super("Const", ctx);
     }
 
     private void Assert(boolean b) {

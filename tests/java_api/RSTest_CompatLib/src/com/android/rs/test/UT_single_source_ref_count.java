@@ -21,22 +21,18 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_single_source_ref_count extends UnitTest {
-    private Resources mRes;
 
-    protected UT_single_source_ref_count(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "SingleSourceRefCount", ctx);
-        mRes = res;
+    protected UT_single_source_ref_count(Context ctx) {
+        super("SingleSourceRefCount", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_single_source_ref_count s = new ScriptC_single_source_ref_count(pRS);
-        pRS.setMessageHandler(mRsMessage);
 
         s.invoke_entrypoint();
 
         pRS.finish();
-        waitForMessage();
         s.destroy();
         pRS.destroy();
     }

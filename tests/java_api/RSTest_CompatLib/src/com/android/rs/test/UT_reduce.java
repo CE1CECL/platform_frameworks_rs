@@ -32,8 +32,8 @@ import java.util.Random;
 public class UT_reduce extends UnitTest {
     private static final String TAG = "reduce";
 
-    protected UT_reduce(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "reduce", ctx);
+    protected UT_reduce(Context ctx) {
+        super("reduce", ctx);
     }
 
     private byte[] createInputArrayByte(int len, int seed) {
@@ -281,7 +281,7 @@ public class UT_reduce extends UnitTest {
     ///////////////////////////////////////////////////////////////////
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(false);
         ScriptC_reduce s = new ScriptC_reduce(pRS);
         s.set_negInf(Float.NEGATIVE_INFINITY);
         s.set_posInf(Float.POSITIVE_INFINITY);

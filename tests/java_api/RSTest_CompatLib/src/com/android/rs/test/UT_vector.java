@@ -21,11 +21,9 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_vector extends UnitTest {
-    private Resources mRes;
 
-    protected UT_vector(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Vector", ctx);
-        mRes = res;
+    protected UT_vector(Context ctx) {
+        super("Vector", ctx);
     }
 
     private boolean initializeGlobals(ScriptC_vector s) {
@@ -303,15 +301,13 @@ public class UT_vector extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_vector s = new ScriptC_vector(pRS);
-        pRS.setMessageHandler(mRsMessage);
         if (!initializeGlobals(s)) {
             failTest();
         } else {
             s.invoke_vector_test();
             pRS.finish();
-            waitForMessage();
         }
         pRS.destroy();
     }

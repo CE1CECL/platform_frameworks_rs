@@ -21,11 +21,9 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_alloc extends UnitTest {
-    private Resources mRes;
 
-    protected UT_alloc(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Alloc", ctx);
-        mRes = res;
+    protected UT_alloc(Context ctx) {
+        super("Alloc", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_alloc s) {
@@ -56,14 +54,12 @@ public class UT_alloc extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_alloc s = new ScriptC_alloc(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
         s.forEach_root(s.get_aRaw());
         s.invoke_alloc_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

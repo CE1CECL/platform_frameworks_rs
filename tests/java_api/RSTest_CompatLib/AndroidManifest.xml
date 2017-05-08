@@ -14,4 +14,8 @@
             </intent-filter>
         </activity>
     </application>
+    <instrumentation
+        android:name="android.support.test.runner.AndroidJUnitRunner"
+        android:targetPackage="com.android.rs.test_compat"
+        android:label="RenderScript Backward Compatibility Tests" />
 </manifest>

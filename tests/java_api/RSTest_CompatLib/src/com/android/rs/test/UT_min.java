@@ -21,20 +21,16 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_min extends UnitTest {
-    private Resources mRes;
 
-    protected UT_min(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Min (relaxed)", ctx);
-        mRes = res;
+    protected UT_min(Context ctx) {
+        super("Min (relaxed)", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_min s = new ScriptC_min(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.invoke_min_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

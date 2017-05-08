@@ -21,17 +21,14 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_array_alloc extends UnitTest {
-    private Resources mRes;
 
-    protected UT_array_alloc(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Array Allocation", ctx);
-        mRes = res;
+    protected UT_array_alloc(Context ctx) {
+        super("Array Allocation", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_array_alloc s = new ScriptC_array_alloc(pRS);
-        pRS.setMessageHandler(mRsMessage);
 
         int dimX = s.get_dimX();
         Allocation[] Arr = new Allocation[dimX];
@@ -45,7 +42,6 @@ public class UT_array_alloc extends UnitTest {
 
         s.invoke_array_alloc_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
         passTest();
     }

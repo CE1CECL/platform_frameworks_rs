@@ -21,21 +21,17 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_rstime extends UnitTest {
-    private Resources mRes;
 
-    protected UT_rstime(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "rsTime", ctx);
-        mRes = res;
+    protected UT_rstime(Context ctx) {
+        super("rsTime", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_rstime s = new ScriptC_rstime(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.setTimeZone("America/Los_Angeles");
         s.invoke_test_rstime(0, 0);
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

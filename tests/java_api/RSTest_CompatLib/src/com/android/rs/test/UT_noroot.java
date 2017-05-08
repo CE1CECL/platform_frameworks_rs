@@ -21,12 +21,10 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_noroot extends UnitTest {
-    private Resources mRes;
     private Allocation A;
 
-    protected UT_noroot(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "ForEach (no root)", ctx);
-        mRes = res;
+    protected UT_noroot(Context ctx) {
+        super("ForEach (no root)", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_noroot s) {
@@ -43,15 +41,13 @@ public class UT_noroot extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_noroot s = new ScriptC_noroot(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
         s.forEach_foo(A, A);
         s.invoke_verify_foo();
         s.invoke_noroot_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

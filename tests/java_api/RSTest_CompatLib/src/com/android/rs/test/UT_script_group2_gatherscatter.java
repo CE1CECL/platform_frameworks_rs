@@ -24,7 +24,6 @@ import java.lang.Thread;
 import java.util.HashMap;
 
 public class UT_script_group2_gatherscatter extends UnitTest {
-    private Resources mRes;
 
     private static final int ARRAY_SIZE = 256;
 
@@ -32,9 +31,8 @@ public class UT_script_group2_gatherscatter extends UnitTest {
 
     int[] mArray;
 
-    protected UT_script_group2_gatherscatter(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, TAG, ctx);
-        mRes = res;
+    protected UT_script_group2_gatherscatter(Context ctx) {
+        super(TAG, ctx);
     }
 
     public void initializeGlobals(RenderScript RS, ScriptC_addup s) {
@@ -64,9 +62,8 @@ public class UT_script_group2_gatherscatter extends UnitTest {
     // This test verifies an ScriptGroup2 implementation correctly handles such
     // a case.
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(false);
         ScriptC_addup s = new ScriptC_addup(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
 
         Allocation input = Allocation.createSized(pRS, Element.I32_4(pRS), ARRAY_SIZE);

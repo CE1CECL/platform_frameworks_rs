@@ -23,7 +23,6 @@ import android.support.v8.renderscript.*;
 import java.lang.reflect.Method;
 
 public class UT_single_source_alloc extends UnitTest {
-    private Resources mRes;
     private int dimX = 3;
     private int dimY = 4;
     private int dimZ = 5;
@@ -48,9 +47,8 @@ public class UT_single_source_alloc extends UnitTest {
         public int Value() { return value; }
     }
 
-    protected UT_single_source_alloc(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "SingleSourceAllocation", ctx);
-        mRes = res;
+    protected UT_single_source_alloc(Context ctx) {
+        super("SingleSourceAllocation", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_single_source_alloc s, int nDims) {
@@ -63,9 +61,8 @@ public class UT_single_source_alloc extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_single_source_alloc s = new ScriptC_single_source_alloc(pRS);
-        pRS.setMessageHandler(mRsMessage);
 
         // Test 1-D, 2-D and 3-D Allocations of basic RenderScript types by creating Allocations and
         // invoking a kernel on them.
@@ -84,7 +81,6 @@ public class UT_single_source_alloc extends UnitTest {
 
         s.invoke_single_source_alloc_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

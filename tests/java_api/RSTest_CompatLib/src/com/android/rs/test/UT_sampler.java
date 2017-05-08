@@ -21,7 +21,6 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_sampler extends UnitTest {
-    private Resources mRes;
 
     Sampler minification;
     Sampler magnification;
@@ -29,9 +28,8 @@ public class UT_sampler extends UnitTest {
     Sampler wrapT;
     Sampler anisotropy;
 
-    protected UT_sampler(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Sampler", ctx);
-        mRes = res;
+    protected UT_sampler(Context ctx) {
+        super("Sampler", ctx);
     }
 
     private Sampler.Builder getDefaultBuilder(RenderScript RS) {
@@ -74,11 +72,9 @@ public class UT_sampler extends UnitTest {
 
     private void testScriptSide(RenderScript pRS) {
         ScriptC_sampler s = new ScriptC_sampler(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
         s.invoke_sampler_test();
         pRS.finish();
-        waitForMessage();
     }
 
     private void testJavaSide(RenderScript RS) {
@@ -139,7 +135,7 @@ public class UT_sampler extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         testScriptSide(pRS);
         testJavaSide(pRS);
         passTest();

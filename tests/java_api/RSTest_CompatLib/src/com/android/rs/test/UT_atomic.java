@@ -21,20 +21,16 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_atomic extends UnitTest {
-    private Resources mRes;
 
-    protected UT_atomic(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Atomics", ctx);
-        mRes = res;
+    protected UT_atomic(Context ctx) {
+        super("Atomics", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_atomic s = new ScriptC_atomic(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.invoke_atomic_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

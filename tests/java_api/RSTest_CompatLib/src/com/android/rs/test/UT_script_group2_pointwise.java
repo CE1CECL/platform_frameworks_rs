@@ -24,22 +24,19 @@ import java.lang.Thread;
 import java.util.HashMap;
 
 public class UT_script_group2_pointwise extends UnitTest {
-    private Resources mRes;
 
     private static final int ARRAY_SIZE = 256;
 
     private static final String TAG = "ScritGroup2 (Pointwise)";
 
-    protected UT_script_group2_pointwise(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, TAG, ctx);
-        mRes = res;
+    protected UT_script_group2_pointwise(Context ctx) {
+        super(TAG, ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(false);
         ScriptC_increment s_inc = new ScriptC_increment(pRS);
         ScriptC_double s_double = new ScriptC_double(pRS);
-        pRS.setMessageHandler(mRsMessage);
 
         int[] array = new int[ARRAY_SIZE * 4];
 

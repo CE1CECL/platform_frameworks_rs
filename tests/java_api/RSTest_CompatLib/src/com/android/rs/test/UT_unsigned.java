@@ -21,11 +21,9 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_unsigned extends UnitTest {
-    private Resources mRes;
 
-    protected UT_unsigned(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Unsigned", ctx);
-        mRes = res;
+    protected UT_unsigned(Context ctx) {
+        super("Unsigned", ctx);
     }
 
     private boolean initializeGlobals(ScriptC_unsigned s) {
@@ -45,15 +43,13 @@ public class UT_unsigned extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_unsigned s = new ScriptC_unsigned(pRS);
-        pRS.setMessageHandler(mRsMessage);
         if (!initializeGlobals(s)) {
             failTest();
         } else {
             s.invoke_unsigned_test();
             pRS.finish();
-            waitForMessage();
         }
         pRS.destroy();
     }

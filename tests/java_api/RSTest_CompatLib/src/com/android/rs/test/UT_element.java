@@ -21,7 +21,6 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_element extends UnitTest {
-    private Resources mRes;
 
     Element simpleElem;
     Element complexElem;
@@ -65,9 +64,8 @@ public class UT_element extends UnitTest {
         80,
     };
 
-    protected UT_element(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Element", ctx);
-        mRes = res;
+    protected UT_element(Context ctx) {
+        super("Element", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_element s) {
@@ -82,11 +80,9 @@ public class UT_element extends UnitTest {
 
     private void testScriptSide(RenderScript pRS) {
         ScriptC_element s = new ScriptC_element(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
         s.invoke_element_test();
         pRS.finish();
-        waitForMessage();
     }
 
     private void testJavaSide(RenderScript RS) {
@@ -110,7 +106,7 @@ public class UT_element extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         testScriptSide(pRS);
         testJavaSide(pRS);
         passTest();

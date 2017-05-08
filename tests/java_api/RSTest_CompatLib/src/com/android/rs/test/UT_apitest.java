@@ -21,17 +21,14 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_apitest extends UnitTest {
-    private Resources mRes;
 
-    protected UT_apitest(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "API Test", ctx);
-        mRes = res;
+    protected UT_apitest(Context ctx) {
+        super("API Test", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_apitest s = new ScriptC_apitest(pRS);
-        pRS.setMessageHandler(mRsMessage);
         Element elem = Element.I8(pRS);
         Type.Builder typeBuilder = new Type.Builder(pRS, elem);
 
@@ -56,7 +53,6 @@ public class UT_apitest extends UnitTest {
 
         s.invoke_api_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

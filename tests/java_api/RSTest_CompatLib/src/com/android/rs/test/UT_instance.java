@@ -21,23 +21,17 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_instance extends UnitTest {
-    private Resources mRes;
 
-    protected UT_instance(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Instance", ctx);
-        mRes = res;
+    protected UT_instance(Context ctx) {
+        super("Instance", ctx);
     }
 
     void assertEquals(int e, int v) {
-        if (e != v) {
-            RSTest.log("Assertion failed! Expected: <" + e + "> Got: <" + v + ">");
-            failTest();
-        }
+        _RS_ASSERT("Assertion failed! Expected: <" + e + "> Got: <" + v + ">", e == v);
     }
 
     public void run() {
-        RenderScript mRS = RenderScript.create(mCtx);
-        mRS.setMessageHandler(mRsMessage);
+        RenderScript mRS = createRenderScript(false);
 
         ScriptC_instance instance_1 = new ScriptC_instance(mRS);
         ScriptC_instance instance_2 = new ScriptC_instance(mRS);

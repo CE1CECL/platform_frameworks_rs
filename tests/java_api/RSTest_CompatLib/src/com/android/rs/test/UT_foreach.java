@@ -21,12 +21,10 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_foreach extends UnitTest {
-    private Resources mRes;
     private Allocation A;
 
-    protected UT_foreach(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "ForEach", ctx);
-        mRes = res;
+    protected UT_foreach(Context ctx) {
+        super("ForEach", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_foreach s) {
@@ -43,9 +41,8 @@ public class UT_foreach extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_foreach s = new ScriptC_foreach(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
         s.forEach_root(A);
         s.invoke_verify_root();
@@ -53,7 +50,6 @@ public class UT_foreach extends UnitTest {
         s.invoke_verify_foo();
         s.invoke_foreach_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

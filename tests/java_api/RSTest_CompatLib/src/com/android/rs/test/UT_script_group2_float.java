@@ -22,20 +22,17 @@ import java.lang.Thread;
 import java.util.HashMap;
 
 public class UT_script_group2_float extends UnitTest {
-    private Resources mRes;
 
     private static final int ARRAY_SIZE = 8;
 
     private static final String TAG = "ScritGroup2 (Floating Point Test)";
 
-    protected UT_script_group2_float(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, TAG, ctx);
-        mRes = res;
+    protected UT_script_group2_float(Context ctx) {
+        super(TAG, ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
-        pRS.setMessageHandler(mRsMessage);
+        RenderScript pRS = createRenderScript(false);
 
         ScriptC_float_test s_float = new ScriptC_float_test(pRS);
 

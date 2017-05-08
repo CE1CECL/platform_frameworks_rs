@@ -22,13 +22,11 @@ import android.support.v8.renderscript.*;
 import android.util.Log;
 
 public class UT_kernel extends UnitTest {
-    private Resources mRes;
     private Allocation A;
     private Allocation B;
 
-    protected UT_kernel(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Kernels (pass-by-value)", ctx);
-        mRes = res;
+    protected UT_kernel(Context ctx) {
+        super("Kernels (pass-by-value)", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_kernel s) {
@@ -45,16 +43,14 @@ public class UT_kernel extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_kernel s = new ScriptC_kernel(pRS);
-        pRS.setMessageHandler(mRsMessage);
         initializeGlobals(pRS, s);
         s.forEach_init_vars(A);
         s.forEach_root(A, B);
         s.invoke_verify_root();
         s.invoke_kernel_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

@@ -21,20 +21,16 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_int4 extends UnitTest {
-    private Resources mRes;
 
-    protected UT_int4(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "int4", ctx);
-        mRes = res;
+    protected UT_int4(Context ctx) {
+        super("int4", ctx);
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_int4 s = new ScriptC_int4(pRS);
-        pRS.setMessageHandler(mRsMessage);
         s.invoke_int4_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }

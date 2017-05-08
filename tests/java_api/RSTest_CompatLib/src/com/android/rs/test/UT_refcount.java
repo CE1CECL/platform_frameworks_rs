@@ -21,11 +21,9 @@ import android.content.res.Resources;
 import android.support.v8.renderscript.*;
 
 public class UT_refcount extends UnitTest {
-    private Resources mRes;
 
-    protected UT_refcount(RSTestCore rstc, Resources res, Context ctx) {
-        super(rstc, "Refcount", ctx);
-        mRes = res;
+    protected UT_refcount(Context ctx) {
+        super("Refcount", ctx);
     }
 
     private void initializeGlobals(RenderScript RS, ScriptC_refcount s) {
@@ -38,13 +36,11 @@ public class UT_refcount extends UnitTest {
     }
 
     public void run() {
-        RenderScript pRS = RenderScript.create(mCtx);
-        pRS.setMessageHandler(mRsMessage);
+        RenderScript pRS = createRenderScript(true);
         ScriptC_refcount s = new ScriptC_refcount(pRS);
         initializeGlobals(pRS, s);
         s.invoke_refcount_test();
         pRS.finish();
-        waitForMessage();
         pRS.destroy();
     }
 }
