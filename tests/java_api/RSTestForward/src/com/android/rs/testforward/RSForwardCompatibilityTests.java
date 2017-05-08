@@ -52,8 +52,7 @@ public class RSForwardCompatibilityTests {
 
         List<UnitTest> validUnitTests = new ArrayList<>();
 
-        Iterable<Class<? extends UnitTest>> testClasses =
-            RSUtils.getProperSubclasses(UnitTest.class);
+        Iterable<Class<? extends UnitTest>> testClasses = UnitTest.getProperSubclasses();
         for (Class<? extends UnitTest> testClass : testClasses) {
             UnitTest test = testClass.getDeclaredConstructor(Context.class).newInstance(ctx);
             validUnitTests.add(test);
