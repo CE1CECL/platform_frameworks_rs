@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "09b6482b_f24b8f40",
+        "filename": "tests/java_api/HealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-05-09T22:51:48Z",
+      "side": 1,
+      "message": "That\u0027s a good point.  What\u0027s the reason for this function/macro?  Just a shorter name?\n\nAlso, we could just do\n\n #define getF32_3 rsGetElementAt_float3",
+      "parentUuid": "89cdc971_09bdd81e",
+      "range": {
+        "startLine": 72,
+        "startChar": 19,
+        "endLine": 72,
+        "endChar": 37
+      },
+      "revId": "02ae92a999546bd12c3d02318690d78759befa6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9b527ffd_35a9a0f0",
         "filename": "tests/java_api/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
         "patchSetId": 1
