@@ -68,9 +68,9 @@
 
 typedef rs_allocation AllocationF32_3;
 
-static float3 getF32_3(AllocationF32_3 in,uint32_t x,uint32_t y) {
-  return rsGetElementAt_float3(in, x, y);
-}
+// TODO (http://b/38173182, http://b/38174001): Workaround for
+// correctness and performance issues of implementing this as a function
+#define getF32_3(in, x, y) rsGetElementAt_float3((in), (x), (y))
 
 AllocationF32_3 src;
 
