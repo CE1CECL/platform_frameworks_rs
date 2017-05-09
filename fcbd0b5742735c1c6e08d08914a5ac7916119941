@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7219944b_e295d734",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-05-09T00:45:53Z",
+      "side": 1,
+      "message": "Nit: \"reflecting\" has special meaning in RenderScript, so may not be the best word choice here.",
+      "range": {
+        "startLine": 16,
+        "startChar": 18,
+        "endLine": 16,
+        "endChar": 28
+      },
+      "revId": "fcbd0b5742735c1c6e08d08914a5ac7916119941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "18ca0f39_7f2477f0",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-05-09T00:45:53Z",
+      "side": 1,
+      "message": "Nit: Extra unnecessary space?",
+      "range": {
+        "startLine": 61,
+        "startChar": 49,
+        "endLine": 61,
+        "endChar": 50
+      },
+      "revId": "fcbd0b5742735c1c6e08d08914a5ac7916119941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ab80b2d1_620631d3",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-05-09T00:45:53Z",
+      "side": 1,
+      "message": "Good place to point to the discussion document.",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 5
+      },
+      "revId": "fcbd0b5742735c1c6e08d08914a5ac7916119941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
