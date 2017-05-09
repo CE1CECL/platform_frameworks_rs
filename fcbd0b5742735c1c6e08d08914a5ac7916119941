@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5bf21f4c_3d774a76",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-09T00:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7219944b_e295d734",
+      "range": {
+        "startLine": 16,
+        "startChar": 18,
+        "endLine": 16,
+        "endChar": 28
+      },
+      "revId": "fcbd0b5742735c1c6e08d08914a5ac7916119941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "18ca0f39_7f2477f0",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 8
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "74d3f56f_4e07d422",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-09T00:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "18ca0f39_7f2477f0",
+      "range": {
+        "startLine": 61,
+        "startChar": 49,
+        "endLine": 61,
+        "endChar": 50
+      },
+      "revId": "fcbd0b5742735c1c6e08d08914a5ac7916119941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab80b2d1_620631d3",
         "filename": "rsApiStubs.cpp",
         "patchSetId": 8
@@ -59,6 +107,30 @@
       "writtenOn": "2017-05-09T00:45:53Z",
       "side": 1,
       "message": "Good place to point to the discussion document.",
+      "range": {
+        "startLine": 69,
+        "startChar": 0,
+        "endLine": 69,
+        "endChar": 5
+      },
+      "revId": "fcbd0b5742735c1c6e08d08914a5ac7916119941",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "47dee411_97fd0334",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-09T00:53:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ab80b2d1_620631d3",
       "range": {
         "startLine": 69,
         "startChar": 0,
