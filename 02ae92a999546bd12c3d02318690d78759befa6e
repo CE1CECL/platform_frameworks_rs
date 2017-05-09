@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eef92661_73196750",
+        "filename": "tests/java_api/HealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-05-09T22:27:05Z",
+      "side": 1,
+      "message": "Are there actually performance issues with this particular test case?",
+      "range": {
+        "startLine": 72,
+        "startChar": 19,
+        "endLine": 72,
+        "endChar": 37
+      },
+      "revId": "02ae92a999546bd12c3d02318690d78759befa6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9b527ffd_35a9a0f0",
+        "filename": "tests/java_api/SSHealingBrush/src/rs/example/android/com/healingbrush/healing.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-05-09T22:27:05Z",
+      "side": 1,
+      "message": "Are there actually performance issues with this test case?",
+      "range": {
+        "startLine": 24,
+        "startChar": 19,
+        "endLine": 24,
+        "endChar": 37
+      },
+      "revId": "02ae92a999546bd12c3d02318690d78759befa6e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
