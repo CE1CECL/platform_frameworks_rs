@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "7ed8feb2_ba35e3f2",
+        "filename": "tests/cpp_api/cpp-globalguard/compute.cpp",
+        "patchSetId": 15
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-10T23:52:26Z",
+      "side": 1,
+      "message": "good catch.",
+      "parentUuid": "dfffd268_e34fb0c0",
+      "revId": "348dce0446ce4b435a5c7f37ac101a4b83a8fcfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "09b65539_a0db1cbc",
         "filename": "tests/cpp_api/cpp-globalguard/multiply.rs",
         "patchSetId": 15
@@ -30,6 +48,30 @@
       "writtenOn": "2017-05-10T23:47:56Z",
       "side": 1,
       "message": "Should this be 2017?",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "348dce0446ce4b435a5c7f37ac101a4b83a8fcfa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86fbba27_b84fb23b",
+        "filename": "tests/cpp_api/cpp-globalguard/multiply.rs",
+        "patchSetId": 15
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-10T23:52:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "09b65539_a0db1cbc",
       "range": {
         "startLine": 2,
         "startChar": 17,
