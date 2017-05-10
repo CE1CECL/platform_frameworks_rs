@@ -70,6 +70,30 @@
       "revId": "9fd6801024ad6c5f83f5c969161c1dd967af809b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c1125c77_927bcfd7",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-10T20:02:31Z",
+      "side": 1,
+      "message": "Added ALOGE.\nI prefer not adding a test case for this, as it is confusing and should not be supported / exist in our source code.",
+      "parentUuid": "dc0e11e4_746a7a47",
+      "range": {
+        "startLine": 122,
+        "startChar": 8,
+        "endLine": 122,
+        "endChar": 23
+      },
+      "revId": "9fd6801024ad6c5f83f5c969161c1dd967af809b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
