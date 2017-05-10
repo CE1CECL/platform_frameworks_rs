@@ -46,6 +46,30 @@
       "revId": "9fd6801024ad6c5f83f5c969161c1dd967af809b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dc0e11e4_746a7a47",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-05-10T18:23:40Z",
+      "side": 1,
+      "message": "But when initContext() returns false, it sometimes/always writes to ALOGE.  Maybe we should to the same here?  (And for the GL equivalent.)\n\nAlso, can we/should we add a test case?  (Attempts context creation during teardown and verifies we get nullptr back.)",
+      "parentUuid": "de663871_62b70632",
+      "range": {
+        "startLine": 122,
+        "startChar": 8,
+        "endLine": 122,
+        "endChar": 23
+      },
+      "revId": "9fd6801024ad6c5f83f5c969161c1dd967af809b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
