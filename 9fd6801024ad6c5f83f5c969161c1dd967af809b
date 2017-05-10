@@ -22,6 +22,30 @@
       "revId": "9fd6801024ad6c5f83f5c969161c1dd967af809b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "de663871_62b70632",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 14
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-05-10T18:20:25Z",
+      "side": 1,
+      "message": "yes.\nhttps://cs.corp.google.com/android/frameworks/rs/rsContext.cpp?l\u003d477",
+      "parentUuid": "0b21b4cc_91767d34",
+      "range": {
+        "startLine": 122,
+        "startChar": 8,
+        "endLine": 122,
+        "endChar": 23
+      },
+      "revId": "9fd6801024ad6c5f83f5c969161c1dd967af809b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
