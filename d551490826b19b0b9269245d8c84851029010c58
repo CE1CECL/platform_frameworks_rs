@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "15cd3cd8_dbacffcf",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-11T00:44:52Z",
+      "side": 1,
+      "message": "nit: unnecessary semicolon",
+      "range": {
+        "startLine": 74,
+        "startChar": 5,
+        "endLine": 74,
+        "endChar": 6
+      },
+      "revId": "d551490826b19b0b9269245d8c84851029010c58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a24a836d_a174b7fd",
+        "filename": "rsApiStubs.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-11T00:44:52Z",
+      "side": 1,
+      "message": "nit: unnecessary semicolon",
+      "range": {
+        "startLine": 78,
+        "startChar": 5,
+        "endLine": 78,
+        "endChar": 6
+      },
+      "revId": "d551490826b19b0b9269245d8c84851029010c58",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
