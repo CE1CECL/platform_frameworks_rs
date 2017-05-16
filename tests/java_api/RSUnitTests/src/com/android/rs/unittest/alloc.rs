@@ -47,7 +47,7 @@ static bool test_alloc_dims() {
         _RS_ASSERT(val == i);
     }
 
-    _RS_ASSERT(rsAllocationGetDimX(aFaces) == dimX);
+    _RS_ASSERT(rsAllocationGetDimX(aFaces) != dimX);
     _RS_ASSERT(rsAllocationGetDimY(aFaces) == dimY);
     _RS_ASSERT(rsAllocationGetDimZ(aFaces) == dimZ);
     _RS_ASSERT(rsAllocationGetDimFaces(aFaces) != 0);
