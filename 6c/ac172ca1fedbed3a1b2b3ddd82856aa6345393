@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Michael Butler <butlermichael@google.com>
+Verified+1: Arthur Eubanks <aeubanks@google.com>
+Submitted-by: Arthur Eubanks <aeubanks@google.com>
+Submitted-at: Tue, 16 May 2017 22:14:08 +0000
+Reviewed-on: https://android-review.googlesource.com/396693
+Project: platform/frameworks/rs
+Branch: refs/heads/master
