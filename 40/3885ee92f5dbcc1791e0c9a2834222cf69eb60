@@ -1,0 +1,9 @@
+Code-Review+2: Miao Wang <miaowang@google.com>
+Verified+1: Colin Cross <ccross@android.com>
+Autosubmit+1: Colin Cross <ccross@android.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 18 May 2017 23:42:09 +0000
+Reviewed-on: https://android-review.googlesource.com/390879
+Project: platform/frameworks/rs
+Branch: refs/heads/master
