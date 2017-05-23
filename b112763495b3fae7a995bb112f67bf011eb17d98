@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d26482d_7c58404d",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-23T01:33:19Z",
+      "side": 1,
+      "message": "Is there any reason this isn\u0027t done on the same line?\n\"with open(in_path, \u0027r\u0027) as infile, open(out_path, \u0027w\u0027) as out_file:\"",
+      "range": {
+        "startLine": 211,
+        "startChar": 2,
+        "endLine": 212,
+        "endChar": 41
+      },
+      "revId": "b112763495b3fae7a995bb112f67bf011eb17d98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0617e8e5_f193117d",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-23T01:33:19Z",
+      "side": 1,
+      "message": "Can you separate this into two lines so it\u0027s fewer than 100 characters per line?",
+      "range": {
+        "startLine": 214,
+        "startChar": 10,
+        "endLine": 214,
+        "endChar": 114
+      },
+      "revId": "b112763495b3fae7a995bb112f67bf011eb17d98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8b0cb0f7_b176408d",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-05-23T01:33:19Z",
+      "side": 1,
+      "message": "Can you separate this into two lines so it\u0027s fewer than 100 characters per line?",
+      "range": {
+        "startLine": 229,
+        "startChar": 8,
+        "endLine": 229,
+        "endChar": 112
+      },
+      "revId": "b112763495b3fae7a995bb112f67bf011eb17d98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
