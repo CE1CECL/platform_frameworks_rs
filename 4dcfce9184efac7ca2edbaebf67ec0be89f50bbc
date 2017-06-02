@@ -22,6 +22,30 @@
       "revId": "4dcfce9184efac7ca2edbaebf67ec0be89f50bbc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "846e29f4_7bad6105",
+        "filename": "rsContext.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-06-02T20:45:48Z",
+      "side": 1,
+      "message": "The comment was there for mDriverName. If you prefer, we could move to std::string, but it seems not the scope of this change.",
+      "parentUuid": "9c40d001_b1e74f08",
+      "range": {
+        "startLine": 354,
+        "startChar": 7,
+        "endLine": 355,
+        "endChar": 47
+      },
+      "revId": "4dcfce9184efac7ca2edbaebf67ec0be89f50bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
