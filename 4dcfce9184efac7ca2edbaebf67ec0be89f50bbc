@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c40d001_b1e74f08",
+        "filename": "rsContext.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-06-02T20:42:20Z",
+      "side": 1,
+      "message": "How do we know this? Is this documented in the API.  Why not use a string?",
+      "range": {
+        "startLine": 354,
+        "startChar": 7,
+        "endLine": 355,
+        "endChar": 47
+      },
+      "revId": "4dcfce9184efac7ca2edbaebf67ec0be89f50bbc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
