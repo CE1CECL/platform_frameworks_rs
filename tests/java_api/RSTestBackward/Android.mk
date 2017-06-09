@@ -33,6 +33,6 @@ LOCAL_MIN_SDK_VERSION := 21
 
 include $(BUILD_PACKAGE)
 
-# Allows RSTestBackward.apk to be added to DIST_DIR when "m dist RSTestBackward"
-$(call dist-for-goals,$(LOCAL_PACKAGE_NAME),\
+# Allows RSTestBackward.apk to be added to DIST_DIR when "m dist RSUnbundledTests"
+$(call dist-for-goals,RSUnbundledTests,\
     $(LOCAL_BUILT_MODULE):$(LOCAL_PACKAGE_NAME).apk)
