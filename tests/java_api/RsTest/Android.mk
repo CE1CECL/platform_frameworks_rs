@@ -17,7 +17,9 @@
 LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 
+LOCAL_PACKAGE_NAME := RSTest
 LOCAL_MODULE_TAGS := tests
+
 LOCAL_STATIC_JAVA_LIBRARIES := android-support-test
 
 LOCAL_SRC_FILES := \
@@ -28,10 +30,5 @@ LOCAL_SRC_FILES := \
 
 LOCAL_RENDERSCRIPT_TARGET_API := 0
 
-LOCAL_PACKAGE_NAME := RSTest
-
 include $(BUILD_PACKAGE)
 
-# Allows RSTest.apk to be added to DIST_DIR when "m dist RSTest"
-$(call dist-for-goals,$(LOCAL_PACKAGE_NAME),\
-    $(LOCAL_BUILT_MODULE):$(LOCAL_PACKAGE_NAME).apk)
