@@ -204,7 +204,7 @@ int main(int argc, char* argv[]) {
         }
     }
     if (success) {
-        success = systemSpecification.generateFiles(forVerification, maxApiLevel);
+        success = systemSpecification.generateFiles(maxApiLevel);
     }
     return success ? 0 : -2;
 }
