@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cf758514_5a11b73b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-06-21T21:06:12Z",
+      "side": 1,
+      "message": "This link is not working.\nI have found that \"Bug: XXXXXXX\" works well.",
+      "range": {
+        "startLine": 14,
+        "startChar": 5,
+        "endLine": 14,
+        "endChar": 23
+      },
+      "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "af5672df_5441b51f",
+        "filename": "script_api/generate.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-06-21T21:06:12Z",
+      "side": 1,
+      "message": "This may need update.",
+      "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
