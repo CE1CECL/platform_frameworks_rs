@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "387e3758_3fb44bc3",
+        "filename": "tests/java_api/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-06-22T23:13:47Z",
+      "side": 1,
+      "message": "It might be more clear to call this \"RSUnbundledTests19\" as well as the line below. Are there any benefits to having the same name?",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 16
+      },
+      "revId": "beafc6557a31b330cda5fc15c5573e599eb236d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
