@@ -22,6 +22,30 @@
       "revId": "beafc6557a31b330cda5fc15c5573e599eb236d7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8908b7e4_bcb47ddf",
+        "filename": "tests/java_api/Android.mk",
+        "patchSetId": 3
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-06-23T00:13:31Z",
+      "side": 1,
+      "message": "Removed as discussed",
+      "parentUuid": "387e3758_3fb44bc3",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 16
+      },
+      "revId": "beafc6557a31b330cda5fc15c5573e599eb236d7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
