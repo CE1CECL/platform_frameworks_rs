@@ -39,6 +39,24 @@
       "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "65cf923d_b4cb6ce3",
+        "filename": "script_api/generate.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-06-23T17:40:23Z",
+      "side": 1,
+      "message": "Will file another bug here - it\u0027s unrelated to documentation generation.",
+      "parentUuid": "af5672df_5441b51f",
+      "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
