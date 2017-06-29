@@ -30,7 +30,7 @@ output_folder="driver_out"
 mkdir -p $output_folder
 
 eval llvm-as "$script_path" -o "$output_folder/$script.bc" &&
-eval rs2spirv "$output_folder/$script.bc" -o "$output_folder/$script.spv" &&
+eval rs2spirv -l "/ssd2/aosp2/out/target/product/angler/system/lib64/libclcore_rsov.bc" "$output_folder/$script.bc" -o "$output_folder/$script.spv" &&
 eval spirv-val "$output_folder/$script.spv"
 
 if [ $? -ne 0 ]; then

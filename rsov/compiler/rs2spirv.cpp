@@ -22,6 +22,7 @@
 #include "llvm/IR/LegacyPassManager.h"
 #include "llvm/IR/LLVMContext.h"
 #include "llvm/IR/Module.h"
+#include "llvm/Linker/Linker.h"
 #include "llvm/Support/CommandLine.h"
 #include "llvm/Support/DataStream.h"
 #include "llvm/Support/Debug.h"
@@ -53,6 +54,10 @@ static cl::opt<std::string> OutputFile("o",
 static cl::opt<std::string> OutputBitcodeFile("bc",
                                               cl::desc("Override output bitcode filename"),
                                               cl::value_desc("bitcode filename"));
+
+static cl::opt<std::string> RuntimeLibFile("l",
+                                           cl::desc("Bitcode file for the RSoV RenderScript runtime functions"),
+                                           cl::value_desc("A fullpath to the file"));
 
 static std::string removeExt(const std::string &FileName) {
   size_t Pos = FileName.find_last_of(".");
@@ -94,6 +99,35 @@ static int convertLLVMToSPIRV() {
   if (std::error_code EC = M->materializeAll()) {
     errs() << "Fails to materialize: " << EC.message();
     return -1;
+  }
+
+  if (OutputBitcodeFile.empty()) {
+    // The output bitcode file is set only when compiling for CPU.
+    // Otherwise we are compiling for GPU, and need to link the RSoV runtime time lib.
+    auto DS2 = getDataFileStreamer(RuntimeLibFile, &Err);
+    if (!DS2) {
+      errs() << "Fails to open input file: " << Err;
+      return -1;
+    }
+    ErrorOr<std::unique_ptr<Module>> MOrErr2 =
+      getStreamedBitcodeModule(RuntimeLibFile, std::move(DS2), Context);
+
+    if (std::error_code EC = MOrErr2.getError()) {
+      errs() << "Fails to load " << RuntimeLibFile << ":" << EC.message();
+      return -1;
+    }
+
+    std::unique_ptr<Module> ModuleRuntime = std::move(*MOrErr2);
+
+    if (std::error_code EC = ModuleRuntime->materializeAll()) {
+      errs() << "Fails to materialize: " << EC.message();
+      return -1;
+    }
+
+    if (llvm::Linker::linkModules(*M, std::move(ModuleRuntime))) {
+      errs() << "Failed linking to " << RuntimeLibFile;
+      return -1;
+    }
   }
 
   std::error_code EC;

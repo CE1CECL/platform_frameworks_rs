@@ -55,3 +55,5 @@ LOCAL_CFLAGS := -Werror -Wall -Wextra
 LOCAL_CFLAGS += -Wno-unused-variable -Wno-unused-parameter
 
 include $(BUILD_SHARED_LIBRARY)
+
+include $(call all-makefiles-under,$(LOCAL_PATH))

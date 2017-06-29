@@ -29,6 +29,8 @@
 #include "spirit/instructions.h"
 #include "spirit/module.h"
 
+#include <time.h>
+
 #include <fstream>
 #include <functional>
 #include <iostream>
@@ -53,7 +55,9 @@ struct rsovTypeInfo {
   uint32_t z_size;
 };
 
-const char *COMPILER_EXE_PATH = "/system/bin/rs2spirv";
+static const char COMPILER_EXE_PATH[] = "/system/bin/rs2spirv";
+// TODO: Runtime lib path will be different for arm and aarch64.
+static const char DEFAULT_LIB_PATH[] = "/system/lib64/libclcore_rsov.bc";
 
 std::vector<const char *> setCompilerArgs(const char *bcFileName,
                                           const char *cacheDir) {
@@ -62,6 +66,8 @@ std::vector<const char *> setCompilerArgs(const char *bcFileName,
   std::vector<const char *> args;
 
   args.push_back(COMPILER_EXE_PATH);
+  args.push_back("-l");
+  args.push_back(DEFAULT_LIB_PATH);
   args.push_back(bcFileName);
 
   args.push_back(nullptr);
@@ -108,12 +114,17 @@ std::vector<uint32_t> compileBitcode(const char *resName, const char *cacheDir,
 
   auto args = setCompilerArgs(bcFileName.c_str(), cacheDir);
 
-  if (!rsuExecuteCommand(COMPILER_EXE_PATH, args.size() - 1, args.data())) {
-    ALOGE("compiler command line failed");
-    return std::vector<uint32_t>();
-  }
+  char buf[PROP_VALUE_MAX];
+  property_get("debug.rs.rsov.compile", buf, "");
 
-  ALOGV("compiler command line succeeded");
+  if (!buf[0] || (buf[0] != '0' || buf[1])) {
+      if (!rsuExecuteCommand(COMPILER_EXE_PATH, args.size() - 1, args.data())) {
+          ALOGE("compiler command line failed");
+          return std::vector<uint32_t>();
+      }
+
+      ALOGV("compiler command line succeeded");
+  }
 
   std::string spvFileName(cacheDir);
   spvFileName.append("/");

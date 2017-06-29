@@ -31,28 +31,48 @@ namespace spirit {
 
 namespace {
 
-Instruction *translateClampVector(const char *name,
-                                  const FunctionCallInst *call, Transformer *tr,
-                                  Builder *b, Module *m) {
-  int width = name[10] - '0';
-  if (width < 2 || width > 4) {
-    return nullptr;
+Instruction *translateClamp(const char *name, const FunctionCallInst *call,
+                            Transformer *tr, Builder *b, Module *m) {
+  std::cerr << "translating " << name << call->getId() << '\n';
+
+  int width;
+  if (!strncmp(name + 8, "Dv", 2)) {
+    width = name[10] - '0';
+    if (width < 2 || width > 4) {
+      std::cerr << "invlaid vector width " << width << '\n';
+      return nullptr;
+    }
+  } else if (!strncmp(name + 16, "Dv", 2)) {
+    width = name[18] - '0';
+    if (width < 2 || width > 4) {
+      std::cerr << "invlaid vector width " << width << '\n';
+      return nullptr;
+    }
+  } else {
+    width = 1;
   }
+
+  std::cerr << "vector width " << width << '\n';
 
   uint32_t extOpCode = 0;
   switch (name[strlen(name) - 1]) {
   case 'f':
     extOpCode = 43;
     break; // FClamp
-  // TODO: Do we get _Z5clampDV_uuu at all? Does LLVM convert u into i?
+  // Treat all integers as unsigned
   case 'u':
+  case 'i':
     extOpCode = 44;
     break; // UClamp
-  case 'i':
-    extOpCode = 45;
-    break; // SClamp
   default:
     return nullptr;
+  }
+
+  if (width == 1)  {
+    std::vector<IdRef> extOpnds = {call->mOperand2[0], call->mOperand2[1],
+                                   call->mOperand2[2]};
+    return b->MakeExtInst(call->mResultType, m->getGLExt(), extOpCode,
+                          extOpnds);
   }
 
   std::vector<IdRef> minConstituents(width, call->mOperand2[1]);
@@ -66,14 +86,18 @@ Instruction *translateClampVector(const char *name,
   tr->insert(max.get());
 
   std::vector<IdRef> extOpnds = {call->mOperand2[0], min.get(), max.get()};
-  return b->MakeExtInst(call->mResultType, m->getGLExt(), extOpCode, extOpnds);
+  return b->MakeExtInst(call->mResultType, m->getGLExt(), extOpCode,
+                        extOpnds);
 }
+
 
 Instruction *translateExtInst(const uint32_t extOpCode,
                               const FunctionCallInst *call, Builder *b,
                               Module *m) {
-  return b->MakeExtInst(call->mResultType, m->getGLExt(), extOpCode,
-                        {call->mOperand2[0]});
+  auto *ext =  b->MakeExtInst(call->mResultType, m->getGLExt(), extOpCode,
+                              call->mOperand2);
+  ext->setId(call->getId());
+  return ext;
 }
 
 } // anonymous namespace
@@ -103,9 +127,18 @@ public:
 
     addMapping("clamp", {"*"},
                {{"int+", "int", "int"}, {"float+", "float", "float"}},
-               {1, 2, 3, 4}, [](const char *name, const FunctionCallInst *call,
-                                Transformer *tr, Builder *b, Module *m) {
-                 return translateClampVector(name, call, tr, b, m);
+               {1, 2, 3, 4},
+               [](const char *name, const FunctionCallInst *call,
+                  Transformer *tr, Builder *b, Module *m) {
+                 return translateClamp(name, call, tr, b, m);
+               });
+
+    // To deal with ABI that treats 3-wide vectors as 4-wide
+    addMapping("__rsov_clamp", {"*"},
+               {{"int+", "int", "int"}, {"float+", "float", "float"}}, {3},
+               [](const char *name, const FunctionCallInst *call,
+                  Transformer *tr, Builder *b, Module *m) {
+                 return translateClamp(name, call, tr, b, m);
                });
 
     addMapping("convert", {"char+", "int+", "uchar+", "uint+"},
@@ -115,68 +148,178 @@ public:
                  return b->MakeUConvert(call->mResultType, call->mOperand2[0]);
                });
 
-    addMapping(
-        "convert", {"char+", "int+", "uchar+", "uint+"}, {{"float+"}},
-        {1, 2, 3, 4}, [](const char *, const FunctionCallInst *call,
-                         Transformer *, Builder *b, Module *) -> Instruction * {
-          return b->MakeConvertFToU(call->mResultType, call->mOperand2[0]);
-        });
-
-    addMapping(
-        "convert", {"float+"}, {{"char+"}, {"int+"}, {"uchar+"}, {"uint+"}},
-        {1, 2, 3, 4}, [](const char *, const FunctionCallInst *call,
-                         Transformer *, Builder *b, Module *) {
-          return b->MakeConvertUToF(call->mResultType, call->mOperand2[0]);
-        });
-
-    addMapping("dot", {"*"}, {{"float+"}}, {1, 2, 3, 4},
+    addMapping("convert", {"char+", "int+", "uchar+", "uint+"}, {{"float+"}},
+               {1, 2, 3, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
-                  Builder *b, Module *) {
-                 return b->MakeDot(call->mResultType, call->mOperand2[0],
-                                   call->mOperand2[1]);
+                  Builder *b, Module *) -> Instruction * {
+                 return b->MakeConvertFToU(call->mResultType,
+                                           call->mOperand2[0]);
                });
 
-    addMapping("min", {"*"}, {{"uint+"}, {"uchar+"}}, {1, 2, 3, 4},
+    // To deal with ABI that treats 3-wide vectors as 4-wide
+    addMapping("__rsov_convert", {"char+", "int+", "uchar+", "uint+"},
+               {{"float+"}}, {3},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) -> Instruction * {
+                 return b->MakeConvertFToU(call->mResultType,
+                                           call->mOperand2[0]);
+               });
+
+    addMapping("convert", {"float+"},
+               {{"char+"}, {"int+"}, {"uchar+"}, {"uint+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) {
+                 return b->MakeConvertUToF(call->mResultType,
+                                           call->mOperand2[0]);
+               });
+
+    // To deal with ABI that treats 3-wide vectors as 4-wide
+    addMapping("__rsov_convert", {"float+", "char+", "int+", "uchar+", "uint+"},
+               {{"char+"}, {"int+"}, {"uchar+"}, {"uint+"}}, {3},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) {
+                 return b->MakeConvertUToF(call->mResultType,
+                                           call->mOperand2[0]);
+               });
+
+    addMapping("__rsov_convert", {"uchar+", "char+"},
+               {{"uint+"}, {"int+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) {
+                 return b->MakeBitcast(call->mResultType,
+                                       call->mOperand2[0]);
+               });
+
+    addMapping("dot", {"*"}, {{"float+", "float+"}}, {1, 2, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) {
+                 auto *dot = b->MakeDot(call->mResultType, call->mOperand2[0],
+                                        call->mOperand2[1]);
+                 dot->setId(call->getId());
+                 return dot;
+               });
+
+    addMapping("__rsov_dot", {"*"}, {{"float+", "float+"}}, {3},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) {
+                 auto *dot = b->MakeDot(call->mResultType, call->mOperand2[0],
+                                        call->mOperand2[1]);
+                 dot->setId(call->getId());
+                 return dot;
+               });
+
+    addMapping("mad", {"*"}, {{"float+", "float+", "float+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *tr,
+                  Builder *b, Module *) {
+                 auto inst1 = b->MakeFMul(call->mResultType, call->mOperand2[0],
+                                          call->mOperand2[1]);
+                 tr->insert(inst1);
+                 auto inst2 =
+                     b->MakeFAdd(call->mResultType, inst1, call->mOperand2[2]);
+                 inst2->setId(call->getId());
+                 return inst2;
+               });
+
+    addMapping("fmin", {"*"}, {{"float+", "float+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *m) {
+                 return translateExtInst(37, call, b, m); // FMin
+               });
+
+    addMapping("min", {"*"}, {{"float+", "float+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *m) {
+                 return translateExtInst(37, call, b, m); // FMin
+               });
+
+    addMapping("min", {"*"}, {{"uint+", "uint+"}, {"uchar+", "uchar+"}}, {1, 2, 3, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *m) {
                  return translateExtInst(38, call, b, m); // UMin
                });
 
-    addMapping("min", {"*"}, {{"int+"}, {"char+"}}, {1, 2, 3, 4},
+    addMapping("min", {"*"}, {{"int+", "int+"}, {"char+", "char+"}}, {1, 2, 3, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *m) {
                  return translateExtInst(39, call, b, m); // SMin
                });
 
-    addMapping("max", {"*"}, {{"uint+"}, {"uchar+"}}, {1, 2, 3, 4},
+    addMapping("max", {"*"}, {{"float+", "float+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *m) {
+                 return translateExtInst(40, call, b, m); // FMax
+               });
+
+    addMapping("fmax", {"*"}, {{"float+", "float+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *m) {
+                 return translateExtInst(40, call, b, m); // FMax
+               });
+
+    addMapping("max", {"*"}, {{"uint+", "uint+"}, {"uchar+", "uchar+"}}, {1, 2, 3, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *m) {
                  return translateExtInst(41, call, b, m); // UMax
                });
 
-    addMapping("max", {"*"}, {{"int+"}, {"char+"}}, {1, 2, 3, 4},
+    addMapping("max", {"*"}, {{"int+", "int+"}, {"char+", "char+"}}, {1, 2, 3, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *m) {
                  return translateExtInst(42, call, b, m); // SMax
                });
 
-    addMapping("rsUnpackColor8888", {"*"}, {{"uchar+"}}, {4},
-               [](const char *, const FunctionCallInst *call, Transformer *,
+    addMapping("mix", {"*"}, {{"float+", "float+", "float"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *tr,
                   Builder *b, Module *m) {
-                 auto cast = b->MakeBitcast(m->getUnsignedIntType(32),
-                                            call->mOperand2[0]);
-                 return b->MakeExtInst(call->mResultType, m->getGLExt(), 64,
-                                       {cast}); // UnpackUnorm4x8
+                 auto *start = call->mOperand2[0].mInstruction;
+                 auto *stop = call->mOperand2[1].mInstruction;
+                 auto *frac = call->mOperand2[2].mInstruction;
+                 auto *result_type = call->mResultType.mInstruction;
+                 auto *diff = b->MakeFSub(result_type, stop, start);
+                 tr->insert(diff);
+                 auto *scaled = b->MakeFMul(result_type, diff, frac);
+                 tr->insert(scaled);
+                 auto *result = b->MakeFAdd(result_type, start, scaled);
+                 result->setId(call->getId());
+                 return result;
                });
 
-    addMapping("rsPackColorTo8888", {"*"}, {{"float+"}}, {4},
+    addMapping("powr", {"*"}, {{"float+", "float+"}}, {1, 2, 3, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *m) {
+                 return translateExtInst(26, call, b, m);
+               });
+
+    addMapping("native_powr", {"*"}, {{"float+", "float+"}}, {1, 2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *m) {
+                 return translateExtInst(26, call, b, m);
+               });
+
+
+    addMapping("__rsov_rsUnpackColor8888", {"*"}, {{"uchar+"}}, {4},
+               [](const char *, const FunctionCallInst *call, Transformer *tr,
+                  Builder *b, Module *m) {
+                 auto *cast = b->MakeBitcast(m->getUnsignedIntType(32),
+                                            call->mOperand2[0]);
+                 tr->insert(cast);
+                 auto *unpack = b->MakeExtInst(call->mResultType, m->getGLExt(), 64,
+                                               {cast}); // UnpackUnorm4x8
+                 unpack->setId(call->getId());
+                 return unpack;
+               });
+
+    addMapping("__rsov_rsPackColorTo8888", {"*"}, {{"float+"}}, {3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *tr,
+                  Builder *b, Module *m) {
                  // PackUnorm4x8
-                 auto packed = b->MakeExtInst(call->mResultType, m->getGLExt(),
-                                              55, {call->mOperand2[0]});
-                 return b->MakeBitcast(
-                     m->getVectorType(m->getUnsignedIntType(8), 4), packed);
+                 auto *packed = b->MakeExtInst(call->mResultType, m->getGLExt(),
+                                               55, {call->mOperand2[0]});
+                 tr->insert(packed);
+                 auto *cast = b->MakeBitcast(
+                     tr->getGlobalSection()->getVectorType(m->getUnsignedIntType(8), 4), packed);
+                 cast->setId(call->getId());
+                 return cast;
                });
   }
 
@@ -259,13 +402,13 @@ private:
   };
 
   static sNameCode constexpr mFPMathFuncOpCode[] = {
-      {"abs", 4},        {"sin", 13},   {"cos", 14},   {"tan", 15},
-      {"asin", 16},      {"acos", 17},  {"atan", 18},  {"sinh", 19},
-      {"cosh", 20},      {"tanh", 21},  {"asinh", 22}, {"acosh", 23},
-      {"atanh", 24},     {"atan2", 25}, {"pow", 26},   {"exp", 27},
-      {"log", 28},       {"exp2", 29},  {"log2", 30},  {"sqrt", 31},
-      {"modf", 35},      {"min", 37},   {"max", 40},   {"length", 66},
-      {"normalize", 69}, {nullptr, 0},
+      {"abs", 4},         {"floor", 8},      {"sin", 13},       {"cos", 14},   {"tan", 15},
+      {"asin", 16},       {"acos", 17},      {"atan", 18},  {"sinh", 19},
+      {"cosh", 20},       {"tanh", 21},      {"asinh", 22}, {"acosh", 23},
+      {"atanh", 24},      {"atan2", 25},//     {"powr", 26},  {"native_powr", 26},
+      {"exp", 27},        {"native_exp", 27}, {"log", 28},  {"exp2", 29},
+      {"log2", 30},       {"sqrt", 31},      {"modf", 35},  {"min", 37},
+      {"max", 40},        {"length", 66},    {"normalize", 69}, {nullptr, 0},
   };
 
 }; // BuiltinLookupTable
@@ -301,13 +444,49 @@ public:
     return inst;
   }
 
+  // Treat all integers as unsigned in the generated SPIR-V. Therefore, all
+  // conversion to integers should be to unsigned integers.
+  Instruction *transform(ConvertFToSInst *inst) override {
+    auto newInst = mBuilder.MakeConvertFToU(inst->mResultType, inst->mOperand1);
+    newInst->setId(inst->getId());
+    return newInst;
+  }
+
+  // Qualcomm Vulkan driver has problem handling Undef. Transform them to zeros.
+  Instruction *transform(UndefInst *inst) override {
+    Instruction *newInst;
+    Instruction *resTy = inst->mResultType.mInstruction;
+    LiteralContextDependentNumber litZero = {0};
+
+    if (resTy->getOpCode() != OpTypeVector) {
+      // Replace a scalar type Undef with an OpConstant
+      // TODO: instead of making a zero, get one from the module.
+      newInst = mBuilder.MakeConstant(resTy, litZero);
+    } else {
+      // Replace a vector type Undef with an OpConstantComposite
+      TypeVectorInst *vecTy = static_cast<TypeVectorInst *>(resTy);
+      Instruction *compTy = vecTy->mOperand1.mInstruction;
+      // TODO: instead of making a zero, get one from the module.
+      auto zero = mBuilder.MakeConstant(compTy, litZero);
+      insert(zero);
+
+      const int width = vecTy->mOperand2;
+      auto constComp = mBuilder.MakeConstantComposite(inst->mResultType);
+      for (int i = 0; i < width; i++) {
+        constComp->mOperand1.push_back(zero);
+      }
+      newInst = constComp;
+    }
+    newInst->setId(inst->getId());
+    return newInst;
+  }
+
   Instruction *transform(InBoundsPtrAccessChainInst *inst) override {
     // Transform any OpInBoundsPtrAccessChain instruction to an
     // OpInBoundsAccessChain instruction, since the former is not allowed by
     // the Vulkan validation rules.
-    auto newInst = mBuilder.MakeInBoundsAccessChain(inst->mResultType,
-                                                    inst->mOperand1,
-                                                    inst->mOperand3);
+    auto newInst = mBuilder.MakeInBoundsAccessChain(
+        inst->mResultType, inst->mOperand1, inst->mOperand3);
     newInst->setId(inst->getId());
     return newInst;
   }
@@ -323,6 +502,16 @@ public:
     if (inst->mOperand2 == Decoration::LinkageAttributes ||
         inst->mOperand2 == Decoration::Alignment) {
       return nullptr;
+    }
+    return inst;
+  }
+
+  Instruction *transform(VectorShuffleInst *inst) override {
+    const auto &E = inst->mOperand3.end();
+    for (auto it = inst->mOperand3.begin(); it != E; it++) {
+      if (*it == -1) {
+        *it = 0;
+      }
     }
     return inst;
   }
@@ -349,7 +538,10 @@ public:
     Instruction *inst = fpTranslate(name, call, this, &mBuilder, getModule());
 
     if (inst) {
+      std::cerr << "changing new instruction " << inst->getId()
+                << " to existing id ";
       inst->setId(call->getId());
+      std::cerr << inst->getId() << '\n';
     }
 
     return inst;
@@ -369,4 +561,3 @@ android::spirit::Pass *CreateBuiltinPass() {
 }
 
 } // namespace rs2spirv
-

@@ -67,7 +67,7 @@ bool Module::resolveIds() {
       }));
   v0->visit(this);
 
-  mNextId = mIdTable.rbegin()->first + 1;
+  mNextId = table.rbegin()->first + 1;
 
   int err = 0;
   std::unique_ptr<IVisitor> v(
