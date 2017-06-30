@@ -22,6 +22,30 @@
       "revId": "0aec20366f07a18027bb457c8233784f9db97a47",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "66b73fcf_cbd2d2d8",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-06-30T17:17:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f4d01a07_4b1fdffc",
+      "range": {
+        "startLine": 534,
+        "startChar": 66,
+        "endLine": 534,
+        "endChar": 68
+      },
+      "revId": "0aec20366f07a18027bb457c8233784f9db97a47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
