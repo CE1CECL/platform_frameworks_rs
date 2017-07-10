@@ -22,6 +22,30 @@
       "revId": "e478d6f63185b1907626d4c44a04f537850b1485",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ca24577f_7b7108c2",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-07-10T19:30:40Z",
+      "side": 1,
+      "message": "I\u0027m not sure. Other teams don\u0027t seem to use group mailing lists, so I think it can be safely removed. Do you think I should remove it?",
+      "parentUuid": "dd0188d6_59768b90",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 42
+      },
+      "revId": "e478d6f63185b1907626d4c44a04f537850b1485",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
