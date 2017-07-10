@@ -77,5 +77,13 @@ public class RSTest {
                 mTest.toString(), thisDeviceName, thisApiVersion));
         mTest.runTest();
         Assert.assertTrue(mTest.getSuccess());
+        String result;
+        if (mTest.getSuccess()) {
+            result = "PASS";
+        } else {
+            result = "FAIL";
+        }
+        Log.i(TAG, String.format("RenderScript testing (%s) - %s",
+                mTest.toString(), result));
     }
 }
