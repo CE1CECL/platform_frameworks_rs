@@ -46,6 +46,30 @@
       "revId": "e478d6f63185b1907626d4c44a04f537850b1485",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "457d773b_0e4041df",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-07-10T19:33:12Z",
+      "side": 1,
+      "message": "What does \"not working\" mean?  Have we tried android-renderscript-dev@google.com?  Or is there some other pattern for putting a mailing list in OWNERS?",
+      "parentUuid": "ca24577f_7b7108c2",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 42
+      },
+      "revId": "e478d6f63185b1907626d4c44a04f537850b1485",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
