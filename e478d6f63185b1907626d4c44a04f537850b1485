@@ -70,6 +70,30 @@
       "revId": "e478d6f63185b1907626d4c44a04f537850b1485",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ad54ab51_f249e048",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-07-10T19:36:59Z",
+      "side": 1,
+      "message": "Currently, no one (to my knowledge) on the RS team can merge a CL in frameworks/rs/ because it requires \"Owner-Review-Vote\". chh@ said we need to explicitly add owners\u0027 names to the OWNERS files. I\u0027m not sure if keeping android-renderscript-dev+review@ (or android-renderscript-dev@) would serve any purpose, though.",
+      "parentUuid": "457d773b_0e4041df",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 42
+      },
+      "revId": "e478d6f63185b1907626d4c44a04f537850b1485",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
