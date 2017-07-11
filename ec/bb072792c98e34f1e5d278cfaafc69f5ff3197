@@ -1,0 +1,9 @@
+Code-Review+2: Yang Ni <yangni@google.com>
+Code-Review+2: Miao Wang <miaowang@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Michael Butler <butlermichael@google.com>
+Submitted-by: Michael Butler <butlermichael@google.com>
+Submitted-at: Tue, 11 Jul 2017 20:46:07 +0000
+Reviewed-on: https://android-review.googlesource.com/432421
+Project: platform/frameworks/rs
+Branch: refs/heads/master
