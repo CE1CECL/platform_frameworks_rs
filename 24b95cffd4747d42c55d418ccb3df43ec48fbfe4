@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "290c3a97_d2d7e118",
+        "filename": "tests/lldb/README.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-07-14T23:20:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59167047_b496e12a",
+      "range": {
+        "startLine": 103,
+        "startChar": 67,
+        "endLine": 103,
+        "endChar": 72
+      },
+      "revId": "24b95cffd4747d42c55d418ccb3df43ec48fbfe4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f42fb63f_f1f7bf4b",
         "filename": "tests/lldb/config.py",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2017-07-14T22:20:32Z",
       "side": 1,
       "message": "delete \"file\"?",
+      "range": {
+        "startLine": 71,
+        "startChar": 46,
+        "endLine": 71,
+        "endChar": 51
+      },
+      "revId": "24b95cffd4747d42c55d418ccb3df43ec48fbfe4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c11a65ff_a0e80913",
+        "filename": "tests/lldb/config.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-07-14T23:20:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f42fb63f_f1f7bf4b",
       "range": {
         "startLine": 71,
         "startChar": 46,
