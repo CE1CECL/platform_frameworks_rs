@@ -1,0 +1,9 @@
+Code-Review+2: David Gross <dgross@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Arthur Eubanks <aeubanks@google.com>
+Autosubmit+1: Arthur Eubanks <aeubanks@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Mon, 24 Jul 2017 19:21:19 +0000
+Reviewed-on: https://android-review.googlesource.com/442632
+Project: platform/frameworks/rs
+Branch: refs/heads/master
