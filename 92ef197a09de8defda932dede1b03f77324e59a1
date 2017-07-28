@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7c236050_2bcb32e7",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2017-07-28T17:59:35Z",
+      "side": 1,
+      "message": "Nit: Add period at end of sentence?\n\nAlso, may want to adjust comments to clarify that these version numbers are EARLIEST version numbers -- i.e., a test that passes on version X is assumed to pass on all versions \u003e\u003d X.  Similarly at line 125.",
+      "range": {
+        "startLine": 37,
+        "startChar": 64,
+        "endLine": 37,
+        "endChar": 71
+      },
+      "revId": "92ef197a09de8defda932dede1b03f77324e59a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
