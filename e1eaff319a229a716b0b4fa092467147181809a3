@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d0af946_ee9bb6af",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-08-11T18:45:00Z",
+      "side": 1,
+      "message": "nit: your convention elsewhere seems to be:\n    \u0027text\u0027.format(src_dir)\nor\n    \u0027text\u0027\n    .format(src_dir)\n\nIs there any reason this instance isn\u0027t on one line?",
+      "range": {
+        "startLine": 224,
+        "startChar": 49,
+        "endLine": 226,
+        "endChar": 9
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c49e2d2b_b294a01f",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-08-11T18:45:00Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 230,
+        "startChar": 54,
+        "endLine": 232,
+        "endChar": 7
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "36212a8c_c50f1dbd",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-08-11T18:45:00Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 242,
+        "startChar": 47,
+        "endLine": 244,
+        "endChar": 11
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "345dd26d_5a660d5c",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-08-11T18:45:00Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 522,
+        "startChar": 12,
+        "endLine": 524,
+        "endChar": 7
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
