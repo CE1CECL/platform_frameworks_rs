@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "176ee46f_ba623696",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-08-11T20:48:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d0af946_ee9bb6af",
+      "range": {
+        "startLine": 224,
+        "startChar": 49,
+        "endLine": 226,
+        "endChar": 9
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "c49e2d2b_b294a01f",
         "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2017-08-11T18:45:00Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 230,
+        "startChar": 54,
+        "endLine": 232,
+        "endChar": 7
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b10d6244_1bd29c02",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-08-11T20:48:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c49e2d2b_b294a01f",
       "range": {
         "startLine": 230,
         "startChar": 54,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "20ce58a2_f8ec3e96",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-08-11T20:48:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36212a8c_c50f1dbd",
+      "range": {
+        "startLine": 242,
+        "startChar": 47,
+        "endLine": 244,
+        "endChar": 11
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "345dd26d_5a660d5c",
         "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2017-08-11T18:45:00Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 522,
+        "startChar": 12,
+        "endLine": 524,
+        "endChar": 7
+      },
+      "revId": "e1eaff319a229a716b0b4fa092467147181809a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8aec11db_2921341a",
+        "filename": "tests/java_api/RSUnitTests/RSUnitTests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 524,
+      "author": {
+        "id": 1141840
+      },
+      "writtenOn": "2017-08-11T20:48:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "345dd26d_5a660d5c",
       "range": {
         "startLine": 522,
         "startChar": 12,
