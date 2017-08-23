@@ -94,7 +94,13 @@ static inline nsecs_t nanoseconds_to_milliseconds(nsecs_t secs)
 }
 
 #if 1
-#define rsAssert(v) do {if(!(v)) ALOGE("rsAssert failed: %s, in %s at %i", #v, __FILE__, __LINE__);} while (0)
+#define rsAssert(v)                                                            \
+    do {                                                                       \
+        if (!(v)) {                                                            \
+            ALOGE("rsAssert failed: %s, in %s at %i", #v, __FILE__, __LINE__); \
+            abort();                                                           \
+        }                                                                      \
+    } while (0)
 #else
 #define rsAssert(v) while (0)
 #endif
@@ -204,5 +210,4 @@ int property_get(const char *key, char *value, const char *default_value);
 } // namespace android
 
 #endif //ANDROID_RS_OBJECT_BASE_H
-
 
