@@ -236,6 +236,12 @@ void ObjectBase::zeroAllUserRef(Context *rsc) {
     while (o) {
         //ALOGE("o %p", o);
         if (o->zeroUserRef()) {
+            // Ensure that the deletion removed this properly. If not, we have a
+            // use-after-free, and shouldn't continue.
+            if (o == rsc->mObjHead) {
+              ALOGE("Bug: zeroing user ref didn't update rsContext!");
+              abort();
+            }
             // deleted the object and possibly others, restart from head.
             o = rsc->mObjHead;
             //ALOGE("o head %p", o);
