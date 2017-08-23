@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "50b4f2ac_fdaf1ecb",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2017-08-23T01:15:57Z",
+      "side": 1,
+      "message": "Had no clue what to do for the formatting here. Preferences welcome.",
+      "revId": "0495e7b373ab3050c59e9b811cfba06108f04344",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
