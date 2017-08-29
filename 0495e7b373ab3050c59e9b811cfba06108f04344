@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4d392532_4dc8c3a6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2017-08-29T01:02:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "994a02b9_10a315b8",
+      "revId": "0495e7b373ab3050c59e9b811cfba06108f04344",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "50b4f2ac_fdaf1ecb",
         "filename": "rsCppUtils.h",
         "patchSetId": 1
@@ -47,6 +65,24 @@
       "writtenOn": "2017-08-28T23:09:17Z",
       "side": 1,
       "message": "This really can\u0027t be fatal. There are non-fatal cases using rsAssert (at least in the past) for reference counting issues that I am not 100% sure are solved. I would hold off on that aspect.",
+      "revId": "0495e7b373ab3050c59e9b811cfba06108f04344",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "905fd4c8_cfe5a52e",
+        "filename": "rsCppUtils.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2017-08-29T01:02:12Z",
+      "side": 1,
+      "message": "SG; thanks for the explanation.",
+      "parentUuid": "54d34c69_4a724e4b",
       "revId": "0495e7b373ab3050c59e9b811cfba06108f04344",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
