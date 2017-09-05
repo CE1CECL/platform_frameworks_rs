@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "2cc75c64_4c354547",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2017-09-05T22:58:25Z",
+      "side": 1,
+      "message": "\u003e This check is really not needed for correctness.\n\nIt\u0027s more or less as necessary as an assert() that terminates the program IMO, though I understand your point.\n\n\u003e Please also include the bug number here\n\nThere\u0027s no bug on the static analyzer for this case, nor do I think it\u0027s likely that there will be one. Proving that any arbitrary ObjectBase\u0027s mObjHead pointer *must* point back to zeroAllUserRef\u0027s `rsc` argument -- which is what I think is necessary to silence this -- is presumably infeasible, especially given that the static analyzer only considers one TU at a time.\n\nIn case I misinterpreted, I added a link to the warning cleanup bug.\n\nSince we\u0027re calling this out as analyzer-specific, I can also put a\n\n#ifdef __clang_analyzer__\n#endif\n\naround it, if you\u0027d like.",
+      "parentUuid": "a8b9aa6a_943300d5",
+      "revId": "ec894168aaa4a16113d1574d9f194eb3541127bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffec9404_c0eca6a5",
         "filename": "rsObjectBase.cpp",
         "patchSetId": 2
