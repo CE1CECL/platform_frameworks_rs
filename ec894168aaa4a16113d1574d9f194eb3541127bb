@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a8b9aa6a_943300d5",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-09-05T19:49:03Z",
+      "side": 1,
+      "message": "This comment is not accurate. This check is really not needed for correctness.\nInstead, we should explain in this comment that this check is solely to silence the static analyzer. Please also include the bug number here.",
+      "revId": "ec894168aaa4a16113d1574d9f194eb3541127bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ffec9404_c0eca6a5",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 241,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-09-05T19:49:03Z",
+      "side": 1,
+      "message": "can this simply be replaced by the following?\nrsAssert(o !\u003d rsc-\u003emObjHead); Or\n\nrsAssert(o !\u003d rsc-\u003emObjHead || \"Zeroing User Ref Should Update Context::mObjHead if necessary\");",
+      "revId": "ec894168aaa4a16113d1574d9f194eb3541127bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
