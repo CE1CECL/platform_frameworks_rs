@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "006be868_dc150566",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-09-05T23:04:28Z",
+      "side": 1,
+      "message": "That ifdef is really good. Please add that.\nI should have no more questions, and can approve this.",
+      "parentUuid": "2cc75c64_4c354547",
+      "revId": "ec894168aaa4a16113d1574d9f194eb3541127bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffec9404_c0eca6a5",
         "filename": "rsObjectBase.cpp",
         "patchSetId": 2
