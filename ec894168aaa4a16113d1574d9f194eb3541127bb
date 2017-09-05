@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "817324de_703987a4",
+        "filename": "rsObjectBase.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2017-09-05T23:10:19Z",
+      "side": 1,
+      "message": "Done (and removed the ALOGE, since the analyzer won\u0027t care about it).",
+      "parentUuid": "006be868_dc150566",
+      "revId": "ec894168aaa4a16113d1574d9f194eb3541127bb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ffec9404_c0eca6a5",
         "filename": "rsObjectBase.cpp",
         "patchSetId": 2
