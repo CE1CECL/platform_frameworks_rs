@@ -111,12 +111,12 @@ UNIT_TEST_PLATFORM_VERSIONS = {
         'single_source_alloc',
         'single_source_ref_count',
         'single_source_script',
-        'small_struct',
-        'small_struct_2',
     ],
 
     26: [
         'blur_validation',
+        'small_struct',
+        'small_struct_2',
         'struct_field',
         'struct_field_simple',
     ],
