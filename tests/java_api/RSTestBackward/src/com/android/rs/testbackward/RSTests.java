@@ -62,8 +62,12 @@ public class RSTests {
             validClasses.add(UT_rstime.class);
             validClasses.add(UT_rstypes.class);
             validClasses.add(UT_sampler.class);
+            validClasses.add(UT_small_struct.class);
+            validClasses.add(UT_small_struct_2.class);
             validClasses.add(UT_static_globals.class);
             validClasses.add(UT_struct.class);
+            validClasses.add(UT_struct_field.class);
+            validClasses.add(UT_struct_field_simple.class);
             validClasses.add(UT_unsigned.class);
             validClasses.add(UT_vector.class);
         }
@@ -99,14 +103,10 @@ public class RSTests {
             validClasses.add(UT_single_source_alloc.class);
             validClasses.add(UT_single_source_ref_count.class);
             validClasses.add(UT_single_source_script.class);
-            validClasses.add(UT_small_struct.class);
-            validClasses.add(UT_small_struct_2.class);
         }
 
         if (thisApiVersion >= 26) {
             validClasses.add(UT_blur_validation.class);
-            validClasses.add(UT_struct_field.class);
-            validClasses.add(UT_struct_field_simple.class);
         }
 
         return validClasses;
