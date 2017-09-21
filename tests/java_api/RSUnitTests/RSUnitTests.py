@@ -74,8 +74,12 @@ UNIT_TEST_PLATFORM_VERSIONS = {
         'rstime',
         'rstypes',
         'sampler',
+        'small_struct',
+        'small_struct_2',
         'static_globals',
         'struct',
+        'struct_field',
+        'struct_field_simple',
         'unsigned',
         'vector',
     ],
@@ -111,14 +115,10 @@ UNIT_TEST_PLATFORM_VERSIONS = {
         'single_source_alloc',
         'single_source_ref_count',
         'single_source_script',
-        'small_struct',
-        'small_struct_2',
     ],
 
     26: [
         'blur_validation',
-        'struct_field',
-        'struct_field_simple',
     ],
 }
 
@@ -132,6 +132,10 @@ UNIT_TEST_PLATFORM_VERSIONS = {
 # Useful for Slang regression fixes.
 UNIT_TEST_TOOLS_VERSIONS = {
     'reflection3264': 26,
+    'small_struct': 26,
+    'small_struct_2': 26,
+    'struct_field': 26,
+    'struct_field_simple': 26,
 }
 
 

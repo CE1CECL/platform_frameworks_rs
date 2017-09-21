@@ -92,10 +92,18 @@ LOCAL_SRC_FILES :=\
     $(my_rs_unit_tests_path)/rstypes.rs\
     $(my_rs_unit_tests_path)/UT_sampler.java\
     $(my_rs_unit_tests_path)/sampler.rs\
+    $(my_rs_unit_tests_path)/UT_small_struct.java\
+    $(my_rs_unit_tests_path)/small_struct.rs\
+    $(my_rs_unit_tests_path)/UT_small_struct_2.java\
+    $(my_rs_unit_tests_path)/small_struct_2.rs\
     $(my_rs_unit_tests_path)/UT_static_globals.java\
     $(my_rs_unit_tests_path)/static_globals.rs\
     $(my_rs_unit_tests_path)/UT_struct.java\
     $(my_rs_unit_tests_path)/struct.rs\
+    $(my_rs_unit_tests_path)/UT_struct_field.java\
+    $(my_rs_unit_tests_path)/struct_field.rs\
+    $(my_rs_unit_tests_path)/UT_struct_field_simple.java\
+    $(my_rs_unit_tests_path)/struct_field_simple.rs\
     $(my_rs_unit_tests_path)/UT_unsigned.java\
     $(my_rs_unit_tests_path)/unsigned.rs\
     $(my_rs_unit_tests_path)/UT_vector.java\
