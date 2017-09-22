@@ -125,12 +125,12 @@ public class UT_get_element_at extends UnitTest {
         }
         /*
         */
-        /*
         if (!Test(X, Y, 0)) {
             failTest();
             return;
         }
 
+        /*
         if (!Test(X, Y, Z)) {
             failTest();
             return;

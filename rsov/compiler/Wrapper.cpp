@@ -201,18 +201,20 @@ bool AddWrapper(const char *name, const uint32_t signature,
   ConstantInst *ConstEight = m->getConstant(UIntTy, 8);
 
   auto resultType = kernel->getReturnType();
-  uint32_t binding = 1000;
+
   VariableInst *OutputBuffer;
   if (MetadataExtractor::hasForEachSignatureOut(signature)) {
-    OutputBuffer = AddBuffer(resultType, binding++, b, m);
+    OutputBuffer = AddBuffer(resultType, 1000, b, m);
   }
 
   std::vector<IdRef> inputs;
 
+  const uint32_t firstInputBinding = 1001;
+
   for (uint32_t i = 0; i < numInput; i++) {
     FunctionParameterInst *param = kernel->getParameter(i);
     Instruction *elementType = param->mResultType.mInstruction;
-    VariableInst *inputBuffer = AddBuffer(elementType, binding++, b, m);
+    VariableInst *inputBuffer = AddBuffer(elementType, i + firstInputBinding, b, m);
 
     TypePointerInst *PtrTy =
         m->getPointerType(StorageClass::Function, elementType);

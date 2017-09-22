@@ -269,8 +269,8 @@ void RSoVScript::invokeForEach(uint32_t slot, const Allocation **ains,
   for (uint32_t i = 0; i < inLen; ++i) {
     inputAllocations[i] = static_cast<RSoVAllocation *>(ains[i]->mHal.drv);
   }
-  RSoVAllocation *outputAllocation =
-      static_cast<RSoVAllocation *>(aout->mHal.drv);
+  RSoVAllocation *outputAllocation = aout ?
+      static_cast<RSoVAllocation *>(aout->mHal.drv) : nullptr;
   runForEach(slot, inLen, inputAllocations, outputAllocation);
 }
 
@@ -380,28 +380,58 @@ uint32_t RSoVScript::getGlobalProperties(int i) const {
   return 0;
 }
 
-void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen) {
-  // TODO: kernels with zero output allocations
-  uint32_t total_bindings = inLen + 3 + mGlobalAllocations.size();
-  std::vector<VkDescriptorSetLayoutBinding> bindings(
-      total_bindings, {
-                          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-                          .descriptorCount = 1,
-                          .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
-                      });
-  uint32_t binding = 0;
-  for (uint32_t i = 0; i < total_bindings; i++, binding++) {
-    if (i == mGlobalAllocations.size() + 2) {
-      binding = 1000;
-    }
-    bindings[i].binding = binding;
+void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLen) {
+  // Binding 0: The single buffer for all non-allocation global variables
+  // Binding 1: Not used
+  // Binding 2: First global allocation
+  // ...
+  // Binding 1000: output allocation, if exists
+  // Binding 1001: First input
+  // Binding 1002: Second input
+  // ...
+  // TODO: should be 1 + outLen + inLen + num_global_allocs
+  uint32_t total_bindings = 2 + outLen + inLen + mGlobalAllocations.size();
+  std::vector<VkDescriptorSetLayoutBinding> bindings;
+
+  bindings.push_back({
+      .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+      .descriptorCount = 1,
+      .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+      .binding = 0,
+  });
+
+  for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
+    bindings.push_back({
+        .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+        .descriptorCount = 1,
+        .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+        .binding = i + 2,
+    });
+  }
+
+  if (outLen == 1) {
+    bindings.push_back({
+        .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+        .descriptorCount = 1,
+        .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+        .binding = 1000,
+    });
+  }
+
+  for (uint32_t i = 0; i < inLen; i++) {
+    bindings.push_back({
+        .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+        .descriptorCount = 1,
+        .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+        .binding = i + 1001,
+    });
   }
 
   VkDescriptorSetLayoutCreateInfo descriptor_layout = {
       .sType = VK_STRUCTURE_TYPE_DESCRIPTOR_SET_LAYOUT_CREATE_INFO,
       .pNext = nullptr,
       .flags = 0,
-      .bindingCount = total_bindings,
+      .bindingCount = static_cast<uint32_t>(bindings.size()),
       .pBindings = bindings.data(),
   };
 
@@ -427,13 +457,13 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen) {
   rsAssert(res == VK_SUCCESS);
 }
 
-void RSoVScript::InitDescriptorPool(uint32_t inLen) {
+void RSoVScript::InitDescriptorPool(uint32_t inLen, uint32_t outLen) {
   VkResult res;
   // 1 global buffer, 1 global allocation metadata buffer, 1 output allocation,
   // and inLen input allocations
   VkDescriptorPoolSize type_count[] = {{
       .type = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-      .descriptorCount = inLen + 3 + (uint32_t)mGlobalAllocations.size(),
+      .descriptorCount = 2 + outLen + inLen + (uint32_t)mGlobalAllocations.size(),
   }};
 
   VkDescriptorPoolCreateInfo descriptor_pool = {
@@ -496,23 +526,25 @@ void RSoVScript::InitDescriptorSet(
   }
 
   uint32_t nextBinding = 1000;
-  // Output Allocation
-  writes.push_back({
-      .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
-      .dstSet = mDescSet[0],
-      .dstBinding = nextBinding++,
-      .dstArrayElement = 0,
-      .descriptorCount = 1,
-      .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-      .pBufferInfo = outputAllocation->getBuffer()->getBufferInfo(),
-  });
+  // Output Allocation, if applicable.
+  if (outputAllocation) {
+    writes.push_back({
+          .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
+          .dstSet = mDescSet[0],
+          .dstBinding = 1000,
+          .dstArrayElement = 0,
+          .descriptorCount = 1,
+          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+          .pBufferInfo = outputAllocation->getBuffer()->getBufferInfo(),
+    });
+  }
 
   // Input Allocations
   for (uint32_t i = 0; i < inputAllocations.size(); ++i) {
     writes.push_back({
         .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
         .dstSet = mDescSet[0],
-        .dstBinding = nextBinding++,  // input allocations start from binding #3
+        .dstBinding = i + 1001,  // input allocations start from binding 1001
         .dstArrayElement = 0,
         .descriptorCount = 1,
         .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
@@ -596,8 +628,10 @@ void RSoVScript::runForEach(
     RSoVAllocation *outputAllocation) {
   VkResult res;
 
-  InitDescriptorPool(inLen);
-  InitDescriptorAndPipelineLayouts(inLen);
+  const uint32_t outLen = outputAllocation ? 1 : 0;
+
+  InitDescriptorPool(inLen, outLen);
+  InitDescriptorAndPipelineLayouts(inLen, outLen);
   InitDescriptorSet(inputAllocations, outputAllocation);
 
   uint32_t work_size[3];
@@ -605,7 +639,10 @@ void RSoVScript::runForEach(
   uint32_t workgroup_count[3];
 
   getWorkSize(inputAllocations, outputAllocation, work_size);
+  ALOGV("work size: (%u, %u, %u)", work_size[0], work_size[1], work_size[2]);
   getWorkgroupSize(mPhysicalDevice, work_size, workgroup_size, workgroup_count);
+  ALOGV("work group size: (%u, %u, %u)", workgroup_size[0], workgroup_size[1], workgroup_size[2]);
+  ALOGV("work group count: (%u, %u, %u)", workgroup_count[0], workgroup_count[1], workgroup_count[2]);
 
   // InitPipelineCache();
   InitPipeline(slot, workgroup_size);

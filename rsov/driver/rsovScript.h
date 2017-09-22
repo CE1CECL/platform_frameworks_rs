@@ -101,8 +101,8 @@ class RSoVScript : RsdCpuReference::CpuScript {
   RsdCpuReference::CpuScript *getCpuScript() const { return mCpuScript; }
 
  private:
-  void InitDescriptorAndPipelineLayouts(uint32_t inLen);
-  void InitDescriptorPool(uint32_t inLen);
+  void InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLen);
+  void InitDescriptorPool(uint32_t inLen, uint32_t outLen);
   void InitDescriptorSet(
       const std::vector<const RSoVAllocation *> &inputAllocations,
       RSoVAllocation *outputAllocation);
