@@ -295,7 +295,6 @@ public:
 private:
   const char *mName;
   FunctionInst *mFunction;
-  ExecutionModel mExecutionModel;
   std::vector<VariableInst *> mInterface;
   Extent3D mLocalSize;
 

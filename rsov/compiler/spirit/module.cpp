@@ -442,8 +442,7 @@ EntryPointDefinition::EntryPointDefinition(Builder *builder,
                                            ExecutionModel execModel,
                                            FunctionDefinition *func,
                                            const char *name)
-    : Entity(builder), mFunction(func->getInstruction()),
-      mExecutionModel(execModel) {
+    : Entity(builder), mFunction(func->getInstruction()) {
   mName = strndup(name, strlen(name));
   mEntryPointInst = mBuilder->MakeEntryPoint(execModel, mFunction, mName);
 }
