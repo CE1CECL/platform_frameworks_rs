@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1f869fdc_c317c4c5",
+        "filename": "rsov/compiler/spirit/module.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 449,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-10-21T00:29:07Z",
+      "side": 1,
+      "message": "Why not remove the field?",
+      "range": {
+        "startLine": 449,
+        "startChar": 23,
+        "endLine": 449,
+        "endChar": 24
+      },
+      "revId": "a643a9c340e8890d4f4be17eb628175b07e7fc97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
