@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a6431c59_cc97f99b",
+        "filename": "rsov/compiler/spirit/module_test.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-10-25T20:22:33Z",
+      "side": 1,
+      "message": "Instead of comment, just delete.",
+      "revId": "60ba10085f19bbd49f901c55926ea80c1b2e8ef7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
