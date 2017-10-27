@@ -70,10 +70,13 @@ def build(out_dir):
 
 
 def build_product(out_dir, product):
+    make_cwd_path = android_path()
+
     env = dict(ORIG_ENV)
     env['FORCE_BUILD_LLVM_COMPONENTS'] = 'true'
     env['FORCE_BUILD_RS_COMPAT'] = 'true'
-    env['OUT_DIR'] = out_dir
+    # OUT_DIR is expected to be a relative path
+    env['OUT_DIR'] = os.path.relpath(out_dir, make_cwd_path)
     env['SKIP_LLVM_TESTS'] = 'true'
     env['SOONG_ALLOW_MISSING_DEPENDENCIES'] = 'true'
     env['TARGET_BUILD_VARIANT'] = 'userdebug'
@@ -84,11 +87,11 @@ def build_product(out_dir, product):
         # PHONY target specified in frameworks/rs/Android.mk.
         'rs-prebuilts-full',
         # We have to explicitly specify the jar for JACK to build.
-        android_path('out/target/common/obj/JAVA_LIBRARIES/' +
-            'android-support-v8-renderscript_intermediates/classes.jar')
+        'out/target/common/obj/JAVA_LIBRARIES/' +
+            'android-support-v8-renderscript_intermediates/classes.jar'
     ]
     subprocess.check_call(
-        ['make', jobs_arg] + targets, cwd=android_path(), env=env)
+        ['make', jobs_arg] + targets, cwd=make_cwd_path, env=env)
 
 
 def package_toolchain(build_dir, build_name, host, dist_dir):
