@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d73bcc1b_98fcb8d2",
+        "filename": "script_api/GenerateDocumentation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-03T23:51:42Z",
+      "side": 1,
+      "message": "Do we still need the forVerification?  This was in there so that we can look at .html files while verifying the documentation, so that we would not need the entire doc framework.  If we\u0027re generating html files that are viewable in Chrome, we don\u0027t need this.",
+      "range": {
+        "startLine": 53,
+        "startChar": 6,
+        "endLine": 53,
+        "endChar": 10
+      },
+      "revId": "90f92a40515cd9e7ae3e6487cf589701f7614073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "872da46d_a5ae713b",
+        "filename": "script_api/GenerateDocumentation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-03T23:51:42Z",
+      "side": 1,
+      "message": "You should include the AUTO_GENERATED_WARNING.",
+      "range": {
+        "startLine": 57,
+        "startChar": 27,
+        "endLine": 57,
+        "endChar": 39
+      },
+      "revId": "90f92a40515cd9e7ae3e6487cf589701f7614073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4706e8e4_e09ca4c2",
+        "filename": "script_api/GenerateDocumentation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-03T23:51:42Z",
+      "side": 1,
+      "message": "There\u0027s no difference between the two.  I would remove forVerification.",
+      "range": {
+        "startLine": 86,
+        "startChar": 16,
+        "endLine": 86,
+        "endChar": 17
+      },
+      "revId": "90f92a40515cd9e7ae3e6487cf589701f7614073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b3ad2b3e_c6f65714",
+        "filename": "script_api/GenerateDocumentation.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 647,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-03T23:51:42Z",
+      "side": 1,
+      "message": "Fits on one line.  Are you using clang-format?",
+      "range": {
+        "startLine": 647,
+        "startChar": 44,
+        "endLine": 647,
+        "endChar": 48
+      },
+      "revId": "90f92a40515cd9e7ae3e6487cf589701f7614073",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
