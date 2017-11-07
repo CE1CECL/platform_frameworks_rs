@@ -51,6 +51,7 @@ public:
   virtual ~Instruction() {}
 
   void accept(IVisitor *v) override;
+  void dump() const override;
 
   void setWordCount() const {
     if (mCodeAndCount.mWordCount == 0) {

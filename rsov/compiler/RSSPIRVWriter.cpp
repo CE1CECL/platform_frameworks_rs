@@ -73,8 +73,8 @@ void addPassesForRS2SPIRV(llvm::legacy::PassManager &PassMgr) {
   PassMgr.add(createSPIRVLowerBool());
 }
 
-bool WriteSPIRV(Context &Ctxt, Module *M,
-                llvm::raw_ostream &OS, std::string &ErrMsg) {
+bool WriteSPIRV(Context &Ctxt, Module *M, llvm::raw_ostream &OS,
+                std::string &ErrMsg) {
   llvm::legacy::PassManager PassMgr;
   addPassesForRS2SPIRV(PassMgr);
 
@@ -100,20 +100,20 @@ bool WriteSPIRV(Context &Ctxt, Module *M,
 
   android::spirit::PassQueue spiritPasses;
   spiritPasses.append(CreateWrapperPass(*M));
-  spiritPasses.append(CreateBuiltinPass());
   spiritPasses.append(CreateGAPass());
+  spiritPasses.append(CreateBuiltinPass());
 
   int error;
   auto wordsOut = spiritPasses.run(words, &error);
+
+  OS.write(reinterpret_cast<const char *>(wordsOut.data()),
+           wordsOut.size() * 4);
 
   if (error != 0) {
     OS << *BM;
     ErrMsg = "Failed to generate wrappers for kernels";
     return false;
   }
-
-  OS.write(reinterpret_cast<const char *>(wordsOut.data()),
-           wordsOut.size() * 4);
 
   return true;
 }

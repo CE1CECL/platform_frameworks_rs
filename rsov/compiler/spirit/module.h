@@ -212,13 +212,17 @@ public:
                                               ConstantInst *comp3);
 
   SpecConstantInst *addSpecConstant(TypeIntInst *type, int32_t value);
-  SpecConstantCompositeInst *addSpecConstantComposite(
-      TypeVectorInst *type, SpecConstantInst *components[], size_t width);
-  SpecConstantCompositeInst *addSpecConstantComposite(
-      TypeVectorInst *type, SpecConstantInst *comp0, SpecConstantInst *comp1,
-      SpecConstantInst *comp2);
+  SpecConstantCompositeInst *
+  addSpecConstantComposite(TypeVectorInst *type, SpecConstantInst *components[],
+                           size_t width);
+  SpecConstantCompositeInst *addSpecConstantComposite(TypeVectorInst *type,
+                                                      SpecConstantInst *comp0,
+                                                      SpecConstantInst *comp1,
+                                                      SpecConstantInst *comp2);
 
   Module *addFunctionDefinition(FunctionDefinition *func);
+
+  template <typename T> void addAnnotations(T begin, T end);
 
   void consolidateAnnotations();
 
@@ -383,6 +387,10 @@ private:
   ContainerDeleter<std::vector<Instruction *>> mAnnotationsDeleter;
 };
 
+template <typename T> void Module::addAnnotations(T begin, T end) {
+  mAnnotations->addAnnotations(begin, end);
+}
+
 // Types, constants, and globals
 class GlobalSection : public Entity {
 public:
@@ -415,8 +423,9 @@ public:
                                               size_t width);
 
   SpecConstantInst *addSpecConstant(TypeIntInst *type, int32_t value);
-  SpecConstantCompositeInst *addSpecConstantComposite(
-      TypeVectorInst *type, SpecConstantInst *components[], size_t width);
+  SpecConstantCompositeInst *
+  addSpecConstantComposite(TypeVectorInst *type, SpecConstantInst *components[],
+                           size_t width);
 
   // Methods to look up types. Create them if not found.
   TypeVoidInst *getVoidType();
@@ -443,6 +452,8 @@ public:
 
   VariableInst *getInvocationId();
   VariableInst *getNumWorkgroups();
+
+  void addDefinition(Instruction *inst) { mGlobalDefs.push_back(inst); }
 
 private:
   // TODO: Add structure to this.

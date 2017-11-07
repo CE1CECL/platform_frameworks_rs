@@ -53,26 +53,29 @@ bool isRSAllocation(const GlobalVariable &GV) {
 bool getRSAllocationInfo(Module &M, SmallVectorImpl<RSAllocationInfo> &Allocs) {
   DEBUG(dbgs() << "getRSAllocationInfo\n");
   for (auto &GV : M.globals()) {
+    DEBUG(dbgs() << "checking " << GV.getName().str() << "\n");
     if (GV.isDeclaration() || !isRSAllocation(GV))
       continue;
 
-    Allocs.push_back({'%' + GV.getName().str(), None, &GV, -1});
+    DEBUG(dbgs() << GV.getName().str() << " is a global allocation.\n");
+
+    Allocs.push_back({.VarName = '%' + GV.getName().str(),
+                      .RSElementTypeName = None,
+                      .ElementType = nullptr,
+                      .GlobalVar = &GV,
+                      .RSoVGlobalVar = nullptr});
   }
 
   return true;
 }
 
 // Collect Allocation access calls into the Calls
-// Also update Allocs with assigned ID.
-// After calling this function, Allocs would contain the mapping from
-// GV name to the corresponding ID.
 bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
                         SmallVectorImpl<RSAllocationCallInfo> &Calls) {
   DEBUG(dbgs() << "getRSGEATCalls\n");
   DEBUG(dbgs() << "\n\n~~~~~~~~~~~~~~~~~~~~~\n\n");
 
   std::unordered_map<const Value *, const GlobalVariable *> Mapping;
-  int id_assigned = 0;
 
   for (auto &A : Allocs) {
     auto *GV = A.GlobalVar;
@@ -133,7 +136,7 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
 
           const StringRef GEAPrefix = "rsGetElementAt_";
           const StringRef SEAPrefix = "rsSetElementAt_";
-          const StringRef DIMXPrefix = "rsAllocationGetDimX";
+          const StringRef DIMXPrefix = "rsAllocationGetDim";
           assert(GEAPrefix.size() == SEAPrefix.size());
 
           const bool IsGEA = DemangledNameRef.startswith(GEAPrefix);
@@ -141,9 +144,6 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
           const bool IsDIMX = DemangledNameRef.startswith(DIMXPrefix);
 
           assert(IsGEA || IsSEA || IsDIMX);
-          if (!A.hasID()) {
-            A.assignID(id_assigned++);
-          }
 
           if (IsGEA || IsSEA) {
             DEBUG(dbgs() << "Found rsAlloc function!\n");
@@ -151,10 +151,25 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
             const auto Kind =
                 IsGEA ? RSAllocAccessKind::GEA : RSAllocAccessKind::SEA;
 
-            const auto RSElementTy =
-                DemangledNameRef.drop_front(GEAPrefix.size());
+            const size_t LParen = DemangledNameRef.find_first_of('(');
 
-            Calls.push_back({A, FCall, Kind, RSElementTy.str()});
+            const auto RSElementTyName = DemangledNameRef.substr(
+                GEAPrefix.size(), LParen - GEAPrefix.size());
+
+            llvm::Type *ElemTy;
+            if (IsGEA) {
+              ElemTy = F->getReturnType();
+            } else {
+              auto it = F->arg_begin();
+              it++;
+              ElemTy = it->getType();
+            }
+
+            Calls.push_back({.RSAlloc = A,
+                             .FCall = FCall,
+                             .Kind = Kind,
+                             .RSElementTyName = RSElementTyName.str(),
+                             .ElementType = ElemTy});
             continue;
           } else if (DemangledNameRef.startswith(GEAPrefix.drop_back()) ||
                      DemangledNameRef.startswith(SEAPrefix.drop_back())) {
@@ -164,7 +179,7 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
           } else if (IsDIMX) {
             DEBUG(dbgs() << "Found rsAllocationGetDimX function!\n");
             const auto Kind = RSAllocAccessKind::DIMX;
-            Calls.push_back({A, FCall, Kind, ""});
+            Calls.push_back({A, FCall, Kind, "", nullptr});
           }
         }
       }
@@ -182,47 +197,19 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
   for (auto &Access : Calls) {
     auto AccessElemTyIt = GVAccessTypes.find(Access.RSAlloc.GlobalVar);
     if (AccessElemTyIt != GVAccessTypes.end() &&
-        AccessElemTyIt->second != Access.RSElementTy) {
+        AccessElemTyIt->second != Access.RSElementTyName) {
       errs() << "Could not infere element type for: ";
       Access.RSAlloc.GlobalVar->print(errs());
       errs() << '\n';
       return false;
     } else if (AccessElemTyIt == GVAccessTypes.end()) {
-      GVAccessTypes.emplace(Access.RSAlloc.GlobalVar, Access.RSElementTy);
-      Access.RSAlloc.RSElementType = Access.RSElementTy;
+      GVAccessTypes.emplace(Access.RSAlloc.GlobalVar, Access.RSElementTyName);
+      Access.RSAlloc.RSElementTypeName = Access.RSElementTyName;
+      Access.RSAlloc.ElementType = Access.ElementType;
     }
   }
 
   DEBUG(dbgs() << "\n\n~~~~~~~~~~~~~~~~~~~~~\n\n");
-  return true;
-}
-
-bool solidifyRSAllocAccess(Module &M, RSAllocationCallInfo CallInfo) {
-  DEBUG(dbgs() << "solidifyRSAllocAccess " << CallInfo.RSAlloc.VarName << '\n');
-  auto *FCall = CallInfo.FCall;
-  auto *Fun = FCall->getCalledFunction();
-  assert(Fun);
-
-  StringRef FName;
-  if (CallInfo.Kind == RSAllocAccessKind::DIMX)
-    FName = "rsAllocationGetDimX";
-  else
-    FName = Fun->getName();
-
-  std::ostringstream OSS;
-  OSS << "__rsov_" << FName.str();
-  // Make up uint32_t F(uint32_t)
-  Type *UInt32Ty = IntegerType::get(M.getContext(), 32);
-  auto *NewFT = FunctionType::get(UInt32Ty, ArrayRef<Type *>(UInt32Ty), false);
-
-  auto *NewF = Function::Create(NewFT, // Fun->getFunctionType(),
-                                Function::ExternalLinkage, OSS.str(), &M);
-  FCall->setCalledFunction(NewF);
-  FCall->setArgOperand(0, ConstantInt::get(UInt32Ty, 0, false));
-  NewF->setAttributes(Fun->getAttributes());
-
-  DEBUG(M.dump());
-
   return true;
 }
 

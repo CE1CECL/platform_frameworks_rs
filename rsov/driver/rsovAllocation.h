@@ -23,6 +23,25 @@
 #include "rs_hal.h"
 #include "system/window.h"
 
+extern "C" {
+
+typedef struct rsov_type_s {
+  uint32_t num_dim;
+  uint32_t dim0;
+  uint32_t dim1;
+  uint32_t dim2;
+  uint32_t dim3;
+  uint32_t element_size;
+  uint32_t reserved0;  // To maintain 16-byte alignment (kMinimumRSAlignment)
+  uint32_t reserved1;  // To maintain 16-byte alignment (kMinimumRSAlignment)
+} rsov_type_t;
+
+typedef struct rsov_allocation_s {
+  rsov_type_t type;
+  char data[];
+} rsov_allocation_t;
+}
+
 namespace android {
 namespace renderscript {
 
@@ -54,6 +73,8 @@ class RSoVBuffer {
   VkDescriptorBufferInfo mBufferInfo;
 };
 
+#define INCLUDING_TYPE 1
+
 class RSoVAllocation {
  public:
   RSoVAllocation(RSoVContext *context, const Type *type, size_t bufferSize);
@@ -64,7 +85,15 @@ class RSoVAllocation {
   uint32_t getHeight() const { return mHeight; }
   uint32_t getDepth() const { return mDepth; }
   RSoVBuffer *getBuffer() const { return mBuffer; }
-  char *getHostPtr() const { return mBuffer->getHostPtr(); }
+
+  rsov_type_t *getRSoVType() const {
+    return &reinterpret_cast<rsov_allocation_t *>(mBuffer->getHostPtr())->type;
+  }
+  // TODO: rename this to getDataPtr()
+  char *getHostPtr() const {
+    return &reinterpret_cast<rsov_allocation_t *>(mBuffer->getHostPtr())
+                ->data[0];
+  }
 
  private:
   RSoVBuffer *mBuffer;

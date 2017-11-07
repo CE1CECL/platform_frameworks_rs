@@ -25,6 +25,12 @@ define <3 x float> @_Z5clampDv3_fff(<4 x i32> %value, float %low, float %high) {
   ret <3 x float> %3
 }
 
+%struct.rs_allocation.0 = type { i64*, i64*, i64*, i64* }
+
+%struct.__rsov_allocation = type { i32 }
+
+declare i32 @_Z21rsovAllocationGetDimX17__rsov_allocation(%struct.__rsov_allocation*)
+
 define <3 x i32> @_Z12convert_int3Dv3_f(<4 x i32> %value) {
   %1 = bitcast <4 x i32> %value to <4 x float>
   %2 = shufflevector <4 x float> %1, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>

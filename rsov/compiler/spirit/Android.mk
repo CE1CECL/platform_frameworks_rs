@@ -36,7 +36,7 @@ SPIRV_HEADERS_PATH := $(SPIRV_TOOLS_PATH)/external/spirv-headers
 SPIRV_CORE_GRAMMAR := $(SPIRV_HEADERS_PATH)/include/spirv/1.1/spirv.core.grammar.json
 GENERATOR := $(LOCAL_PATH)/generate.py
 
-LOCAL_CFLAGS := -Wall -Werror
+LOCAL_CFLAGS := -Wall -Werror -g -O0
 
 # Don't build for unbundled branches
 ifeq (,$(TARGET_BUILD_APPS))

@@ -121,6 +121,7 @@ public class UnitTest extends Thread {
     public void passTest() {
         if (result != TEST_FAILED) {
             result = TEST_PASSED;
+	    Log.i(name, "passed");
         }
         updateUI();
     }

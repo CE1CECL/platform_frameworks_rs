@@ -91,11 +91,21 @@ public class UT_invert extends UnitTest {
         final int Y = 64;
         final int Z = 32;
 
-        if (Test(X, 0, 0) && Test(X, Y, 0)) {
-            passTest();
+        if (!Test(X, 0, 0)) {
+            failTest();
             return;
         }
 
-        failTest();
+        if (!Test(X, Y, 0)) {
+            failTest();
+            return;
+        }
+
+        if (!Test(X, Y, Z)) {
+            failTest();
+            return;
+        }
+
+        passTest();
     }
 }

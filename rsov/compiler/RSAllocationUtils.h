@@ -33,15 +33,10 @@ namespace rs2spirv {
 
 struct RSAllocationInfo {
   std::string VarName;
-  llvm::Optional<std::string> RSElementType;
+  llvm::Optional<std::string> RSElementTypeName;
+  llvm::Type *ElementType;
   llvm::GlobalVariable *GlobalVar;
-  // Assigned unique identifier for this allocation;
-  // not the slot #.
-  // Represents the index of this allocation's metadata
-  // in the global allocation metadata Vulkan buffer
-  int ID;
-  bool hasID(void) const { return ID >= 0; }
-  void assignID(int no) { ID = no; }
+  llvm::GlobalVariable *RSoVGlobalVar;
 };
 
 enum class RSAllocAccessKind { GEA, SEA, DIMX };
@@ -50,7 +45,8 @@ struct RSAllocationCallInfo {
   RSAllocationInfo &RSAlloc;
   llvm::CallInst *FCall;
   RSAllocAccessKind Kind;
-  std::string RSElementTy;
+  std::string RSElementTyName;
+  llvm::Type *ElementType;
 };
 
 bool isRSAllocation(const llvm::GlobalVariable &GV);
@@ -58,7 +54,6 @@ bool getRSAllocationInfo(llvm::Module &M,
                          llvm::SmallVectorImpl<RSAllocationInfo> &Allocs);
 bool getRSAllocAccesses(llvm::SmallVectorImpl<RSAllocationInfo> &Allocs,
                         llvm::SmallVectorImpl<RSAllocationCallInfo> &Calls);
-bool solidifyRSAllocAccess(llvm::Module &M, RSAllocationCallInfo CallInfo);
 
 } // namespace rs2spirv
 

@@ -31,6 +31,7 @@ class Module;
 // applied to a Module, and produce a result Module with other passes.
 class Pass {
 public:
+  Pass() : pass_id(next_id++) {}
   virtual ~Pass() {}
 
   // Runs the pass  on the input module and returns the result module.
@@ -43,6 +44,12 @@ public:
   // If argument error is not null, set the error code. On a successful run,
   // error code is set to zero.
   virtual std::vector<uint32_t> runAndSerialize(Module *module, int *error);
+
+  int getPassId() const { return pass_id; }
+
+private:
+  static int next_id;
+  int pass_id;
 };
 
 } // namespace spirit

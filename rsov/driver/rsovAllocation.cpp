@@ -262,11 +262,10 @@ void RSoVBuffer::InitBuffer(size_t bufferSize) {
   };
 
   bool pass;
-  pass =
-      mRSoV->MemoryTypeFromProperties(mem_reqs.memoryTypeBits,
-                                      VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT |
-                                          VK_MEMORY_PROPERTY_HOST_COHERENT_BIT,
-                                      &allocateInfo.memoryTypeIndex);
+  pass = mRSoV->MemoryTypeFromProperties(
+      mem_reqs.memoryTypeBits, VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT |
+                                   VK_MEMORY_PROPERTY_HOST_COHERENT_BIT,
+      &allocateInfo.memoryTypeIndex);
   rsAssert(pass);
 
   // TODO: Make this aligned
@@ -303,10 +302,30 @@ bool rsovAllocationInit(const Context *rsc, Allocation *alloc, bool forceZero) {
 
   // Calculate the object size.
   size_t allocSize = AllocationBuildPointerTable(rsc, alloc, type, nullptr);
+
+  allocSize += sizeof(rsov_type_t);
+
   RSoVAllocation *rsovAlloc = new RSoVAllocation(rsov, type, allocSize);
   alloc->mHal.drv = rsovAlloc;
   AllocationBuildPointerTable(rsc, alloc, type,
                               (uint8_t *)rsovAlloc->getHostPtr());
+
+  rsov_type_t *t = rsovAlloc->getRSoVType();
+  t->dim0 = type->getDimX();
+  t->dim1 = type->getDimY();
+  t->dim2 = type->getDimZ();
+
+  if (t->dim1 == 0) {
+    t->num_dim = 1;
+  } else {
+    if (t->dim2 == 0) {
+      t->num_dim = 2;
+    } else {
+      t->num_dim = 3;
+    }
+  }
+  t->element_size = type->getElementSizeBytes();
+
   return true;
 }
 

@@ -28,8 +28,11 @@
 #include "module.h"
 #include "pass.h"
 
+#include <iostream>
 #include <sstream>
 #include <vector>
+
+#define NELEM(x) (sizeof(x) / sizeof((x)[0]))
 
 using bcinfo::MetadataExtractor;
 
@@ -38,12 +41,32 @@ namespace spirit {
 
 VariableInst *AddBuffer(Instruction *elementType, uint32_t binding, Builder &b,
                         Module *m) {
+  TypeIntInst *UIntTy = m->getUnsignedIntType(32);
   auto ArrTy = m->getRuntimeArrayType(elementType);
   const size_t stride = m->getSize(elementType);
   ArrTy->decorate(Decoration::ArrayStride)->addExtraOperand(stride);
-  auto StructTy = m->getStructType(ArrTy);
+  Instruction *fieldType[] = {
+      UIntTy, // Number of dimensions
+      UIntTy, // Dim 0
+      UIntTy, // Dim 1
+      UIntTy, // Dim 2
+      UIntTy, // Dim 3
+      UIntTy, // Element size in bytes
+      UIntTy, // Reserved
+      UIntTy, // Reserved
+      ArrTy   // Data
+  };
+  TypeStructInst *StructTy = m->getStructType(fieldType, NELEM(fieldType));
   StructTy->decorate(Decoration::BufferBlock);
   StructTy->memberDecorate(0, Decoration::Offset)->addExtraOperand(0);
+  StructTy->memberDecorate(1, Decoration::Offset)->addExtraOperand(4);
+  StructTy->memberDecorate(2, Decoration::Offset)->addExtraOperand(8);
+  StructTy->memberDecorate(3, Decoration::Offset)->addExtraOperand(12);
+  StructTy->memberDecorate(4, Decoration::Offset)->addExtraOperand(16);
+  StructTy->memberDecorate(5, Decoration::Offset)->addExtraOperand(20);
+  StructTy->memberDecorate(6, Decoration::Offset)->addExtraOperand(24);
+  StructTy->memberDecorate(7, Decoration::Offset)->addExtraOperand(28);
+  StructTy->memberDecorate(8, Decoration::Offset)->addExtraOperand(32);
 
   auto StructPtrTy = m->getPointerType(StorageClass::Uniform, StructTy);
 
@@ -128,8 +151,8 @@ bool AddWrapper(const char *name, const uint32_t signature,
     auto ConstX = m->addSpecConstant(UIntTy, 2);
     auto ConstY = m->addSpecConstant(UIntTy, 2);
     auto ConstZ = m->addSpecConstant(UIntTy, 2);
-    auto GroupSize = m->addSpecConstantComposite(V3UIntTy,
-                                                 ConstX, ConstY, ConstZ);
+    auto GroupSize =
+        m->addSpecConstantComposite(V3UIntTy, ConstX, ConstY, ConstZ);
 
     // Make 101, 102, 103 the specialized constant Id's for workgroups sizes
     // along axis x, y, and z.
@@ -137,8 +160,8 @@ bool AddWrapper(const char *name, const uint32_t signature,
     ConstX->decorate(Decoration::SpecId)->addExtraOperand(101);
     ConstY->decorate(Decoration::SpecId)->addExtraOperand(102);
     ConstZ->decorate(Decoration::SpecId)->addExtraOperand(103);
-    GroupSize->decorate(Decoration::BuiltIn)->
-        addExtraOperand(static_cast<uint32_t>(BuiltIn::WorkgroupSize));
+    GroupSize->decorate(Decoration::BuiltIn)
+        ->addExtraOperand(static_cast<uint32_t>(BuiltIn::WorkgroupSize));
 
     auto GroupSizeX = b.MakeCompositeExtract(UIntTy, GroupSize, {0});
     Blk->addInstruction(GroupSizeX);
@@ -175,19 +198,26 @@ bool AddWrapper(const char *name, const uint32_t signature,
     Blk->addInstruction(Index);
   }
 
-  std::vector<IdRef> inputs;
+  ConstantInst *ConstEight = m->getConstant(UIntTy, 8);
 
-  ConstantInst *ConstZero = m->getConstant(UIntTy, 0);
+  auto resultType = kernel->getReturnType();
+  uint32_t binding = 1000;
+  VariableInst *OutputBuffer;
+  if (MetadataExtractor::hasForEachSignatureOut(signature)) {
+    OutputBuffer = AddBuffer(resultType, binding++, b, m);
+  }
+
+  std::vector<IdRef> inputs;
 
   for (uint32_t i = 0; i < numInput; i++) {
     FunctionParameterInst *param = kernel->getParameter(i);
     Instruction *elementType = param->mResultType.mInstruction;
-    VariableInst *inputBuffer = AddBuffer(elementType, i + 3, b, m);
+    VariableInst *inputBuffer = AddBuffer(elementType, binding++, b, m);
 
     TypePointerInst *PtrTy =
         m->getPointerType(StorageClass::Function, elementType);
     AccessChainInst *Ptr =
-        b.MakeAccessChain(PtrTy, inputBuffer, {ConstZero, Index});
+        b.MakeAccessChain(PtrTy, inputBuffer, {ConstEight, Index});
     Blk->addInstruction(Ptr);
 
     Instruction *input = b.MakeLoad(elementType, Ptr);
@@ -208,16 +238,14 @@ bool AddWrapper(const char *name, const uint32_t signature,
     }
   }
 
-  auto resultType = kernel->getReturnType();
   auto kernelCall =
       b.MakeFunctionCall(resultType, kernel->getInstruction(), inputs);
   Blk->addInstruction(kernelCall);
 
   if (MetadataExtractor::hasForEachSignatureOut(signature)) {
-    VariableInst *OutputBuffer = AddBuffer(resultType, 2, b, m);
     auto resultPtrType = m->getPointerType(StorageClass::Function, resultType);
     AccessChainInst *OutPtr =
-        b.MakeAccessChain(resultPtrType, OutputBuffer, {ConstZero, Index});
+        b.MakeAccessChain(resultPtrType, OutputBuffer, {ConstEight, Index});
     Blk->addInstruction(OutPtr);
     Blk->addInstruction(b.MakeStore(OutPtr, kernelCall));
   }
@@ -241,6 +269,8 @@ bool AddWrapper(const char *name, const uint32_t signature,
 }
 
 bool DecorateGlobalBuffer(llvm::Module &LM, Builder &b, Module *m) {
+  rs2spirv::Context &Ctxt = rs2spirv::Context::getInstance();
+  static const llvm::StringRef suffix(".$rsov");
   Instruction *inst = m->lookupByName("__GPUBlock");
   if (inst == nullptr) {
     return true;
@@ -271,7 +301,6 @@ bool DecorateGlobalBuffer(llvm::Module &LM, Builder &b, Module *m) {
 
   const llvm::GlobalVariable &G = *Found;
 
-  rs2spirv::Context &Ctxt = rs2spirv::Context::getInstance();
   bool IsCorrectTy = false;
   if (const auto *LPtrTy = llvm::dyn_cast<llvm::PointerType>(G.getType())) {
     if (auto *LStructTy =
@@ -300,7 +329,7 @@ bool DecorateGlobalBuffer(llvm::Module &LM, Builder &b, Module *m) {
       std::stringstream ssOffsets;
       // TODO: define this string in a central place
       ssOffsets << ".rsov.ExportedVars:";
-      for(uint32_t slot = 0; slot < Ctxt.getNumExportVar(); slot++) {
+      for (uint32_t slot = 0; slot < Ctxt.getNumExportVar(); slot++) {
         const uint32_t index = Ctxt.getExportVarIndex(slot);
         const uint32_t offset = offsets[index];
         ssOffsets << offset << ';';
@@ -315,24 +344,6 @@ bool DecorateGlobalBuffer(llvm::Module &LM, Builder &b, Module *m) {
 
   if (!IsCorrectTy) {
     return false;
-  }
-
-  llvm::SmallVector<rs2spirv::RSAllocationInfo, 2> RSAllocs;
-  if (!getRSAllocationInfo(LM, RSAllocs)) {
-    // llvm::errs() << "Extracting rs_allocation info failed\n";
-    return true;
-  }
-
-  // TODO: clean up the binding number assignment
-  size_t BindingNum = 3;
-  for (const auto &A : RSAllocs) {
-    Instruction *inst = m->lookupByName(A.VarName.c_str());
-    if (inst == nullptr) {
-      return false;
-    }
-    VariableInst *bufferVar = static_cast<VariableInst *>(inst);
-    bufferVar->decorate(Decoration::DescriptorSet)->addExtraOperand(0);
-    bufferVar->decorate(Decoration::Binding)->addExtraOperand(BindingNum++);
   }
 
   return true;
@@ -378,8 +389,7 @@ void FixGlobalStorageClass(Module *m) {
 
 } // anonymous namespace
 
-bool AddWrappers(llvm::Module &LM,
-                 android::spirit::Module *m) {
+bool AddWrappers(llvm::Module &LM, android::spirit::Module *m) {
   rs2spirv::Context &Ctxt = rs2spirv::Context::getInstance();
   const bcinfo::MetadataExtractor &metadata = Ctxt.getMetadata();
   android::spirit::Builder b;
@@ -411,10 +421,14 @@ bool AddWrappers(llvm::Module &LM,
 
 class WrapperPass : public Pass {
 public:
-  WrapperPass(const llvm::Module &LM) : mLLVMModule(const_cast<llvm::Module&>(LM)) {}
+  WrapperPass(const llvm::Module &LM)
+      : mLLVMModule(const_cast<llvm::Module &>(LM)) {}
 
   Module *run(Module *m, int *error) override {
     bool success = AddWrappers(mLLVMModule, m);
+    if (!success) {
+      std::cerr << "Wrapper pass failed\n";
+    }
     if (error) {
       *error = success ? 0 : -1;
     }
@@ -430,7 +444,7 @@ private:
 
 namespace rs2spirv {
 
-android::spirit::Pass* CreateWrapperPass(const llvm::Module &LLVMModule) {
+android::spirit::Pass *CreateWrapperPass(const llvm::Module &LLVMModule) {
   return new android::spirit::WrapperPass(LLVMModule);
 }
 

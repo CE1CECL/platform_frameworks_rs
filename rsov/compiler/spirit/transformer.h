@@ -33,7 +33,8 @@ namespace spirit {
 class Transformer : public Pass, public DoNothingVisitor {
 public:
   Transformer()
-      : mStreamFunctions(WordStream::Create()),
+      : mStreamGlobals(WordStream::Create()),
+        mStreamFunctions(WordStream::Create()),
         mStreamFinal(WordStream::Create()) {}
 
   virtual ~Transformer() {}
@@ -46,40 +47,43 @@ public:
   // Returns the module being transformed
   Module *getModule() const { return mModule; }
 
+  // Returns the current global definitions that include types, constants, and
+  // global variables.
+  GlobalSection *getGlobalSection() { return mGlobals; }
+
   // Inserts a new instruction before the current instruction.
   // Call this from a transform() method in a derived class.
   void insert(Instruction *);
 
+  void visit(GlobalSection *globals) override;
+
   void visit(FunctionDefinition *fdef) override {
-    mShouldRecord = (mVisit == 0);
+    WordStream *oldStream = mStream;
+    mStream = mStreamFunctions.get();
     DoNothingVisitor::visit(fdef);
+    mStream = oldStream;
   }
 
-  // Transforms the current instruction into a new instruction as specified by
-  // the return value. If returns nullptr, deletes the current instruction.
-  // Override this in a derived class for desired behavior.
+// Transforms the current instruction into a new instruction as specified by
+// the return value. If returns nullptr, deletes the current instruction.
+// Override this in a derived class for desired behavior.
 #define HANDLE_INSTRUCTION(OPCODE, INST_CLASS)                                 \
   virtual Instruction *transform(INST_CLASS *inst) {                           \
     return static_cast<Instruction *>(inst);                                   \
   }                                                                            \
-  virtual void visit(INST_CLASS *inst) {                                       \
-    if (!mShouldRecord) {                                                      \
-      return;                                                                  \
-    }                                                                          \
-    if (Instruction *transformed = transform(inst)) {                          \
-      transformed->Serialize(*mStream);                                        \
-    }                                                                          \
-  }
+  void visit(INST_CLASS *inst) override;
 #include "instruction_dispatches_generated.h"
 #undef HANDLE_INSTRUCTION
 
 private:
   Module *mModule;
-  int mVisit;
-  bool mShouldRecord;
+  std::unique_ptr<WordStream> mStreamGlobals;
   std::unique_ptr<WordStream> mStreamFunctions;
   std::unique_ptr<WordStream> mStreamFinal;
   WordStream *mStream;
+
+  std::unique_ptr<GlobalSection> mNewGlobals;
+  GlobalSection *mGlobals;
 };
 
 } // namespace spirit

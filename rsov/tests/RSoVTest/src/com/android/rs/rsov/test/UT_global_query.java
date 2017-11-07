@@ -29,6 +29,7 @@ public class UT_global_query extends UnitTest {
     }
 
     private boolean Test(int width, int height, int depth) {
+	final int expected = width + height * 100 + depth * 10000;
         RenderScript pRS = RenderScript.create(mCtx);
         ScriptC_global_query s = new ScriptC_global_query(pRS);
 
@@ -82,8 +83,8 @@ public class UT_global_query extends UnitTest {
 
         boolean failed = false;
         for (int i = 0; i < width * height * depth; i++) {
-            if (r[i] != width) {
-                Log.e(name, "expects " + width + " for element " + i +
+            if (r[i] != expected) {
+                Log.e(name, "expects " + expected + " for element " + i +
                       ". got " + r[i]);
                 failed = true;
                 break;
@@ -95,12 +96,24 @@ public class UT_global_query extends UnitTest {
 
     public void run() {
         final int X = 96;
+        final int Y = 64;
+        final int Z = 32;
 
-        if (Test(X, 0, 0)) {
-            passTest();
+        if (!Test(X, Y, Z)) {
+            failTest();
             return;
         }
 
-        failTest();
+        if (!Test(X, Y, 0)) {
+            failTest();
+            return;
+        }
+
+        if (!Test(X, 0, 0)) {
+            failTest();
+            return;
+        }
+
+        passTest();
     }
 }

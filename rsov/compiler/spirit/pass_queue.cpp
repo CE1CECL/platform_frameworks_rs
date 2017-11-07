@@ -18,6 +18,8 @@
 
 #include "module.h"
 
+#include <iostream>
+
 namespace android {
 namespace spirit {
 
@@ -36,8 +38,9 @@ Module *PassQueue::run(Module *module, int *error) {
   std::unique_ptr<Module> tempModule;
 
   for (auto pass : mPasses) {
+    std::cerr << "running Pass " << pass->getPassId() << "\n";
     int intermediateError = 0;
-    Module* newModule = pass->run(module, &intermediateError);
+    Module *newModule = pass->run(module, &intermediateError);
     // Some passes modify the input module in place, while others create a new
     // module. Release memory only when it is necessary.
     if (newModule != module) {
@@ -51,6 +54,8 @@ Module *PassQueue::run(Module *module, int *error) {
       return nullptr;
     }
     if (!module || !module->resolveIds()) {
+      std::cerr << "Pass " << pass->getPassId()
+                << " failed to create a valid module\n";
       if (error) {
         *error = -1;
       }
@@ -73,6 +78,7 @@ std::vector<uint32_t> PassQueue::run(const std::vector<uint32_t> &spirvWords,
 
   Module *module = Deserialize<Module>(spirvWords);
   if (!module || !module->resolveIds()) {
+    std::cerr << "failed to deserialize module\n";
     return std::vector<uint32_t>();
   }
 
@@ -89,6 +95,7 @@ std::vector<uint32_t> PassQueue::runAndSerialize(Module *module, int *error) {
   std::unique_ptr<Module> tempModule;
 
   for (int i = 0; i < n - 1; i++) {
+    std::cerr << "running Pass " << mPasses[i]->getPassId() << "\n";
     int intermediateError = 0;
     Module *newModule = mPasses[i]->run(module, &intermediateError);
     // Some passes modify the input module in place, while others create a new
@@ -103,11 +110,21 @@ std::vector<uint32_t> PassQueue::runAndSerialize(Module *module, int *error) {
       }
       return std::vector<uint32_t>();
     }
-    if (!module || !module->resolveIds()) {
+    if (!module) {
+      std::cerr << "Pass " << mPasses[i]->getPassId()
+                << " failed to deserialize the modified module\n";
       if (error) {
         *error = -1;
       }
       return std::vector<uint32_t>();
+    }
+    if (!module->resolveIds()) {
+      std::cerr << "Pass " << mPasses[i]->getPassId()
+                << " failed to resolve Ids in the modified module\n";
+      if (error) {
+        *error = -1;
+      }
+      return Serialize<Module>(module);
     }
   }
   return mPasses[n - 1]->runAndSerialize(module, error);

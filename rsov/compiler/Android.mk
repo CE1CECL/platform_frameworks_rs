@@ -19,7 +19,7 @@ LLVM_ROOT_PATH := external/llvm
 LIBBCC_ROOT_PATH := frameworks/compile/libbcc
 LIBSPIRV_ROOT_PATH := external/spirv-llvm/lib/SPIRV
 
-FORCE_RS2SPIRV_DEBUG_BUILD ?= false
+FORCE_RS2SPIRV_DEBUG_BUILD ?= true
 RS2SPRIV_DEVICE_BUILD ?= true
 
 RS2SPIRV_SOURCES := \

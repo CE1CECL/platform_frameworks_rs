@@ -18,13 +18,19 @@
 
 #include "module.h"
 
+#include <iostream>
+
 namespace android {
 namespace spirit {
+
+int Pass::next_id = 0;
 
 Module *Pass::run(Module *module, int *error) {
   int intermediateError;
   auto words = runAndSerialize(module, &intermediateError);
   if (intermediateError) {
+    std::cerr << pass_id << " failed with error code " << intermediateError
+              << "\n";
     if (error) {
       *error = intermediateError;
     }
@@ -37,6 +43,8 @@ std::vector<uint32_t> Pass::runAndSerialize(Module *module, int *error) {
   int intermediateError;
   auto m1 = run(module, &intermediateError);
   if (intermediateError) {
+    std::cerr << pass_id << " failed with error code " << intermediateError
+              << "\n";
     if (error) {
       *error = intermediateError;
     }
@@ -47,4 +55,3 @@ std::vector<uint32_t> Pass::runAndSerialize(Module *module, int *error) {
 
 } // namespace spirit
 } // namespace android
-

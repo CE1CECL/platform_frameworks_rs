@@ -16,6 +16,7 @@
 
 #include "module.h"
 
+#include <iomanip>
 #include <set>
 
 #include "builder.h"
@@ -91,6 +92,7 @@ bool Module::resolveIds() {
 
 bool Module::DeserializeInternal(InputWordStream &IS) {
   if (IS.empty()) {
+    errs() << "Empty input.\n";
     return false;
   }
 
@@ -101,15 +103,19 @@ bool Module::DeserializeInternal(InputWordStream &IS) {
   }
 
   if (IS.empty()) {
+    errs() << "Missing input after magic number.\n";
     return false;
   }
 
   IS >> &mVersion.mWord;
   if (mVersion.mBytes[0] != 0 || mVersion.mBytes[3] != 0) {
+    errs() << "Unexpected version word:" << std::hex << mVersion.mWord
+           << std::dec << ".\n";
     return false;
   }
 
   if (IS.empty()) {
+    errs() << "Missing input after version words.\n";
     return false;
   }
 
@@ -287,16 +293,16 @@ SpecConstantInst *Module::addSpecConstant(TypeIntInst *type, int32_t value) {
   return getGlobalSection()->addSpecConstant(type, value);
 }
 
-SpecConstantCompositeInst *Module::addSpecConstantComposite(
-    TypeVectorInst *type,
-    SpecConstantInst *components[],
-    size_t width) {
+SpecConstantCompositeInst *
+Module::addSpecConstantComposite(TypeVectorInst *type,
+                                 SpecConstantInst *components[], size_t width) {
   return getGlobalSection()->addSpecConstantComposite(type, components, width);
 }
 
-SpecConstantCompositeInst *Module::addSpecConstantComposite(
-    TypeVectorInst *type, SpecConstantInst *comp0, SpecConstantInst *comp1,
-    SpecConstantInst *comp2) {
+SpecConstantCompositeInst *
+Module::addSpecConstantComposite(TypeVectorInst *type, SpecConstantInst *comp0,
+                                 SpecConstantInst *comp1,
+                                 SpecConstantInst *comp2) {
   // TODO: verify that component types are the same and consistent with the
   // resulting vector type
   SpecConstantInst *comps[] = {comp0, comp1, comp2};
@@ -447,7 +453,7 @@ Module *Module::addVariable(VariableInst *var) {
 
 void Module::consolidateAnnotations() {
   std::vector<Instruction *> annotations(mAnnotations->begin(),
-                                      mAnnotations->end());
+                                         mAnnotations->end());
   std::unique_ptr<IVisitor> v(
       CreateInstructionVisitor([&annotations](Instruction *inst) -> void {
         const auto &ann = inst->getAnnotations();
@@ -673,6 +679,7 @@ bool GlobalSection::DeserializeInternal(InputWordStream &IS) {
         // In a stricter deserializer, such code should be rejected, and we
         // should return false here.
       }
+      globalInst->dump();
       mGlobalDefs.push_back(globalInst);
       continue;
     }
@@ -749,12 +756,9 @@ SpecConstantInst *GlobalSection::addSpecConstant(TypeIntInst *type,
   return c;
 }
 
-SpecConstantCompositeInst *
-GlobalSection::addSpecConstantComposite(TypeVectorInst *type,
-                                        SpecConstantInst *components[],
-                                        size_t width) {
-  SpecConstantCompositeInst *c =
-      mBuilder->MakeSpecConstantComposite(type);
+SpecConstantCompositeInst *GlobalSection::addSpecConstantComposite(
+    TypeVectorInst *type, SpecConstantInst *components[], size_t width) {
+  SpecConstantCompositeInst *c = mBuilder->MakeSpecConstantComposite(type);
   c->mOperand1.insert(c->mOperand1.end(), components, components + width);
   mGlobalDefs.push_back(c);
   return c;
@@ -1006,6 +1010,18 @@ FunctionDefinition::FunctionDefinition(Builder *builder, FunctionInst *func,
 bool FunctionDefinition::DeserializeInternal(InputWordStream &IS) {
   mFunc.reset(Deserialize<FunctionInst>(IS));
   if (!mFunc) {
+    Module::errs() << "Failed to deserialize OpFunction\n";
+    for (int i = 0; i < 4; i++) {
+      uint32_t w;
+      uint16_t h, l;
+      IS >> &w;
+      h = w >> 16;
+      l = w & 0xffff;
+      Module::errs() << std::hex << std::setfill('0') << std::setw(4) << l
+                     << ' ' << std::hex << std::setfill('0') << std::setw(4)
+                     << h << ' ';
+    }
+    Module::errs() << '\n';
     return false;
   }
 
@@ -1014,6 +1030,7 @@ bool FunctionDefinition::DeserializeInternal(InputWordStream &IS) {
 
   mFuncEnd.reset(Deserialize<FunctionEndInst>(IS));
   if (!mFuncEnd) {
+    Module::errs() << "Failed to deserialize OpFunctionEnd\n";
     return false;
   }
 

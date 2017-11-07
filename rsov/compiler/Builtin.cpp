@@ -296,6 +296,98 @@ public:
                  return translateExtInst(26, call, b, m);
                });
 
+    addMapping("rsAllocationGetDimX", {"*"}, {{"rsov_allocation"}}, {1},
+               [](const char *, const FunctionCallInst *call, Transformer *tr,
+                  Builder *b, Module *) {
+                 auto Buffer = static_cast<VariableInst*>(call->mOperand2[0].mInstruction);
+                 auto *inst = generateDimensionComputation(Buffer, 0, tr, b);
+                 inst->setId(call->getId());
+                 return inst;
+               });
+
+    addMapping("rsAllocationGetDimY", {"*"}, {{"rsov_allocation"}}, {1},
+               [](const char *, const FunctionCallInst *call, Transformer *tr,
+                  Builder *b, Module *) {
+                 auto Buffer = static_cast<VariableInst*>(call->mOperand2[0].mInstruction);
+                 auto *inst = generateDimensionComputation(Buffer, 1, tr, b);
+                 inst->setId(call->getId());
+                 return inst;
+               });
+
+    addMapping("rsAllocationGetDimZ", {"*"}, {{"rsov_allocation"}}, {1},
+               [](const char *, const FunctionCallInst *call, Transformer *tr,
+                  Builder *b, Module *) {
+                 auto Buffer = static_cast<VariableInst*>(call->mOperand2[0].mInstruction);
+                 auto *inst = generateDimensionComputation(Buffer, 2, tr, b);
+                 inst->setId(call->getId());
+                 return inst;
+               });
+
+    // TODO: add other dimensions for rsAllocationGetDim* than X, Y, Z.
+
+    addMapping("rsGetElementAt",
+               // Return types
+               {"char+", "short+", "int+", "long+",
+                   "uchar+", "ushort+", "uint+", "ulong+",
+                   "float+", "double+"},
+               // Arguments
+               {{"rsov_allocation", "uint"},
+                   {"rsov_allocation", "uint", "uint"},
+                     {"rsov_allocation", "uint", "uint", "uint"}},
+               {1, 2, 3, 4},
+               [](const char *name, const FunctionCallInst *call, Transformer *tr,
+                  Builder *b, Module *m) {
+                 std::cout << "translating: "<<name << std::endl;
+
+                 auto arg_it = call->mOperand2.begin();
+                 const char *var_name = m->lookupNameByInstruction(arg_it->mInstruction);
+                 const auto &arg_end = call->mOperand2.end();
+                 auto Buffer =
+                   reinterpret_cast<VariableInst *>(arg_it->mInstruction);
+                 arg_it++;
+
+                 auto Index = generateIndexComputation(Buffer, arg_it, arg_end, tr, b);
+                 AccessChainInst *ElemPtr = generateElementPointer(Buffer, Index, tr, b);
+                 auto ElemPtrTy = ElemPtr->mResultType.mInstruction;
+
+                 LoadInst *inst = b->MakeLoad(ElemPtrTy, ElemPtr);
+                 inst->setId(call->getId());
+
+                 return static_cast<Instruction*>(inst);
+               });
+
+    for (auto elem_type : {"char+", "short+", "int+", "long+",
+          "uchar+", "ushort+", "uint+", "ulong+",
+          "float+", "double+"}) {
+      addMapping("rsSetElementAt",
+                 // This is not really the return type, but a suffix to the
+                 // function name, indicating the type of the element.
+                 {elem_type},
+                 {{"rsov_allocation", elem_type, "uint"},
+                     {"rsov_allocation", elem_type, "uint", "uint"},
+                       {"rsov_allocation", elem_type, "uint", "uint", "uint"}},
+                 {1, 2, 3, 4},
+                 [](const char *name, const FunctionCallInst *call, Transformer *tr,
+                    Builder *b, Module *) {
+                   std::cout << "translating: "<<name << std::endl;
+
+                   auto arg_it = call->mOperand2.begin();
+                   const auto &arg_end = call->mOperand2.end();
+                   auto Buffer =
+                     reinterpret_cast<VariableInst *>(arg_it->mInstruction);
+                   arg_it++;  // move to the second argument
+                   arg_it++;  // move to the third argument
+                   auto Index = generateIndexComputation(Buffer, arg_it, arg_end, tr, b);
+                   AccessChainInst *ElemPtr = generateElementPointer(Buffer, Index, tr, b);
+
+                   auto Value = call->mOperand2[1].mInstruction;
+
+                   StoreInst *inst = b->MakeStore(ElemPtr, Value);
+                   inst->setId(call->getId());
+
+                   return inst;
+                 });
+    }
 
     addMapping("__rsov_rsUnpackColor8888", {"*"}, {{"uchar+"}}, {4},
                [](const char *, const FunctionCallInst *call, Transformer *tr,
@@ -394,7 +486,114 @@ public:
   }
 
 private:
-  std::map<std::string, InstTrTy> mFuncNameMap;
+  static Instruction *generateDimensionComputation(
+      VariableInst *Buffer,
+      uint32_t dim,
+      Transformer *tr,
+      Builder *b) {
+    GlobalSection *gs = tr->getGlobalSection();
+    TypeIntInst *UInt32Ty = gs->getIntType(32, false);
+    auto UInt32PtrType = gs->getPointerType(StorageClass::Uniform, UInt32Ty);
+    ConstantInst *Offset = gs->getConstant(UInt32Ty, dim + 1);
+    AccessChainInst *LoadPtr =
+      b->MakeAccessChain(UInt32PtrType, Buffer, {Offset});
+    tr->insert(LoadPtr);
+
+    return b->MakeLoad(UInt32Ty, LoadPtr);
+  }
+
+  static Instruction *getElementType(TypeStructInst *AllocationType) {
+    TypeRuntimeArrayInst *ArrayTy = static_cast<TypeRuntimeArrayInst *>(
+        AllocationType->mOperand1[8].mInstruction);
+    return ArrayTy->mOperand1.mInstruction;
+  }
+
+  static Instruction *generateCoordinateVector(
+      std::vector<IdRef>::const_iterator CoordIter,
+      const std::vector<IdRef>::const_iterator &CoordEnd,
+      Transformer *tr, Builder *b) {
+    GlobalSection *gs = tr->getGlobalSection();
+
+    Instruction *CoordX = (CoordIter++)->mInstruction;
+
+    if (CoordIter == CoordEnd) {
+      return CoordX;
+    }
+
+    Instruction *CoordY = (CoordIter++)->mInstruction;
+
+    TypeIntInst *UIntTy = gs->getIntType(32, false);
+
+    if (CoordIter == CoordEnd) {
+      auto V2UIntTy = gs->getVectorType(UIntTy, 2);
+      auto XY = b->MakeCompositeConstruct(V2UIntTy);
+      XY->mOperand1 = {CoordX, CoordY};
+      tr->insert(XY);
+      return XY;
+    }
+
+    Instruction *CoordZ = (CoordIter++)->mInstruction;
+
+    auto V3UIntTy = gs->getVectorType(UIntTy, 3);
+    auto XYZ = b->MakeCompositeConstruct(V3UIntTy);
+    XYZ->mOperand1 = {CoordX, CoordY, CoordZ};
+    tr->insert(XYZ);
+
+    return XYZ;
+  }
+
+  // call is a rsGetElementAt_*() or rsSetElementAt_*() call.
+  static Instruction *generateIndexComputation(
+      VariableInst *Buffer,
+      std::vector<IdRef>::const_iterator CoordIter,
+      const std::vector<IdRef>::const_iterator &CoordEnd,
+      Transformer *tr,
+      Builder *b) {
+    GlobalSection *gs = tr->getGlobalSection();
+    TypeIntInst *UIntTy = gs->getIntType(32, false);
+    Instruction *CoordX = (CoordIter++)->mInstruction;
+    Instruction *Index = CoordX;
+    if (CoordIter != CoordEnd) {
+      Instruction *CoordY = (CoordIter++)->mInstruction;
+      Instruction *Width = generateDimensionComputation(Buffer, 0, tr, b);
+      tr->insert(Width);
+      Instruction *YShift = CoordY;
+      if (CoordIter != CoordEnd) {
+        Instruction *CoordZ = (CoordIter++)->mInstruction;
+        Instruction *Height = generateDimensionComputation(Buffer, 1, tr, b);
+        tr->insert(Height);
+        Instruction *ZShift = b->MakeIMul(UIntTy, CoordZ, Height);
+        tr->insert(ZShift);
+        YShift = b->MakeIAdd(UIntTy, YShift, ZShift);
+        tr->insert(YShift);
+      }
+      Instruction *YZShift = b->MakeIMul(UIntTy, YShift, Width);
+      tr->insert(YZShift);
+      Index = b->MakeIAdd(UIntTy, Index, YZShift);
+      tr->insert(Index);
+    }
+    return Index;
+  }
+
+  static AccessChainInst *generateElementPointer(
+      VariableInst *Buffer,
+      Instruction *Index,
+      Transformer *tr,
+      Builder *b) {
+    GlobalSection *gs = tr->getGlobalSection();
+    auto AllocPtrTy =
+      static_cast<TypePointerInst *>(Buffer->mResultType.mInstruction);
+    auto AllocTy =
+      static_cast<TypeStructInst *>(AllocPtrTy->mOperand2.mInstruction);
+    auto ElemTy = getElementType(AllocTy);
+    auto ElemPtrTy = gs->getPointerType(StorageClass::Function, ElemTy);
+    auto UIntTy = gs->getIntType(32, false);
+    ConstantInst *ConstEight = gs->getConstant(UIntTy, 8);
+    auto ElemPtr =
+      b->MakeAccessChain(ElemPtrTy, Buffer, {ConstEight, Index});
+    tr->insert(ElemPtr);
+    return ElemPtr;
+  }
 
   struct sNameCode {
     const char *name;
@@ -410,6 +609,8 @@ private:
       {"log2", 30},       {"sqrt", 31},      {"modf", 35},  {"min", 37},
       {"max", 40},        {"length", 66},    {"normalize", 69}, {nullptr, 0},
   };
+
+  std::map<std::string, InstTrTy> mFuncNameMap;
 
 }; // BuiltinLookupTable
 
@@ -533,6 +734,7 @@ public:
     auto fpTranslate =
         BuiltinLookupTable::getInstance().lookupTranslation(name);
     if (!fpTranslate) {
+      std::cerr << "failed mapping function call " << name << "\n";
       return call;
     }
     Instruction *inst = fpTranslate(name, call, this, &mBuilder, getModule());

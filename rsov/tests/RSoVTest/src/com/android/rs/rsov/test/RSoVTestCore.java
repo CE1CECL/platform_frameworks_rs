@@ -54,12 +54,23 @@ public class RSoVTestCore {
 
         unitTests = new ArrayList<UnitTest>();
 
+        /*
+        */
+        unitTests.add(new UT_set_element_at_float(this, mCtx));
+
+        unitTests.add(new UT_global(this, mCtx));
+
+        unitTests.add(new UT_get_element_at_char(this, mCtx));
+        unitTests.add(new UT_get_element_at_int(this, mCtx));
+        unitTests.add(new UT_get_element_at(this, mCtx));
+
+        unitTests.add(new UT_global_query(this, mCtx));
         unitTests.add(new UT_invert(this, mCtx));
         unitTests.add(new UT_modulo(this, mCtx));
-        unitTests.add(new UT_multi_kernel(this, mCtx));
         unitTests.add(new UT_multi_input(this, mCtx));
-        unitTests.add(new UT_global_query(this, mCtx));
-        unitTests.add(new UT_global(this, mCtx));
+        unitTests.add(new UT_multi_kernel(this, mCtx));
+        /*
+        */
 
         UnitTest[] uta = new UnitTest[unitTests.size()];
         uta = unitTests.toArray(uta);

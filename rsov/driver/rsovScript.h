@@ -46,11 +46,9 @@ class RSoVContext;
 class RSoVScript : RsdCpuReference::CpuScript {
  public:
   RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
-             bcinfo::MetadataExtractor *ME,
-             std::map<std::string, int> *GAMapping);
+             bcinfo::MetadataExtractor *ME);
   RSoVScript(RSoVContext *context, const std::vector<uint32_t> &spvWords,
-             bcinfo::MetadataExtractor *ME,
-             std::map<std::string, int> *GAMapping) = delete;
+             bcinfo::MetadataExtractor *ME) = delete;
 
   virtual ~RSoVScript();
 
@@ -105,12 +103,12 @@ class RSoVScript : RsdCpuReference::CpuScript {
  private:
   void InitDescriptorAndPipelineLayouts(uint32_t inLen);
   void InitDescriptorPool(uint32_t inLen);
-  void InitDescriptorSet(const std::vector<const RSoVAllocation *> &inputAllocations,
-                         RSoVAllocation *outputAllocation);
+  void InitDescriptorSet(
+      const std::vector<const RSoVAllocation *> &inputAllocations,
+      RSoVAllocation *outputAllocation);
   void InitShaderModule(VkShaderModule *module);
   void InitPipelineCache();
   void InitPipeline(uint32_t slot, const uint32_t workgroup_size[]);
-  void MarshalTypeInfo();
   void runForEach(uint32_t slot, uint32_t inLen,
                   const std::vector<const RSoVAllocation *> &input,
                   RSoVAllocation *output);
@@ -142,10 +140,8 @@ class RSoVScript : RsdCpuReference::CpuScript {
   const bcinfo::MetadataExtractor *mME;
   std::unique_ptr<RSoVBuffer> mGlobals;
   std::vector<uint32_t> mExportedVarOffsets;
-  // Metadata of global allocations
-  std::unique_ptr<RSoVBuffer> mGlobalAllocationMetadata;
-  // Mapping of global allocation to rsov-assigned ID
-  std::unique_ptr<std::map<std::string, int> > mGAMapping;
+  // Global allocations stored in the order of rsov-assigned ID.
+  std::vector<RSoVAllocation *> mGlobalAllocations;
 };
 
 }  // namespace rsov

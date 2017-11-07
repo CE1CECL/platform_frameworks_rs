@@ -29,29 +29,15 @@ Module *Transformer::run(Module *module, int *error) {
 std::vector<uint32_t> Transformer::runAndSerialize(Module *m, int *error) {
   mModule = m;
 
-  // Since contents in the decoration or global section may change, transform
-  // and serialize the function definitions first.
-  mVisit = 0;
-  mShouldRecord = false;
-  mStream = mStreamFunctions.get();
-  m->accept(this);
+  mGlobals = m->getGlobalSection();
 
-  // Record in the annotation section any new annotations added
-  m->consolidateAnnotations();
-
-  // After the functions are transformed, serialize the other sections to
-  // capture any changes made during the function transformation, and append
-  // the new words from function serialization.
-
-  mVisit = 1;
-  mShouldRecord = true;
   mStream = mStreamFinal.get();
-
-  // TODO fix Module::accept() to have the header serialization code there
   m->SerializeHeader(*mStream);
   m->accept(this);
 
-  auto output = mStream->getWords();
+  mNewGlobals->Serialize(*mStreamFinal);
+  auto output = mStreamFinal->getWords();
+
   auto functions = mStreamFunctions->getWords();
   output.insert(output.end(), functions.begin(), functions.end());
 
@@ -66,6 +52,54 @@ void Transformer::insert(Instruction *inst) {
   // TODO: warn on nullptr inst
   inst->Serialize(*mStream);
 }
+
+void Transformer::visit(GlobalSection *globals) {
+  std::vector<Instruction *> worklist;
+
+  std::unique_ptr<IVisitor> v(CreateInstructionVisitor(
+      [&worklist](Instruction *inst) -> void { worklist.push_back(inst); }));
+  v->visit(globals);
+
+  WordStream *oldStream = mStream;
+  mStream = mStreamGlobals.get();
+  for (Instruction *inst : worklist) {
+    inst->dump();
+    switch (inst->getOpCode()) {
+#define HANDLE_INSTRUCTION(OPCODE, INST_CLASS)                                 \
+  case OPCODE:                                                                 \
+    visit(static_cast<INST_CLASS *>(inst));                                    \
+    break;
+#include "const_inst_dispatches_generated.h"
+#include "type_inst_dispatches_generated.h"
+#undef HANDLE_INSTRUCTION
+    case OpUndef:
+      visit(static_cast<UndefInst *>(inst));
+      break;
+    case OpVariable:
+      visit(static_cast<VariableInst *>(inst));
+      break;
+    }
+  }
+  std::unique_ptr<InputWordStream> NewGlobalStream(
+      InputWordStream::Create(mStreamGlobals->getWords()));
+
+  mGlobals = Deserialize<GlobalSection>(*NewGlobalStream);
+  mNewGlobals.reset(mGlobals);
+  mStream = oldStream;
+}
+
+#define HANDLE_INSTRUCTION(OPCODE, INST_CLASS)                                 \
+  void Transformer::visit(INST_CLASS *inst) {                                  \
+    if (Instruction *transformed = transform(inst)) {                          \
+      transformed->Serialize(*mStream);                                        \
+      const auto &decors = transformed->getAnnotations();                      \
+      for (auto *decor : decors) {                                             \
+        decor->Serialize(*mStreamFinal);                                       \
+      }                                                                        \
+    }                                                                          \
+  }
+#include "instruction_dispatches_generated.h"
+#undef HANDLE_INSTRUCTION
 
 } // namespace spirit
 } // namespace android

@@ -93,9 +93,10 @@ public class UT_multi_input extends UnitTest {
             }
             if ((a[i] + b[i] - out0[i]) > tolerance) {
                 float expected = a[i]+b[i];
-                Log.e(name, "expects " + expected + " got " + out0[i]);
+                Log.e(name, "thread "+ i + ": expects a[i]+b[i] to be " + expected + " got " + out0[i]);
+                Log.e(name, "thread "+ i + ": a[i]=" + a[i] + ", b[i]=" + b[i]);
                 failed = true;
-                break;
+                // break;
             }
         }
 

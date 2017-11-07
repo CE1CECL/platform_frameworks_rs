@@ -191,9 +191,9 @@ TEST_F(ModuleTest, testFindStringOfPrefix) {
   ASSERT_NE(nullptr, m);
 
   std::unique_ptr<Module> mDeleter(m);
-  ASSERT_STREQ(".rsov.ExportedVars:0;",
-               m->findStringOfPrefix(".rsov.ExportedVars:").c_str());
-
+  const char *prefix = ".rsov.ExportedVars:";
+  std::string str = m->findStringOfPrefix(".rsov.ExportedVars:");
+  ASSERT_STREQ(prefix, str.substr(0, strlen(prefix)).c_str());
 }
 
 } // namespace spirit

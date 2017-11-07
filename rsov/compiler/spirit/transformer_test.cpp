@@ -42,17 +42,20 @@ public:
   Instruction *transform(IMulInst *) override { return nullptr; }
 };
 
-class NewDataTypeTransformer : public Transformer {
+class NewConstantTransformer : public Transformer {
 public:
   Instruction *transform(IMulInst *mul) override {
-    insert(mul);
-    auto *DoubleTy = getModule()->getFloatType(64);
-    ConstantInst *ConstDouble2 = getModule()->getConstant(DoubleTy, 2.0);
-    auto ret = new IAddInst(DoubleTy, mul, ConstDouble2);
+    auto *IntTy = getGlobalSection()->getIntType(32);
+    ConstantInst *ConstInt37 = getGlobalSection()->getConstant(IntTy, 37);
+    IdResult id = getModule()->nextId();
+    IdResult oldId = mul->getId();
 
-    IdResult id = ret->getId();
-    ret->setId(mul->getId());
     mul->setId(id);
+    auto ret = new IAddInst(IntTy, mul, ConstInt37);
+
+    ret->setId(oldId);
+
+    insert(mul);
 
     return ret;
   }
@@ -115,17 +118,20 @@ TEST_F(TransformerTest, testAddInstructionUsingNewDataType) {
 
   ASSERT_NE(nullptr, m.get());
 
+  ASSERT_TRUE(m->resolveIds());
+
   EXPECT_EQ(5, countEntity<ConstantInst>(m.get()));
-  EXPECT_EQ(1, countEntity<TypeFloatInst>(m.get()));
+  EXPECT_EQ(1, countEntity<IAddInst>(m.get()));
   EXPECT_EQ(1, countEntity<IMulInst>(m.get()));
 
-  NewDataTypeTransformer trans;
+  NewConstantTransformer trans;
   std::unique_ptr<Module> m1(trans.run(m.get()));
 
   ASSERT_NE(nullptr, m1.get());
 
-  EXPECT_EQ(6, countEntity<ConstantInst>(m.get()));
-  EXPECT_EQ(2, countEntity<TypeFloatInst>(m1.get()));
+  ASSERT_TRUE(m1->resolveIds());
+
+  EXPECT_EQ(6, countEntity<ConstantInst>(m1.get()));
   EXPECT_EQ(2, countEntity<IAddInst>(m1.get()));
   EXPECT_EQ(1, countEntity<IMulInst>(m1.get()));
 }

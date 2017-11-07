@@ -19,7 +19,9 @@
 #include "Context.h"
 #include "RSAllocationUtils.h"
 
+#include "llvm/IR/DerivedTypes.h"
 #include "llvm/IR/GlobalVariable.h"
+#include "llvm/IR/Instructions.h"
 #include "llvm/IR/Module.h"
 #include "llvm/Pass.h"
 #include "llvm/Support/Debug.h"
@@ -31,38 +33,26 @@ using namespace llvm;
 namespace rs2spirv {
 
 namespace {
-bool collectGlobalAllocs(Module &M,
-                         SmallVectorImpl<GlobalVariable *> &GlobalAllocs) {
-  for (auto &GV : M.globals()) {
-    if (!isRSAllocation(GV))
-      continue;
 
-    DEBUG(GV.dump());
-    GlobalAllocs.push_back(&GV);
-  }
+/*
+ * 1. Find all global variables of rs_allocation type
+ * 2. Create a global variable of type rsov_allocation for each of type
+ *    rs_allocation
+ * 3. Create a map from each global rs_allocation variable to its counterpart
+ *    of type rsov_allocation
+ * 4. Replace each call of rsAllocationGetDimX() on a global rs_allocation
+ *    variable to a call of rsovAllocationGetDimX() on its counterpart of type
+ *    rsov_allocation
+ *
+ * In a following SPIRIT pass, lower rsovAllocationGetDim() calls into SPIR-V
+ * instructions.
+ */
 
-  return !GlobalAllocs.empty();
-}
-
-//
-// This pass would enumerate used global rs_allocations (TBD) and
-// lowers calls to accessors of the following type:
-//
-//    rsGetAllocationDimX(g)
-//
-// to
-//
-//    __rsov_rsGetAllocationDimX(some uninque constant identifying g) */
-//
-// Note the __rsov_* variant is used as a marker for another SPIRIT
-// transformations (see GlobalAllocSPIRITPass.cpp) to expand them into
-// SPIR-V instructions that loads the metadata.
-//
 class GlobalAllocPass : public ModulePass {
 public:
   static char ID;
   GlobalAllocPass()
-      : ModulePass(ID), Allocs(Context::getInstance().getGlobalAllocs()) {}
+      : ModulePass(ID), mAllocs(Context::getInstance().getGlobalAllocs()) {}
 
   const char *getPassName() const override { return "GlobalAllocPass"; }
 
@@ -70,28 +60,150 @@ public:
     DEBUG(dbgs() << "RS2SPIRVGlobalAllocPass\n");
     DEBUG(M.dump());
 
-    SmallVector<GlobalVariable *, 8> GlobalAllocs;
-    const bool CollectRes = collectGlobalAllocs(M, GlobalAllocs);
-    if (!CollectRes)
+    getRSAllocationInfo(M, mAllocs);
+
+    if (mAllocs.empty()) {
       return false; // Module not modified.
+    }
 
     SmallVector<RSAllocationCallInfo, 8> Calls;
-    getRSAllocationInfo(M, Allocs);
-    getRSAllocAccesses(Allocs, Calls);
+    getRSAllocAccesses(mAllocs, Calls);
+
+    CreateRSoVAllocations(M);
 
     // Lower the found accessors
     for (auto &C : Calls) {
-      assert(C.Kind == RSAllocAccessKind::DIMX &&
+      assert((C.Kind == RSAllocAccessKind::DIMX ||
+              C.Kind == RSAllocAccessKind::GEA ||
+              C.Kind == RSAllocAccessKind::SEA) &&
              "Unsupported type of accessor call types");
       solidifyRSAllocAccess(M, C);
     }
+
     // Return true, as the pass modifies module.
     DEBUG(dbgs() << "RS2SPIRVGlobalAllocPass end\n");
     return true;
   }
 
 private:
-  SmallVectorImpl<RSAllocationInfo> &Allocs;
+  StructType *GetRSoVAllocationType(LLVMContext &C,
+                                    llvm::Optional<std::string> ElementTypeName,
+                                    llvm::Type *ElementType) {
+    Type *IntType = Type::getInt32Ty(C);
+    StringRef AllocTypeName("__rsov_allocation");
+
+    if (!ElementType) {
+      ElementType = Type::getInt8Ty(C);
+    } else {
+      AllocTypeName = StringRef(Twine(AllocTypeName).concat("_").
+                                concat(*ElementTypeName).str());
+    }
+
+    auto it = mRSoVAllocTypes.find(StringRef(AllocTypeName));
+
+    if (it != mRSoVAllocTypes.end()) {
+      return it->second;
+    }
+
+    Type *ArrType = ArrayType::get(ElementType, 0);
+
+    Type *Elements[] = {
+      IntType, // num_dim
+      IntType, // dim 0
+      IntType, // dim 1
+      IntType, // dim 2
+      IntType, // dim 3
+      IntType, // element size in bytes
+      IntType, // reserved
+      IntType, // reserved
+      ArrType  // data
+    };
+
+    StructType *RSoVAllocationType =
+      StructType::create(Elements, AllocTypeName.str());
+
+    mRSoVAllocTypes.insert(std::make_pair(AllocTypeName, RSoVAllocationType));
+
+    return RSoVAllocationType;
+  }
+
+  // Assuming Allocs is not empty
+  void CreateRSoVAllocations(Module &M) {
+    for (auto &A : mAllocs) {
+      Type *type = GetRSoVAllocationType(M.getContext(), A.RSElementTypeName,
+                                         A.ElementType);
+      Twine name(A.VarName);
+      A.RSoVGlobalVar = new GlobalVariable(M,     // Module
+                                           type,  // rsov_allocation type
+                                           false, // isConstant
+                                           GlobalValue::CommonLinkage,
+                                           0, // Initializer
+                                           name.concat(".$rsov"));
+    }
+  }
+
+  // TODO: Is this necessary?
+  bool solidifyRSAllocAccess(Module &M, RSAllocationCallInfo CallInfo) {
+    DEBUG(dbgs() << "solidifyRSAllocAccess " << CallInfo.RSAlloc.VarName
+                 << '\n');
+    auto *FCall = CallInfo.FCall;
+    auto *Fun = FCall->getCalledFunction();
+    assert(Fun);
+
+    llvm::StringRef OldName(Fun->getName());
+    DEBUG(dbgs() << "Old name: " << OldName.str() << "\n");
+
+    size_t FirstArgStart = OldName.find("13rs_allocation");
+    size_t FirstArgEnd = FirstArgStart + 15;
+    DEBUG(dbgs() << "pos of 1st arg start: " << FirstArgStart << "\n");
+    DEBUG(dbgs() << "pos of 1st arg end: " << FirstArgEnd << "\n");
+
+    llvm::StringRef LeftPart(OldName.substr(0, FirstArgStart));
+    llvm::StringRef RightPart(OldName.substr(FirstArgEnd));
+
+    DEBUG(dbgs() << "Left: " << LeftPart.str() << '\n');
+    DEBUG(dbgs() << "Right: " << RightPart.str() << '\n');
+
+    std::string NewName = llvm::Twine(LeftPart).concat("15rsov_allocation").
+      concat(RightPart).str();
+    DEBUG(dbgs() << "New name: " << NewName << "\n");
+
+    Function *NewF;
+
+    auto it = mRSoVAllocFunctions.find(NewName);
+    if (it != mRSoVAllocFunctions.end()) {
+      DEBUG(dbgs() << "Found declaration of " << NewName << '\n');
+      NewF = it->second;
+      FCall->setCalledFunction(NewF);
+      FCall->setArgOperand(0, CallInfo.RSAlloc.RSoVGlobalVar);
+
+      return true;
+    }
+
+    DEBUG(dbgs() << "Failed to find declaration of " << NewName << '\n');
+
+    Type *RSoVAllocTy = GetRSoVAllocationType(
+        M.getContext(), CallInfo.RSElementTyName, CallInfo.ElementType);
+
+    auto *FT = Fun->getFunctionType();
+    std::vector<Type*> ParamTypes(FT->param_begin(), FT->param_end());
+    ParamTypes[0] = RSoVAllocTy;
+    auto *NewFT = FunctionType::get(Fun->getReturnType(), ParamTypes, false);
+
+    NewF = Function::Create(NewFT, Function::ExternalLinkage,
+                            NewName, &M);
+    NewF->setAttributes(Fun->getAttributes());
+    mRSoVAllocFunctions.insert(std::make_pair(NewName, NewF));
+
+    FCall->setCalledFunction(NewF);
+    FCall->setArgOperand(0, CallInfo.RSAlloc.RSoVGlobalVar);
+
+    return true;
+  }
+
+  SmallVectorImpl<RSAllocationInfo> &mAllocs;
+  StringMap<StructType*> mRSoVAllocTypes;
+  StringMap<Function*> mRSoVAllocFunctions;
 };
 
 // A simple pass to remove all global allocations forcibly
@@ -120,15 +232,29 @@ public:
     // Return true, as the pass modifies module.
     return true;
   }
-};
 
+private:
+  bool collectGlobalAllocs(Module &M,
+                           SmallVectorImpl<GlobalVariable *> &GlobalAllocs) {
+    for (auto &GV : M.globals()) {
+      if (!isRSAllocation(GV))
+        continue;
+
+      DEBUG(GV.dump());
+      GlobalAllocs.push_back(&GV);
+    }
+
+    return !GlobalAllocs.empty();
+  }
+};
 } // namespace
+
 char GlobalAllocPass::ID = 0;
 char RemoveAllGlobalAllocPass::ID = 0;
 
+ModulePass *createGlobalAllocPass() { return new GlobalAllocPass(); }
 ModulePass *createRemoveAllGlobalAllocPass() {
   return new RemoveAllGlobalAllocPass();
 }
-ModulePass *createGlobalAllocPass() { return new GlobalAllocPass(); }
 
 } // namespace rs2spirv

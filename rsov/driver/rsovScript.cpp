@@ -38,7 +38,7 @@
 #include <string>
 
 extern "C" {
-char*  __GPUBlock = nullptr;
+char *__GPUBlock = nullptr;
 }
 
 namespace android {
@@ -46,14 +46,6 @@ namespace renderscript {
 namespace rsov {
 
 namespace {
-// Layout of this struct has to be the same as the struct in generated SPIR-V
-// TODO: generate this file from some spec that is shared with the compiler
-struct rsovTypeInfo {
-  uint32_t element_size;  // TODO: not implemented
-  uint32_t x_size;
-  uint32_t y_size;
-  uint32_t z_size;
-};
 
 static const char COMPILER_EXE_PATH[] = "/system/bin/rs2spirv";
 // TODO: Runtime lib path will be different for arm and aarch64.
@@ -118,12 +110,12 @@ std::vector<uint32_t> compileBitcode(const char *resName, const char *cacheDir,
   property_get("debug.rs.rsov.compile", buf, "");
 
   if (!buf[0] || (buf[0] != '0' || buf[1])) {
-      if (!rsuExecuteCommand(COMPILER_EXE_PATH, args.size() - 1, args.data())) {
-          ALOGE("compiler command line failed");
-          return std::vector<uint32_t>();
-      }
+    if (!rsuExecuteCommand(COMPILER_EXE_PATH, args.size() - 1, args.data())) {
+      ALOGE("compiler command line failed");
+      return std::vector<uint32_t>();
+    }
 
-      ALOGV("compiler command line succeeded");
+    ALOGV("compiler command line succeeded");
   }
 
   std::string spvFileName(cacheDir);
@@ -163,8 +155,7 @@ void splitOffsets(const std::string &str, char delimiter,
 // Assuming all input Allocations and the output Allocation are of the same
 // dimensions
 bool getWorkSize(const std::vector<const RSoVAllocation *> &inputs,
-                 const RSoVAllocation *output,
-                 uint32_t work_size[]) {
+                 const RSoVAllocation *output, uint32_t work_size[]) {
   if (output) {
     work_size[0] = output->getWidth();
     work_size[1] = rsMax(output->getHeight(), 1U);
@@ -226,15 +217,14 @@ using android::spirit::Module;
 using android::spirit::Deserialize;
 
 RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
-                       bcinfo::MetadataExtractor *ME,
-                       std::map<std::string, int> *GA2ID)
+                       bcinfo::MetadataExtractor *ME)
     : mRSoV(context),
       mPhysicalDevice(context->getPhysicalDevice()),
       mDevice(context->getDevice()),
       mSPIRVWords(std::move(spvWords)),
       mME(ME),
-      mGlobalAllocationMetadata(nullptr),
-      mGAMapping(GA2ID) {
+      // TODO try not to use fixed size 20
+      mGlobalAllocations(20, nullptr) {
   std::unique_ptr<Module> module(Deserialize<Module>(mSPIRVWords));
 
   const std::string &strGlobalSize =
@@ -250,7 +240,7 @@ RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
     mGlobals.reset(new RSoVBuffer(context, globalSize));
     __GPUBlock = mGlobals->getHostPtr();
     const std::string &offsetStr =
-      module->findStringOfPrefix(".rsov.ExportedVars:");
+        module->findStringOfPrefix(".rsov.ExportedVars:");
     const size_t colonPos = offsetStr.find(':');
     splitOffsets(offsetStr.substr(colonPos + 1), ';', &mExportedVarOffsets);
   }
@@ -261,8 +251,7 @@ RSoVScript::~RSoVScript() {
   delete mME;
 }
 
-void RSoVScript::populateScript(Script *) {
-}
+void RSoVScript::populateScript(Script *) {}
 
 void RSoVScript::invokeFunction(uint32_t slot, const void *params,
                                 size_t paramLength) {
@@ -291,9 +280,7 @@ void RSoVScript::invokeReduce(uint32_t slot, const Allocation **ains,
   getCpuScript()->invokeReduce(slot, ains, inLen, aout, sc);
 }
 
-void RSoVScript::invokeInit() {
-  getCpuScript()->invokeInit();
-}
+void RSoVScript::invokeInit() { getCpuScript()->invokeInit(); }
 
 void RSoVScript::invokeFreeChildren() {
   // TODO: implement this
@@ -315,7 +302,8 @@ void RSoVScript::getGlobalVar(uint32_t slot, void *data, size_t dataLength) {
 }
 
 void RSoVScript::setGlobalVarWithElemDims(uint32_t slot, const void *data,
-                                          size_t dataLength, const Element *elem,
+                                          size_t dataLength,
+                                          const Element *elem,
                                           const uint32_t *dims,
                                           size_t dimLength) {
   char *basePtr = mGlobals->getHostPtr();
@@ -357,8 +345,9 @@ void RSoVScript::setGlobalBind(uint32_t slot, Allocation *data) {
 }
 
 void RSoVScript::setGlobalObj(uint32_t slot, ObjectBase *obj) {
-  mCpuScript->setGlobalObj(slot, obj);
-  ALOGV("%s succeeded.", __FUNCTION__);
+  const android::renderscript::Allocation *GA =
+      static_cast<const android::renderscript::Allocation *>(obj);
+  mGlobalAllocations[slot] = static_cast<RSoVAllocation *>(GA->mHal.drv);
 }
 
 Allocation *RSoVScript::getAllocationForPointer(const void *ptr) const {
@@ -393,21 +382,26 @@ uint32_t RSoVScript::getGlobalProperties(int i) const {
 
 void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen) {
   // TODO: kernels with zero output allocations
+  uint32_t total_bindings = inLen + 3 + mGlobalAllocations.size();
   std::vector<VkDescriptorSetLayoutBinding> bindings(
-      inLen + 3, {
-                     .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-                     .descriptorCount = 1,
-                     .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
-                 });
-  for (uint32_t i = 0; i < inLen + 3; i++) {
-    bindings[i].binding = i;
+      total_bindings, {
+                          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+                          .descriptorCount = 1,
+                          .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+                      });
+  uint32_t binding = 0;
+  for (uint32_t i = 0; i < total_bindings; i++, binding++) {
+    if (i == mGlobalAllocations.size() + 2) {
+      binding = 1000;
+    }
+    bindings[i].binding = binding;
   }
 
   VkDescriptorSetLayoutCreateInfo descriptor_layout = {
       .sType = VK_STRUCTURE_TYPE_DESCRIPTOR_SET_LAYOUT_CREATE_INFO,
       .pNext = nullptr,
       .flags = 0,
-      .bindingCount = inLen + 3,
+      .bindingCount = total_bindings,
       .pBindings = bindings.data(),
   };
 
@@ -438,7 +432,8 @@ void RSoVScript::InitDescriptorPool(uint32_t inLen) {
   // 1 global buffer, 1 global allocation metadata buffer, 1 output allocation,
   // and inLen input allocations
   VkDescriptorPoolSize type_count[] = {{
-      .type = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER, .descriptorCount = inLen + 3,
+      .type = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+      .descriptorCount = inLen + 3 + (uint32_t)mGlobalAllocations.size(),
   }};
 
   VkDescriptorPoolCreateInfo descriptor_pool = {
@@ -451,43 +446,6 @@ void RSoVScript::InitDescriptorPool(uint32_t inLen) {
 
   res = vkCreateDescriptorPool(mDevice, &descriptor_pool, NULL, &mDescPool);
   rsAssert(res == VK_SUCCESS);
-}
-
-// Iterate through a list of global allocations that are used inside the module
-// and marshal their type information to a dedicated Vulkan Buffer
-void RSoVScript::MarshalTypeInfo(void) {
-  // Marshal global allocation metadata to the device
-  auto *cs = getCpuScript();
-  int nr_globals = mGAMapping->size();
-  if (mGlobalAllocationMetadata == nullptr) {
-    mGlobalAllocationMetadata.reset(
-        new RSoVBuffer(mRSoV, sizeof(struct rsovTypeInfo) * nr_globals));
-  }
-  struct rsovTypeInfo *mappedMetadata =
-      (struct rsovTypeInfo *)mGlobalAllocationMetadata->getHostPtr();
-  for (int i = 0; i < nr_globals; ++i) {
-    if (getGlobalRsType(cs->getGlobalProperties(i)) ==
-        RsDataType::RS_TYPE_ALLOCATION) {
-      ALOGV("global variable %d is an allocation!", i);
-      const void *host_buf;
-      cs->getGlobalVar(i, (void *)&host_buf, sizeof(host_buf));
-      if (!host_buf) continue;
-      const android::renderscript::Allocation *GA =
-          static_cast<const android::renderscript::Allocation *>(host_buf);
-      const android::renderscript::Type *T = GA->getType();
-      rsAssert(T);
-
-      auto global_it = mGAMapping->find(cs->getGlobalName(i));
-      rsAssert(global_it != (*mGAMapping).end());
-      int id = global_it->second;
-      ALOGV("global allocation %s is mapped to ID %d", cs->getGlobalName(i),
-            id);
-      // TODO: marshal other properties
-      mappedMetadata[id].x_size = T->getDimX();
-      mappedMetadata[id].y_size = T->getDimY();
-      mappedMetadata[id].z_size = T->getDimZ();
-    }
-  }
 }
 
 void RSoVScript::InitDescriptorSet(
@@ -518,34 +476,43 @@ void RSoVScript::InitDescriptorSet(
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
           .pBufferInfo = mGlobals->getBufferInfo(),
       },
-      // Metadata for global Allocations
-      {
-          .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
-          .dstSet = mDescSet[0],
-          .dstBinding = 1,
-          .dstArrayElement = 0,
-          .descriptorCount = 1,
-          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .pBufferInfo = mGlobalAllocationMetadata->getBufferInfo(),
-      },
-      // Output Allocation
-      {
-          .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
-          .dstSet = mDescSet[0],
-          .dstBinding = 2,
-          .dstArrayElement = 0,
-          .descriptorCount = 1,
-          .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .pBufferInfo = outputAllocation->getBuffer()->getBufferInfo(),
-      },
   };
+
+  // Global Allocations
+  for (uint_t i = 0; i < mGlobalAllocations.size(); i++) {
+    RSoVAllocation *a = mGlobalAllocations[i];
+    if (!a) {
+      continue;
+    }
+    writes.push_back({
+        .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
+        .dstSet = mDescSet[0],
+        .dstBinding = i + 2,
+        .dstArrayElement = 0,
+        .descriptorCount = 1,
+        .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+        .pBufferInfo = a->getBuffer()->getBufferInfo(),
+    });
+  }
+
+  uint32_t nextBinding = 1000;
+  // Output Allocation
+  writes.push_back({
+      .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
+      .dstSet = mDescSet[0],
+      .dstBinding = nextBinding++,
+      .dstArrayElement = 0,
+      .descriptorCount = 1,
+      .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+      .pBufferInfo = outputAllocation->getBuffer()->getBufferInfo(),
+  });
 
   // Input Allocations
   for (uint32_t i = 0; i < inputAllocations.size(); ++i) {
     writes.push_back({
         .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
         .dstSet = mDescSet[0],
-        .dstBinding = 3 + i,  // input allocations start from binding #3
+        .dstBinding = nextBinding++,  // input allocations start from binding #3
         .dstArrayElement = 0,
         .descriptorCount = 1,
         .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
@@ -558,11 +525,11 @@ void RSoVScript::InitDescriptorSet(
 
 void RSoVScript::InitShaderModule(VkShaderModule *module) {
   VkShaderModuleCreateInfo moduleCreateInfo = {
-    .sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO,
-    .pNext = nullptr,
-    .flags = 0,
-    .codeSize = mSPIRVWords.size() * sizeof(unsigned int),
-    .pCode = mSPIRVWords.data(),
+      .sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO,
+      .pNext = nullptr,
+      .flags = 0,
+      .codeSize = mSPIRVWords.size() * sizeof(unsigned int),
+      .pCode = mSPIRVWords.data(),
   };
   VkResult res;
   res = vkCreateShaderModule(mDevice, &moduleCreateInfo, NULL, module);
@@ -573,36 +540,29 @@ void RSoVScript::InitPipeline(uint32_t slot, const uint32_t workgroup_size[]) {
   VkResult res;
 
   VkComputePipelineCreateInfo pipeline_info = {
-    .sType = VK_STRUCTURE_TYPE_COMPUTE_PIPELINE_CREATE_INFO,
-    .pNext = nullptr,
-    .layout = mPipelineLayout,
-    .basePipelineHandle = VK_NULL_HANDLE,
-    .basePipelineIndex = 0,
-    .flags = 0,
+      .sType = VK_STRUCTURE_TYPE_COMPUTE_PIPELINE_CREATE_INFO,
+      .pNext = nullptr,
+      .layout = mPipelineLayout,
+      .basePipelineHandle = VK_NULL_HANDLE,
+      .basePipelineIndex = 0,
+      .flags = 0,
   };
 
   static const VkSpecializationMapEntry entries[] = {
-    {
-      .constantID = 101,
-      .offset = 0 * sizeof(uint32_t),
-      .size = sizeof(uint32_t)
-    },
-    {
-      .constantID = 102,
-      .offset = 1 * sizeof(uint32_t),
-      .size = sizeof(uint32_t)
-    },
-    {
-      .constantID = 103,
-      .offset = 2 * sizeof(uint32_t),
-      .size = sizeof(uint32_t)
-    }
-  };
+      {.constantID = 101,
+       .offset = 0 * sizeof(uint32_t),
+       .size = sizeof(uint32_t)},
+      {.constantID = 102,
+       .offset = 1 * sizeof(uint32_t),
+       .size = sizeof(uint32_t)},
+      {.constantID = 103,
+       .offset = 2 * sizeof(uint32_t),
+       .size = sizeof(uint32_t)}};
 
   static VkSpecializationInfo spec_info = {
-    .mapEntryCount = 3,
-    .pMapEntries = entries,
-    .dataSize = 3 * sizeof(uint32_t),
+      .mapEntryCount = 3,
+      .pMapEntries = entries,
+      .dataSize = 3 * sizeof(uint32_t),
   };
 
   spec_info.pData = workgroup_size;
@@ -615,7 +575,8 @@ void RSoVScript::InitPipeline(uint32_t slot, const uint32_t workgroup_size[]) {
   std::string entryName("entry_");
   entryName.append(RSKernelNames[slot]);
 
-  pipeline_info.stage.sType = VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO;
+  pipeline_info.stage.sType =
+      VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO;
   pipeline_info.stage.pNext = nullptr;
   pipeline_info.stage.pSpecializationInfo = &spec_info;
   pipeline_info.stage.flags = 0;
@@ -637,7 +598,6 @@ void RSoVScript::runForEach(
 
   InitDescriptorPool(inLen);
   InitDescriptorAndPipelineLayouts(inLen);
-  MarshalTypeInfo();
   InitDescriptorSet(inputAllocations, outputAllocation);
 
   uint32_t work_size[3];
@@ -678,7 +638,8 @@ void RSoVScript::runForEach(
   vkCmdBindDescriptorSets(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mPipelineLayout,
                           0, mDescSet.size(), mDescSet.data(), 0, nullptr);
 
-  vkCmdDispatch(cmd, workgroup_count[0], workgroup_count[1], workgroup_count[2]);
+  vkCmdDispatch(cmd, workgroup_count[0], workgroup_count[1],
+                workgroup_count[2]);
 
   res = vkEndCommandBuffer(cmd);
   assert(res == VK_SUCCESS);
@@ -739,104 +700,6 @@ using android::renderscript::rsov::RSoVContext;
 using android::renderscript::rsov::RSoVScript;
 using android::renderscript::rsov::compileBitcode;
 
-namespace {
-// A class to parse global allocation metadata; essentially a subset of JSON
-// it would look like {"__RSoV_GA": {"g":42}}
-// The result is stored in a refence to a map<string, int>
-class ParseMD {
- public:
-  ParseMD(std::string s, std::map<std::string, int> &map)
-      : mString(s), mMapping(map) {}
-
-  bool parse(void) {
-    // remove outermose two pairs of braces
-    mString = removeBraces(mString);
-    if (mString.empty()) {
-      return false;
-    }
-
-    mString = removeBraces(mString);
-    if (mString.empty()) {
-      return false;
-    }
-
-    // Now we are supposed to have a comma-separated list that looks like:
-    // "foo":42, "bar":56
-    split<','>(mString, [&](auto s) {
-      split<':'>(s, nullptr, [&](auto pair) {
-        rsAssert(pair.size() == 2);
-        std::string ga_name = removeQuotes(pair[0]);
-        int id = atoi(pair[1].c_str());
-        ALOGV("ParseMD: global allocation %s has ID %d", ga_name.c_str(), id);
-        mMapping[ga_name] = id;
-      });
-    });
-    return true;
-  }
-
- private:
-  template <char L, char R>
-  static std::string removeMatching(const std::string &s) {
-    auto leftCBrace = s.find(L);
-    if (leftCBrace == std::string::npos) {
-      return "";
-    }
-    leftCBrace++;
-    return s.substr(leftCBrace, s.rfind(R) - leftCBrace);
-  }
-
-  static std::string removeBraces(const std::string &s) {
-    return removeMatching<'{', '}'>(s);
-  }
-
-  static std::string removeQuotes(const std::string &s) {
-    return removeMatching<'"', '"'>(s);
-  }
-
-  // Splitting a string, and call "each" and/or "all" with individal elements
-  // and a vector of all tokenized elements
-  template <char D>
-  static void split(const std::string &s,
-                    std::function<void(const std::string &)> each,
-                    std::function<void(const std::vector<const std::string> &)>
-                        all = nullptr) {
-    std::vector<const std::string> result;
-    for (std::string::size_type pos = 0; pos < s.size(); pos++) {
-      std::string::size_type begin = pos;
-
-      while (s[pos] != D && pos <= s.size()) pos++;
-      std::string found = s.substr(begin, pos - begin);
-      if (each) each(found);
-      if (all) result.push_back(found);
-    }
-    if (all) all(result);
-  }
-
-  std::string mString;
-  std::map<std::string, int> &mMapping;
-};
-
-}  // namespace
-
-class ExtractRSoVMD : public android::spirit::DoNothingVisitor {
- public:
-  ExtractRSoVMD() : mGAMapping(new std::map<std::string, int>) {}
-
-  void visit(android::spirit::StringInst *s) {
-    ALOGV("ExtractRSoVMD: string = %s", s->mOperand1.c_str());
-    std::map<std::string, int> mapping;
-    ParseMD p(s->mOperand1, mapping);
-    if (p.parse()) {
-      *mGAMapping = std::move(mapping);
-    }
-  }
-
-  std::map<std::string, int> *takeMapping(void) { return mGAMapping.release(); }
-
- private:
-  std::unique_ptr<std::map<std::string, int> > mGAMapping;
-};
-
 bool rsovScriptInit(const Context *rsc, ScriptC *script, char const *resName,
                     char const *cacheDir, uint8_t const *bitcode,
                     size_t bitcodeSize, uint32_t flags) {
@@ -850,19 +713,11 @@ bool rsovScriptInit(const Context *rsc, ScriptC *script, char const *resName,
   }
 
   std::vector<uint8_t> modifiedBitcode;
-  auto spvWords =
-    compileBitcode(resName, cacheDir, (const char *)bitcode, bitcodeSize, modifiedBitcode);
+  auto spvWords = compileBitcode(resName, cacheDir, (const char *)bitcode,
+                                 bitcodeSize, modifiedBitcode);
   if (!spvWords.empty() && !modifiedBitcode.empty()) {
-    // Extract compiler metadata on allocation->binding mapping
-    android::spirit::Module *module =
-        android::spirit::Deserialize<android::spirit::Module>(spvWords);
-    rsAssert(module);
-    ExtractRSoVMD ga_md;
-    module->accept(&ga_md);
-
-    RSoVScript *rsovScript =
-        new RSoVScript(hal->mRSoV, std::move(spvWords),
-                       bitcodeMetadata.release(), ga_md.takeMapping());
+    RSoVScript *rsovScript = new RSoVScript(hal->mRSoV, std::move(spvWords),
+                                            bitcodeMetadata.release());
     if (rsovScript) {
       std::string modifiedResName(resName);
       modifiedResName.append("_modified");

@@ -27,6 +27,22 @@ IdRef::IdRef(Instruction *inst) : mId(inst->getId()), mInstruction(inst) {}
 
 void Instruction::accept(IVisitor *v) { v->visit(this); }
 
+void Instruction::dump() const {
+  switch (getOpCode()) {
+#define HANDLE_INSTRUCTION(OP_CODE, INST_CLASS)                                \
+  case OP_CODE:                                                                \
+    if (hasResult()) {                                                         \
+      std::cout << getId() << " = \t";                                         \
+    } else {                                                                   \
+      std::cout << '\t';                                                       \
+    }                                                                          \
+    std::cout << #OP_CODE << '\n';                                             \
+    break;
+#include "instruction_dispatches_generated.h"
+#undef HANDLE_INSTRUCTION
+  }
+}
+
 DecorateInst *Instruction::decorate(Decoration decor) {
   if (mCodeAndCount.mOpCode == OpDecorate) {
     return nullptr;
