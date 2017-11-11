@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8de74318_8bad74e7",
+        "filename": "script_api/GenerateDocumentation.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-11T01:46:55Z",
+      "side": 1,
+      "message": "Can we remove this parameter altogether if it\u0027s not used?",
+      "range": {
+        "startLine": 35,
+        "startChar": 45,
+        "endLine": 35,
+        "endChar": 71
+      },
+      "revId": "33bfd9c511705ae79202a4f00a0f0db7269cbb4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "18d45034_cadffa30",
+        "filename": "script_api/GenerateDocumentation.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-11T01:46:55Z",
+      "side": 1,
+      "message": "Same.",
+      "range": {
+        "startLine": 64,
+        "startChar": 45,
+        "endLine": 64,
+        "endChar": 49
+      },
+      "revId": "33bfd9c511705ae79202a4f00a0f0db7269cbb4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5296c14a_e38fa87f",
+        "filename": "script_api/generate.sh",
+        "patchSetId": 5
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-11T01:46:55Z",
+      "side": 1,
+      "message": "Why the change?  This seems brittle.  At the very least, we\u0027ll need a TODO.",
+      "range": {
+        "startLine": 18,
+        "startChar": 62,
+        "endLine": 18,
+        "endChar": 69
+      },
+      "revId": "33bfd9c511705ae79202a4f00a0f0db7269cbb4b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}

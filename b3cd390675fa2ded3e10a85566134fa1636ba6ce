@@ -57,6 +57,24 @@
       "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "94488168_3f2dced2",
+        "filename": "script_api/generate.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2017-11-11T01:46:55Z",
+      "side": 1,
+      "message": "Did you file the bug?  With a quick check, I did not find.",
+      "parentUuid": "65cf923d_b4cb6ce3",
+      "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
