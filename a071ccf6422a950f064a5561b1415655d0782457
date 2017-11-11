@@ -22,6 +22,30 @@
       "revId": "a071ccf6422a950f064a5561b1415655d0782457",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4873c21b_c71db8e2",
+        "filename": "script_api/generate.sh",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-11-11T00:59:57Z",
+      "side": 0,
+      "message": "Good question - I will figure that out and add a reply here for the record.",
+      "parentUuid": "4d64fb1a_3b817d26",
+      "range": {
+        "startLine": 58,
+        "startChar": 59,
+        "endLine": 58,
+        "endChar": 64
+      },
+      "revId": "a071ccf6422a950f064a5561b1415655d0782457",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
