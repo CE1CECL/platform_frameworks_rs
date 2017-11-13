@@ -93,6 +93,24 @@
       "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "269dda38_52437212",
+        "filename": "script_api/generate.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-11-13T19:02:22Z",
+      "side": 1,
+      "message": "See b/69256550",
+      "parentUuid": "e5860210_437b5463",
+      "revId": "b3cd390675fa2ded3e10a85566134fa1636ba6ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
