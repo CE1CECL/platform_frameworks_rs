@@ -105,7 +105,6 @@ list<string> expandTypedefs(const string type, unsigned int apiLevel, int intSiz
             i++;
         } else {
             // Split the replacement string in tokens.
-            istringstream stream(substitute);
 
             /* Get the new vector size. This is for the case of the type being for example
              * rs_quaternion* == float4*, where we need the vector size to be 4 for the
@@ -126,14 +125,16 @@ list<string> expandTypedefs(const string type, unsigned int apiLevel, int intSiz
             if (newVectorSizeVal > vectorSizeVal)
                 vectorSize = newVectorSize;
 
+            istringstream stream(substitute);
             list<string> newTokens{istream_iterator<string>{stream}, istream_iterator<string>{}};
             // Replace the token with the substitution. Don't advance, as the new substitution
             // might itself be replaced.
+            // hold previous node
             auto prev = i;
-            --prev;
-            tokens.insert(i, newTokens.begin(), newTokens.end());
-            tokens.erase(i);
-            advance(i, -newTokens.size());
+            // insert new nodes after node i
+            tokens.splice(++i, std::move(newTokens));
+            // remove previous node and set i to beginning of inserted nodes
+            i = tokens.erase(prev);
         }
     }
     return tokens;
