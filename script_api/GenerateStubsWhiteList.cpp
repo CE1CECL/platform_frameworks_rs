@@ -130,10 +130,9 @@ list<string> expandTypedefs(const string type, unsigned int apiLevel, int intSiz
             // Replace the token with the substitution. Don't advance, as the new substitution
             // might itself be replaced.
             auto prev = i;
-            --prev;
             tokens.insert(i, newTokens.begin(), newTokens.end());
-            tokens.erase(i);
             advance(i, -newTokens.size());
+            tokens.erase(prev);
         }
     }
     return tokens;
