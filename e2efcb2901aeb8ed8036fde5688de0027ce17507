@@ -25,6 +25,23 @@
     },
     {
       "key": {
+        "uuid": "e1a8389f_b18b329a",
+        "filename": "script_api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2017-11-17T03:03:36Z",
+      "side": 1,
+      "message": "Add -Werror. Also, do you really need -O0 and -g3? The build system defaults to -O2 and -g, which should be fine for most ordinary debugging (and this project isn\u0027t that dangerous).",
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a47a5290_8caa7e14",
         "filename": "script_api/GenerateStubsWhiteList.cpp",
         "patchSetId": 1
