@@ -22,6 +22,52 @@
       "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a47a5290_8caa7e14",
+        "filename": "script_api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-11-17T01:29:37Z",
+      "side": 1,
+      "message": "nit: move this closer to where it\u0027s used (line 129)",
+      "range": {
+        "startLine": 108,
+        "startChar": 12,
+        "endLine": 108,
+        "endChar": 45
+      },
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0598917_6baedd00",
+        "filename": "script_api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2017-11-17T01:29:37Z",
+      "side": 1,
+      "message": "suggestion:\n\n// hold previous node\nauto prev \u003d i;\n// insert new nodes after node i\ntokens.insert(++i, newTokens.begin(), newTokens.end());\n// remove previous node and set i to beginning of inserted nodes\ni \u003d tokens.erase(prev);\n\nOr a more efficient alternative:\n\n// hold previous node\nauto prev \u003d i;\n// insert new nodes after node i\ntokens.splice(++i, std::move(newTokens));\n// remove previous node and set i to beginning of inserted nodes\ni \u003d tokens.erase(prev);",
+      "range": {
+        "startLine": 132,
+        "startChar": 12,
+        "endLine": 135,
+        "endChar": 31
+      },
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
