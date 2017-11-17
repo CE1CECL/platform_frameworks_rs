@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7142d749_95b6c04c",
+        "filename": "script_api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2017-11-17T00:15:12Z",
+      "side": 1,
+      "message": "spaces",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 1
+      },
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
