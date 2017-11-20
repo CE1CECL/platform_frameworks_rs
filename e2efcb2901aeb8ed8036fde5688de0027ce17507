@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9675abe9_d0c75624",
+        "filename": "script_api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-11-20T18:23:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7142d749_95b6c04c",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 1
+      },
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e1a8389f_b18b329a",
         "filename": "script_api/Android.bp",
         "patchSetId": 1
@@ -36,6 +60,24 @@
       "writtenOn": "2017-11-17T03:03:36Z",
       "side": 1,
       "message": "Add -Werror. Also, do you really need -O0 and -g3? The build system defaults to -O2 and -g, which should be fine for most ordinary debugging (and this project isn\u0027t that dangerous).",
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8509be1d_f07cff05",
+        "filename": "script_api/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-11-20T18:23:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e1a8389f_b18b329a",
       "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "a3219805_049b27d0",
+        "filename": "script_api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 108,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-11-20T18:23:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a47a5290_8caa7e14",
+      "range": {
+        "startLine": 108,
+        "startChar": 12,
+        "endLine": 108,
+        "endChar": 45
+      },
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a0598917_6baedd00",
         "filename": "script_api/GenerateStubsWhiteList.cpp",
         "patchSetId": 1
@@ -76,6 +142,30 @@
       "writtenOn": "2017-11-17T01:29:37Z",
       "side": 1,
       "message": "suggestion:\n\n// hold previous node\nauto prev \u003d i;\n// insert new nodes after node i\ntokens.insert(++i, newTokens.begin(), newTokens.end());\n// remove previous node and set i to beginning of inserted nodes\ni \u003d tokens.erase(prev);\n\nOr a more efficient alternative:\n\n// hold previous node\nauto prev \u003d i;\n// insert new nodes after node i\ntokens.splice(++i, std::move(newTokens));\n// remove previous node and set i to beginning of inserted nodes\ni \u003d tokens.erase(prev);",
+      "range": {
+        "startLine": 132,
+        "startChar": 12,
+        "endLine": 135,
+        "endChar": 31
+      },
+      "revId": "e2efcb2901aeb8ed8036fde5688de0027ce17507",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d165d6e_50e01886",
+        "filename": "script_api/GenerateStubsWhiteList.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1121064
+      },
+      "writtenOn": "2017-11-20T18:23:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0598917_6baedd00",
       "range": {
         "startLine": 132,
         "startChar": 12,
