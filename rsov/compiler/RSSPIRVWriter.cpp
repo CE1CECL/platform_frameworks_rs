@@ -16,6 +16,7 @@
 
 #include "RSSPIRVWriter.h"
 
+#include "AccessChainFusionPass.h"
 #include "Builtin.h"
 #include "Context.h"
 #include "GlobalAllocPass.h"
@@ -103,6 +104,7 @@ bool WriteSPIRV(Context &Ctxt, Module *M, llvm::raw_ostream &OS,
   spiritPasses.append(CreateWrapperPass(*M));
   spiritPasses.append(CreateGAPass());
   spiritPasses.append(CreateBuiltinPass());
+  spiritPasses.append(CreateAccessChainFusionPass());
   spiritPasses.append(android::spirit::CreateSpiritInlinePass());
 
   int error;

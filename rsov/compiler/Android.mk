@@ -24,6 +24,7 @@ RS2SPRIV_DEVICE_BUILD ?= true
 
 RS2SPIRV_SOURCES := \
   rs2spirv.cpp \
+  AccessChainFusionPass.cpp \
   Builtin.cpp \
   Context.cpp \
   GlobalAllocPass.cpp \
