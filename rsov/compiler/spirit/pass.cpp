@@ -50,6 +50,9 @@ std::vector<uint32_t> Pass::runAndSerialize(Module *module, int *error) {
     }
     return std::vector<uint32_t>();
   }
+  if (error) {
+    *error = 0;
+  }
   return Serialize<Module>(m1);
 }
 

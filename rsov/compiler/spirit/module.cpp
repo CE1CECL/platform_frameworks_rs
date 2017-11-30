@@ -16,6 +16,8 @@
 
 #include "module.h"
 
+#include <assert.h>
+
 #include <iomanip>
 #include <set>
 
@@ -77,10 +79,10 @@ bool Module::resolveIds() {
           if (ref) {
             auto it = table.find(ref->mId);
             if (it != table.end()) {
-              ref->mInstruction = it->second;
+              Instruction *def = it->second;
+              ref->mInstruction = def;
+              def->addUse(ref);
             } else {
-              std::cout << "Found no instruction for id " << ref->mId
-                        << std::endl;
               err++;
             }
           }
@@ -679,7 +681,6 @@ bool GlobalSection::DeserializeInternal(InputWordStream &IS) {
         // In a stricter deserializer, such code should be rejected, and we
         // should return false here.
       }
-      globalInst->dump();
       mGlobalDefs.push_back(globalInst);
       continue;
     }
@@ -1010,6 +1011,8 @@ FunctionDefinition::FunctionDefinition(Builder *builder, FunctionInst *func,
 bool FunctionDefinition::DeserializeInternal(InputWordStream &IS) {
   mFunc.reset(Deserialize<FunctionInst>(IS));
   if (!mFunc) {
+#if 0
+    // TODO: move this debugging output to Deserialize() in entity.h
     Module::errs() << "Failed to deserialize OpFunction\n";
     for (int i = 0; i < 4; i++) {
       uint32_t w;
@@ -1022,6 +1025,7 @@ bool FunctionDefinition::DeserializeInternal(InputWordStream &IS) {
                      << h << ' ';
     }
     Module::errs() << '\n';
+#endif
     return false;
   }
 
@@ -1039,6 +1043,81 @@ bool FunctionDefinition::DeserializeInternal(InputWordStream &IS) {
 
 Instruction *FunctionDefinition::getReturnType() const {
   return mFunc->mResultType.mInstruction;
+}
+
+FunctionDefinition *FunctionDefinition::clone() const {
+  std::unique_ptr<WordStream> WS(WordStream::Create());
+  Serialize(*WS);
+
+  std::unique_ptr<WordStream> WS2(WordStream::Create(WS->getWords()));
+  std::unique_ptr<FunctionDefinition> clone;
+
+  clone.reset(Deserialize<FunctionDefinition>(*WS2));
+  if (!clone) {
+    return nullptr;
+  }
+
+  // A talbe that maps Id's to instructions
+  std::map<uint32_t, Instruction *> idTable;
+
+  // This traversal builds up the id table
+  std::unique_ptr<IVisitor> idTableBuilder(
+      CreateInstructionVisitor([&idTable](Instruction *inst) {
+        if (inst->hasResult()) {
+          idTable.insert(std::make_pair(inst->getId(), inst));
+        }
+      }));
+  //clone->accept(idTableBuilder.get());
+  idTableBuilder->visit(clone.get());
+
+  // This traversal wires up all the id references
+  int err = 0;
+  std::unique_ptr<IVisitor> refFixer(
+      CreateInstructionVisitor([&idTable, &err](Instruction *inst) {
+        Module *m = Module::getCurrentModule();
+        for (auto ref : inst->getAllIdRefs()) {
+          assert(ref && "IdRef cannot be null");
+          uint32_t id = ref->mId;
+
+          Instruction *inst;
+          auto it = idTable.find(id);
+          if (it != idTable.end()) {
+            // Search the local id table should have every id
+            inst = it->second;
+          } else {
+            // Try the global id table next
+            inst = m->queryId(id);
+            if (!inst) {
+              err++;
+              assert(0);
+              continue;
+            }
+          }
+          ref->mInstruction = inst;
+          inst->addUse(ref);
+        }
+      }));
+  if (err) {
+    return nullptr;
+  }
+  clone->accept(refFixer.get());
+
+  // Gives all temps created in this function new Id's so that
+  // they don't conflict with the originals
+  //uint32_t nextId = 10000;
+  Module *m = Module::getCurrentModule();
+  for (auto p : idTable) {
+    Instruction *inst = p.second;
+    assert(inst->hasResult());
+    const uint32_t newId = m->nextId();
+    //const uint32_t newId = nextId++;
+    inst->setId(newId);
+    for (IdRef *ref : inst->getAllUses()) {
+      ref->mId = newId;
+    }
+  }
+
+  return clone.release();
 }
 
 } // namespace spirit

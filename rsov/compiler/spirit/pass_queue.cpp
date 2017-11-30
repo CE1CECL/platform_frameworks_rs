@@ -38,7 +38,6 @@ Module *PassQueue::run(Module *module, int *error) {
   std::unique_ptr<Module> tempModule;
 
   for (auto pass : mPasses) {
-    std::cerr << "running Pass " << pass->getPassId() << "\n";
     int intermediateError = 0;
     Module *newModule = pass->run(module, &intermediateError);
     // Some passes modify the input module in place, while others create a new
@@ -48,6 +47,8 @@ Module *PassQueue::run(Module *module, int *error) {
     }
     module = newModule;
     if (intermediateError) {
+      std::cerr << "Pass " << pass->getPassId()
+                << " failed: " << intermediateError << '\n';
       if (error) {
         *error = intermediateError;
       }
@@ -95,7 +96,7 @@ std::vector<uint32_t> PassQueue::runAndSerialize(Module *module, int *error) {
   std::unique_ptr<Module> tempModule;
 
   for (int i = 0; i < n - 1; i++) {
-    std::cerr << "running Pass " << mPasses[i]->getPassId() << "\n";
+    // std::cerr << "running Pass " << mPasses[i]->getPassId() << "\n";
     int intermediateError = 0;
     Module *newModule = mPasses[i]->run(module, &intermediateError);
     // Some passes modify the input module in place, while others create a new

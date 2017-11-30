@@ -130,11 +130,12 @@ public class UT_get_element_at extends UnitTest {
             return;
         }
 
-        /*
+
         if (!Test(X, Y, Z)) {
             failTest();
             return;
         }
+        /*
         */
 
         passTest();

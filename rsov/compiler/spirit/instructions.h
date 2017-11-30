@@ -20,6 +20,7 @@
 #include <stdint.h>
 
 #include <iostream>
+#include <set>
 #include <string>
 #include <vector>
 
@@ -62,7 +63,7 @@ public:
   virtual bool hasResult() const = 0;
   virtual IdResult getId() const = 0;
   virtual void setId(IdResult) = 0;
-  virtual std::vector<const IdRef *> getAllIdRefs() const = 0;
+  virtual std::vector<IdRef *> getAllIdRefs() = 0;
 
   Instruction *addExtraOperand(uint32_t word) {
     mExtraOperands.push_back(word);
@@ -145,12 +146,21 @@ public:
 
   uint16_t getOpCode() const { return mCodeAndCount.mOpCode; }
 
+  const std::set<IdRef *> &getAllUses() const { return mUses; }
+  void addUse(IdRef *ref) { mUses.insert(mUses.end(), ref); }
+
   mutable OpCodeAndWordCount mCodeAndCount;
   uint16_t mFixedWordCount;
   uint16_t mRemainingWordCount;
   std::vector<uint32_t> mExtraOperands;
   std::vector<Instruction *> mDecorations;
+  std::set<IdRef *> mUses;
 };
+
+inline PairIdRefIdRef MakePairIdRefIdRef(const IdRef &ref1,
+                                  const IdRef &ref2) {
+  return { ref1, ref2 };
+}
 
 } // namespace spirit
 } // namespace android

@@ -20,6 +20,7 @@ SPIRIT_SRCS := \
 	builder.cpp\
 	entity.cpp\
 	instructions.cpp\
+	inline.cpp\
 	module.cpp\
 	pass.cpp\
 	pass_queue.cpp\
@@ -36,7 +37,7 @@ SPIRV_HEADERS_PATH := $(SPIRV_TOOLS_PATH)/external/spirv-headers
 SPIRV_CORE_GRAMMAR := $(SPIRV_HEADERS_PATH)/include/spirv/1.1/spirv.core.grammar.json
 GENERATOR := $(LOCAL_PATH)/generate.py
 
-LOCAL_CFLAGS := -Wall -Werror -g -O0
+LOCAL_CFLAGS := -Wall -Werror
 
 # Don't build for unbundled branches
 ifeq (,$(TARGET_BUILD_APPS))
@@ -71,7 +72,7 @@ $(FULL_GEN): $(SPIRV_CORE_GRAMMAR) $(GENERATOR)
 
 LOCAL_GENERATED_SOURCES := $(FULL_GEN)
 
-LOCAL_CFLAGS := -Wall -Werror
+LOCAL_CFLAGS := -Wall -Werror -g -O0
 
 LOCAL_C_INCLUDES += $(PATH_TO_GENERATED)
 
@@ -164,8 +165,6 @@ include $(BUILD_HOST_NATIVE_TEST)
 include $(CLEAR_VARS)
 
 LOCAL_SRC_FILES := \
-  pass.cpp \
-  pass_queue.cpp \
   pass_queue_test.cpp \
 
 LOCAL_STATIC_LIBRARIES := libgtest_host
@@ -173,6 +172,28 @@ LOCAL_STATIC_LIBRARIES := libgtest_host
 LOCAL_SHARED_LIBRARIES := $(LIBNAME)
 
 LOCAL_MODULE := pass_queue_test
+LOCAL_MULTILIB := first
+LOCAL_MODULE_TAGS := tests
+LOCAL_MODULE_CLASS := NATIVE_TESTS
+LOCAL_IS_HOST_MODULE := true
+LOCAL_CFLAGS := -Wall -Werror
+
+include $(BUILD_HOST_NATIVE_TEST)
+
+#=====================================================================
+# Tests for host module inline pass
+#=====================================================================
+
+include $(CLEAR_VARS)
+
+LOCAL_SRC_FILES := \
+  inline_pass_test.cpp \
+
+LOCAL_STATIC_LIBRARIES := libgtest_host
+
+LOCAL_SHARED_LIBRARIES := $(LIBNAME)
+
+LOCAL_MODULE := inline_pass_test
 LOCAL_MULTILIB := first
 LOCAL_MODULE_TAGS := tests
 LOCAL_MODULE_CLASS := NATIVE_TESTS

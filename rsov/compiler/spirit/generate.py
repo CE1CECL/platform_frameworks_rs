@@ -211,9 +211,9 @@ def fixed_word_count(member_list):
     return wc
 
 def string_for_members(opname, member_list):
-    if member_list == []:
-        return ""
     member_str = "\n  static constexpr OpCode mOpCode=%s;\n" % opname
+    if member_list == []:
+        return member_str
     for type, var, quantifier, comment in member_list:
         if comment is not None and comment.find('\n') != -1:
             member_str += "  /* %s\n  */\n" % comment
@@ -329,8 +329,8 @@ def string_for_has_result(hasResult):
     return "bool hasResult() const override { return %s; }" % retVal
 
 def string_for_get_all_refs(members):
-    str = """std::vector<const IdRef*> getAllIdRefs() const override {
-    std::vector<const IdRef*> ret = {"""
+    str = """std::vector<IdRef*> getAllIdRefs() override {
+    std::vector<IdRef*> ret = {"""
     first = True
     # TODO: what if references are in * operands?
     for type, var, quantifier, comment in members:
@@ -351,9 +351,17 @@ def string_for_get_all_refs(members):
     for type, var, quantifier, comment in members:
         if type == 'IdRef' or type == 'IdResultType' or type == 'IdMemorySemantics' or type == 'IdScope':
             if quantifier == '*':
-                str+="""
-    for(const auto &ref : %s) {
+                str += """
+    for(auto &ref : %s) {
         ret.push_back(&ref);
+    }
+""" % var
+        if type == 'PairIdRefIdRef':
+            if quantifier == '*':
+                str+="""
+    for(auto &refPair : %s) {
+        ret.push_back(&refPair.mField0);
+        ret.push_back(&refPair.mField1);
     }
 """ % var
     str += """

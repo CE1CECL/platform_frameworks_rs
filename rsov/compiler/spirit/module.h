@@ -79,6 +79,14 @@ public:
     mIdTable.insert(std::make_pair(id, inst));
   }
 
+  Instruction *queryId(uint32_t id) {
+    auto it = mIdTable.find(id);
+    if (it != mIdTable.end()) {
+      return it->second;
+    }
+    return nullptr;
+  }
+
   void initialize();
 
   bool resolveIds();
@@ -505,6 +513,39 @@ public:
     return this;
   }
 
+  size_t size() const { return mInsts.size(); }
+
+  Instruction* &operator[](size_t i) { return mInsts[i]; }
+  Instruction *operator[](size_t i) const { return mInsts[i]; }
+
+  LabelInst *getLabel() const {
+    return mInsts.empty() ? nullptr :
+      static_cast<LabelInst*>(mInsts[0]);
+  }
+
+  typedef std::vector<Instruction *>::iterator iterator;
+  typedef std::vector<Instruction *>::const_iterator const_iterator;
+
+  iterator begin() { return mInsts.begin(); }
+  iterator end() { return mInsts.end(); }
+
+  const_iterator begin() const { return mInsts.begin(); }
+  const_iterator end() const { return mInsts.end(); }
+
+  const_iterator cbegin() const { return mInsts.cbegin(); }
+  const_iterator cend() const { return mInsts.cend(); }
+
+  iterator insert(iterator pos, Instruction *inst) {
+    return mInsts.insert(pos, inst);
+  }
+
+  template <class InputIt>
+  iterator insert(iterator pos, InputIt first, InputIt last) {
+    return mInsts.insert(pos, first, last);
+  }
+
+  void push_back(Instruction *inst) { mInsts.push_back(inst); };
+
 private:
   std::vector<Instruction *> mInsts;
 };
@@ -537,8 +578,19 @@ public:
 
   FunctionInst *getInstruction() const { return mFunc.get(); }
   FunctionParameterInst *getParameter(uint32_t i) const { return mParams[i]; }
+  const std::vector<FunctionParameterInst *> &getParams() const {
+    return mParams;
+  }
 
   Instruction *getReturnType() const;
+
+  std::vector<Block *> &getBody() { return mBlocks; }
+  const std::vector<Block *> &getBody() const { return mBlocks; }
+
+  // Makes a deep copy of the function definition. This must be done at the
+  // function level, because the scope and life time of a temp may be beyond a
+  // single basic block.
+  FunctionDefinition *clone() const;
 
 private:
   std::unique_ptr<FunctionInst> mFunc;

@@ -64,7 +64,6 @@ public:
     // It cannot be resolved here because it may be a forward reference.
     RHS->mInstruction = nullptr;
     return *this >> &RHS->mId;
-    ;
   }
 
   InputWordStream &operator>>(PairLiteralIntegerIdRef *RHS) {

@@ -63,7 +63,6 @@ void Transformer::visit(GlobalSection *globals) {
   WordStream *oldStream = mStream;
   mStream = mStreamGlobals.get();
   for (Instruction *inst : worklist) {
-    inst->dump();
     switch (inst->getOpCode()) {
 #define HANDLE_INSTRUCTION(OPCODE, INST_CLASS)                                 \
   case OPCODE:                                                                 \

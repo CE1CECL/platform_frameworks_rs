@@ -26,6 +26,7 @@
 #include "SPIRVModule.h"
 #include "Wrapper.h"
 #include "bcinfo/MetadataExtractor.h"
+#include "inline.h"
 #include "pass_queue.h"
 
 #include "llvm/ADT/Triple.h"
@@ -102,6 +103,7 @@ bool WriteSPIRV(Context &Ctxt, Module *M, llvm::raw_ostream &OS,
   spiritPasses.append(CreateWrapperPass(*M));
   spiritPasses.append(CreateGAPass());
   spiritPasses.append(CreateBuiltinPass());
+  spiritPasses.append(android::spirit::CreateSpiritInlinePass());
 
   int error;
   auto wordsOut = spiritPasses.run(words, &error);

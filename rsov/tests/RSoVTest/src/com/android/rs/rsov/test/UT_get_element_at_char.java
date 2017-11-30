@@ -98,12 +98,24 @@ public class UT_get_element_at_char extends UnitTest {
 
     public void run() {
         final int X = 96;
+        final int Y = 2;
+        final int Z = 2;
 
-        if (Test(X, 0, 0)) {
-            passTest();
+        if (!Test(X, 0, 0)) {
+            failTest();
             return;
         }
 
-        failTest();
+        if (!Test(X, Y, 0)) {
+            failTest();
+            return;
+        }
+
+        if (!Test(X, Y, Z)) {
+            failTest();
+            return;
+        }
+
+        passTest();
     }
 }

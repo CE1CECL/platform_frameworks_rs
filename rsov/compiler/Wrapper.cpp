@@ -214,6 +214,7 @@ bool AddWrapper(const char *name, const uint32_t signature,
   for (uint32_t i = 0; i < numInput; i++) {
     FunctionParameterInst *param = kernel->getParameter(i);
     Instruction *elementType = param->mResultType.mInstruction;
+    assert(elementType);
     VariableInst *inputBuffer = AddBuffer(elementType, i + firstInputBinding, b, m);
 
     TypePointerInst *PtrTy =
