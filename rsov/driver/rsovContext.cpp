@@ -71,6 +71,8 @@ bool RSoVContext::Initialize(char const* const name) {
   // Get device memory properties
   vkGetPhysicalDeviceMemoryProperties(mGPU, &mMemoryProperties);
 
+  const uint32_t memoryCount = mMemoryProperties.memoryTypeCount;
+
   // Initialize device
 
   float queuePriorities[] = {0.0};
@@ -149,7 +151,8 @@ bool RSoVContext::Initialize(char const* const name) {
 bool RSoVContext::MemoryTypeFromProperties(uint32_t typeBits,
                                            VkFlags requirements_mask,
                                            uint32_t* typeIndex) {
-  for (uint32_t i = 0; i < 32; i++) {
+  const uint32_t memoryCount = mMemoryProperties.memoryTypeCount;
+  for (uint32_t i = 0; i < memoryCount && typeBits; i++, typeBits >>= 1) {
     if ((typeBits & 1) == 1) {
       const uint32_t prop = mMemoryProperties.memoryTypes[i].propertyFlags;
       if ((prop & requirements_mask) == requirements_mask) {
@@ -157,7 +160,6 @@ bool RSoVContext::MemoryTypeFromProperties(uint32_t typeBits,
         return true;
       }
     }
-    typeBits >>= 1;
   }
 
   return false;

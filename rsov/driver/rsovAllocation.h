@@ -23,6 +23,8 @@
 #include "rs_hal.h"
 #include "system/window.h"
 
+// #define USE_DEVICE_LOCAL_MEMORY 1
+
 extern "C" {
 
 typedef struct rsov_type_s {
@@ -52,25 +54,27 @@ class Type;
 namespace rsov {
 
 class RSoVContext;
+
 // Abstraction for a Vulkan Buffer
 class RSoVBuffer {
  public:
-  RSoVBuffer(RSoVContext *context, size_t bufferSize);
+  RSoVBuffer(RSoVContext *context, size_t bufferSize, bool device_local = false);
   ~RSoVBuffer();
 
   const VkDescriptorBufferInfo *getBufferInfo() const { return &mBufferInfo; }
   char *getHostPtr() const { return mPtr; }
+  VkBuffer getVkBuffer() const { return mBuf; }
+  size_t getSize() const { return mBufferInfo.range; }
 
  private:
-  void InitBuffer(size_t);
+  void InitBuffer(size_t size, bool device_local=false);
 
   char *mPtr;  // Host pointer to mmapped device memory for the Buffer
-  RSoVContext *mRSoV;
-  VkDevice mDevice;
-
-  VkDeviceMemory mMem;
   VkBuffer mBuf;
   VkDescriptorBufferInfo mBufferInfo;
+  RSoVContext *mRSoV;
+  VkDevice mDevice;
+  VkDeviceMemory mMem;
 };
 
 #define INCLUDING_TYPE 1
@@ -78,14 +82,21 @@ class RSoVBuffer {
 class RSoVAllocation {
  public:
   RSoVAllocation(RSoVContext *context, const Type *type, size_t bufferSize);
-  ~RSoVAllocation() { delete mBuffer; }
+  ~RSoVAllocation() {
+    delete mBuffer;
+#ifdef USE_DEVICE_LOCAL_MEMORY
+    delete mBufferDeviceLocal;
+#endif
+  }
 
   const Type *getType() const { return mType; }
   uint32_t getWidth() const { return mWidth; }
   uint32_t getHeight() const { return mHeight; }
   uint32_t getDepth() const { return mDepth; }
   RSoVBuffer *getBuffer() const { return mBuffer; }
-
+#ifdef USE_DEVICE_LOCAL_MEMORY
+  RSoVBuffer *getDeviceLocalBuffer() const { return mBufferDeviceLocal; }
+#endif
   rsov_type_t *getRSoVType() const {
     return &reinterpret_cast<rsov_allocation_t *>(mBuffer->getHostPtr())->type;
   }
@@ -97,6 +108,9 @@ class RSoVAllocation {
 
  private:
   RSoVBuffer *mBuffer;
+#ifdef USE_DEVICE_LOCAL_MEMORY
+  RSoVBuffer *mBufferDeviceLocal;
+#endif
   const Type *mType;
   const uint32_t mWidth;
   const uint32_t mHeight;

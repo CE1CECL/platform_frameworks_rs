@@ -218,15 +218,18 @@ void mip8(const Allocation *alloc, int lod, RsAllocationCubemapFace face) {
 
 RSoVAllocation::RSoVAllocation(RSoVContext *context, const Type *type,
                                size_t bufferSize)
-    : mBuffer(new RSoVBuffer(context, bufferSize)),
+    : mBuffer(new RSoVBuffer(context, bufferSize, false)),
+#ifdef USE_DEVICE_LOCAL_MEMORY
+      mBufferDeviceLocal(new RSoVBuffer(context, bufferSize, true)),
+#endif
       mType(type),
       mWidth(type->getDimX()),
       mHeight(type->getDimY()),
       mDepth(type->getDimZ()) {}
 
-RSoVBuffer::RSoVBuffer(RSoVContext *context, size_t size)
+RSoVBuffer::RSoVBuffer(RSoVContext *context, size_t size, bool device_local)
     : mRSoV(context), mDevice(context->getDevice()) {
-  InitBuffer(size);
+  InitBuffer(size, device_local);
 }
 
 RSoVBuffer::~RSoVBuffer() {
@@ -235,13 +238,15 @@ RSoVBuffer::~RSoVBuffer() {
   vkFreeMemory(mDevice, mMem, nullptr);
 }
 
-void RSoVBuffer::InitBuffer(size_t bufferSize) {
+void RSoVBuffer::InitBuffer(size_t bufferSize, bool device_local) {
   VkResult res;
 
   VkBufferCreateInfo buf_info = {
       .sType = VK_STRUCTURE_TYPE_BUFFER_CREATE_INFO,
       .pNext = nullptr,
-      .usage = VK_BUFFER_USAGE_STORAGE_BUFFER_BIT,
+      .usage = VK_BUFFER_USAGE_STORAGE_BUFFER_BIT |
+               VK_BUFFER_USAGE_TRANSFER_SRC_BIT |
+               VK_BUFFER_USAGE_TRANSFER_DST_BIT,
       .size = bufferSize,
       .queueFamilyIndexCount = 0,
       .pQueueFamilyIndices = nullptr,
@@ -261,12 +266,15 @@ void RSoVBuffer::InitBuffer(size_t bufferSize) {
       .allocationSize = mem_reqs.size,
   };
 
-  bool pass;
-  pass = mRSoV->MemoryTypeFromProperties(
-      mem_reqs.memoryTypeBits, VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT |
-                                   VK_MEMORY_PROPERTY_HOST_COHERENT_BIT,
+  const uint32_t requiredBits = device_local?
+    VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT :
+    VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT |
+    VK_MEMORY_PROPERTY_HOST_COHERENT_BIT;
+
+  bool foundProperMemoryType = mRSoV->MemoryTypeFromProperties(
+      mem_reqs.memoryTypeBits, requiredBits,
       &allocateInfo.memoryTypeIndex);
-  rsAssert(pass);
+  rsAssert(foundProperMemoryType);
 
   // TODO: Make this aligned
   res = vkAllocateMemory(mDevice, &allocateInfo, nullptr, &mMem);

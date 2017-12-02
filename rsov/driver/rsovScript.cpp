@@ -521,7 +521,11 @@ void RSoVScript::InitDescriptorSet(
         .dstArrayElement = 0,
         .descriptorCount = 1,
         .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+#ifndef USE_DEVICE_LOCAL_MEMORY
         .pBufferInfo = a->getBuffer()->getBufferInfo(),
+#else
+        .pBufferInfo = a->getDeviceLocalBuffer()->getBufferInfo(),
+#endif
     });
   }
 
@@ -670,6 +674,19 @@ void RSoVScript::runForEach(
   res = vkBeginCommandBuffer(cmd, &cmd_buf_info);
   rsAssert(res == VK_SUCCESS);
 
+#ifdef USE_DEVICE_LOCAL_MEMORY
+  for (auto a : mGlobalAllocations) {
+    if (a) {
+      RSoVBuffer *sharedBuffer = a->getBuffer();
+      // TODO: only copy data region. skip metadata
+      VkBufferCopy region = { 0, 0, sharedBuffer->getSize() };
+      vkCmdCopyBuffer(cmd, sharedBuffer->getVkBuffer(),
+                      a->getDeviceLocalBuffer()->getVkBuffer(),
+                      1, &region);
+    }
+  }
+#endif  // USE_DEVICE_LOCAL_MEMORY
+
   vkCmdBindPipeline(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mComputePipeline);
 
   vkCmdBindDescriptorSets(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mPipelineLayout,
@@ -677,6 +694,18 @@ void RSoVScript::runForEach(
 
   vkCmdDispatch(cmd, workgroup_count[0], workgroup_count[1],
                 workgroup_count[2]);
+
+#ifdef USE_DEVICE_LOCAL_MEMORY
+  for (auto a : mGlobalAllocations) {
+    if (a) {
+      RSoVBuffer *sharedBuffer = a->getBuffer();
+      // TODO: only copy data region. skip metadata
+      VkBufferCopy region = { 0, 0, sharedBuffer->getSize() };
+      vkCmdCopyBuffer(cmd, a->getDeviceLocalBuffer()->getVkBuffer(),
+                      sharedBuffer->getVkBuffer(), 1, &region);
+    }
+  }
+#endif  // USE_DEVICE_LOCAL_MEMORY
 
   res = vkEndCommandBuffer(cmd);
   assert(res == VK_SUCCESS);
