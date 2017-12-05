@@ -194,6 +194,16 @@ inline bool is_force_recompile() {
   }
 }
 
+inline std::string get_vndk_version_str() {
+  char buf[PROP_VALUE_MAX];
+  android::renderscript::property_get("ro.vndk.version", buf, "");
+  std::string versionStr = buf;
+  if (versionStr != "" && versionStr != "current") {
+    return "-" + versionStr;
+  }
+  return "";
+}
+
 }  // anonymous namespace
 
 #endif  // RSD_CPU_SCRIPT_H
