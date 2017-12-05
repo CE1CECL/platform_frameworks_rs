@@ -456,6 +456,12 @@ public:
                                     size_t numArg);
   // TypeStructInst *addStructType(Instruction *fieldType[], int numField);
   GlobalSection *addStructType(TypeStructInst *structType);
+
+  TypeImageInst *getImageType(Instruction *sampledType, Dim dim, int depth,
+                              int arrayed, int multisampled, int sampled,
+                              ImageFormat format, AccessQualifier *qualifier);
+  TypeSampledImageInst *getSampledImageType(TypeImageInst *imageType);
+
   GlobalSection *addVariable(VariableInst *var);
 
   VariableInst *getInvocationId();

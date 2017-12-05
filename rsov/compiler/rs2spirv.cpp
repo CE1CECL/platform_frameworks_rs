@@ -59,6 +59,10 @@ static cl::opt<std::string> RuntimeLibFile("l",
                                            cl::desc("Bitcode file for the RSoV RenderScript runtime functions"),
                                            cl::value_desc("A fullpath to the file"));
 
+static cl::opt<bool> UsingImages("i", cl::desc("Use images for read-only global allocations"));
+
+static cl::opt<bool> UsingPushConstants("p", cl::desc("Use images for read-only global allocations"));
+
 static std::string removeExt(const std::string &FileName) {
   size_t Pos = FileName.find_last_of(".");
   if (Pos != std::string::npos)
@@ -137,6 +141,8 @@ static int convertLLVMToSPIRV() {
       new bcinfo::MetadataExtractor(bitcode.data(), bitcode.size()));
 
   rs2spirv::Context &Ctxt = rs2spirv::Context::getInstance();
+  Ctxt.setFlagUsingImages(UsingImages);
+  Ctxt.setFlagUsingPushConstants(UsingPushConstants);
 
   if (!Ctxt.Initialize(std::move(ME))) {
     return -2;

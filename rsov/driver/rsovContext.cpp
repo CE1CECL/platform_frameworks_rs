@@ -68,6 +68,16 @@ bool RSoVContext::Initialize(char const* const name) {
 
   mGPU = GPUs[0];
 
+#if 0  // DEBUGGING
+  VkFormatProperties prop;
+  vkGetPhysicalDeviceFormatProperties(mGPU,
+                                      VK_FORMAT_R8G8B8A8_UINT,
+                                      &prop);
+  ALOGV("rgba8ui support flags linear tiling = 0x%08X", prop.linearTilingFeatures);
+  ALOGV("rgba8ui support flags optimal tiling = 0x%08X", prop.optimalTilingFeatures);
+  ALOGV("rgba8ui support flags buffer = 0x%08X", prop.bufferFeatures);
+#endif
+
   // Get device memory properties
   vkGetPhysicalDeviceMemoryProperties(mGPU, &mMemoryProperties);
 

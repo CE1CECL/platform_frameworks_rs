@@ -32,10 +32,20 @@ class Type;
 namespace rs2spirv {
 
 struct RSAllocationInfo {
+public:
+RSAllocationInfo(const std::string &name,
+                   llvm::GlobalVariable *var) :
+  VarName(name), GlobalVar(var), ReadOnly(true),
+    RSElementTypeName(llvm::None), ElementType(nullptr), RSoVGlobalVar(nullptr)
+  {}
+
+  bool IsReadOnly() const { return ReadOnly; }
+
   std::string VarName;
+  llvm::GlobalVariable *GlobalVar;
+  bool ReadOnly;  // True unless a rsSetElementAt() call is seen.
   llvm::Optional<std::string> RSElementTypeName;
   llvm::Type *ElementType;
-  llvm::GlobalVariable *GlobalVar;
   llvm::GlobalVariable *RSoVGlobalVar;
 };
 

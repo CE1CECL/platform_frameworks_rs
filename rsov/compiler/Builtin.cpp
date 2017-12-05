@@ -16,10 +16,11 @@
 
 #include "Builtin.h"
 
-#include "cxxabi.h"
+#include "Context.h"
 #include "spirit.h"
 #include "transformer.h"
 
+#include "cxxabi.h"
 #include <stdint.h>
 
 #include <map>
@@ -345,6 +346,38 @@ public:
                  auto Buffer =
                    reinterpret_cast<VariableInst *>(arg_it->mInstruction);
                  arg_it++;
+
+                 const auto &C = rs2spirv::Context::getInstance();
+
+                 if (C.getFlagUsingImages()) {
+                   static const char *suffix = ".$ro.$rsov";
+                   std::string proper_name(var_name, strlen(var_name) - strlen(suffix));
+                   const uint32_t slot = C.getSlotForExportVar(proper_name.c_str());
+                   if (C.getReadOnlyGlobalAllocFlags()[slot]) {
+                     // Use OpImageFetch for read-only global Allocations
+                     GlobalSection *gs = tr->getGlobalSection();
+                     auto *ResTy = static_cast<TypeVectorInst *>(call->mResultType.mInstruction);
+                     auto *ComponentType = ResTy->mOperand1.mInstruction;
+                     auto *ImageType = gs->getImageType(ComponentType,
+                                                        Dim::Dim3D,
+                                                        0,  // Non-depth image
+                                                        0,  // Non-arrayed
+                                                        0,  // Single-sampled
+                                                        1,  // Sampled
+                                                        ImageFormat::Unknown,
+                                                        nullptr  /*qualifier*/);
+                     auto *SampledImageType = gs->getSampledImageType(ImageType);
+                     // In this case, "Buffer" is actually a sampled image.
+                     auto *load = b->MakeLoad(SampledImageType, Buffer);
+                     tr->insert(load);
+                     auto *img = b->MakeImage(ImageType, load);
+                     tr->insert(img);
+                     auto *coord = generateCoordinateVector(arg_it, arg_end, tr, b);
+                     auto *fetch = b->MakeImageFetch(ResTy, img, coord);
+                     fetch->setId(call->getId());
+                     return static_cast<Instruction*>(fetch);
+                   }
+                 }
 
                  auto Index = generateIndexComputation(Buffer, arg_it, arg_end, tr, b);
                  AccessChainInst *ElemPtr = generateElementPointer(Buffer, Index, tr, b);

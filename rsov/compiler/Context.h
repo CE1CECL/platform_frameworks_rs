@@ -17,9 +17,6 @@
 #ifndef RS2SPIRV_CONTEXT_H
 #define RS2SPIRV_CONTEXT_H
 
-#include "RSAllocationUtils.h"
-#include "bcinfo/MetadataExtractor.h"
-
 #include "llvm/ADT/SmallVector.h"
 #include "llvm/ADT/StringMap.h"
 #include "llvm/ADT/StringRef.h"
@@ -61,6 +58,12 @@ public:
   // etc.
   bool Initialize(std::unique_ptr<bcinfo::MetadataExtractor> ME);
 
+  void setFlagUsingImages(bool flag) { mFlagUsingImages = flag; }
+  bool getFlagUsingImages() const { return mFlagUsingImages; }
+
+  void setFlagUsingPushConstants(bool flag) { mFlagUsingPushConstants = flag; }
+  bool getFlagUsingPushConstants() const { return mFlagUsingPushConstants; }
+
   // Returns the total number of exported variables
   uint32_t getNumExportVar() const { return mExportVarIndices.size(); }
 
@@ -98,12 +101,16 @@ public:
 
   const bcinfo::MetadataExtractor &getMetadata() const { return *mMetadata; }
 
-  llvm::SmallVectorImpl<RSAllocationInfo> &getGlobalAllocs() {
-    return mGlobalAllocs;
+  void setReadOnlyFlag(const char *name, bool flag) {
+    const uint32_t slot = getSlotForExportVar(name);
+    mReadOnlyGlobalAllocs[slot] = flag;
   }
 
-private:
-  uint32_t getSlotForExportVar(const char *varName) {
+  const llvm::SmallVector<bool, 8> &getReadOnlyGlobalAllocFlags() const {
+    return mReadOnlyGlobalAllocs;
+  }
+
+  uint32_t getSlotForExportVar(const char *varName) const {
     const llvm::StringRef strVarName(varName);
     auto it = mVarNameToSlot.find(strVarName);
     if (it == mVarNameToSlot.end()) {
@@ -111,8 +118,11 @@ private:
     }
     return it->second;
   }
+private:
 
   bool mInitialized;
+  bool mFlagUsingImages;
+  bool mFlagUsingPushConstants;
   // RenderScript metadata embedded in the input LLVM Moduel
   std::unique_ptr<bcinfo::MetadataExtractor> mMetadata;
   // A map from exported variable names to their slot numbers
@@ -125,7 +135,7 @@ private:
   llvm::SmallVector<uint32_t, 8> mExportVarIndices;
   // For Global Allocations; carries global variable -> metadata offset
   // mapping from an LLVM pass to a SPIRIT pass
-  llvm::SmallVector<RSAllocationInfo, 8> mGlobalAllocs;
+  llvm::SmallVector<bool, 8> mReadOnlyGlobalAllocs;
 };
 
 } // namespace rs2spirv

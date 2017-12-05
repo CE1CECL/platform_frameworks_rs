@@ -16,6 +16,8 @@
 
 #include "Context.h"
 
+#include "bcinfo/MetadataExtractor.h"
+
 #include "llvm/ADT/Triple.h"
 #include "llvm/IR/Module.h"
 #include "llvm/Support/Debug.h"
@@ -32,7 +34,10 @@ Context &Context::getInstance() {
   return c;
 }
 
-Context::Context() : mInitialized(false) {}
+Context::Context() : mInitialized(false),
+                     mFlagUsingImages(false),
+                     mFlagUsingPushConstants(false)
+  {}
 
 bool Context::Initialize(std::unique_ptr<bcinfo::MetadataExtractor> ME) {
   if (mInitialized) {
@@ -55,6 +60,9 @@ bool Context::Initialize(std::unique_ptr<bcinfo::MetadataExtractor> ME) {
     std::string varName(varNames[slot]);
     mVarNameToSlot.insert(std::make_pair(varName, (uint32_t)slot));
   }
+
+  llvm::SmallVector<bool, 8> Flags(varCount, false);
+  mReadOnlyGlobalAllocs = Flags;
 
   const size_t kernelCount = mMetadata->getExportForEachSignatureCount();
   const char **kernelNames = mMetadata->getExportForEachNameList();

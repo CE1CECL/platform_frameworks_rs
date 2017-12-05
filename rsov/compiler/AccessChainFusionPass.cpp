@@ -83,7 +83,6 @@ private:
   Builder mBuilder;
 };
 
-
 }  // anonymous namespace
 
 }  // namespace spirit

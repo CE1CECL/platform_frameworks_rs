@@ -280,14 +280,20 @@ bool DecorateGlobalBuffer(llvm::Module &LM, Builder &b, Module *m) {
   }
 
   VariableInst *bufferVar = static_cast<VariableInst *>(inst);
-  bufferVar->decorate(Decoration::DescriptorSet)->addExtraOperand(0);
-  bufferVar->decorate(Decoration::Binding)->addExtraOperand(0);
 
   TypePointerInst *StructPtrTy =
       static_cast<TypePointerInst *>(bufferVar->mResultType.mInstruction);
   TypeStructInst *StructTy =
       static_cast<TypeStructInst *>(StructPtrTy->mOperand2.mInstruction);
-  StructTy->decorate(Decoration::BufferBlock);
+
+  if (Ctxt.getFlagUsingPushConstants()) {
+    StructPtrTy->mOperand1 = StorageClass::PushConstant;
+    bufferVar->mOperand1 = StorageClass::PushConstant;
+  } else {
+    StructTy->decorate(Decoration::BufferBlock);
+    bufferVar->decorate(Decoration::DescriptorSet)->addExtraOperand(0);
+    bufferVar->decorate(Decoration::Binding)->addExtraOperand(0);
+  }
 
   // Decorate each member with proper offsets
 

@@ -24,6 +24,9 @@
 #include "system/window.h"
 
 // #define USE_DEVICE_LOCAL_MEMORY 1
+// #define USE_IMAGE 1
+// #define HOST_VISIBLE_IMAGE 1
+// #define USE_STORAGE_IMAGE 1
 
 extern "C" {
 
@@ -55,7 +58,7 @@ namespace rsov {
 
 class RSoVContext;
 
-// Abstraction for a Vulkan Buffer
+// A Wrapper for a Vulkan Buffer
 class RSoVBuffer {
  public:
   RSoVBuffer(RSoVContext *context, size_t bufferSize, bool device_local = false);
@@ -68,13 +71,39 @@ class RSoVBuffer {
 
  private:
   void InitBuffer(size_t size, bool device_local=false);
-
   char *mPtr;  // Host pointer to mmapped device memory for the Buffer
   VkBuffer mBuf;
   VkDescriptorBufferInfo mBufferInfo;
   RSoVContext *mRSoV;
   VkDevice mDevice;
   VkDeviceMemory mMem;
+};
+
+// A Wrapper for a Vulkan Image
+class RSoVImage {
+public:
+  static RSoVImage *Create(RSoVContext *context, const Type &type);
+
+  RSoVImage() {}
+
+#ifdef HOST_VISIBLE_IMAGE
+  char *getHostPtr() const { return mPtr; }
+#endif
+  VkImage getVkImage() const { return mImage; }
+  const VkDescriptorImageInfo &getImageInfo() const { return mImageInfo; }
+  VkImageLayout getImageLayout() const { return mImageInfo.imageLayout; }
+  VkExtent3D getExtent() const { return mExtent; }
+
+private:
+#ifdef HOST_VISIBLE_IMAGE
+  char *mPtr;
+#endif
+  VkImage mImage;
+  VkDescriptorImageInfo mImageInfo;
+  VkImageView mImageView;
+  VkDeviceMemory mMem;
+  VkExtent3D mExtent;
+  VkFormat mFormat;
 };
 
 #define INCLUDING_TYPE 1
@@ -90,6 +119,14 @@ class RSoVAllocation {
   }
 
   const Type *getType() const { return mType; }
+  bool isBackedByImage() const {
+    return mBackedByImage
+#ifdef USE_IMAGE
+      && mImage != nullptr
+#endif
+      ;
+  }
+  void setBackedByImage() { mBackedByImage = true; }
   uint32_t getWidth() const { return mWidth; }
   uint32_t getHeight() const { return mHeight; }
   uint32_t getDepth() const { return mDepth; }
@@ -97,11 +134,21 @@ class RSoVAllocation {
 #ifdef USE_DEVICE_LOCAL_MEMORY
   RSoVBuffer *getDeviceLocalBuffer() const { return mBufferDeviceLocal; }
 #endif
+#ifdef USE_IMAGE
+  RSoVImage *getImage() const { return mImage; }
+#endif
   rsov_type_t *getRSoVType() const {
     return &reinterpret_cast<rsov_allocation_t *>(mBuffer->getHostPtr())->type;
   }
   // TODO: rename this to getDataPtr()
   char *getHostPtr() const {
+
+#if defined(USE_IMAGE) && defined(HOST_VISIBLE_IMAGE)
+    if (mBackedByImage) {
+      return mImage->getHostPtr();
+    }
+#endif
+
     return &reinterpret_cast<rsov_allocation_t *>(mBuffer->getHostPtr())
                 ->data[0];
   }
@@ -111,7 +158,11 @@ class RSoVAllocation {
 #ifdef USE_DEVICE_LOCAL_MEMORY
   RSoVBuffer *mBufferDeviceLocal;
 #endif
+#ifdef USE_IMAGE
+  RSoVImage *mImage;
+#endif
   const Type *mType;
+  bool mBackedByImage;
   const uint32_t mWidth;
   const uint32_t mHeight;
   const uint32_t mDepth;

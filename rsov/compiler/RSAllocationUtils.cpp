@@ -59,11 +59,7 @@ bool getRSAllocationInfo(Module &M, SmallVectorImpl<RSAllocationInfo> &Allocs) {
 
     DEBUG(dbgs() << GV.getName().str() << " is a global allocation.\n");
 
-    Allocs.push_back({.VarName = '%' + GV.getName().str(),
-                      .RSElementTypeName = None,
-                      .ElementType = nullptr,
-                      .GlobalVar = &GV,
-                      .RSoVGlobalVar = nullptr});
+    Allocs.emplace_back(GV.getName().str(), &GV);
   }
 
   return true;
@@ -206,6 +202,9 @@ bool getRSAllocAccesses(SmallVectorImpl<RSAllocationInfo> &Allocs,
       GVAccessTypes.emplace(Access.RSAlloc.GlobalVar, Access.RSElementTyName);
       Access.RSAlloc.RSElementTypeName = Access.RSElementTyName;
       Access.RSAlloc.ElementType = Access.ElementType;
+      if (Access.Kind == RSAllocAccessKind::SEA) {
+        Access.RSAlloc.ReadOnly = false;
+      }
     }
   }
 

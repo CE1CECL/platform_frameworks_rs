@@ -62,6 +62,14 @@ std::vector<const char *> setCompilerArgs(const char *bcFileName,
   args.push_back(DEFAULT_LIB_PATH);
   args.push_back(bcFileName);
 
+#ifdef USE_IMAGE
+  args.push_back("-i");
+#endif
+
+#ifdef USE_PUSH_CONSTANTS_FOR_GLOBALS
+  args.push_back("-p");
+#endif
+
   args.push_back(nullptr);
   return args;
 }
@@ -141,14 +149,14 @@ std::vector<uint32_t> compileBitcode(const char *resName, const char *cacheDir,
   return readWords(spvFileName.c_str());
 }
 
-void splitOffsets(const std::string &str, char delimiter,
-                  std::vector<uint32_t> *offsets) {
+void splitIntegers(const std::string &str, char delimiter,
+                   std::vector<uint32_t> *integers) {
   std::stringstream ss(str);
   std::string tok;
 
   while (std::getline(ss, tok, delimiter)) {
-    const uint32_t offset = static_cast<uint32_t>(std::stoi(tok));
-    offsets->push_back(offset);
+    const uint32_t value = static_cast<uint32_t>(std::stoi(tok));
+    integers->push_back(value);
   }
 }
 
@@ -223,26 +231,44 @@ RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
       mDevice(context->getDevice()),
       mSPIRVWords(std::move(spvWords)),
       mME(ME),
-      // TODO try not to use fixed size 20
-      mGlobalAllocations(20, nullptr) {
+      // TODO: Avoid fixed size 20
+      mGlobalAllocations(20, nullptr),
+      mReadOnlyGlobalAllocations(20, 0) {
   std::unique_ptr<Module> module(Deserialize<Module>(mSPIRVWords));
 
   const std::string &strGlobalSize =
       module->findStringOfPrefix(".rsov.GlobalSize:");
   if (strGlobalSize.empty()) {
     mGlobals.reset(new RSoVBuffer(context, 4));
-    return;
-  }
-  const size_t colonPosSize = strGlobalSize.find(':');
-  const std::string &strVal = strGlobalSize.substr(colonPosSize + 1);
-  const uint64_t globalSize = static_cast<uint64_t>(std::stol(strVal));
-  if (globalSize > 0) {
-    mGlobals.reset(new RSoVBuffer(context, globalSize));
-    __GPUBlock = mGlobals->getHostPtr();
-    const std::string &offsetStr =
+#ifdef USE_PUSH_CONSTANTS_FOR_GLOBALS
+    mGlobalSize = 0;
+    __GPUBlock = nullptr;
+#endif
+  } else {
+    const size_t colonPosSize = strGlobalSize.find(':');
+    const std::string &strVal = strGlobalSize.substr(colonPosSize + 1);
+    const uint64_t globalSize = static_cast<uint64_t>(std::stol(strVal));
+    if (globalSize > 0) {
+      mGlobals.reset(new RSoVBuffer(context, globalSize));
+      __GPUBlock = mGlobals->getHostPtr();
+      mGlobalSize = globalSize;
+      const std::string &offsetStr =
         module->findStringOfPrefix(".rsov.ExportedVars:");
-    const size_t colonPos = offsetStr.find(':');
-    splitOffsets(offsetStr.substr(colonPos + 1), ';', &mExportedVarOffsets);
+      const size_t colonPos = offsetStr.find(':');
+      splitIntegers(offsetStr.substr(colonPos + 1), ';', &mExportedVarOffsets);
+    }
+  }
+
+  const std::string &readOnlyFlagStr =
+        module->findStringOfPrefix(".rsov.ReadOnlyGlobalAllocations:");
+  ALOGV("read only allocation flag string: %s", readOnlyFlagStr.c_str());
+  if (!readOnlyFlagStr.empty()) {
+    const size_t colonPos = readOnlyFlagStr.find(':');
+    splitIntegers(readOnlyFlagStr.substr(colonPos + 1), ';',
+                  &mReadOnlyGlobalAllocations);
+    for (size_t i = 0; i < mReadOnlyGlobalAllocations.size(); i++) {
+      ALOGV("flag %u: %d", (uint32_t)i, mReadOnlyGlobalAllocations[i]);
+    }
   }
 }
 
@@ -288,17 +314,15 @@ void RSoVScript::invokeFreeChildren() {
 
 void RSoVScript::setGlobalVar(uint32_t slot, const void *data,
                               size_t dataLength) {
-  char *basePtr = mGlobals->getHostPtr();
-  rsAssert(basePtr != nullptr);
+  rsAssert(__GPUBlock != nullptr);
   const uint32_t offset = GetExportedVarOffset(slot);
-  memcpy(basePtr + offset, data, dataLength);
+  memcpy(__GPUBlock + offset, data, dataLength);
 }
 
 void RSoVScript::getGlobalVar(uint32_t slot, void *data, size_t dataLength) {
-  const char *basePtr = mGlobals->getHostPtr();
-  rsAssert(basePtr != nullptr);
+  rsAssert(__GPUBlock != nullptr);
   const uint32_t offset = GetExportedVarOffset(slot);
-  memcpy(data, basePtr + offset, dataLength);
+  memcpy(data, __GPUBlock + offset, dataLength);
 }
 
 void RSoVScript::setGlobalVarWithElemDims(uint32_t slot, const void *data,
@@ -306,10 +330,9 @@ void RSoVScript::setGlobalVarWithElemDims(uint32_t slot, const void *data,
                                           const Element *elem,
                                           const uint32_t *dims,
                                           size_t dimLength) {
-  char *basePtr = mGlobals->getHostPtr();
-  rsAssert(basePtr != nullptr);
+  rsAssert(__GPUBlock != nullptr);
   const uint32_t offset = GetExportedVarOffset(slot);
-  char *destPtr = basePtr + offset;
+  char *destPtr = __GPUBlock + offset;
 
   // We want to look at dimension in terms of integer components,
   // but dimLength is given in terms of bytes.
@@ -348,6 +371,9 @@ void RSoVScript::setGlobalObj(uint32_t slot, ObjectBase *obj) {
   const android::renderscript::Allocation *GA =
       static_cast<const android::renderscript::Allocation *>(obj);
   mGlobalAllocations[slot] = static_cast<RSoVAllocation *>(GA->mHal.drv);
+  if (mReadOnlyGlobalAllocations[slot]) {
+    mGlobalAllocations[slot]->setBackedByImage();
+  }
 }
 
 Allocation *RSoVScript::getAllocationForPointer(const void *ptr) const {
@@ -383,26 +409,50 @@ uint32_t RSoVScript::getGlobalProperties(int i) const {
 void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLen) {
   // Binding 0: The single buffer for all non-allocation global variables
   // Binding 1: Not used
-  // Binding 2: First global allocation
+  // Binding 2: The first global allocation
   // ...
+  // Binding n+1 : The nth global allocation
+  // 
   // Binding 1000: output allocation, if exists
-  // Binding 1001: First input
-  // Binding 1002: Second input
+  // Binding 1001: The first input
+  // Binding 1002: The second input
   // ...
   // TODO: should be 1 + outLen + inLen + num_global_allocs
   uint32_t total_bindings = 2 + outLen + inLen + mGlobalAllocations.size();
   std::vector<VkDescriptorSetLayoutBinding> bindings;
 
-  bindings.push_back({
-      .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-      .descriptorCount = 1,
-      .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
-      .binding = 0,
-  });
-
-  for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
     bindings.push_back({
         .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
+          .descriptorCount = 1,
+          .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+          .binding = 0,
+    });
+
+#ifdef USE_IMAGE
+  //for (uint32_t i = 0; i < mReadOnlyGlobalAllocations.size(); i++) {
+  for (uint32_t i = 0; i < 20; i++) {
+#else
+  for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
+#endif
+    // TODO: There may not be 20 global allocations, in which case
+    // mReadOnlyGlobalAllocations[i] would be an invalid reference.
+    ALOGV("Initializing descriptor and pipeline layouts: i=%d, %p", i,
+          mGlobalAllocations[i]);
+    if ( ! mGlobalAllocations[i] ) {
+      continue;
+    }
+    const VkDescriptorType descType =
+#ifdef USE_IMAGE
+      mScript->isReadOnlyGlobalAllocation(i) ?
+      VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE :
+      VK_DESCRIPTOR_TYPE_STORAGE_BUFFER;
+#elif defined(USE_STORAGE_IMAGE)
+    VK_DESCRIPTOR_TYPE_STORAGE_IMAGE;
+#else
+    VK_DESCRIPTOR_TYPE_STORAGE_BUFFER;
+#endif
+    bindings.push_back({
+        .descriptorType = descType,
         .descriptorCount = 1,
         .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
         .binding = i + 2,
@@ -442,12 +492,25 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLe
                                     mDescLayout.data());
   rsAssert(res == VK_SUCCESS);
 
+#ifdef USE_PUSH_CONSTANTS_FOR_GLOBALS
+  VkPushConstantRange push_constant_range = {
+      .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
+      .offset = 0,
+      .size = mGlobalSize,
+  };
+#endif
+
   /* Now use the descriptor layout to create a pipeline layout */
   VkPipelineLayoutCreateInfo pPipelineLayoutCreateInfo = {
       .sType = VK_STRUCTURE_TYPE_PIPELINE_LAYOUT_CREATE_INFO,
       .pNext = nullptr,
+#ifdef USE_PUSH_CONSTANTS_FOR_GLOBALS
+      .pushConstantRangeCount = 1,
+      .pPushConstantRanges = &push_constant_range,
+#else
       .pushConstantRangeCount = 0,
       .pPushConstantRanges = nullptr,
+#endif
       .setLayoutCount = NUM_DESCRIPTOR_SETS,
       .pSetLayouts = mDescLayout.data(),
   };
@@ -463,14 +526,32 @@ void RSoVScript::InitDescriptorPool(uint32_t inLen, uint32_t outLen) {
   // and inLen input allocations
   VkDescriptorPoolSize type_count[] = {{
       .type = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-      .descriptorCount = 2 + outLen + inLen + (uint32_t)mGlobalAllocations.size(),
-  }};
+      .descriptorCount = 2 + outLen + inLen +
+#ifdef USE_IMAGE
+      //(uint32_t)mReadOnlyGlobalAllocations.size(),
+      20,
+#else
+      (uint32_t)mGlobalAllocations.size(),
+#endif
+    },
+#ifdef USE_IMAGE
+    {
+#ifndef USE_STORAGE_IMAGE
+      .type = VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE,
+#else
+      .type = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE,
+#endif
+      //.descriptorCount = (uint32_t)mReadOnlyGlobalAllocations.size(),
+      .descriptorCount = 20,
+    },
+#endif
+  };
 
   VkDescriptorPoolCreateInfo descriptor_pool = {
       .sType = VK_STRUCTURE_TYPE_DESCRIPTOR_POOL_CREATE_INFO,
       .pNext = nullptr,
       .maxSets = 1,
-      .poolSizeCount = NELEM(type_count),
+      .poolSizeCount = sizeof(type_count) / sizeof(type_count[0]),// NELEM(type_count),
       .pPoolSizes = type_count,
   };
 
@@ -495,9 +576,10 @@ void RSoVScript::InitDescriptorSet(
   res = vkAllocateDescriptorSets(mDevice, &alloc_info, mDescSet.data());
   rsAssert(res == VK_SUCCESS);
 
-  std::vector<VkWriteDescriptorSet> writes{
-      // Global variables
-      {
+  std::vector<VkWriteDescriptorSet> writes;
+
+  // Global variables
+    writes.push_back({
           .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
           .dstSet = mDescSet[0],
           .dstBinding = 0,
@@ -505,15 +587,21 @@ void RSoVScript::InitDescriptorSet(
           .descriptorCount = 1,
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
           .pBufferInfo = mGlobals->getBufferInfo(),
-      },
-  };
+    });
 
   // Global Allocations
-  for (uint_t i = 0; i < mGlobalAllocations.size(); i++) {
+#ifdef USE_IMAGE
+  //for (uint32_t i = 0; i < mReadOnlyGlobalAllocations.size(); i++) {
+  for (uint32_t i = 0; i < 20; i++) {
+    ALOGV("flag %u: %d", (uint32_t)i, mScript->isReadOnlyGlobalAllocation(i));
+#else
+  for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
+#endif
     RSoVAllocation *a = mGlobalAllocations[i];
     if (!a) {
       continue;
     }
+#if 1  // DEBUGGING!!!
     writes.push_back({
         .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
         .dstSet = mDescSet[0],
@@ -527,6 +615,35 @@ void RSoVScript::InitDescriptorSet(
         .pBufferInfo = a->getDeviceLocalBuffer()->getBufferInfo(),
 #endif
     });
+
+#ifdef USE_IMAGE
+    if (mScript->isReadOnlyGlobalAllocation(i)) {
+      ALOGV("Binding slot %d to an image", i);
+      auto &latest = writes.back();
+#ifndef USE_STORAGE_IMAGE
+      latest.descriptorType = VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE;
+#else
+      latest.descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_IMAGE;
+#endif
+      latest.pBufferInfo = nullptr;
+      latest.pImageInfo = &a->getImage()->getImageInfo();
+    } else {
+      ALOGV("Binding slot %d to a buffer", i);
+    }
+#endif  // USE_IMAGE
+#else  // DEBUGGING!!!
+    ALOGV("Binding slot %d to an image: %p", i, a->getImage());
+    ALOGV("image info: %p", &a->getImage()->getImageInfo());
+    writes.push_back({
+        .sType = VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET,
+        .dstSet = mDescSet[0],
+        .dstBinding = i + 2,
+        .dstArrayElement = 0,
+        .descriptorCount = 1,
+        .descriptorType = VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE,
+        .pImageInfo = &a->getImage()->getImageInfo()
+    });
+#endif  // DEBUGGING!!!
   }
 
   uint32_t nextBinding = 1000;
@@ -671,6 +788,17 @@ void RSoVScript::runForEach(
       .pInheritanceInfo = nullptr,
   };
 
+#if 0  // #ifdef HOST_VISIBLE_IMAGE
+  ALOGV("contents of image");
+  //float *ptr0= (float*)mGlobalAllocations[0]->getImage()->getHostPtr();
+  uint8_t *ptr0= (uint8_t*)mGlobalAllocations[0]->getImage()->getHostPtr();
+  for (int i = 0; i < 16; i++) {
+    //ptr0[i] = (float)i;
+    //ALOGV("img[%d] = %g", i, ptr0[i]);
+    ALOGV("img[%d] = 0x%02X", i, ptr0[i]);
+  }
+#endif
+
   res = vkBeginCommandBuffer(cmd, &cmd_buf_info);
   rsAssert(res == VK_SUCCESS);
 
@@ -686,6 +814,92 @@ void RSoVScript::runForEach(
     }
   }
 #endif  // USE_DEVICE_LOCAL_MEMORY
+
+#ifdef USE_IMAGE
+  //for (auto a : mGlobalAllocations) {
+  for (uint32_t i = 0; i < 20; i++) {
+    auto a = mScript->getGlobalAllocation(i);
+    if (a // && a->isBackedByImage()
+        ) {
+      RSoVBuffer *sharedBuffer = a->getBuffer();
+      VkBuffer src = sharedBuffer->getVkBuffer();
+      RSoVImage *image = a->getImage();
+      VkImage dst = image->getVkImage();
+      VkImageLayout layout = image->getImageLayout();
+      VkBufferImageCopy region = { 
+        // The offset in rsov_allocation_t where real data begins.
+        // Only copy data region. Skip metadata, i.e., rsov_type_t.
+#if 1
+        .bufferOffset = sizeof(rsov_type_t),
+        //.bufferRowLength = a->getWidth(),
+        .bufferRowLength = 0,
+        .bufferImageHeight = rsMax(a->getHeight(), 1U),
+        //.bufferImageHeight = 0,
+#else
+        .bufferOffset = 0,
+        .bufferRowLength = 1,
+        .bufferImageHeight = 1,
+#endif
+        .imageSubresource = {
+          .aspectMask = VK_IMAGE_ASPECT_COLOR_BIT,
+          .mipLevel = 0,
+          .baseArrayLayer = 0,
+          .layerCount = 1
+        },
+        .imageOffset = { 0, 0, 0 },
+        .imageExtent = image->getExtent()
+        //.imageExtent = {1U,0,0}
+      };
+      ALOGV("prep cmd to copy buffer to image");
+      ALOGV(".bufferOffset=%u", (uint32_t)region.bufferOffset);
+      ALOGV(".bufferRowLength=%u", region.bufferRowLength);
+      ALOGV(".bufferImageHeight=%u", region.bufferImageHeight);
+      ALOGV(".imageExtent=(%u, %u, %u)", region.imageExtent.width,
+            region.imageExtent.height, region.imageExtent.depth);
+      vkCmdCopyBufferToImage(cmd, src, dst, layout, 1, &region);
+    }
+  }
+
+#if 0
+  // Barrier between the buffer-to-image copy command and dispatch
+  VkImageMemoryBarrier barrier = {
+    .sType = VK_STRUCTURE_TYPE_IMAGE_MEMORY_BARRIER,
+    .pNext = nullptr,
+    .oldLayout = VK_IMAGE_LAYOUT_PREINITIALIZED,
+    .newLayout = VK_IMAGE_LAYOUT_GENERAL,
+    .srcQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+    .dstQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+    .srcAccessMask = VK_ACCESS_TRANSFER_WRITE_BIT,
+    .dstAccessMask = VK_ACCESS_UNIFORM_READ_BIT,
+    .image = mGlobalAllocations[0]->getImage()->getVkImage(),
+    .subresourceRange ={
+      .aspectMask = VK_IMAGE_ASPECT_COLOR_BIT,
+      .baseMipLevel = 0,
+      .levelCount = 1,
+      .baseArrayLayer = 0,
+      .layerCount = 1,
+    },
+  };
+  VkDependencyFlags dependencyFlags = 0;
+  // need a memory barrier before result can be used
+  vkCmdPipelineBarrier(cmd,
+                       VK_PIPELINE_STAGE_TRANSFER_BIT,
+                       VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT,
+                       dependencyFlags,
+                       0, nullptr,
+                       0, nullptr,
+                       1, &barrier);
+#endif // 0
+
+#endif // USE_IMAGE
+
+#ifdef USE_PUSH_CONSTANTS_FOR_GLOBALS
+  if (uint32_t size = mScript->getGlobalSize()) {
+    rsAssert( __GPUBlock != nullptr);
+    vkCmdPushConstants(cmd, mPipelineLayout, VK_SHADER_STAGE_COMPUTE_BIT,
+                       0, size, __GPUBlock);
+  }
+#endif
 
   vkCmdBindPipeline(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mComputePipeline);
 
@@ -734,6 +948,24 @@ void RSoVScript::runForEach(
   } while (res == VK_TIMEOUT);
 
   rsAssert(res == VK_SUCCESS);
+
+#if 0  // #ifdef HOST_VISIBLE_IMAGE
+  ALOGV("contents of image after");
+  //float *ptr= (float*)mGlobalAllocations[0]->getImage()->getHostPtr();
+  uint8_t *ptr= (uint8_t*)mGlobalAllocations[0]->getImage()->getHostPtr();
+#if 0
+  auto *a = mGlobalAllocations[0];
+  const uint32_t width = a->getWidth();
+  const uint32_t height = a->getHeight();
+  const uint32_t depth = a->getDepth();
+  const uint32_t elemSize = a->getRSoVType()->element_size;
+  const uint32_t bytes = width * height * depth * elemSize;
+#endif
+  for (uint32_t i = 0; i < 36; i++) {
+    //ALOGV("img[%d] = %g", i, ptr[i]);
+    ALOGV("img[%u] = 0x%02X", i, ptr[i]);
+  }
+#endif
 
   vkDestroyFence(mDevice, fence, NULL);
 

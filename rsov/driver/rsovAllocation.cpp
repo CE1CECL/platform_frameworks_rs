@@ -16,6 +16,8 @@
 
 #include "rsovAllocation.h"
 
+#include <map>
+
 #include "rsAllocation.h"
 #include "rsContext.h"
 #include "rsCppUtils.h"
@@ -29,6 +31,46 @@ namespace renderscript {
 namespace rsov {
 
 namespace {
+
+// TODO: Handle 16-bit, and 64-bit integers and floating point numbers
+const std::map<std::pair<RsDataType, uint32_t>, VkFormat> mapElementToFormat{
+  std::make_pair(std::make_pair(RS_TYPE_FLOAT_32, 1), VK_FORMAT_R32_SFLOAT),
+  std::make_pair(std::make_pair(RS_TYPE_FLOAT_32, 2), VK_FORMAT_R32G32_SFLOAT),
+  std::make_pair(std::make_pair(RS_TYPE_FLOAT_32, 3), VK_FORMAT_R32G32B32_SFLOAT),
+  std::make_pair(std::make_pair(RS_TYPE_FLOAT_32, 4), VK_FORMAT_R32G32B32A32_SFLOAT),
+
+  std::make_pair(std::make_pair(RS_TYPE_SIGNED_32, 1), VK_FORMAT_R32_SINT),
+  std::make_pair(std::make_pair(RS_TYPE_SIGNED_32, 2), VK_FORMAT_R32G32_SINT),
+  std::make_pair(std::make_pair(RS_TYPE_SIGNED_32, 3), VK_FORMAT_R32G32B32_SINT),
+  std::make_pair(std::make_pair(RS_TYPE_SIGNED_32, 4), VK_FORMAT_R32G32B32A32_SINT),
+
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_32, 1), VK_FORMAT_R32_UINT),
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_32, 2), VK_FORMAT_R32G32_UINT),
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_32, 3), VK_FORMAT_R32G32B32_UINT),
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_32, 4), VK_FORMAT_R32G32B32A32_UINT),
+
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_8, 1), VK_FORMAT_R32_UINT),
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_8, 2), VK_FORMAT_R32G32_UINT),
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_8, 3), VK_FORMAT_R32G32B32_UINT),
+  std::make_pair(std::make_pair(RS_TYPE_UNSIGNED_8, 4), VK_FORMAT_R32G32B32A32_UINT),
+};
+
+VkFormat VkFormatFromRSElement(const Element &elem) {
+  // Only expect element type to be non-aggregate types.
+  rsAssert(!elem.getFieldCount());
+
+  RsDataType dataType = elem.getType();
+  uint32_t vectorWidth = elem.getVectorSize();
+
+  auto it = mapElementToFormat.find(std::make_pair(dataType, vectorWidth));
+  if (it != mapElementToFormat.end()) {
+    return it->second;
+  }
+
+  rsAssert(0 && "Unexpected RS Element to map to VkFormat");
+
+  return VK_FORMAT_R32G32B32A32_SFLOAT;
+}
 
 size_t DeriveYUVLayout(int yuv, Allocation::Hal::DrvState *state) {
   // For the flexible YCbCr format, layout is initialized during call to
@@ -222,7 +264,11 @@ RSoVAllocation::RSoVAllocation(RSoVContext *context, const Type *type,
 #ifdef USE_DEVICE_LOCAL_MEMORY
       mBufferDeviceLocal(new RSoVBuffer(context, bufferSize, true)),
 #endif
+#ifdef USE_IMAGE
+      mImage(RSoVImage::Create(context, *type)),
+#endif
       mType(type),
+      mBackedByImage(false),
       mWidth(type->getDimX()),
       mHeight(type->getDimY()),
       mDepth(type->getDimZ()) {}
@@ -291,6 +337,183 @@ void RSoVBuffer::InitBuffer(size_t bufferSize, bool device_local) {
   rsAssert(res == VK_SUCCESS);
 }
 
+RSoVImage *RSoVImage::Create(RSoVContext *context, const Type &type) {
+  std::unique_ptr<RSoVImage> rsov_image(new RSoVImage());
+  VkResult res;
+
+  const Element &element = *type.getElement();
+  rsov_image->mFormat = VkFormatFromRSElement(element);
+
+  // TODO: Handle LoD, faces, and YUV.
+  const uint32_t width = type.getDimX();
+  const uint32_t height = type.getDimY();
+  const uint32_t depth = type.getDimZ();
+  const VkExtent3D extent = { width, rsMax(height, 1U), rsMax(depth, 1U) };
+  rsov_image->mExtent = extent;
+
+  VkImageType imageType;
+  VkImageViewType viewType;
+
+  if (depth < 1) {
+    if (height < 1) {
+      imageType = VK_IMAGE_TYPE_1D;
+      viewType = VK_IMAGE_VIEW_TYPE_1D;
+    } else {
+      imageType = VK_IMAGE_TYPE_2D;
+      viewType = VK_IMAGE_VIEW_TYPE_2D;
+    }
+  } else {
+    imageType = VK_IMAGE_TYPE_3D;
+    viewType = VK_IMAGE_VIEW_TYPE_3D;
+  }
+
+  VkImageCreateInfo createInfo = {
+    .sType = VK_STRUCTURE_TYPE_IMAGE_CREATE_INFO,
+    .pNext = nullptr,
+    .flags = 0,
+    .imageType = imageType,
+    .format = rsov_image->mFormat,
+    .extent = extent,
+    // TODO: Add support for MIP levels
+    .mipLevels = 1,
+    .arrayLayers = 1,
+    .samples = VK_SAMPLE_COUNT_1_BIT,
+    .tiling = VK_IMAGE_TILING_LINEAR,
+    .usage = VK_IMAGE_USAGE_SAMPLED_BIT | VK_IMAGE_USAGE_TRANSFER_DST_BIT,
+    .sharingMode = VK_SHARING_MODE_EXCLUSIVE,
+    .queueFamilyIndexCount = 0,
+    .pQueueFamilyIndices = nullptr,
+    .initialLayout = VK_IMAGE_LAYOUT_GENERAL,
+  };
+
+#ifndef USE_STORAGE_IMAGE
+  createInfo.usage |= VK_IMAGE_USAGE_SAMPLED_BIT;
+  createInfo.usage &= ~VK_IMAGE_USAGE_STORAGE_BIT;
+#else
+  createInfo.usage |= VK_IMAGE_USAGE_STORAGE_BIT;
+  createInfo.usage &= ~VK_IMAGE_USAGE_SAMPLED_BIT;
+#endif
+
+  VkDevice device = context->getDevice();
+  res = vkCreateImage(device, &createInfo, nullptr, &rsov_image->mImage);
+  if (res != VK_SUCCESS) {
+    rsAssert(0 && "Failed creating image");
+    return nullptr;
+  }
+
+  VkMemoryRequirements mem_reqs;
+  vkGetImageMemoryRequirements(device, rsov_image->mImage, &mem_reqs);
+
+  VkMemoryAllocateInfo allocateInfo = {
+    .sType = VK_STRUCTURE_TYPE_MEMORY_ALLOCATE_INFO,
+    .pNext = nullptr,
+    .allocationSize = mem_reqs.size,
+  };
+
+  const bool foundRequiredMemoryType = context->MemoryTypeFromProperties(
+      mem_reqs.memoryTypeBits,
+#ifndef HOST_VISIBLE_IMAGE
+      VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT,
+#else
+      VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT |
+      VK_MEMORY_PROPERTY_HOST_COHERENT_BIT,
+#endif
+      &allocateInfo.memoryTypeIndex);
+
+  if ( ! foundRequiredMemoryType ) {
+    // TODO: destroy mImage
+    rsAssert(0 && "Failed finding required memory type");
+    return nullptr;
+  }
+
+  // TODO: Make this aligned
+  res = vkAllocateMemory(device, &allocateInfo, nullptr,
+                         &rsov_image->mMem);
+  if (res != VK_SUCCESS) {
+    // TODO: destroy mImage
+    return nullptr;
+  }
+
+  res = vkBindImageMemory(device, rsov_image->mImage,
+                          rsov_image->mMem, 0);
+  if (res != VK_SUCCESS) {
+    // TODO: destroy mImage
+    // TODO: release memory
+    rsAssert(0 && "Failed binding image memory");
+    return nullptr;
+  }
+
+  VkImageViewCreateInfo view_info = {
+    .sType = VK_STRUCTURE_TYPE_IMAGE_VIEW_CREATE_INFO,
+    .pNext = nullptr,
+    .image = rsov_image->mImage,
+    .viewType = viewType,
+    .format = rsov_image->mFormat,
+    .components = {
+      .r = VK_COMPONENT_SWIZZLE_IDENTITY,
+      .g = VK_COMPONENT_SWIZZLE_IDENTITY,
+      .b = VK_COMPONENT_SWIZZLE_IDENTITY,
+      .a = VK_COMPONENT_SWIZZLE_IDENTITY,
+    },
+    .subresourceRange = {
+      .aspectMask = VK_IMAGE_ASPECT_COLOR_BIT,
+      .baseMipLevel = 0,
+      .levelCount = 1,
+      .baseArrayLayer = 0,
+      .layerCount = 1,
+    },
+  };
+
+  res = vkCreateImageView(device, &view_info, nullptr, &rsov_image->mImageView);
+  if (res != VK_SUCCESS) {
+    rsAssert(0 && "Failed creating image view");
+    return nullptr;
+  }
+
+#ifndef USE_STORAGE_IMAGE
+  VkSampler sampler;
+  VkSamplerCreateInfo samplerCreateInfo = {
+    .sType = VK_STRUCTURE_TYPE_SAMPLER_CREATE_INFO,
+    .magFilter = VK_FILTER_NEAREST,
+    .minFilter = VK_FILTER_NEAREST,
+    .mipmapMode = VK_SAMPLER_MIPMAP_MODE_NEAREST,
+    .addressModeU = VK_SAMPLER_ADDRESS_MODE_CLAMP_TO_EDGE,
+    .addressModeV = VK_SAMPLER_ADDRESS_MODE_CLAMP_TO_EDGE,
+    .addressModeW = VK_SAMPLER_ADDRESS_MODE_CLAMP_TO_EDGE,
+    .mipLodBias = 0.0,
+    .anisotropyEnable = VK_FALSE,
+    .maxAnisotropy = 0,
+    .compareEnable = VK_FALSE,
+    .compareOp = VK_COMPARE_OP_NEVER,
+    .minLod = 0.0,
+    .maxLod = 0.0,
+    .borderColor = VK_BORDER_COLOR_FLOAT_OPAQUE_WHITE,
+    .unnormalizedCoordinates = VK_TRUE,
+  };
+
+  /* create sampler */
+  res = vkCreateSampler(device, &samplerCreateInfo, nullptr, &sampler);
+  if (res != VK_SUCCESS) {
+    return nullptr;
+  }
+
+  rsov_image->mImageInfo.sampler = sampler;
+#endif
+
+  rsov_image->mImageInfo.imageView = rsov_image->mImageView;
+  rsov_image->mImageInfo.imageLayout = VK_IMAGE_LAYOUT_GENERAL;
+
+#ifdef HOST_VISIBLE_IMAGE
+  // TODO: do not map. copy from the default shared buffer instead.
+  res = vkMapMemory(device, rsov_image->mMem, 0, mem_reqs.size, 0,
+                    (void **)&rsov_image->mPtr);
+  rsAssert(res == VK_SUCCESS);
+#endif
+
+  return rsov_image.release();
+}
+
+
 }  // namespace rsov
 }  // namespace renderscript
 }  // namespace android
@@ -311,6 +534,7 @@ bool rsovAllocationInit(const Context *rsc, Allocation *alloc, bool forceZero) {
   // Calculate the object size.
   size_t allocSize = AllocationBuildPointerTable(rsc, alloc, type, nullptr);
 
+  // Reserve space for type metadata
   allocSize += sizeof(rsov_type_t);
 
   RSoVAllocation *rsovAlloc = new RSoVAllocation(rsov, type, allocSize);
@@ -318,6 +542,7 @@ bool rsovAllocationInit(const Context *rsc, Allocation *alloc, bool forceZero) {
   AllocationBuildPointerTable(rsc, alloc, type,
                               (uint8_t *)rsovAlloc->getHostPtr());
 
+  // Initialize type metadata, which includes Allocaiton dimenstions.
   rsov_type_t *t = rsovAlloc->getRSoVType();
   t->dim0 = type->getDimX();
   t->dim1 = type->getDimY();

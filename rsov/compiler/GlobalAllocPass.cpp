@@ -25,6 +25,7 @@
 #include "llvm/IR/Module.h"
 #include "llvm/Pass.h"
 #include "llvm/Support/Debug.h"
+#include "llvm/Support/raw_ostream.h"
 
 #define DEBUG_TYPE "rs2spirv-global-alloc"
 
@@ -51,8 +52,7 @@ namespace {
 class GlobalAllocPass : public ModulePass {
 public:
   static char ID;
-  GlobalAllocPass()
-      : ModulePass(ID), mAllocs(Context::getInstance().getGlobalAllocs()) {}
+  GlobalAllocPass() : ModulePass(ID) {}
 
   const char *getPassName() const override { return "GlobalAllocPass"; }
 
@@ -71,6 +71,12 @@ public:
 
     CreateRSoVAllocations(M);
 
+    Context &RS2SPIRVCtxt = Context::getInstance();
+    for (const auto &A : mAllocs) {
+      const char *name = A.VarName.c_str();
+      RS2SPIRVCtxt.setReadOnlyFlag(name, A.IsReadOnly());
+    }
+
     // Lower the found accessors
     for (auto &C : Calls) {
       assert((C.Kind == RSAllocAccessKind::DIMX ||
@@ -87,10 +93,10 @@ public:
 
 private:
   StructType *GetRSoVAllocationType(LLVMContext &C,
+                                    const bool ReadOnly,
                                     llvm::Optional<std::string> ElementTypeName,
                                     llvm::Type *ElementType) {
-    Type *IntType = Type::getInt32Ty(C);
-    StringRef AllocTypeName("__rsov_allocation");
+    StringRef AllocTypeName(ReadOnly ? "__rsov_allocation_readonly" : "__rsov_allocation");
 
     if (!ElementType) {
       ElementType = Type::getInt8Ty(C);
@@ -106,6 +112,7 @@ private:
     }
 
     Type *ArrType = ArrayType::get(ElementType, 0);
+    Type *IntType = Type::getInt32Ty(C);
 
     Type *Elements[] = {
       IntType, // num_dim
@@ -130,7 +137,9 @@ private:
   // Assuming Allocs is not empty
   void CreateRSoVAllocations(Module &M) {
     for (auto &A : mAllocs) {
-      Type *type = GetRSoVAllocationType(M.getContext(), A.RSElementTypeName,
+      Type *type = GetRSoVAllocationType(M.getContext(),
+                                         A.ReadOnly,
+                                         A.RSElementTypeName,
                                          A.ElementType);
       Twine name(A.VarName);
       A.RSoVGlobalVar = new GlobalVariable(M,     // Module
@@ -138,6 +147,8 @@ private:
                                            false, // isConstant
                                            GlobalValue::CommonLinkage,
                                            0, // Initializer
+                                           A.ReadOnly ?
+                                           name.concat(".$ro.$rsov") :
                                            name.concat(".$rsov"));
     }
   }
@@ -183,7 +194,9 @@ private:
     DEBUG(dbgs() << "Failed to find declaration of " << NewName << '\n');
 
     Type *RSoVAllocTy = GetRSoVAllocationType(
-        M.getContext(), CallInfo.RSElementTyName, CallInfo.ElementType);
+        M.getContext(),
+        CallInfo.RSAlloc.ReadOnly,
+        CallInfo.RSElementTyName, CallInfo.ElementType);
 
     auto *FT = Fun->getFunctionType();
     std::vector<Type*> ParamTypes(FT->param_begin(), FT->param_end());
@@ -201,7 +214,7 @@ private:
     return true;
   }
 
-  SmallVectorImpl<RSAllocationInfo> &mAllocs;
+  SmallVector<RSAllocationInfo, 8> mAllocs;
   StringMap<StructType*> mRSoVAllocTypes;
   StringMap<Function*> mRSoVAllocFunctions;
 };

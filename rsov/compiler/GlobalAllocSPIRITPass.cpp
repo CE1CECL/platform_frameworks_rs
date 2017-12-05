@@ -28,7 +28,20 @@ namespace spirit {
 
 class GAAccessorTransformer : public Transformer {
 public:
-  GAAccessorTransformer()  : mNextBinding(2) {}
+  GAAccessorTransformer() {}
+
+  std::vector<uint32_t> runAndSerialize(Module *module, int *error) override {
+    std::stringstream ss;
+    // TODO: define this string in a central place
+    ss << ".rsov.ReadOnlyGlobalAllocations:";
+    auto &RS2SPIRVCtxt = rs2spirv::Context::getInstance();
+    for (const bool readOnly : RS2SPIRVCtxt.getReadOnlyGlobalAllocFlags())  {
+      ss << (readOnly ? 1 : 0) << ';';
+    }
+    module->addString(ss.str().c_str());
+
+    return Transformer::runAndSerialize(module, error);
+  }
 
   Instruction *transform(TypeArrayInst *array) {
     ConstantInst *length =
@@ -49,10 +62,49 @@ public:
     return RTArrTy;
   }
 
+  Instruction *transform(TypePointerInst *pointerType) {
+    const auto &RS2SPIRVCtxt = rs2spirv::Context::getInstance();
+    if ( ! RS2SPIRVCtxt.getFlagUsingImages() ) {
+      return pointerType;
+    }
+
+    Instruction *pointeeType = pointerType->mOperand2.mInstruction;
+    const char *pointeeName = getModule()->lookupNameByInstruction(pointeeType);
+
+    if (pointeeName &&
+        !strncmp(pointeeName, "__rsov_allocation_readonly", 26)) {
+      pointerType->mOperand1 = StorageClass::UniformConstant;
+    }
+
+    return pointerType;
+  }
+
   Instruction *transform(TypeStructInst *StructTy) {
     const char *name = getModule()->lookupNameByInstruction(StructTy);
     if (!name || strncmp(name, "__rsov_allocation", 17)) {
       return StructTy;
+    }
+
+    const auto &RS2SPIRVCtxt = rs2spirv::Context::getInstance();
+    if (RS2SPIRVCtxt.getFlagUsingImages() &&
+        !strncmp(name, "__rsov_allocation_readonly", 26)) {
+      auto *dataArrayType = static_cast<TypeArrayInst *>(StructTy->mOperand1[8].mInstruction);
+      //auto *vectorType = static_cast<TypeVectorInst *>(dataArrayType->mOperand1.mInstruction);
+      //auto *ComponentType = vectorType->mOperand1.mInstruction;
+      auto *sampledType = dataArrayType->mOperand1.mInstruction;
+      GlobalSection *gs = getGlobalSection();
+      auto *ImageType = gs->getImageType(sampledType, //ComponentType,
+                                         Dim::Dim3D,
+                                         0,  // Non-depth image
+                                         0,  // Non-arrayed
+                                         0,  // Single-sampled
+                                         1,  // Sampled
+                                         ImageFormat::Unknown,
+                                         nullptr  /*qualifer*/);
+      insert(ImageType);
+      auto *SampledImageType = gs->getSampledImageType(ImageType);
+      SampledImageType->setId(StructTy->getId());
+      return SampledImageType;
     }
 
     StructTy->decorate(Decoration::BufferBlock);
@@ -81,7 +133,25 @@ public:
     if (name.size() > suffix.size() &&
         !name.compare(name.size() - suffix.size(), suffix.size(), suffix)) {
       var->decorate(Decoration::DescriptorSet)->addExtraOperand(0);
-      var->decorate(Decoration::Binding)->addExtraOperand(mNextBinding++);
+
+      const auto &RS2SPIRVCtxt = rs2spirv::Context::getInstance();
+      uint32_t slot;
+      if (name.size() > suffixReadOnly.size() &&
+          !name.compare(name.size() - suffixReadOnly.size(), suffixReadOnly.size(),
+                        suffixReadOnly)) {
+        if (RS2SPIRVCtxt.getFlagUsingImages()) {
+          var->mOperand1 = StorageClass::UniformConstant;
+          var->decorate(Decoration::NonWritable);
+        }
+        slot = RS2SPIRVCtxt.getSlotForExportVar(
+            name.substr(0, name.size() - suffixReadOnly.size()).c_str());
+      } else {
+        slot = RS2SPIRVCtxt.getSlotForExportVar(
+            name.substr(0, name.size() - suffix.size()).c_str());
+      }
+
+      // Binding # = Slot # + 2
+      var->decorate(Decoration::Binding)->addExtraOperand(slot + 2);
     }
 
     return var;
@@ -89,10 +159,11 @@ public:
 
 private:
   static const std::string &suffix;
-  uint32_t mNextBinding;
+  static const std::string &suffixReadOnly;
 };
 
 const std::string &GAAccessorTransformer::suffix = ".$rsov";
+const std::string &GAAccessorTransformer::suffixReadOnly = ".$ro.$rsov";
 
 } // namespace spirit
 } // namespace android

@@ -27,6 +27,8 @@
 #include "rs_hal.h"
 #include "rsd_cpu.h"
 
+#define USE_PUSH_CONSTANTS_FOR_GLOBALS 1
+
 namespace android {
 namespace renderscript {
 
@@ -100,6 +102,19 @@ class RSoVScript : RsdCpuReference::CpuScript {
 
   RsdCpuReference::CpuScript *getCpuScript() const { return mCpuScript; }
 
+#ifdef USE_PUSH_CONSTANTS_FOR_GLOBALS
+  uint32_t getGlobalSize() const { return mGlobalSize; }
+#endif
+  RSoVBuffer *getGlobals() const { return mGlobals.get(); }
+
+  RSoVAllocation *getGlobalAllocation(uint32_t i) {
+    return mGlobalAllocations[i];
+  }
+
+  bool isReadOnlyGlobalAllocation(uint32_t i) {
+    return mReadOnlyGlobalAllocations[i];
+  }
+
  private:
   void InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLen);
   void InitDescriptorPool(uint32_t inLen, uint32_t outLen);
@@ -139,9 +154,15 @@ class RSoVScript : RsdCpuReference::CpuScript {
   // For kernel names
   const bcinfo::MetadataExtractor *mME;
   std::unique_ptr<RSoVBuffer> mGlobals;
+  uint32_t mGlobalSize;
+
   std::vector<uint32_t> mExportedVarOffsets;
   // Global allocations stored in the order of rsov-assigned ID.
   std::vector<RSoVAllocation *> mGlobalAllocations;
+  // A boolean vector that tells if a global allocation at a slot
+  // is read only and therefore can be backed by an image
+  // TODO: should be a boolean vector
+  std::vector<uint32_t> mReadOnlyGlobalAllocations;
 };
 
 }  // namespace rsov

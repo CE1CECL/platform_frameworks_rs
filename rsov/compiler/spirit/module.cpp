@@ -83,6 +83,7 @@ bool Module::resolveIds() {
               ref->mInstruction = def;
               def->addUse(ref);
             } else {
+              errs() << "Cannot resolve id " << ref->mId << '\n';
               err++;
             }
           }
@@ -901,6 +902,44 @@ TypeFunctionInst *GlobalSection::getFunctionType(Instruction *retType,
           funcTy->mOperand2.push_back(argType[i]);
         }
         return funcTy;
+      },
+      &mGlobalDefs);
+}
+
+TypeImageInst *GlobalSection::getImageType(Instruction *sampledType,
+                                           Dim dim,
+                                           int depth,
+                                           int arrayed,
+                                           int multisampled,
+                                           int sampled,
+                                           ImageFormat format,
+                                           AccessQualifier *qualifier) {
+  return findOrCreate<TypeImageInst>(
+      [=](TypeImageInst *that) -> bool {
+        return that->mOperand1.mId == sampledType->getId() &&
+          that->mOperand2 == dim &&
+          that->mOperand3 == depth &&
+          that->mOperand4 == arrayed &&
+          that->mOperand5 == multisampled &&
+          that->mOperand6 == sampled &&
+          that->mOperand7 == format &&
+          ((!that->mOperand8 && !qualifier) ||
+           (that->mOperand8 && qualifier && *that->mOperand8 == *qualifier));
+      },
+      [=]() -> TypeImageInst * {
+        return mBuilder->MakeTypeImage(sampledType, dim, depth, arrayed, multisampled,
+                                       sampled, format, qualifier);
+      },
+      &mGlobalDefs);
+}
+
+TypeSampledImageInst *GlobalSection::getSampledImageType(TypeImageInst *imageType) {
+  return findOrCreate<TypeSampledImageInst>(
+      [=](TypeSampledImageInst *that) -> bool {
+        return that && that->mOperand1.mId == imageType->getId();
+      },
+      [=]() -> TypeSampledImageInst * {
+        return mBuilder->MakeTypeSampledImage(imageType);
       },
       &mGlobalDefs);
 }
