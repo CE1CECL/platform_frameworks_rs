@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6fe0420e_9857d70b",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 140,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-12-06T19:14:45Z",
+      "side": 1,
+      "message": "nit: s/static/static const/\n\nnit: the cases in this name does not seem to follow an obvious pattern/rule. vnkdLibCompilerRt?",
+      "range": {
+        "startLine": 140,
+        "startChar": 23,
+        "endLine": 140,
+        "endChar": 40
+      },
+      "revId": "90fa83a8bf09d42f7e4335f7cb6bf6d6145916c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe9d32e1_28abb716",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-12-06T19:14:45Z",
+      "side": 1,
+      "message": "Instead of defining get_vndk_version_str(), why not define a utility function for SYSLIBPATH_VNDK + get_vndk_version_str(), e.g., with a name getVndkSysLibPath().",
+      "range": {
+        "startLine": 141,
+        "startChar": 26,
+        "endLine": 141,
+        "endChar": 48
+      },
+      "revId": "90fa83a8bf09d42f7e4335f7cb6bf6d6145916c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ef8a1145_cde54296",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 150,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-12-06T19:14:45Z",
+      "side": 1,
+      "message": "nit: s/static/static const/",
+      "revId": "90fa83a8bf09d42f7e4335f7cb6bf6d6145916c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "82c10431_f176b4f3",
+        "filename": "cpu_ref/rsCpuScript.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-12-06T19:14:45Z",
+      "side": 1,
+      "message": "this could be getVndkSysLibPath()",
+      "revId": "90fa83a8bf09d42f7e4335f7cb6bf6d6145916c0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
