@@ -17,16 +17,21 @@
 #ifndef RSOV_ALLOCATION_H
 #define RSOV_ALLOCATION_H
 
+#include "system/window.h"
 #include <vulkan/vulkan.h>
+
+#include <vector>
 
 #include "rsDefines.h"
 #include "rs_hal.h"
-#include "system/window.h"
 
 // #define USE_DEVICE_LOCAL_MEMORY 1
 // #define USE_IMAGE 1
 // #define HOST_VISIBLE_IMAGE 1
 // #define USE_STORAGE_IMAGE 1
+
+struct ANativeWindow;
+struct ANativeWindowBuffer;
 
 extern "C" {
 
@@ -68,6 +73,7 @@ class RSoVBuffer {
   char *getHostPtr() const { return mPtr; }
   VkBuffer getVkBuffer() const { return mBuf; }
   size_t getSize() const { return mBufferInfo.range; }
+  VkDeviceMemory getMemoryObject() const { return mMem; }
 
  private:
   void InitBuffer(size_t size, bool device_local=false);
@@ -106,7 +112,50 @@ private:
   VkFormat mFormat;
 };
 
-#define INCLUDING_TYPE 1
+struct RSoVSwapchainBuffer {
+  VkImage image;
+  VkImageView view;
+  VkDescriptorImageInfo image_info;
+};
+
+class RSoVSwapchain {
+public:
+  ~RSoVSwapchain();
+  static RSoVSwapchain *Create(RSoVContext *ctxt, ANativeWindow *nw);
+
+  RSoVSwapchainBuffer *acquireImage();
+  VkSwapchainKHR getVulkanSwapchain() const { return mVulkanSwapchain; }
+  uint32_t getBufferIndex() const { return mCurrentBuffer; }
+
+  VkResult present(const RSoVSwapchainBuffer &image, VkSemaphore *ready);
+
+  uint32_t getWidth() const { return mWidth; }
+  uint32_t getHeight() const { return mHeight; }
+
+  VkQueue getQueue() const { return mGraphicsQueue; }
+
+  VkExtent3D mExtent;
+
+  VkSemaphore mSemComplete;
+
+private:
+  RSoVSwapchain(RSoVContext *rsov) : mRSoV(rsov) {}
+
+  // The following fields are used for USAGE_IO_OUTPUT
+  // Begin--
+  RSoVContext *mRSoV;
+  uint32_t mWidth;
+  uint32_t mHeight;
+  VkSurfaceKHR mSurface;
+  // Graphics queue. Used to present swap chain images.
+  VkQueue mGraphicsQueue;
+  VkFormat mSurfaceFormat;
+  VkSwapchainKHR mVulkanSwapchain;
+  std::vector<RSoVSwapchainBuffer> mBuffers;
+  uint32_t mCurrentBuffer;
+  //VkSemaphore mSemReady;
+  // --End
+};
 
 class RSoVAllocation {
  public:
@@ -153,7 +202,18 @@ class RSoVAllocation {
                 ->data[0];
   }
 
+  void setSurface(RSoVContext *, ANativeWindow *);
+  int present();
+
+  RSoVSwapchain *getSwapchain() { return mSwapchain.get(); }
+
+ public:
+  ANativeWindowBuffer *wndBuffer;
+  ANativeWindow *wndSurface;
+  void *mSurfacePtr;
+
  private:
+  RSoVContext *mRSoV;
   RSoVBuffer *mBuffer;
 #ifdef USE_DEVICE_LOCAL_MEMORY
   RSoVBuffer *mBufferDeviceLocal;
@@ -166,6 +226,9 @@ class RSoVAllocation {
   const uint32_t mWidth;
   const uint32_t mHeight;
   const uint32_t mDepth;
+
+  std::unique_ptr<RSoVSwapchain> mSwapchain;
+  std::unique_ptr<RSoVSwapchainBuffer> mSwapchainImage;
 };
 
 }  // namespace rsov

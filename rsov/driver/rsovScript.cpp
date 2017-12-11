@@ -940,7 +940,15 @@ void RSoVScript::runForEach(
 
   vkCreateFence(mDevice, &fenceInfo, NULL, &fence);
 
-  vkQueueSubmit(mRSoV->getQueue(), 1, &submit_info, fence);
+  VkQueue queue = mRSoV->getQueue();
+
+  if (outputAllocation) {
+    if (auto *chain = outputAllocation->getSwapchain()) {
+      queue = chain->getQueue();
+    }
+  }
+
+  vkQueueSubmit(queue, 1, &submit_info, fence);
 
   // Make sure command buffer is finished
   do {

@@ -18,7 +18,9 @@
 #define RSOV_CONTEXT_H
 
 #include <vulkan/vulkan.h>
+
 #include <mutex>
+#include <vector>
 
 namespace android {
 namespace renderscript {
@@ -30,8 +32,13 @@ class RSoVContext {
   static RSoVContext* create();
   ~RSoVContext();
 
+  VkInstance getVulkanInstance() const { return mInstance; }
   VkPhysicalDevice getPhysicalDevice() const { return mGPU; }
   VkDevice getDevice() const { return mDevice; }
+  uint32_t getQueueCount() const { return mQueueCount; }
+  const std::vector<VkQueueFamilyProperties> &getQueueProperties() const {
+    return mQueueProperties;
+  }
   VkQueue getQueue() const { return mQueue; }
   VkCommandPool getCmdPool() const { return mCmdPool; }
 
@@ -50,6 +57,9 @@ class RSoVContext {
   VkPhysicalDevice mGPU;
   VkDevice mDevice;
   VkPhysicalDeviceMemoryProperties mMemoryProperties;
+  uint32_t mQueueCount;
+  std::vector<VkQueueFamilyProperties> mQueueProperties;
+  // Compute queue. Used for compute shaders.
   VkQueue mQueue;
   VkCommandPool mCmdPool;
 };

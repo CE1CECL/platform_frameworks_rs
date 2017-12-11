@@ -37,6 +37,7 @@ LOCAL_SHARED_LIBRARIES := \
     libbcinfo \
     libc++ \
     liblog \
+    libnativewindow \
     libspirit \
     libvulkan \
     libgui
@@ -53,6 +54,7 @@ LOCAL_C_INCLUDES += \
 LOCAL_CFLAGS := -Werror -Wall -Wextra
 # TODO: remove warnings on unused variables and parameters
 LOCAL_CFLAGS += -Wno-unused-variable -Wno-unused-parameter
+LOCAL_CFLAGS += -DVK_USE_PLATFORM_ANDROID_KHR
 
 include $(BUILD_SHARED_LIBRARY)
 

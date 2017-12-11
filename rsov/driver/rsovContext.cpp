@@ -20,6 +20,8 @@
 
 #include "rsUtils.h"
 
+#define NELEM(x) (sizeof(x) / sizeof((x)[0]))
+
 namespace android {
 namespace renderscript {
 namespace rsov {
@@ -27,7 +29,88 @@ namespace rsov {
 RSoVContext* RSoVContext::mContext = nullptr;
 std::once_flag RSoVContext::mInitFlag;
 
+namespace {
+
+typedef struct {
+  VkLayerProperties properties;
+  std::vector<VkExtensionProperties> extensions;
+} layer_properties;
+
+std::vector<const char *> instance_extension_names {
+  VK_KHR_SURFACE_EXTENSION_NAME,
+  VK_KHR_ANDROID_SURFACE_EXTENSION_NAME
+};
+
+std::vector<layer_properties> instance_layer_properties;
+std::vector<const char *> instance_layer_names;
+
+VkResult init_global_extension_properties(layer_properties &layer_props) {
+  VkExtensionProperties *instance_extensions;
+  uint32_t instance_extension_count;
+  VkResult res;
+  char *layer_name = NULL;
+
+  layer_name = layer_props.properties.layerName;
+
+  do {
+    res = vkEnumerateInstanceExtensionProperties(layer_name,
+                                                 &instance_extension_count,
+                                                 NULL);
+    if (res != VK_SUCCESS || instance_extension_count == 0) {
+      return res;
+    }
+
+    layer_props.extensions.resize(instance_extension_count);
+    instance_extensions = layer_props.extensions.data();
+    res = vkEnumerateInstanceExtensionProperties(layer_name,
+                                                 &instance_extension_count,
+                                                 instance_extensions);
+  } while (res == VK_INCOMPLETE);
+
+  return res;
+}
+
+VkResult init_global_layer_properties() {
+  uint32_t instance_layer_count;
+  VkLayerProperties *vk_props = NULL;
+  VkResult res;
+
+  do {
+    res = vkEnumerateInstanceLayerProperties(&instance_layer_count, NULL);
+    if (res != VK_SUCCESS || instance_layer_count == 0) {
+      return res;
+    }
+
+    vk_props = (VkLayerProperties *) realloc(vk_props,
+                                             instance_layer_count * sizeof(VkLayerProperties));
+
+    res =
+      vkEnumerateInstanceLayerProperties(&instance_layer_count, vk_props);
+  } while (res == VK_INCOMPLETE);
+
+  /*
+   * Now gather the extension list for each instance layer.
+   */
+  for (uint32_t i = 0; i < instance_layer_count; i++) {
+    layer_properties layer_props;
+    layer_props.properties = vk_props[i];
+    res = init_global_extension_properties(layer_props);
+    if (res)
+      return res;
+    instance_layer_properties.push_back(layer_props);
+  }
+  free(vk_props);
+
+  return res;
+}
+
+}  // anonymous namespace
+
 bool RSoVContext::Initialize(char const* const name) {
+  if (init_global_layer_properties() != VK_SUCCESS) {
+    return false;
+  }
+
   // Initialize instance
   VkApplicationInfo appInfo = {
       .sType = VK_STRUCTURE_TYPE_APPLICATION_INFO,
@@ -43,10 +126,16 @@ bool RSoVContext::Initialize(char const* const name) {
       .pNext = nullptr,
       .flags = 0,
       .pApplicationInfo = &appInfo,
+      .enabledLayerCount = (uint32_t)instance_layer_names.size(),
+      .ppEnabledLayerNames = instance_layer_names.size() ? instance_layer_names.data() : nullptr,
+      .enabledExtensionCount = (uint32_t)instance_extension_names.size(),
+      .ppEnabledExtensionNames = instance_extension_names.data(),
   };
 
   VkResult res;
   res = vkCreateInstance(&instInfo, nullptr, &mInstance);
+  rsAssert(res == VK_SUCCESS);
+
   if (res != VK_SUCCESS) {
     return false;
   }
@@ -94,11 +183,17 @@ bool RSoVContext::Initialize(char const* const name) {
       .pQueuePriorities = queuePriorities,
   };
 
+  std::vector<const char *> device_extension_names{
+    VK_KHR_SWAPCHAIN_EXTENSION_NAME
+  };
+
   VkDeviceCreateInfo deviceInfo = {
       .sType = VK_STRUCTURE_TYPE_DEVICE_CREATE_INFO,
       .pNext = nullptr,
       .queueCreateInfoCount = 1,
       .pQueueCreateInfos = &queueInfo,
+      .enabledExtensionCount = (uint32_t)device_extension_names.size(),
+      .ppEnabledExtensionNames = device_extension_names.data(),
       .pEnabledFeatures = nullptr,
   };
 
@@ -123,6 +218,8 @@ bool RSoVContext::Initialize(char const* const name) {
     return false;
   }
 
+  mQueueCount = queueCount;
+
   uint32_t queueFamilyIndex = UINT_MAX;
   bool found = false;
   for (unsigned int i = 0; i < queueCount; i++) {
@@ -136,6 +233,8 @@ bool RSoVContext::Initialize(char const* const name) {
   if (!found) {
     return false;
   }
+
+  mQueueProperties.swap(queueProps);
 
   // Create a device queue
 

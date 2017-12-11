@@ -18,6 +18,9 @@
 
 #include <map>
 
+#include <android/native_window.h>
+#include <string.h>
+
 #include "rsAllocation.h"
 #include "rsContext.h"
 #include "rsCppUtils.h"
@@ -189,7 +192,7 @@ size_t AllocationBuildPointerTable(const Context *rsc, const Allocation *alloc,
 uint8_t *GetOffsetPtr(const Allocation *alloc, uint32_t xoff, uint32_t yoff,
                       uint32_t zoff, uint32_t lod,
                       RsAllocationCubemapFace face) {
-  uint8_t *ptr = (uint8_t *)alloc->mHal.drvState.lod[lod].mallocPtr;
+  uint8_t *ptr = (uint8_t*)((RSoVAllocation *)alloc->mHal.drv)->getHostPtr();
   ptr += face * alloc->mHal.drvState.faceOffset;
   ptr += zoff * alloc->mHal.drvState.lod[lod].dimY *
          alloc->mHal.drvState.lod[lod].stride;
@@ -260,7 +263,7 @@ void mip8(const Allocation *alloc, int lod, RsAllocationCubemapFace face) {
 
 RSoVAllocation::RSoVAllocation(RSoVContext *context, const Type *type,
                                size_t bufferSize)
-    : mBuffer(new RSoVBuffer(context, bufferSize, false)),
+    : mRSoV(context), mBuffer(new RSoVBuffer(context, bufferSize, false)),
 #ifdef USE_DEVICE_LOCAL_MEMORY
       mBufferDeviceLocal(new RSoVBuffer(context, bufferSize, true)),
 #endif
@@ -513,6 +516,191 @@ RSoVImage *RSoVImage::Create(RSoVContext *context, const Type &type) {
   return rsov_image.release();
 }
 
+void RSoVAllocation::setSurface(RSoVContext *rsov, ANativeWindow *nw) {
+  wndSurface = nw;
+
+  if (!nw) {
+    mSwapchain.reset(nullptr);
+    return;
+  }
+
+  auto *rsov_swapchain = RSoVSwapchain::Create(rsov, nw);
+
+  if (!rsov_swapchain) {
+    ALOGE("Failed to create a swapchain");
+  }
+
+  mSwapchain.reset(rsov_swapchain);
+}
+
+int RSoVAllocation::present() {
+  VkResult res;
+
+  mSwapchainImage.reset(mSwapchain->acquireImage());
+
+  VkDevice device = mRSoV->getDevice();
+
+  VkCommandBuffer cmd;
+  VkCommandPool cmd_pool = mRSoV->getCmdPool();
+  VkCommandBufferAllocateInfo cmd_info = {
+      .sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_ALLOCATE_INFO,
+      .pNext = nullptr,
+      .commandPool = cmd_pool,
+      .level = VK_COMMAND_BUFFER_LEVEL_PRIMARY,
+      .commandBufferCount = 1,
+  };
+
+  res = vkAllocateCommandBuffers(device, &cmd_info, &cmd);
+  rsAssert(res == VK_SUCCESS);
+  if (res != VK_SUCCESS) {
+    return -1;
+  }
+
+  VkCommandBufferBeginInfo cmd_buf_info = {
+      .sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_BEGIN_INFO,
+      .pNext = nullptr,
+      .flags = 0,
+      .pInheritanceInfo = nullptr,
+  };
+
+  res = vkBeginCommandBuffer(cmd, &cmd_buf_info);
+  rsAssert(res == VK_SUCCESS);
+  if (res != VK_SUCCESS) {
+    return -1;
+  }
+
+  // Change the swapchain image layout so that we can copy to it from a buffer
+  VkImageMemoryBarrier pre_copy_barrier = {
+    .sType = VK_STRUCTURE_TYPE_IMAGE_MEMORY_BARRIER,
+    .pNext = nullptr,
+    .oldLayout = VK_IMAGE_LAYOUT_UNDEFINED,
+    .newLayout = VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL,
+    .srcQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+    .dstQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+    .srcAccessMask = VK_ACCESS_MEMORY_READ_BIT,
+    .dstAccessMask = VK_ACCESS_TRANSFER_WRITE_BIT,
+    .image = mSwapchainImage->image,
+    .subresourceRange = {
+      .aspectMask = VK_IMAGE_ASPECT_COLOR_BIT,
+      .baseMipLevel = 0,
+      .levelCount = 1,
+      .baseArrayLayer = 0,
+      .layerCount = 1,
+    },
+  };
+
+  vkCmdPipelineBarrier(cmd, VK_PIPELINE_STAGE_TRANSFER_BIT,
+      VK_PIPELINE_STAGE_TRANSFER_BIT, 0, 0, nullptr, 0, nullptr,
+      1, &pre_copy_barrier);
+
+  VkBufferImageCopy region = {
+    // The offset in rsov_allocation_t where real data begins.
+    // Only copy data region. Skip metadata, i.e., rsov_type_t.
+    .bufferOffset = sizeof(rsov_type_t),
+    .bufferRowLength = mWidth,
+    .bufferImageHeight = mHeight,
+    .imageSubresource = {
+      .aspectMask = VK_IMAGE_ASPECT_COLOR_BIT,
+      .mipLevel = 0,
+      .baseArrayLayer = 0,
+      .layerCount = 1
+    },
+    .imageOffset = { 0, 0, 0 },
+    .imageExtent = { mSwapchain->mExtent.width, mSwapchain->mExtent.height, 1 }
+  };
+
+  ALOGV("copying buffer to image for region: (0,0) - (%d, %d)",
+        region.imageExtent.width, region.imageExtent.height);
+
+  vkCmdCopyBufferToImage(cmd,
+                         getBuffer()->getVkBuffer(),
+                         mSwapchainImage->image,
+                         VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL,
+                         1, &region);
+
+  // Change the swapchain image layout back so that we can present it
+  VkImageMemoryBarrier copy_to_presentation_barrier = {
+    .sType = VK_STRUCTURE_TYPE_IMAGE_MEMORY_BARRIER,
+    .pNext = nullptr,
+    .oldLayout = VK_IMAGE_LAYOUT_TRANSFER_DST_OPTIMAL,
+    .newLayout = VK_IMAGE_LAYOUT_PRESENT_SRC_KHR,
+    .srcQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+    .dstQueueFamilyIndex = VK_QUEUE_FAMILY_IGNORED,
+    .srcAccessMask = VK_ACCESS_TRANSFER_WRITE_BIT,
+    .dstAccessMask = VK_ACCESS_MEMORY_READ_BIT,
+    .image = mSwapchainImage->image,
+    .subresourceRange ={
+      .aspectMask = VK_IMAGE_ASPECT_COLOR_BIT,
+      .baseMipLevel = 0,
+      .levelCount = 1,
+      .baseArrayLayer = 0,
+      .layerCount = 1,
+    },
+  };
+
+  vkCmdPipelineBarrier(cmd, VK_PIPELINE_STAGE_TRANSFER_BIT,
+     VK_PIPELINE_STAGE_BOTTOM_OF_PIPE_BIT, 0, 0, nullptr, 0, nullptr,
+     1, &copy_to_presentation_barrier);
+
+  res = vkEndCommandBuffer(cmd);
+  rsAssert(res == VK_SUCCESS);
+
+#if 0
+  VkSemaphore sema_ready;
+
+  VkSemaphoreCreateInfo semaphoreCreateInfo = {
+    .sType = VK_STRUCTURE_TYPE_SEMAPHORE_CREATE_INFO,
+    .pNext = NULL,
+    .flags = 0
+  };
+
+  res = vkCreateSemaphore(device, &semaphoreCreateInfo, NULL, &sema_ready);
+  if (res != VK_SUCCESS) {
+    return -1;
+  }
+#endif
+
+  VkSubmitInfo submit_info = {
+      .sType = VK_STRUCTURE_TYPE_SUBMIT_INFO,
+      .waitSemaphoreCount = 1,
+      .pWaitSemaphores = &mSwapchain->mSemComplete,
+#if 0
+      .signalSemaphoreCount = 1,
+      .pSignalSemaphores = &sema_ready,
+#endif
+      .commandBufferCount = 1,
+      .pCommandBuffers = &cmd,
+  };
+
+  vkQueueSubmit(mSwapchain->getQueue(), 1, &submit_info, VK_NULL_HANDLE);
+
+  VkSwapchainKHR swapchains[] = { mSwapchain->getVulkanSwapchain() };
+  uint32_t indices[] = { mSwapchain->getBufferIndex(), };
+
+  VkPresentInfoKHR present_info = {
+    .sType = VK_STRUCTURE_TYPE_PRESENT_INFO_KHR,
+    .pNext = NULL,
+    .swapchainCount = 1,
+    .pSwapchains = swapchains,
+    .pImageIndices = indices,
+#if 0
+    .pWaitSemaphores = &sema_ready,
+    .waitSemaphoreCount = 1,
+#endif
+    .pResults = NULL,
+  };
+
+  res = vkQueuePresentKHR(mSwapchain->getQueue(), &present_info);
+  if (res != VK_SUCCESS) {
+    ALOGE("vkQueuePresentKHR failed. error code=%d", res);
+  }
+
+  // vkDestroySemaphore(device, sema_ready, NULL);
+  VkCommandBuffer cmd_bufs[] = {cmd};
+  vkFreeCommandBuffers(device, cmd_pool, 1, cmd_bufs);
+
+  return 0;
+}
 
 }  // namespace rsov
 }  // namespace renderscript
@@ -542,6 +730,10 @@ bool rsovAllocationInit(const Context *rsc, Allocation *alloc, bool forceZero) {
   AllocationBuildPointerTable(rsc, alloc, type,
                               (uint8_t *)rsovAlloc->getHostPtr());
 
+  if (alloc->mHal.state.userProvidedPtr != nullptr) {
+    rsovAllocationData2D(rsc, alloc, 0, 0, 0, RS_ALLOCATION_CUBEMAP_FACE_POSITIVE_X, alloc->getType()->getDimX(), alloc->getType()->getDimY(), alloc->mHal.state.userProvidedPtr, allocSize - sizeof(rsov_type_t), 0);
+  }
+
   // Initialize type metadata, which includes Allocaiton dimenstions.
   rsov_type_t *t = rsovAlloc->getRSoVType();
   t->dim0 = type->getDimX();
@@ -563,8 +755,8 @@ bool rsovAllocationInit(const Context *rsc, Allocation *alloc, bool forceZero) {
 }
 
 void rsovAllocationDestroy(const Context *rsc, Allocation *alloc) {
-  RSoVAllocation *rsovAlloc = static_cast<RSoVAllocation *>(alloc->mHal.drv);
-  delete rsovAlloc;
+  RSoVAllocation *drv = static_cast<RSoVAllocation *>(alloc->mHal.drv);
+  delete drv;
   alloc->mHal.drv = nullptr;
 }
 
@@ -906,17 +1098,300 @@ void rsovAllocationUpdateCachedObject(const Context *rsc,
 #endif
 }
 
+/*
+ * Given a native window nw, find a graphics queue that supports presentation
+ * to the surface of nw.
+ */
+RSoVSwapchain* RSoVSwapchain::Create(RSoVContext *ctxt, ANativeWindow *nw) {
+    std::unique_ptr<RSoVSwapchain> chain(new RSoVSwapchain(ctxt));
+
+    if (!chain) {
+      return nullptr;
+    }
+
+    VkResult res;
+
+    chain->mWidth = ANativeWindow_getWidth(nw);
+    chain->mHeight = ANativeWindow_getHeight(nw);
+
+    VkInstance instance = ctxt->getVulkanInstance();
+
+    VkAndroidSurfaceCreateInfoKHR surface_create_info = {
+      .sType = VK_STRUCTURE_TYPE_ANDROID_SURFACE_CREATE_INFO_KHR,
+      .pNext = nullptr,
+      .flags = 0,
+      .window = nw,
+    };
+
+    VkSurfaceKHR surface;
+    res = vkCreateAndroidSurfaceKHR(instance, &surface_create_info, nullptr,
+                                    &surface);
+
+    if (res != VK_SUCCESS) {
+      ALOGE("CreateAndroidSurfaceKHR failed: error code=%d", res);
+      return nullptr;
+    }
+
+    chain->mSurface = surface;
+
+    // Iterate over each queue to learn whether it supports presenting:
+    uint32_t queue_count = ctxt->getQueueCount();
+    VkBool32 supportsPresent[queue_count];
+    VkPhysicalDevice gpu = ctxt->getPhysicalDevice();
+    for (uint32_t i = 0; i < queue_count; i++) {
+      vkGetPhysicalDeviceSurfaceSupportKHR(gpu, i, surface, &supportsPresent[i]);
+    }
+
+    // Search for a graphics queue and a present queue in the array of queue
+    // families, try to find one that supports both
+    uint32_t graphics_queue_index = UINT32_MAX;
+    uint32_t required_bits = VK_QUEUE_GRAPHICS_BIT |
+      VK_QUEUE_COMPUTE_BIT | VK_QUEUE_TRANSFER_BIT;
+    const auto &queue_props = ctxt->getQueueProperties();
+    for (uint32_t i = 0; i < queue_count; i++) {
+        if ((queue_props[i].queueFlags & required_bits) != 0) {
+            if (supportsPresent[i] == VK_TRUE) {
+                graphics_queue_index = i;
+                break;
+            }
+        }
+    }
+
+    if (graphics_queue_index == UINT32_MAX) {
+        ALOGE("Failed to find a queue that supports both graphics and present");
+        return nullptr;
+    }
+
+    VkDevice device = ctxt->getDevice();
+
+    vkGetDeviceQueue(device, graphics_queue_index, 0, &chain->mGraphicsQueue);
+
+    // Get the list of VkFormats that are supported:
+    uint32_t formatCount;
+    res = vkGetPhysicalDeviceSurfaceFormatsKHR(gpu, surface,
+                                               &formatCount, NULL);
+    rsAssert(res == VK_SUCCESS);
+    if (res != VK_SUCCESS) {
+      return nullptr;
+    }
+
+    VkSurfaceFormatKHR surfFormats[formatCount];
+
+    res = vkGetPhysicalDeviceSurfaceFormatsKHR(gpu, surface,
+                                               &formatCount, surfFormats);
+    rsAssert(res == VK_SUCCESS);
+    if (res != VK_SUCCESS) {
+      return nullptr;
+    }
+
+    // If the format list includes just one entry of VK_FORMAT_UNDEFINED,
+    // the surface has no preferred format.  Otherwise, at least one
+    // supported format will be returned.
+    VkFormat format;
+    if (formatCount == 1 && surfFormats[0].format == VK_FORMAT_UNDEFINED) {
+        format = VK_FORMAT_B8G8R8A8_UNORM;
+        ALOGV("swapchain image format is undefined. using B8G8R8A8_UNORM");
+    } else {
+        rsAssert(formatCount >= 1);
+        format = surfFormats[0].format;
+        ALOGV("swapchain image format: %d", format);
+    }
+
+    chain->mSurfaceFormat = format;
+
+    VkSurfaceCapabilitiesKHR capabilities;
+    res = vkGetPhysicalDeviceSurfaceCapabilitiesKHR(gpu, surface,
+                                                    &capabilities);
+    rsAssert(res == VK_SUCCESS);
+    if (res != VK_SUCCESS) {
+      return nullptr;
+    }
+
+    VkExtent2D extent;
+    if (capabilities.currentExtent.width == (uint32_t)-1) {
+        extent.width = chain->mWidth;
+        extent.height = chain->mHeight;
+        ALOGV("window size: width=%d, height=%d", extent.width, extent.height);
+    } else {
+        extent = capabilities.currentExtent;
+        ALOGV("surface capabilities: width=%d, height=%d", extent.width, extent.height);
+    }
+
+    chain->mExtent = { extent.width, extent.height, 0 };
+
+    uint32_t desired = capabilities.minImageCount + 1;
+    if (capabilities.maxImageCount > 0 &&
+        desired > capabilities.maxImageCount) {
+        desired = capabilities.maxImageCount;
+    }
+
+    VkSurfaceTransformFlagBitsKHR preTransform;
+    if (capabilities.supportedTransforms &
+        VK_SURFACE_TRANSFORM_IDENTITY_BIT_KHR) {
+        preTransform = VK_SURFACE_TRANSFORM_IDENTITY_BIT_KHR;
+    } else {
+        preTransform = capabilities.currentTransform;
+    }
+
+    VkSwapchainCreateInfoKHR chain_info = {
+      .sType = VK_STRUCTURE_TYPE_SWAPCHAIN_CREATE_INFO_KHR,
+      .pNext = NULL,
+      .surface = surface,
+      .minImageCount = desired,
+      .imageFormat = format,
+      .imageExtent.width = extent.width,
+      .imageExtent.height = extent.height,
+      .preTransform = preTransform,
+      .compositeAlpha = VK_COMPOSITE_ALPHA_OPAQUE_BIT_KHR,
+      .imageArrayLayers = 1,
+      .presentMode = VK_PRESENT_MODE_FIFO_KHR,
+      .oldSwapchain = VK_NULL_HANDLE,
+      .clipped = false,
+      .imageColorSpace = VK_COLORSPACE_SRGB_NONLINEAR_KHR,
+      .imageUsage = VK_IMAGE_USAGE_TRANSFER_DST_BIT |
+                    VK_IMAGE_USAGE_STORAGE_BIT,  // usageFlags,
+      .imageSharingMode = VK_SHARING_MODE_EXCLUSIVE,
+      .queueFamilyIndexCount = 0,
+      .pQueueFamilyIndices = NULL,
+    };
+
+    VkSwapchainKHR swapchain;
+
+    res = vkCreateSwapchainKHR(device, &chain_info, NULL, &swapchain);
+    rsAssert(res == VK_SUCCESS);
+    if (res != VK_SUCCESS) {
+      return nullptr;
+    }
+
+    chain->mVulkanSwapchain = swapchain;
+
+    uint32_t image_count;
+    res = vkGetSwapchainImagesKHR(device, swapchain, &image_count, NULL);
+    rsAssert(res == VK_SUCCESS);
+    if (res != VK_SUCCESS) {
+      return nullptr;
+    }
+
+    VkImage images[image_count];
+    res = vkGetSwapchainImagesKHR(device, swapchain, &image_count, images);
+    rsAssert(res == VK_SUCCESS);
+    if (res != VK_SUCCESS) {
+      return nullptr;
+    }
+
+    for (uint32_t i = 0; i < image_count; i++) {
+        RSoVSwapchainBuffer sc_buffer;
+
+        sc_buffer.image = images[i];
+
+        VkImageViewCreateInfo view_info = {
+          .sType = VK_STRUCTURE_TYPE_IMAGE_VIEW_CREATE_INFO,
+          .pNext = NULL,
+          .format = format,
+          .components = {
+            .r = VK_COMPONENT_SWIZZLE_R,
+            .g = VK_COMPONENT_SWIZZLE_G,
+            .b = VK_COMPONENT_SWIZZLE_B,
+            .a = VK_COMPONENT_SWIZZLE_A,
+          },
+          .subresourceRange = {
+            .aspectMask = VK_IMAGE_ASPECT_COLOR_BIT,
+            .baseMipLevel = 0,
+            .levelCount = 1,
+            .baseArrayLayer = 0,
+            .layerCount = 1,
+          },
+          .viewType = VK_IMAGE_VIEW_TYPE_2D,
+          .flags = 0,
+          .image = sc_buffer.image,
+        };
+
+        // TODO: Do we need to set the layout (using a memory barrier)?
+        res = vkCreateImageView(device, &view_info, NULL, &sc_buffer.view);
+        rsAssert(res == VK_SUCCESS);
+        if (res != VK_SUCCESS) {
+          return nullptr;
+        }
+
+        chain->mBuffers.push_back(sc_buffer);
+    }
+
+    chain->mCurrentBuffer = 0;
+
+    return chain.release();
+}
+
+RSoVSwapchain::~RSoVSwapchain() {
+  VkDevice device = mRSoV->getDevice();
+  for (auto swapchain_image : mBuffers) {
+    vkDestroyImageView(device, swapchain_image.view, NULL);
+  }
+  vkDestroySwapchainKHR(device, mVulkanSwapchain, NULL);
+  vkDestroySurfaceKHR(mRSoV->getVulkanInstance(), mSurface, nullptr);
+}
+
+RSoVSwapchainBuffer *RSoVSwapchain::acquireImage() {
+    std::unique_ptr<RSoVSwapchainBuffer> chain_image(new RSoVSwapchainBuffer);
+
+    VkResult res;
+
+    VkDevice device = mRSoV->getDevice();
+
+    VkSemaphoreCreateInfo semaphoreCreateInfo = {
+        .sType = VK_STRUCTURE_TYPE_SEMAPHORE_CREATE_INFO,
+        .pNext = NULL,
+        .flags = 0
+    };
+
+    res = vkCreateSemaphore(device, &semaphoreCreateInfo, NULL, &mSemComplete);
+    if (res != VK_SUCCESS) {
+        ALOGE("Failed to create swapchain completion semaphore");
+        return nullptr;
+    }
+
+    // Get the index of the next available swapchain image:
+    res = vkAcquireNextImageKHR(device, mVulkanSwapchain, UINT64_MAX,
+                                mSemComplete, VK_NULL_HANDLE, &mCurrentBuffer);
+
+    // TODO: Deal with the VK_SUBOPTIMAL_KHR and VK_ERROR_OUT_OF_DATE_KHR
+    if (res != VK_SUCCESS) {
+        ALOGE("Failed to acquire swapchain image");
+        return nullptr;
+    }
+
+    chain_image->image = mBuffers[mCurrentBuffer].image;
+    // TODO: It seems that we don't need views for swapchain images
+    chain_image->view = mBuffers[mCurrentBuffer].view;
+
+    return chain_image.release();
+}
+
 void rsovAllocationSetSurface(const Context *rsc, Allocation *alloc,
                               ANativeWindow *nw) {
-  // TODO: implement this
+    RSoVHal *hal = (RSoVHal *)rsc->mHal.drv;
+    RSoVContext *rsov = (RSoVContext *)hal->mRSoV;
+    RSoVAllocation *drv = (RSoVAllocation *)alloc->mHal.drv;
+
+    // CreateAndroidSurface() would fail if nw is already connected.
+    if (nw) {
+      native_window_api_disconnect(nw, NATIVE_WINDOW_API_CPU);
+    }
+
+    drv->setSurface(rsov, nw);
 }
 
 void rsovAllocationIoSend(const Context *rsc, Allocation *alloc) {
-  // TODO: implement this
+    RSoVAllocation *drv = (RSoVAllocation *)alloc->mHal.drv;
+    int r;
+    r = drv->present();
+    rsAssert (r == 0);
 }
 
 void rsovAllocationIoReceive(const Context *rsc, Allocation *alloc) {
-  // TODO: implement this
+    // TODO: Is this enough?
+    if (alloc->mHal.state.yuv) {
+        DeriveYUVLayout(alloc->mHal.state.yuv, &alloc->mHal.drvState);
+    }
 }
 
 void rsovAllocationElementData(const Context *rsc, const Allocation *alloc,
