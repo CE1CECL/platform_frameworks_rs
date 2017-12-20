@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "eac9b42c_8ca8fb2f",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-12-20T16:59:58Z",
+      "side": 1,
+      "message": "Extra space. Please remove.",
+      "range": {
+        "startLine": 222,
+        "startChar": 18,
+        "endLine": 222,
+        "endChar": 19
+      },
+      "revId": "48e751bce0e6a47d4691dd0d4902ba3529fc033a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "513945d8_c72e40c6",
+        "filename": "cpp/RenderScript.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1050418
+      },
+      "writtenOn": "2017-12-20T16:59:58Z",
+      "side": 1,
+      "message": "This message already exists at line 232.",
+      "revId": "48e751bce0e6a47d4691dd0d4902ba3529fc033a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
