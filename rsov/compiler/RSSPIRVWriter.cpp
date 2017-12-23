@@ -23,6 +23,7 @@
 #include "GlobalAllocSPIRITPass.h"
 #include "GlobalMergePass.h"
 #include "InlinePreparationPass.h"
+#include "PackUnpackSPIRITPass.h"
 #include "RemoveNonkernelsPass.h"
 #include "SPIRVModule.h"
 #include "Wrapper.h"
@@ -106,6 +107,7 @@ bool WriteSPIRV(Context &Ctxt, Module *M, llvm::raw_ostream &OS,
   spiritPasses.append(CreateBuiltinPass());
   spiritPasses.append(CreateAccessChainFusionPass());
   spiritPasses.append(android::spirit::CreateSpiritInlinePass());
+  spiritPasses.append(CreatePackUnpackSPIRITPass());
 
   int error;
   auto wordsOut = spiritPasses.run(words, &error);

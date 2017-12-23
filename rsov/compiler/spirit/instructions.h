@@ -61,6 +61,7 @@ public:
   }
   virtual uint16_t getWordCount() const = 0;
   virtual bool hasResult() const = 0;
+  virtual Instruction *getResultType() const = 0;
   virtual IdResult getId() const = 0;
   virtual void setId(IdResult) = 0;
   virtual std::vector<IdRef *> getAllIdRefs() = 0;

@@ -101,6 +101,13 @@ private:
     if (!ElementType) {
       ElementType = Type::getInt8Ty(C);
     } else {
+      if (auto *VT = llvm::dyn_cast<VectorType>(ElementType)) {
+        if (auto *IntTy = llvm::dyn_cast<IntegerType>(VT->getElementType())) {
+          if (IntTy->getBitWidth() == 8) {
+            ElementType = Type::getInt32Ty(C);
+          }
+        }
+      }
       AllocTypeName = StringRef(Twine(AllocTypeName).concat("_").
                                 concat(*ElementTypeName).str());
     }

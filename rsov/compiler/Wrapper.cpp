@@ -202,6 +202,21 @@ bool AddWrapper(const char *name, const uint32_t signature,
 
   auto resultType = kernel->getReturnType();
 
+  // If the allocation elemnt type is uchar4, store it as uint instead.
+  // TODO: Handle int16 vectors too
+  if (resultType->getOpCode() == OpTypeVector) {
+    TypeVectorInst *vec_type = reinterpret_cast<TypeVectorInst *>(resultType);
+    // TODO: Anything to check about vector width?
+    // For now, only deal with/assume 4-wide vectors.
+    Instruction *comp_type = vec_type->mOperand1.mInstruction;
+    if (comp_type->getOpCode() == OpTypeInt) {
+      TypeIntInst *int_type = reinterpret_cast<TypeIntInst *>(comp_type);
+      if (int_type->mOperand1 == 8) {
+        resultType = UIntTy;
+      }
+    }
+  }
+
   VariableInst *OutputBuffer;
   if (MetadataExtractor::hasForEachSignatureOut(signature)) {
     OutputBuffer = AddBuffer(resultType, 1000, b, m);

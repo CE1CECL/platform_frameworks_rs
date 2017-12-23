@@ -150,7 +150,7 @@ public:
                });
 
     addMapping("convert", {"char+", "int+", "uchar+", "uint+"}, {{"float+"}},
-               {1, 2, 3, 4},
+               {1, 2, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *) -> Instruction * {
                  return b->MakeConvertFToU(call->mResultType,
@@ -166,8 +166,14 @@ public:
                                            call->mOperand2[0]);
                });
 
-    addMapping("convert", {"float+"},
-               {{"char+"}, {"int+"}, {"uchar+"}, {"uint+"}}, {1, 2, 3, 4},
+    addMapping("convert", {"float"}, {{"char"}, {"int"}, {"uchar"}, {"uint"}},
+               {}, [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) {
+                 return b->MakeConvertUToF(call->mResultType,
+                                           call->mOperand2[0]);
+               });
+
+    addMapping("convert", {"float+"}, {{"int+"}, {"uint+"}}, {2, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *) {
                  return b->MakeConvertUToF(call->mResultType,
@@ -175,16 +181,23 @@ public:
                });
 
     // To deal with ABI that treats 3-wide vectors as 4-wide
-    addMapping("__rsov_convert", {"float+", "char+", "int+", "uchar+", "uint+"},
-               {{"char+"}, {"int+"}, {"uchar+"}, {"uint+"}}, {3},
+    addMapping("__rsov_convert", {"float+"}, {{"int+"}, {"uint+"}}, {3},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *) {
                  return b->MakeConvertUToF(call->mResultType,
                                            call->mOperand2[0]);
                });
 
-    addMapping("__rsov_convert", {"uchar+", "char+"},
-               {{"uint+"}, {"int+"}}, {1, 2, 3, 4},
+    // To deal with ABI that treats char vectors as i32
+    addMapping("__rsov_convert", {"float+"}, {{"char+"}, {"uchar+"}}, {2, 3, 4},
+               [](const char *, const FunctionCallInst *call, Transformer *,
+                  Builder *b, Module *) {
+                 return b->MakeConvertUToF(call->mResultType,
+                                           call->mOperand2[0]);
+               });
+
+    addMapping("__rsov_convert", {"uchar+", "char+"}, {{"uint+"}, {"int+"}},
+               {1, 2, 3, 4},
                [](const char *, const FunctionCallInst *call, Transformer *,
                   Builder *b, Module *) {
                  return b->MakeBitcast(call->mResultType,

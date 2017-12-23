@@ -31,6 +31,7 @@ RS2SPIRV_SOURCES := \
   GlobalAllocSPIRITPass.cpp \
   GlobalMergePass.cpp \
   InlinePreparationPass.cpp \
+  PackUnpackSPIRITPass.cpp \
   RemoveNonkernelsPass.cpp \
   RSAllocationUtils.cpp \
   RSSPIRVWriter.cpp \

@@ -697,7 +697,13 @@ bool GlobalSection::DeserializeInternal(InputWordStream &IS) {
 
 ConstantInst *GlobalSection::getConstant(TypeIntInst *type, int32_t value) {
   return findOrCreate<ConstantInst>(
-      [=](ConstantInst *c) { return c->mOperand1.intValue == value; },
+      [=](ConstantInst *c) {
+        auto *resTy = c->mResultType.mInstruction;
+        return resTy &&
+          resTy->getOpCode() == OpTypeInt &&
+          reinterpret_cast<TypeIntInst*>(resTy)->mOperand1 == 8 &&
+          reinterpret_cast<TypeIntInst*>(resTy)->mOperand2 == 1 &&
+          c->mOperand1.intValue == value; },
       [=]() -> ConstantInst * {
         LiteralContextDependentNumber cdn = {.intValue = value};
         return mBuilder->MakeConstant(type, cdn);
@@ -707,7 +713,13 @@ ConstantInst *GlobalSection::getConstant(TypeIntInst *type, int32_t value) {
 
 ConstantInst *GlobalSection::getConstant(TypeIntInst *type, uint32_t value) {
   return findOrCreate<ConstantInst>(
-      [=](ConstantInst *c) { return c->mOperand1.intValue == (int)value; },
+      [=](ConstantInst *c) {
+        auto *resTy = c->mResultType.mInstruction;
+        return resTy &&
+          resTy->getOpCode() == OpTypeInt &&
+          reinterpret_cast<TypeIntInst*>(resTy)->mOperand1 == 8 &&
+          reinterpret_cast<TypeIntInst*>(resTy)->mOperand2 == 0 &&
+          c->mOperand1.intValue == (int)value; },
       [=]() -> ConstantInst * {
         LiteralContextDependentNumber cdn = {.intValue = (int)value};
         return mBuilder->MakeConstant(type, cdn);

@@ -59,6 +59,8 @@ public class RSoVTestCore {
         unitTests.add(new UT_multi_input(this, mCtx));
         unitTests.add(new UT_multi_kernel(this, mCtx));
 
+        unitTests.add(new UT_copy(this, mCtx));
+
         unitTests.add(new UT_global(this, mCtx));
 
         unitTests.add(new UT_global_query(this, mCtx));

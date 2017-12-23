@@ -315,10 +315,14 @@ def string_for_accept():
 """
 
 def has_result(members):
+    has_result = False
+    has_result_type = False
     for type, val, quantifier, comment in members:
         if type == 'IdResult':
-            return True
-    return False
+            has_result = True
+        if type == 'IdResultType':
+            has_result_type = True
+    return has_result, has_result_type
 
 
 def string_for_has_result(hasResult):
@@ -369,6 +373,12 @@ def string_for_get_all_refs(members):
   }"""
     return str
 
+def string_for_get_result_type(hasResultType):
+    if hasResultType:
+        return "Instruction *getResultType() const override { return mResultType.mInstruction; }"
+    else:
+        return "Instruction *getResultType() const override { return nullptr; }"
+
 def string_for_get_set_id(hasResult):
     if hasResult:
         return """IdResult getId() const override { return mResult; }
@@ -384,7 +394,7 @@ def print_instruction_class(inst):
     opcode = inst['opcode']
     operands = inst.get('operands')
     members = generate_member_list(operands)
-    hasResult = has_result(members)
+    hasResult, hasResultType = has_result(members)
     print """class %s : public Instruction {
  public:
   %s
@@ -404,6 +414,8 @@ def print_instruction_class(inst):
   %s
 
   %s
+
+  %s
 %s};
 """ % (class_name(opname),
        string_for_constructor(opname, opcode, members),
@@ -411,6 +423,7 @@ def print_instruction_class(inst):
        string_for_deserializer_body(opname, members),
        string_for_get_word_count(members),
        string_for_has_result(hasResult),
+       string_for_get_result_type(hasResultType),
        string_for_get_set_id(hasResult),
        string_for_get_all_refs(members),
        string_for_members(opname, members))
