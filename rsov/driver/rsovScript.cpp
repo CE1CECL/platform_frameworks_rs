@@ -226,8 +226,8 @@ using android::spirit::Deserialize;
 
 RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
                        bcinfo::MetadataExtractor *ME)
-    : mRSoV(context),
-      mPhysicalDevice(context->getPhysicalDevice()),
+  : //mRSoV(context),
+  //mPhysicalDevice(context->getPhysicalDevice()),
       mDevice(context->getDevice()),
       mSPIRVWords(std::move(spvWords)),
       mME(ME),
@@ -270,11 +270,28 @@ RSoVScript::RSoVScript(RSoVContext *context, std::vector<uint32_t> &&spvWords,
       ALOGV("flag %u: %d", (uint32_t)i, mReadOnlyGlobalAllocations[i]);
     }
   }
+
+  InitShaderModule(mSPIRVWords);
+  // InitPipelineCache();
+  // InitDescriptorAndPipelineLayouts(10, 1);
+  // InitDescriptorPool(10, 1);
+
+  const char **RSKernelNames = mME->getExportForEachNameList();
+  size_t RSKernelCount = mME->getExportForEachSignatureCount();
+
+  rsAssert(RSKernelNames);
+
+  for (uint32_t i = 0; i < RSKernelCount; i++) {
+    std::string entryName("entry_");
+    entryName.append(RSKernelNames[i]);
+    mKernels.push_back(new RSoVKernel(context, this, entryName));
+  }
 }
 
 RSoVScript::~RSoVScript() {
   delete mCpuScript;
   delete mME;
+  vkDestroyShaderModule(mDevice, mShaderModule, nullptr);
 }
 
 void RSoVScript::populateScript(Script *) {}
@@ -297,7 +314,7 @@ void RSoVScript::invokeForEach(uint32_t slot, const Allocation **ains,
   }
   RSoVAllocation *outputAllocation = aout ?
       static_cast<RSoVAllocation *>(aout->mHal.drv) : nullptr;
-  runForEach(slot, inLen, inputAllocations, outputAllocation);
+  mKernels[slot]->run(inputAllocations, outputAllocation);
 }
 
 void RSoVScript::invokeReduce(uint32_t slot, const Allocation **ains,
@@ -406,7 +423,8 @@ uint32_t RSoVScript::getGlobalProperties(int i) const {
   return 0;
 }
 
-void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLen) {
+void RSoVKernel::InitDescriptorAndPipelineLayouts() {
+  uint32_t inLen, outLen;
   // Binding 0: The single buffer for all non-allocation global variables
   // Binding 1: Not used
   // Binding 2: The first global allocation
@@ -417,8 +435,15 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLe
   // Binding 1001: The first input
   // Binding 1002: The second input
   // ...
+
   // TODO: should be 1 + outLen + inLen + num_global_allocs
-  uint32_t total_bindings = 2 + outLen + inLen + mGlobalAllocations.size();
+
+  // uint32_t total_bindings = 2 + outLen + inLen + mGlobalAllocations.size();
+
+  // EXPERIMENTAL!!!!
+  outLen = 1;
+  inLen = 10;
+
   std::vector<VkDescriptorSetLayoutBinding> bindings;
 
     bindings.push_back({
@@ -432,15 +457,11 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLe
   //for (uint32_t i = 0; i < mReadOnlyGlobalAllocations.size(); i++) {
   for (uint32_t i = 0; i < 20; i++) {
 #else
-  for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
+  //for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
+  for (uint32_t i = 0; i < 20; i++) {
 #endif
     // TODO: There may not be 20 global allocations, in which case
     // mReadOnlyGlobalAllocations[i] would be an invalid reference.
-    ALOGV("Initializing descriptor and pipeline layouts: i=%d, %p", i,
-          mGlobalAllocations[i]);
-    if ( ! mGlobalAllocations[i] ) {
-      continue;
-    }
     const VkDescriptorType descType =
 #ifdef USE_IMAGE
       mScript->isReadOnlyGlobalAllocation(i) ?
@@ -496,7 +517,7 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLe
   VkPushConstantRange push_constant_range = {
       .stageFlags = VK_SHADER_STAGE_COMPUTE_BIT,
       .offset = 0,
-      .size = mGlobalSize,
+      .size = mScript->getGlobalSize(),
   };
 #endif
 
@@ -520,7 +541,12 @@ void RSoVScript::InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLe
   rsAssert(res == VK_SUCCESS);
 }
 
-void RSoVScript::InitDescriptorPool(uint32_t inLen, uint32_t outLen) {
+void RSoVKernel::InitDescriptorPool() {
+  uint32_t inLen, outLen;
+  // EXPERIMENTAL!!!!
+  inLen = 10;
+  outLen = 1;
+
   VkResult res;
   // 1 global buffer, 1 global allocation metadata buffer, 1 output allocation,
   // and inLen input allocations
@@ -531,7 +557,8 @@ void RSoVScript::InitDescriptorPool(uint32_t inLen, uint32_t outLen) {
       //(uint32_t)mReadOnlyGlobalAllocations.size(),
       20,
 #else
-      (uint32_t)mGlobalAllocations.size(),
+      //(uint32_t)mGlobalAllocations.size(),
+      20,
 #endif
     },
 #ifdef USE_IMAGE
@@ -559,7 +586,7 @@ void RSoVScript::InitDescriptorPool(uint32_t inLen, uint32_t outLen) {
   rsAssert(res == VK_SUCCESS);
 }
 
-void RSoVScript::InitDescriptorSet(
+void RSoVKernel::InitDescriptorSet(
     const std::vector<const RSoVAllocation *> &inputAllocations,
     RSoVAllocation *outputAllocation) {
   VkResult res;
@@ -586,7 +613,7 @@ void RSoVScript::InitDescriptorSet(
           .dstArrayElement = 0,
           .descriptorCount = 1,
           .descriptorType = VK_DESCRIPTOR_TYPE_STORAGE_BUFFER,
-          .pBufferInfo = mGlobals->getBufferInfo(),
+          .pBufferInfo = mScript->getGlobals()->getBufferInfo(),
     });
 
   // Global Allocations
@@ -595,9 +622,10 @@ void RSoVScript::InitDescriptorSet(
   for (uint32_t i = 0; i < 20; i++) {
     ALOGV("flag %u: %d", (uint32_t)i, mScript->isReadOnlyGlobalAllocation(i));
 #else
-  for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
+  //for (uint32_t i = 0; i < mGlobalAllocations.size(); i++) {
+  for (uint32_t i = 0; i < 20; i++) {
 #endif
-    RSoVAllocation *a = mGlobalAllocations[i];
+    RSoVAllocation *a = mScript->getGlobalAllocation(i);
     if (!a) {
       continue;
     }
@@ -646,7 +674,6 @@ void RSoVScript::InitDescriptorSet(
 #endif  // DEBUGGING!!!
   }
 
-  uint32_t nextBinding = 1000;
   // Output Allocation, if applicable.
   if (outputAllocation) {
     writes.push_back({
@@ -676,20 +703,38 @@ void RSoVScript::InitDescriptorSet(
   vkUpdateDescriptorSets(mDevice, writes.size(), writes.data(), 0, NULL);
 }
 
-void RSoVScript::InitShaderModule(VkShaderModule *module) {
+void RSoVScript::InitShaderModule(const std::vector<uint32_t> &words) {
   VkShaderModuleCreateInfo moduleCreateInfo = {
       .sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO,
       .pNext = nullptr,
       .flags = 0,
-      .codeSize = mSPIRVWords.size() * sizeof(unsigned int),
-      .pCode = mSPIRVWords.data(),
+      .codeSize = words.size() * sizeof(unsigned int),
+      .pCode = words.data(),
   };
-  VkResult res;
-  res = vkCreateShaderModule(mDevice, &moduleCreateInfo, NULL, module);
+  VkResult res = vkCreateShaderModule(mDevice, &moduleCreateInfo, NULL,
+                                      &mShaderModule);
   rsAssert(res == VK_SUCCESS);
 }
 
-void RSoVScript::InitPipeline(uint32_t slot, const uint32_t workgroup_size[]) {
+void RSoVKernel::InitPipelineCache() {
+  VkResult res;
+  VkPipelineCacheCreateInfo pipelineCacheCreateInfo = {
+      .sType = VK_STRUCTURE_TYPE_PIPELINE_CACHE_CREATE_INFO,
+      .pNext = nullptr,
+      .flags = 0,
+      .initialDataSize = 0,
+      .pInitialData = nullptr,
+  };
+
+  res = vkCreatePipelineCache(
+    mDevice,
+    &pipelineCacheCreateInfo,
+    nullptr,
+    &mPipelineCache);
+  rsAssert(res == VK_SUCCESS);
+}
+
+void RSoVKernel::InitPipeline(const uint32_t workgroup_size[]) {
   VkResult res;
 
   VkComputePipelineCreateInfo pipeline_info = {
@@ -720,39 +765,64 @@ void RSoVScript::InitPipeline(uint32_t slot, const uint32_t workgroup_size[]) {
 
   spec_info.pData = workgroup_size;
 
-  const char **RSKernelNames = mME->getExportForEachNameList();
-  size_t RSKernelNum = mME->getExportForEachSignatureCount();
-  rsAssert(slot < RSKernelNum);
-  rsAssert(RSKernelNames);
-  rsAssert(RSKernelNames[slot]);
-  std::string entryName("entry_");
-  entryName.append(RSKernelNames[slot]);
-
   pipeline_info.stage.sType =
       VK_STRUCTURE_TYPE_PIPELINE_SHADER_STAGE_CREATE_INFO;
   pipeline_info.stage.pNext = nullptr;
   pipeline_info.stage.pSpecializationInfo = &spec_info;
   pipeline_info.stage.flags = 0;
   pipeline_info.stage.stage = VK_SHADER_STAGE_COMPUTE_BIT;
-  pipeline_info.stage.pName = entryName.c_str();
+  pipeline_info.stage.pName = mName.c_str();
+  pipeline_info.stage.module = mScript->getShaderModule();
 
-  InitShaderModule(&pipeline_info.stage.module);
-
-  res = vkCreateComputePipelines(mDevice, VK_NULL_HANDLE, 1, &pipeline_info,
+  clock_t t0 = clock();
+  res = vkCreateComputePipelines(mDevice, mPipelineCache, 1, &pipeline_info,
                                  NULL, &mComputePipeline);
   rsAssert(res == VK_SUCCESS);
+  clock_t t1 = clock();
+  float elapsed = ((float)t1 - t0) / CLOCKS_PER_SEC;
+  ALOGI("time to create pipeline: %.2g ms", elapsed * 1000);
 }
 
-void RSoVScript::runForEach(
-    uint32_t slot, uint32_t inLen,
+RSoVKernel::RSoVKernel(RSoVContext *context,
+                       RSoVScript *script, const std::string &name) :
+  mScript(script), mRSoV(context),       mPhysicalDevice(context->getPhysicalDevice()),
+mDevice(context->getDevice()), mName(name) {
+  InitDescriptorAndPipelineLayouts();
+}
+
+RSoVKernel::~RSoVKernel() {
+  for (auto &p : mPipelines) {
+    vkDestroyPipeline(mDevice, p.second, nullptr);
+  }
+}
+
+VkPipeline RSoVKernel::getPipeline(uint32_t workgroup_size[3]) {
+  std::array<uint32_t, 3> groupsize{{
+      workgroup_size[0], workgroup_size[1], workgroup_size[2] }};
+  auto it = mPipelines.find(groupsize);
+  if (it != mPipelines.end()) {
+    return it->second;
+  }
+
+  InitPipeline(workgroup_size);
+
+  mPipelines.insert(std::make_pair(groupsize, mComputePipeline));
+
+  return mComputePipeline;
+}
+
+void RSoVKernel::run(
     const std::vector<const RSoVAllocation *> &inputAllocations,
     RSoVAllocation *outputAllocation) {
   VkResult res;
 
-  const uint32_t outLen = outputAllocation ? 1 : 0;
+  // const uint32_t outLen = outputAllocation ? 1 : 0;
 
-  InitDescriptorPool(inLen, outLen);
-  InitDescriptorAndPipelineLayouts(inLen, outLen);
+  // InitDescriptorAndPipelineLayouts(inLen, outLen);
+  // InitDescriptorPool(inLen, outLen);
+  // InitDescriptorSet(inputAllocations, outputAllocation);
+
+  InitDescriptorPool();
   InitDescriptorSet(inputAllocations, outputAllocation);
 
   uint32_t work_size[3];
@@ -760,13 +830,13 @@ void RSoVScript::runForEach(
   uint32_t workgroup_count[3];
 
   getWorkSize(inputAllocations, outputAllocation, work_size);
-  ALOGV("work size: (%u, %u, %u)", work_size[0], work_size[1], work_size[2]);
   getWorkgroupSize(mPhysicalDevice, work_size, workgroup_size, workgroup_count);
+
+  ALOGV("work size: (%u, %u, %u)", work_size[0], work_size[1], work_size[2]);
   ALOGV("work group size: (%u, %u, %u)", workgroup_size[0], workgroup_size[1], workgroup_size[2]);
   ALOGV("work group count: (%u, %u, %u)", workgroup_count[0], workgroup_count[1], workgroup_count[2]);
 
-  // InitPipelineCache();
-  InitPipeline(slot, workgroup_size);
+  VkPipeline pipeline = getPipeline(workgroup_size);
 
   VkCommandBuffer cmd;
 
@@ -901,7 +971,7 @@ void RSoVScript::runForEach(
   }
 #endif
 
-  vkCmdBindPipeline(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mComputePipeline);
+  vkCmdBindPipeline(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, pipeline);
 
   vkCmdBindDescriptorSets(cmd, VK_PIPELINE_BIND_POINT_COMPUTE, mPipelineLayout,
                           0, mDescSet.size(), mDescSet.data(), 0, nullptr);
@@ -981,10 +1051,8 @@ void RSoVScript::runForEach(
   VkCommandBuffer cmd_bufs[] = {cmd};
   vkFreeCommandBuffers(mDevice, mRSoV->getCmdPool(), 1, cmd_bufs);
 
-  vkDestroyPipeline(mDevice, mComputePipeline, nullptr);
-  for (int i = 0; i < NUM_DESCRIPTOR_SETS; i++)
-    vkDestroyDescriptorSetLayout(mDevice, mDescLayout[i], nullptr);
-  vkDestroyPipelineLayout(mDevice, mPipelineLayout, nullptr);
+  // vkDestroyPipeline(mDevice, mComputePipeline, nullptr);
+
   vkFreeDescriptorSets(mDevice, mDescPool, NUM_DESCRIPTOR_SETS,
                        mDescSet.data());
   vkDestroyDescriptorPool(mDevice, mDescPool, nullptr);

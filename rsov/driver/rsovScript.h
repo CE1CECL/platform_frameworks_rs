@@ -19,7 +19,9 @@
 
 #include <vulkan/vulkan.h>
 
+#include <array>
 #include <map>
+#include <string>
 #include <vector>
 
 #include "bcinfo/MetadataExtractor.h"
@@ -43,6 +45,7 @@ namespace rsov {
 class RSoVAllocation;
 class RSoVBuffer;
 class RSoVContext;
+class RSoVKernel;
 
 // TODO: CpuScript is a bad name for the base class. Fix with a refactoring.
 class RSoVScript : RsdCpuReference::CpuScript {
@@ -102,10 +105,13 @@ class RSoVScript : RsdCpuReference::CpuScript {
 
   RsdCpuReference::CpuScript *getCpuScript() const { return mCpuScript; }
 
+  VkShaderModule getShaderModule() const { return mShaderModule; }
+
 #ifdef USE_PUSH_CONSTANTS_FOR_GLOBALS
   uint32_t getGlobalSize() const { return mGlobalSize; }
-#endif
+#else
   RSoVBuffer *getGlobals() const { return mGlobals.get(); }
+#endif
 
   RSoVAllocation *getGlobalAllocation(uint32_t i) {
     return mGlobalAllocations[i];
@@ -116,17 +122,7 @@ class RSoVScript : RsdCpuReference::CpuScript {
   }
 
  private:
-  void InitDescriptorAndPipelineLayouts(uint32_t inLen, uint32_t outLen);
-  void InitDescriptorPool(uint32_t inLen, uint32_t outLen);
-  void InitDescriptorSet(
-      const std::vector<const RSoVAllocation *> &inputAllocations,
-      RSoVAllocation *outputAllocation);
-  void InitShaderModule(VkShaderModule *module);
-  void InitPipelineCache();
-  void InitPipeline(uint32_t slot, const uint32_t workgroup_size[]);
-  void runForEach(uint32_t slot, uint32_t inLen,
-                  const std::vector<const RSoVAllocation *> &input,
-                  RSoVAllocation *output);
+  void InitShaderModule(const std::vector<uint32_t> &words);
 
   // Gets the offset for the global variable with the given slot number in
   // the global buffer
@@ -137,20 +133,14 @@ class RSoVScript : RsdCpuReference::CpuScript {
 
   static constexpr int CPU_SCRIPT_MAGIC_NUMBER = 0x60000;
 
-  RSoVContext *mRSoV;
-  VkPhysicalDevice mPhysicalDevice;
+  // RSoVContext *mRSoV;
+  //VkPhysicalDevice mPhysicalDevice;
   VkDevice mDevice;
   std::vector<uint32_t> mSPIRVWords;
   RsdCpuReference::CpuScript *mCpuScript;
 
-  static constexpr int NUM_DESCRIPTOR_SETS = 1;
-  std::vector<VkDescriptorSetLayout> mDescLayout;
-  VkPipelineLayout mPipelineLayout;
-  VkPipeline mComputePipeline;
-  // TODO: Multiple stages for multiple kernels
-  VkPipelineShaderStageCreateInfo mShaderStage;
-  VkDescriptorPool mDescPool;
-  std::vector<VkDescriptorSet> mDescSet;
+  VkShaderModule mShaderModule;
+
   // For kernel names
   const bcinfo::MetadataExtractor *mME;
   std::unique_ptr<RSoVBuffer> mGlobals;
@@ -163,6 +153,44 @@ class RSoVScript : RsdCpuReference::CpuScript {
   // is read only and therefore can be backed by an image
   // TODO: should be a boolean vector
   std::vector<uint32_t> mReadOnlyGlobalAllocations;
+
+  std::vector<RSoVKernel*> mKernels;
+};
+
+class RSoVKernel {
+public:
+  RSoVKernel(RSoVContext *context, RSoVScript *script, const std::string &name);
+  ~RSoVKernel();
+
+  void Initialize();
+
+  void run(const std::vector<const RSoVAllocation *> &inputAllocations,
+           RSoVAllocation *outputAllocation);
+
+private:
+  void InitDescriptorAndPipelineLayouts();
+  void InitDescriptorPool();
+  void InitDescriptorSet(
+      const std::vector<const RSoVAllocation *> &inputAllocations,
+      RSoVAllocation *outputAllocation);
+  void InitPipelineCache();
+  void InitPipeline(const uint32_t workgroup_size[]);
+  VkPipeline getPipeline(uint32_t workgroup_size[3]);
+
+  static constexpr int NUM_DESCRIPTOR_SETS = 1;
+  bool mInitialized;
+  RSoVScript *mScript;
+  RSoVContext *mRSoV;
+  VkPhysicalDevice mPhysicalDevice;
+  VkDevice mDevice;
+  std::string mName;
+  std::vector<VkDescriptorSetLayout> mDescLayout;
+  VkPipelineLayout mPipelineLayout;
+  VkPipelineCache mPipelineCache;
+  VkPipeline mComputePipeline;
+  std::map<std::array<uint32_t, 3>, VkPipeline> mPipelines;
+  VkDescriptorPool mDescPool;
+  std::vector<VkDescriptorSet> mDescSet;
 };
 
 }  // namespace rsov
