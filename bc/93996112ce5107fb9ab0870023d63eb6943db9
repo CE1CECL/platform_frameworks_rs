@@ -1,0 +1,10 @@
+Autosubmit+1: Jiyong Park <jiyong@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+1: Andrew Hsieh <andrewhsieh@google.com>
+Code-Review+2: Miao Wang <miaowang@google.com>
+Verified+1: Jiyong Park <jiyong@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Mon, 22 Jan 2018 05:05:08 +0000
+Reviewed-on: https://android-review.googlesource.com/571263
+Project: platform/frameworks/rs
+Branch: refs/heads/master
