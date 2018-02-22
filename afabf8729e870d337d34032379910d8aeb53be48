@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "9c19eb31_19534639",
+        "filename": "tests/lldb/java/Allocations/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1060959
+      },
+      "writtenOn": "2018-02-22T12:22:28Z",
+      "side": 1,
+      "message": "I\u0027m tempted to leave code changes out of these changes to reduce the scope of the changes.\n\nI have failed build logs from all of these apps trying to build against current so it should be fairly straight forward to automatically go through and identify easy fixes later.\n\ncat out_agglogs/Allocations_system_current_stdout.txt | grep symbol:\n  symbol:   variable CREATE_FLAG_WAIT_FOR_ATTACH\n\nBTW, all the logs are here: /google/data/ro/users/ha/hansson/sdk_build_logs/sdk_build_logs.zip\n(note the files success.txt and failure.txt)",
+      "parentUuid": "764cff97_84b389f2",
+      "revId": "afabf8729e870d337d34032379910d8aeb53be48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1b33d15a_c6890a78",
         "filename": "tests/lldb/java/BranchingFunCalls/Android.mk",
         "patchSetId": 2
