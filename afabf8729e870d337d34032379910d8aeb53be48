@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "764cff97_84b389f2",
+        "filename": "tests/lldb/java/Allocations/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2018-02-22T12:05:45Z",
+      "side": 1,
+      "message": "I guess this is due to RenderScript.CREATE_FLAG_WAIT_FOR_ATTACH. Can we replace this with https://developer.android.com/reference/android/os/Debug.html#waitForDebugger() ?",
+      "revId": "afabf8729e870d337d34032379910d8aeb53be48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1b33d15a_c6890a78",
+        "filename": "tests/lldb/java/BranchingFunCalls/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2018-02-22T12:05:45Z",
+      "side": 1,
+      "message": "same as previous",
+      "revId": "afabf8729e870d337d34032379910d8aeb53be48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "936bbff2_a813fbd6",
+        "filename": "tests/lldb/java/DebugWaitAttach/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1132673
+      },
+      "writtenOn": "2018-02-22T12:05:45Z",
+      "side": 1,
+      "message": "same as previous",
+      "revId": "afabf8729e870d337d34032379910d8aeb53be48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
