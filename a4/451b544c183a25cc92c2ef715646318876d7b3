@@ -1,0 +1,9 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Miao Wang <miaowang@google.com>
+Code-Review+1: Jiyong Park <jiyong@google.com>
+Verified+1: Anton Hansson <hansson@google.com>
+Submitted-by: Anton Hansson <hansson@google.com>
+Submitted-at: Mon, 26 Feb 2018 10:15:04 +0000
+Reviewed-on: https://android-review.googlesource.com/624146
+Project: platform/frameworks/rs
+Branch: refs/heads/master
