@@ -22,6 +22,30 @@
       "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bbfdcf5c_c3e57072",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2018-07-12T17:51:49Z",
+      "side": 1,
+      "message": "No, not the mutable keyword. The code here claims that the this is a const-qualified lvalue, when it is then being modified. That has the potential for breakage in the future if the previous version of the lvalue is cached/reused without showing the results of the atomic operation. Fortunately, that hasn\u0027t happened (yet).",
+      "parentUuid": "658abaf4_5a2cf70d",
+      "range": {
+        "startLine": 10,
+        "startChar": 45,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
