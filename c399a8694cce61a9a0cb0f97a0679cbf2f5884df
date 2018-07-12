@@ -190,6 +190,30 @@
       "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6f9a88bb_3d203a0d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2018-07-12T18:23:12Z",
+      "side": 1,
+      "message": "Yes, I agree with everything you describe there. I was mistaken about the caching of const objects (which only happens for const variables like \"const int c \u003d 5;\", where every read of c can be converted directly into the immediate value 5). I guess I was trying to convey that there were correctness issues with the const-qualified version of the code, and described it as mutable, when I should have just recognized it as vanilla UB.\n\nThanks for helping clear this up and for the review!",
+      "parentUuid": "9f5ac971_549c8ff6",
+      "range": {
+        "startLine": 10,
+        "startChar": 45,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
