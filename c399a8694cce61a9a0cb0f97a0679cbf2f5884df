@@ -94,6 +94,30 @@
       "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df92df59_7058621b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2018-07-12T18:09:09Z",
+      "side": 1,
+      "message": "Since modifying a const-qualified lvalue is undefined behavior (https://en.cppreference.com/w/c/language/const), LLVM can technically mark any operation modifying a const-qualified lvalue as unreachable.  LLVM doesn\u0027t do so for modifying const-qualified lvalues, but has done so for other UB.",
+      "parentUuid": "07a2b3b0_c9207bdf",
+      "range": {
+        "startLine": 10,
+        "startChar": 45,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
