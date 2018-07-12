@@ -214,6 +214,30 @@
       "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc18bad0_9450ed0d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2018-07-12T18:27:20Z",
+      "side": 1,
+      "message": "\u003e Thanks for helping clear this up and for the review!\n\nThanks for accepting nitpicky criticism about the problem description and updating the commit comments accordingly :-)",
+      "parentUuid": "6f9a88bb_3d203a0d",
+      "range": {
+        "startLine": 10,
+        "startChar": 45,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
