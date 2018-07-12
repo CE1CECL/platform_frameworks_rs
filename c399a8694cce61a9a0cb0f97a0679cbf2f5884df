@@ -46,6 +46,30 @@
       "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "07a2b3b0_c9207bdf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2018-07-12T17:56:19Z",
+      "side": 1,
+      "message": "So this is really just a signature mismatch: Atomic functions are accepting pointer-to-const, but they shouldn\u0027t?\n\nconst-qualification shouldn\u0027t have anything to do with caching (unless through overloads) -- unless something\u0027s changed in more recent C++ standards, IIRC const-qualification only affects overloading, type compatibility, and whether or not an lvalue can be modified; it does not enable any kind of optimization other than potentially placing namespace scoped const qualified data in read-only memory.",
+      "parentUuid": "bbfdcf5c_c3e57072",
+      "range": {
+        "startLine": 10,
+        "startChar": 45,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
