@@ -142,6 +142,30 @@
       "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5e72af4d_e8c973f3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2018-07-12T18:13:43Z",
+      "side": 1,
+      "message": "https://en.cppreference.com/w/cpp/language/cv is the C++ equivalent, which also describes modifying a const-qualified object as undefined behavior.",
+      "parentUuid": "f3aad250_50c5294c",
+      "range": {
+        "startLine": 10,
+        "startChar": 45,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
