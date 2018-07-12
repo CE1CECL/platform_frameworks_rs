@@ -166,6 +166,30 @@
       "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9f5ac971_549c8ff6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2018-07-12T18:16:21Z",
+      "side": 1,
+      "message": "\"modifying a const-qualified lvalue is undefined behavior\" -- we may be having some terminology problems here.  Let me be annoyingly pedantic.\n\nIt is an error to try to perform a modification through a const qualified lvalue.\n\nBehavior is undefined if we try to modify an object with a const qualified type.\n\nBut we cannot assume that a const-qualified lvalue references a const qualified type.\n\n int x \u003d 0;\n const int* p \u003d \u0026x;\n int a \u003d *p;\n x \u003d 1;\n int b \u003d *p;\n\nThe two references to *p cannot be optimized into a single reference.",
+      "parentUuid": "f3aad250_50c5294c",
+      "range": {
+        "startLine": 10,
+        "startChar": 45,
+        "endLine": 10,
+        "endChar": 52
+      },
+      "revId": "c399a8694cce61a9a0cb0f97a0679cbf2f5884df",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
