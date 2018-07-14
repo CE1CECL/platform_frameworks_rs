@@ -3,6 +3,8 @@
 
 #include "ScriptC_mono.h"
 
+#include <stdio.h>
+
 int test_compute()
 {
     bool failed = false;

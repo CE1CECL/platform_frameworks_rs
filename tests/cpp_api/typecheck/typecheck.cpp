@@ -17,6 +17,8 @@
 #include "RenderScript.h"
 #include "ScriptC_kernels.h"
 
+#include <stdio.h>
+
 const static uint32_t x = 7;
 
 sp<Allocation> createAlloc(const sp<RS>& rs, const sp<const Element>& e) {

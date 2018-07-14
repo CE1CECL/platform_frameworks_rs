@@ -3,6 +3,7 @@
 
 #include "ScriptC_mono.h"
 
+#include <stdio.h>
 #include <stdlib.h>
 
 const uint32_t DIMX = 128;

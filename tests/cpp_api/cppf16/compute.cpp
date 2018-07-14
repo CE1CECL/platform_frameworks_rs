@@ -1,5 +1,7 @@
 #include "RenderScript.h"
 
+#include <stdio.h>
+
 using android::RSC::Allocation;
 using android::RSC::Element;
 using android::RSC::RS;

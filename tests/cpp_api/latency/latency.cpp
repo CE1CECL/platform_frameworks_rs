@@ -1,4 +1,5 @@
 #include "RenderScript.h"
+#include <stdio.h>
 #include <sys/time.h>
 
 #include "ScriptC_latency.h"

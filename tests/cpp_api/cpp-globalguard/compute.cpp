@@ -20,6 +20,8 @@
 
 #include "ScriptC_multiply.h"
 
+#include <stdio.h>
+
 sp<RS> rs;
 sp<const Element> e;
 sp<const Type> t;
