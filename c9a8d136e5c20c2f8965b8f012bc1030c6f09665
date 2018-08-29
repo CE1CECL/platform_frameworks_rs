@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a27ee3da_1d42c7f6",
+        "filename": "cpp/rsCppStructs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2018-08-29T04:21:47Z",
+      "side": 1,
+      "message": "While this is technically changing a public API, it actually is API-compatible. https://cs.corp.google.com/android/bionic/libc/include/stdint.h?q\u003dint16_t\u0026sq\u003dpackage:%5Eandroid$\u0026dr\u003dCSs\u0026l\u003d38 shows that we define int16_t as a typedef of short in bionic, so there is no compile-time issue for any users.",
+      "revId": "c9a8d136e5c20c2f8965b8f012bc1030c6f09665",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
