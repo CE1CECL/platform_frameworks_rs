@@ -1,3 +1,4 @@
+// FAKE COPY OF TypeHelpers.h. NOT THE REAL TypeHelpers.h
 /*
  * Copyright (C) 2013 The Android Open Source Project
  *

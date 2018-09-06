@@ -1,3 +1,4 @@
+// FAKE COPY OF StrongPointer.h. NOT THE REAL StrongPointer.h
 /*
  * Copyright (C) 2013 The Android Open Source Project
  *
