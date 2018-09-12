@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c0fc918_2efee55e",
+        "filename": "cpp/util/TypeHelpers.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2018-09-12T18:21:46Z",
+      "side": 1,
+      "message": "I\u0027d prefer to be a better comment than the one on introduced. E.g. \n\n\"This is a copy of the official xxxx. which can be found at xxxx. TODO: remove this duplicate\".\n\nIs this a full copy or a different implementation?",
+      "range": {
+        "startLine": 1,
+        "startChar": 3,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "3c20589dce0557c6ab9d31f582d13539f93dcfe9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
