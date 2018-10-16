@@ -411,6 +411,7 @@ void Context::setPriority(int32_t p) {
                 p = RS_THREAD_PRIORITY_NORMAL;
             }
         }
+        break;
     case RS_THREAD_PRIORITY_LOW:
         break;
     }
