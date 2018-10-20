@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Chih-hung Hsieh <chh@google.com>
+Code-Review+2: Chih-hung Hsieh <chh@google.com>
+Submitted-by: Chih-hung Hsieh <chh@google.com>
+Submitted-at: Sat, 20 Oct 2018 23:35:08 +0000
+Reviewed-on: https://android-review.googlesource.com/797073
+Project: platform/frameworks/rs
+Branch: refs/heads/master
