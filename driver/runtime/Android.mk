@@ -129,9 +129,9 @@ LOCAL_SRC_FILES_64 := $(clcore_base_files_64)
 include $(LOCAL_PATH)/build_bc_lib.mk
 endif
 
-# Build a NEON-enabled version of the library (if possible)
-# Only build on 32-bit, because we don't need a 64-bit NEON lib
-ifeq ($(ARCH_ARM_HAVE_NEON),true)
+# Build a NEON-enabled version of the library for 32-bit ARM,
+# because we don't need a 64-bit NEON lib.
+ifeq ($(TARGET_ARCH),$(filter $(TARGET_ARCH),arm arm64))
   include $(CLEAR_VARS)
 
   LOCAL_32_BIT_ONLY := true
