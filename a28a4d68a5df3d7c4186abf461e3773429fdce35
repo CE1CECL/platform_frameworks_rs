@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "34a4b236_b2ca90da",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2018-12-10T23:52:03Z",
+      "side": 1,
+      "message": "Yes, you\u0027re correct. I could have deleted these lines, but retained it because we need to support the RS support library (comment on line 276). IMHO, it\u0027s better to reuse the same name than having more special cases.",
+      "parentUuid": "6e1c497d_a1f17044",
+      "range": {
+        "startLine": 251,
+        "startChar": 0,
+        "endLine": 257,
+        "endChar": 5
+      },
+      "revId": "a28a4d68a5df3d7c4186abf461e3773429fdce35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d2e17adf_6eca4c3a",
         "filename": "cpu_ref/rsCpuExecutable.cpp",
         "patchSetId": 4
@@ -45,6 +69,30 @@
       "revId": "a28a4d68a5df3d7c4186abf461e3773429fdce35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "472f9784_ffd9eb7f",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1003966
+      },
+      "writtenOn": "2018-12-10T23:52:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d2e17adf_6eca4c3a",
+      "range": {
+        "startLine": 276,
+        "startChar": 13,
+        "endLine": 276,
+        "endChar": 31
+      },
+      "revId": "a28a4d68a5df3d7c4186abf461e3773429fdce35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
