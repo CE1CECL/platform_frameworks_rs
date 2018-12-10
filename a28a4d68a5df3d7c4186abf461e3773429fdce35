@@ -22,6 +22,29 @@
       "revId": "a28a4d68a5df3d7c4186abf461e3773429fdce35",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d2e17adf_6eca4c3a",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2018-12-10T22:51:26Z",
+      "side": 1,
+      "message": "The minimal API supporting this would be 21. While\nI think this will break RenderScript support lib runtime (targeting Android 14+), while android_dlopen_ext is only available for devices of 21+.\n\nWe might need to keep the old behavior for RS support lib and guard the fix for frameworks with #ifndef RS_COMPATIBILITY_LIB.",
+      "range": {
+        "startLine": 276,
+        "startChar": 13,
+        "endLine": 276,
+        "endChar": 31
+      },
+      "revId": "a28a4d68a5df3d7c4186abf461e3773429fdce35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
