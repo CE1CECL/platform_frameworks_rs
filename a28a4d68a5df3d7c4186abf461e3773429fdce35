@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6e1c497d_a1f17044",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2018-12-10T22:15:05Z",
+      "side": 1,
+      "message": "This isn\u0027t needed any longer, is it?  We\u0027re no longer constructing an actual filesystem path, merely a string identifier, right?",
+      "range": {
+        "startLine": 251,
+        "startChar": 0,
+        "endLine": 257,
+        "endChar": 5
+      },
+      "revId": "a28a4d68a5df3d7c4186abf461e3773429fdce35",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
