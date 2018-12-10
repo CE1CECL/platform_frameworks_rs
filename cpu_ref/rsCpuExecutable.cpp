@@ -15,49 +15,13 @@
 
 #include <unistd.h>
 #include <dlfcn.h>
+#include <android/dlext.h>
 #include <sys/stat.h>
 
 namespace android {
 namespace renderscript {
 
 namespace {
-
-// Check if a path exists and attempt to create it if it doesn't.
-static bool ensureCacheDirExists(const char *path) {
-    if (access(path, R_OK | W_OK | X_OK) == 0) {
-        // Done if we can rwx the directory
-        return true;
-    }
-    if (mkdir(path, 0700) == 0) {
-        return true;
-    }
-    return false;
-}
-
-// Copy the file named \p srcFile to \p dstFile.
-// Return 0 on success and -1 if anything wasn't copied.
-static int copyFile(const char *dstFile, const char *srcFile) {
-    std::ifstream srcStream(srcFile);
-    if (!srcStream) {
-        ALOGE("Could not verify or read source file: %s", srcFile);
-        return -1;
-    }
-    std::ofstream dstStream(dstFile);
-    if (!dstStream) {
-        ALOGE("Could not verify or write destination file: %s", dstFile);
-        return -1;
-    }
-    dstStream << srcStream.rdbuf();
-    if (!dstStream) {
-        ALOGE("Could not write destination file: %s", dstFile);
-        return -1;
-    }
-
-    srcStream.close();
-    dstStream.close();
-
-    return 0;
-}
 
 static std::string findSharedObjectName(const char *cacheDir,
                                         const char *resName,
@@ -292,11 +256,6 @@ void* SharedLibraryUtils::loadSOHelper(const char *origName, const char *cacheDi
         newName.append("/");
     }
 
-    if (!ensureCacheDirExists(newName.c_str())) {
-        ALOGE("Could not verify or create cache dir: %s", cacheDir);
-        return nullptr;
-    }
-
     // Construct an appropriately randomized filename for the copy.
     newName.append("librs.");
     newName.append(resName);
@@ -304,16 +263,19 @@ void* SharedLibraryUtils::loadSOHelper(const char *origName, const char *cacheDi
     newName.append(getRandomString(6).c_str());  // 62^6 potential filename variants.
     newName.append(".so");
 
-    int r = copyFile(newName.c_str(), origName);
-    if (r != 0) {
-        ALOGE("Could not create copy %s -> %s", origName, newName.c_str());
-        return nullptr;
+    int fd = TEMP_FAILURE_RETRY(open(origName, O_RDONLY | O_CLOEXEC));
+    if (fd == -1) {
+      return nullptr; // should never occur due to the access() check above.
     }
-    loaded = dlopen(newName.c_str(), RTLD_NOW | RTLD_LOCAL);
-    r = unlink(newName.c_str());
-    if (r != 0) {
-        ALOGE("Could not unlink copy %s", newName.c_str());
-    }
+
+    android_dlextinfo extinfo;
+    memset(&extinfo, 0, sizeof(extinfo));
+    extinfo.flags = ANDROID_DLEXT_USE_LIBRARY_FD | ANDROID_DLEXT_FORCE_LOAD;
+    extinfo.library_fd = fd;
+
+    loaded = android_dlopen_ext(newName.c_str(), RTLD_NOW | RTLD_LOCAL, &extinfo);
+    close(fd);
+
     if (loaded) {
         LoadedLibraries.insert(newName.c_str());
     }
