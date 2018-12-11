@@ -99,7 +99,7 @@ static vector<string> convertToTypeVector(const string& input) {
     }
 
     // Add the remaining; they are not numerical types.
-    for (auto s : entries) {
+    for (const auto& s : entries) {
         result.push_back(s);
     }
 
@@ -108,7 +108,7 @@ static vector<string> convertToTypeVector(const string& input) {
 
 // Returns true if each entry in typeVector is an RS numerical type
 static bool isRSTValid(const vector<string> &typeVector) {
-    for (auto type: typeVector) {
+    for (const auto& type: typeVector) {
         if (findCType(type) == -1)
             return false;
     }
@@ -854,13 +854,13 @@ bool SpecFile::readSpecFile(unsigned int maxApiLevel) {
 }
 
 SystemSpecification::~SystemSpecification() {
-    for (auto i : mConstants) {
+    for (const auto& i : mConstants) {
         delete i.second;
     }
-    for (auto i : mTypes) {
+    for (const auto& i : mTypes) {
         delete i.second;
     }
-    for (auto i : mFunctions) {
+    for (const auto& i : mFunctions) {
         delete i.second;
     }
     for (auto i : mSpecFiles) {
@@ -915,17 +915,17 @@ static void updateMaxApiLevel(const VersionInfo& info, unsigned int* maxApiLevel
 
 unsigned int SystemSpecification::getMaximumApiLevel() {
     unsigned int maxApiLevel = 0;
-    for (auto i : mConstants) {
+    for (const auto& i : mConstants) {
         for (auto j: i.second->getSpecifications()) {
             updateMaxApiLevel(j->getVersionInfo(), &maxApiLevel);
         }
     }
-    for (auto i : mTypes) {
+    for (const auto& i : mTypes) {
         for (auto j: i.second->getSpecifications()) {
             updateMaxApiLevel(j->getVersionInfo(), &maxApiLevel);
         }
     }
-    for (auto i : mFunctions) {
+    for (const auto& i : mFunctions) {
         for (auto j: i.second->getSpecifications()) {
             updateMaxApiLevel(j->getVersionInfo(), &maxApiLevel);
         }

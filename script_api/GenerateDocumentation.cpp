@@ -291,19 +291,19 @@ static void writeSummaryTables(GeneratedFile* file, const map<string, Constant*>
                                const map<string, Function*>& functions,
                                DeprecatedSelector deprecatedSelector, bool labelAsHeader) {
     ostringstream constantStream;
-    for (auto e : constants) {
+    for (const auto& e : constants) {
         writeSummaryTableEntry(&constantStream, e.second, deprecatedSelector);
     }
     writeSummaryTable(file, &constantStream, "Constants", deprecatedSelector, labelAsHeader);
 
     ostringstream typeStream;
-    for (auto e : types) {
+    for (const auto& e : types) {
         writeSummaryTableEntry(&typeStream, e.second, deprecatedSelector);
     }
     writeSummaryTable(file, &typeStream, "Types", deprecatedSelector, labelAsHeader);
 
     ostringstream functionStream;
-    for (auto e : functions) {
+    for (const auto& e : functions) {
         writeSummaryTableEntry(&functionStream, e.second, deprecatedSelector);
     }
     writeSummaryTable(file, &functionStream, "Functions", deprecatedSelector, labelAsHeader);
@@ -570,7 +570,7 @@ static bool writeDetailedFunction(GeneratedFile* file, Function* function) {
         return false;
     }
     *file << "    <table class='jd-tagtable'><tbody>\n";
-    for (auto i : entries) {
+    for (const auto& i : entries) {
         *file << "      <tr>\n";
         *file << "        <td>" << i.second.htmlDeclaration << "</td>\n";
         *file << "        <td>";
@@ -649,7 +649,7 @@ static bool writeDetailedDocumentationFile(const string& directory,
     // Write the full details of each constant, type, and function.
     if (!constants.empty()) {
         file << "<h2>Constants</h2>\n";
-        for (auto i : constants) {
+        for (const auto& i : constants) {
             if (!writeDetailedConstant(&file, i.second)) {
                 success = false;
             }
@@ -657,7 +657,7 @@ static bool writeDetailedDocumentationFile(const string& directory,
     }
     if (!types.empty()) {
         file << "<h2>Types</h2>\n";
-        for (auto i : types) {
+        for (const auto& i : types) {
             if (!writeDetailedType(&file, i.second)) {
                 success = false;
             }
@@ -665,7 +665,7 @@ static bool writeDetailedDocumentationFile(const string& directory,
     }
     if (!functions.empty()) {
         file << "<h2>Functions</h2>\n";
-        for (auto i : functions) {
+        for (const auto& i : functions) {
             if (!writeDetailedFunction(&file, i.second)) {
                 success = false;
             }
