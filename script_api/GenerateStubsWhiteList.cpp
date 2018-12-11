@@ -394,7 +394,7 @@ static bool generateWhiteListFile(unsigned int lastApiLevel) {
     bool success = true;
     // We generate all the manglings in a set to remove duplicates and to order them.
     set<string> allManglings;
-    for (auto f : systemSpecification.getFunctions()) {
+    for (const auto& f : systemSpecification.getFunctions()) {
         const Function* function = f.second;
         for (auto spec : function->getSpecifications()) {
             // Compiler intrinsics are not runtime APIs. Do not include them in the whitelist.
@@ -505,7 +505,7 @@ static bool generateApiTesterFile(const string& slangTestDirectory, unsigned int
      */
     ostringstream calls;
     unsigned int variableNumber = 0;  // Used to generate unique names.
-    for (auto f : systemSpecification.getFunctions()) {
+    for (const auto& f : systemSpecification.getFunctions()) {
         const Function* function = f.second;
         for (auto spec : function->getSpecifications()) {
             // Do not include internal APIs in the API tests.
