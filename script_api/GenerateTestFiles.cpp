@@ -1064,7 +1064,7 @@ static void finishJavaFile(GeneratedFile* file, const Function& function,
                            const vector<string>& javaCheckMethods) {
     file->indent() << "public void test" << function.getCapitalizedName() << "()";
     file->startBlock();
-    for (auto m : javaCheckMethods) {
+    for (const auto& m : javaCheckMethods) {
         file->indent() << m << "();\n";
     }
     file->endBlock();
@@ -1161,7 +1161,7 @@ static bool writeTestFilesForFunction(const Function& function, const string& di
 
 bool generateTestFiles(const string& directory, unsigned int versionOfTestFiles) {
     bool success = true;
-    for (auto f : systemSpecification.getFunctions()) {
+    for (const auto& f : systemSpecification.getFunctions()) {
         if (!writeTestFilesForFunction(*f.second, directory, versionOfTestFiles)) {
             success = false;
         }

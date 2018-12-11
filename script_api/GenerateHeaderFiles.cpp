@@ -335,7 +335,7 @@ static bool writeHeaderFile(const string& directory, const SpecFile& specFile) {
 
     // Add lines that need to be put in "as is".
     if (specFile.getVerbatimInclude().size() > 0) {
-        for (auto s : specFile.getVerbatimInclude()) {
+        for (const auto& s : specFile.getVerbatimInclude()) {
             file << s << "\n";
         }
         file << "\n";
