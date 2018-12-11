@@ -202,7 +202,7 @@ public:
           suffixed.append("_").append(retType);
         }
 
-        for (auto argList : argTypes) {
+        for (const auto& argList : argTypes) {
           std::string args("(");
           bool first = true;
           for (auto argType : argList) {

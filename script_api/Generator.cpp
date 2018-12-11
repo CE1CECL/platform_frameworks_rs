@@ -196,7 +196,7 @@ int main(int argc, char* argv[]) {
         return -1;
     }
     bool success = true;
-    for (auto i : specFileNames) {
+    for (const auto& i : specFileNames) {
         if (!systemSpecification.readSpecFile(i, maxApiLevel)) {
             success = false;
         }
