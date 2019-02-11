@@ -1391,8 +1391,8 @@ public class RenderScript {
                     Class<?> vm_runtime = Class.forName("dalvik.system.VMRuntime");
                     Method get_runtime = vm_runtime.getDeclaredMethod("getRuntime");
                     sRuntime = get_runtime.invoke(null);
-                    registerNativeAllocation = vm_runtime.getDeclaredMethod("registerNativeAllocation", Integer.TYPE);
-                    registerNativeFree = vm_runtime.getDeclaredMethod("registerNativeFree", Integer.TYPE);
+                    registerNativeAllocation = vm_runtime.getDeclaredMethod("registerNativeAllocation", Long.TYPE);
+                    registerNativeFree = vm_runtime.getDeclaredMethod("registerNativeFree", Long.TYPE);
                     sUseGCHooks = true;
                 } catch (Exception e) {
                     Log.e(LOG_TAG, "No GC methods");
