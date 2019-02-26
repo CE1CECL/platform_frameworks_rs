@@ -46,6 +46,30 @@
       "revId": "752406e92afd398f654000b11393b15da36c446a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb1268ba_d58b68f2",
+        "filename": "support/java/src/android/support/v8/renderscript/RenderScript.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1394,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2019-02-26T22:22:06Z",
+      "side": 1,
+      "message": "Yeah, this is part of a static java lib that will be included in the apk.\n\nMaybe we can set the type to be Long.TYPE only when android.os.Build.VERSION.SDK_INT \u003e\u003d 29?",
+      "parentUuid": "69b11820_cda618af",
+      "range": {
+        "startLine": 1394,
+        "startChar": 104,
+        "endLine": 1394,
+        "endChar": 113
+      },
+      "revId": "752406e92afd398f654000b11393b15da36c446a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
