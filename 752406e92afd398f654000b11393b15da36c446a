@@ -22,6 +22,30 @@
       "revId": "752406e92afd398f654000b11393b15da36c446a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69b11820_cda618af",
+        "filename": "support/java/src/android/support/v8/renderscript/RenderScript.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1394,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2019-02-26T18:33:31Z",
+      "side": 1,
+      "message": "It\u0027s good to raise that question.\n\nI don\u0027t fully understand the context here. I assume this can be invoked from code targeting an older sdk, which should be OK. But this library can be bundled with an app, and thus call into older platform code?\n\nIf so, I agree this is broken. Presumably the right fix is to catch NoSuchMethodException, and retry with Integer? I believe Method.invoke should be happy with either, if it gets an integer argument.",
+      "parentUuid": "f933ce1b_c4dc3d65",
+      "range": {
+        "startLine": 1394,
+        "startChar": 104,
+        "endLine": 1394,
+        "endChar": 113
+      },
+      "revId": "752406e92afd398f654000b11393b15da36c446a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
