@@ -70,6 +70,30 @@
       "revId": "752406e92afd398f654000b11393b15da36c446a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5d8ae1e_9a1e5ae4",
+        "filename": "support/java/src/android/support/v8/renderscript/RenderScript.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1394,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2019-02-27T23:25:17Z",
+      "side": 1,
+      "message": "I don\u0027t think this quite works at the moment, since I think we\u0027re still on 28 at the moment, but the interface will have changed. I\u0027ll set it up so that it uses your approach first, but tries the other one on exception.",
+      "parentUuid": "bb1268ba_d58b68f2",
+      "range": {
+        "startLine": 1394,
+        "startChar": 104,
+        "endLine": 1394,
+        "endChar": 113
+      },
+      "revId": "752406e92afd398f654000b11393b15da36c446a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
