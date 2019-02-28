@@ -118,6 +118,30 @@
       "revId": "752406e92afd398f654000b11393b15da36c446a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "83413502_0ae05c8e",
+        "filename": "support/java/src/android/support/v8/renderscript/RenderScript.java",
+        "patchSetId": 2
+      },
+      "lineNbr": 1394,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2019-02-28T00:08:55Z",
+      "side": 1,
+      "message": "Good catch. If the API is not backward compatible, existing apps built with older versions of RS support lib will not be able to benefit from these GC hooks.",
+      "parentUuid": "ea9c0a1d_2ca89ace",
+      "range": {
+        "startLine": 1394,
+        "startChar": 104,
+        "endLine": 1394,
+        "endChar": 113
+      },
+      "revId": "752406e92afd398f654000b11393b15da36c446a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
