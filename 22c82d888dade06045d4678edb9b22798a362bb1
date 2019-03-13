@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "753cdcb2_423ce372",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1014814
+      },
+      "writtenOn": "2019-03-13T22:57:17Z",
+      "side": 1,
+      "message": "update to just state \u0027frameworks/rs\u0027\n\nFor future, I suggest running the script from the android root (/usr/local/google/ssd1/aosp-master), and use relative paths instead of absolute (--path frameworks/rs)",
+      "range": {
+        "startLine": 7,
+        "startChar": 8,
+        "endLine": 7,
+        "endChar": 43
+      },
+      "revId": "22c82d888dade06045d4678edb9b22798a362bb1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
