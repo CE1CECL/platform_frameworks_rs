@@ -1,0 +1,11 @@
+Autosubmit+1: Bob Badour <bbadour@google.com>
+Code-Review+2: Romain Guy <romainguy@android.com>
+Code-Review+2: Bob Badour <bbadour@google.com>
+Code-Review+1: Miao Wang <miaowang@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Bob Badour <bbadour@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 06 Jun 2019 15:31:05 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/frameworks/rs/+/978548
+Project: platform/frameworks/rs
+Branch: refs/heads/master
