@@ -6,7 +6,6 @@ cc_library_static {
 
     include_dirs: [
         "frameworks/rs",
-        "libnativehelper/include_jni",
     ],
 
     cflags: [
