@@ -4,9 +4,8 @@ cc_library_static {
 
     srcs: ["rsDispatch.cpp"],
 
-    include_dirs: [
-        "frameworks/rs",
-        "libnativehelper/include_jni",
+    local_include_dirs: [
+        ".",
     ],
 
     cflags: [
