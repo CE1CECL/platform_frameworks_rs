@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fb8ee8f5_af85eea1",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2019-09-11T01:15:04Z",
+      "side": 1,
+      "message": "nit: we can just have an end-bracket here, and have the ALOGE trigger normally (i.e., not in the \"else\" block)\n\nFor example:\n\nif (loaded !\u003d nullptr) {\n    return loaded;\n}\n\nALOGE(...)\n\n...\n\n(same for line 225)",
+      "range": {
+        "startLine": 212,
+        "startChar": 4,
+        "endLine": 212,
+        "endChar": 12
+      },
+      "revId": "7acf1005d1fea6e1e5ecbde523951661ef23f01d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
