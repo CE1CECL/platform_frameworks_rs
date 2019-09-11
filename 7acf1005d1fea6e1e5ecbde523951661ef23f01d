@@ -22,6 +22,30 @@
       "revId": "7acf1005d1fea6e1e5ecbde523951661ef23f01d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92fc9e7f_ac0299ae",
+        "filename": "cpu_ref/rsCpuExecutable.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2019-09-11T01:19:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fb8ee8f5_af85eea1",
+      "range": {
+        "startLine": 212,
+        "startChar": 4,
+        "endLine": 212,
+        "endChar": 12
+      },
+      "revId": "7acf1005d1fea6e1e5ecbde523951661ef23f01d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
