@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c943ecec_604feb23",
+        "filename": "cpu_ref/rsCpuIntrinsicResize.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2019-11-01T01:10:01Z",
+      "side": 1,
+      "message": "could you also guard these includes with similar macros used below?\n\nOtherwise these may cause build error on other target.",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 0
+      },
+      "revId": "d2e9da072321ea927af6a6a574589ad28c06fa7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
