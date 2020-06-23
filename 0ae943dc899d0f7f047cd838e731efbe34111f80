@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a49cc341_bfcc25d1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-06-23T21:40:47Z",
+      "side": 1,
+      "message": "It\u0027s completely valid for OUT_DIR to be an absolute path",
+      "revId": "0ae943dc899d0f7f047cd838e731efbe34111f80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
