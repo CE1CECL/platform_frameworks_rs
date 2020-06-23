@@ -16,6 +16,24 @@
       "revId": "0ae943dc899d0f7f047cd838e731efbe34111f80",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f6000573_c77c165d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1605027
+      },
+      "writtenOn": "2020-06-23T21:51:47Z",
+      "side": 1,
+      "message": "Oh. I interpreted https://cs.android.com/android/platform/superproject/+/master:build/soong/android/paths.go;l\u003d1394;drc\u003dcd767eefe5b5738343d79cc11aa2ab38208139b0 as \"absolute paths are unsafe\", but this is not the case?\n\nThe moduleListPath and ProductVariablesFileName paths are derived from OUT_DIR, and thus are absolute if OUT_DIR is absolute, which ends up resulting in the validation error which caused the rollback.\nShould we relax this validation?",
+      "parentUuid": "a49cc341_bfcc25d1",
+      "revId": "0ae943dc899d0f7f047cd838e731efbe34111f80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
