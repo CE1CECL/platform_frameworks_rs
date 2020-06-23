@@ -55,7 +55,7 @@ def install_directory(src, dst):
     shutil.copytree(src, dst)
 
 
-def build(out_dir):
+def build():
     products = (
         'aosp_arm',
         'aosp_arm64',
@@ -65,14 +65,14 @@ def build(out_dir):
         'aosp_x86_64',
     )
     for product in products:
-        build_product(out_dir, product)
+        build_product(product)
 
 
-def build_product(out_dir, product):
+def build_product(product):
     env = dict(ORIG_ENV)
     env['FORCE_BUILD_LLVM_COMPONENTS'] = 'true'
     env['FORCE_BUILD_RS_COMPAT'] = 'true'
-    env['OUT_DIR'] = out_dir
+    env['OUT_DIR'] = 'out'
     env['SKIP_LLVM_TESTS'] = 'true'
     env['SOONG_ALLOW_MISSING_DEPENDENCIES'] = 'true'
     env['TARGET_BUILD_VARIANT'] = 'userdebug'
@@ -82,8 +82,8 @@ def build_product(out_dir, product):
         # PHONY target specified in frameworks/rs/Android.mk.
         'rs-prebuilts-full',
         # We have to explicitly specify the jar for JACK to build.
-        android_path('out/target/common/obj/JAVA_LIBRARIES/' +
-            'android-support-v8-renderscript_intermediates/classes.jar')
+        'out/target/common/obj/JAVA_LIBRARIES/' +
+            'android-support-v8-renderscript_intermediates/classes.jar'
     ]
     subprocess.check_call(
         ['build/soong/soong_ui.bash', '--make-mode'] + targets, cwd=android_path(), env=env)
@@ -325,7 +325,7 @@ def main():
         raise RuntimeError('Unsupported host: {}'.format(sys.platform))
 
     out_dir = build_path()
-    build(out_dir=out_dir)
+    build()
 
     dist_dir = ORIG_ENV.get('DIST_DIR', out_dir)
     for host in hosts:
