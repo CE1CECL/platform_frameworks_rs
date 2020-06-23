@@ -72,7 +72,7 @@ def build_product(out_dir, product):
     env = dict(ORIG_ENV)
     env['FORCE_BUILD_LLVM_COMPONENTS'] = 'true'
     env['FORCE_BUILD_RS_COMPAT'] = 'true'
-    env['OUT_DIR'] = out_dir
+    env['OUT_DIR'] = 'out'
     env['SKIP_LLVM_TESTS'] = 'true'
     env['SOONG_ALLOW_MISSING_DEPENDENCIES'] = 'true'
     env['TARGET_BUILD_VARIANT'] = 'userdebug'
@@ -82,8 +82,8 @@ def build_product(out_dir, product):
         # PHONY target specified in frameworks/rs/Android.mk.
         'rs-prebuilts-full',
         # We have to explicitly specify the jar for JACK to build.
-        android_path('out/target/common/obj/JAVA_LIBRARIES/' +
-            'android-support-v8-renderscript_intermediates/classes.jar')
+        'out/target/common/obj/JAVA_LIBRARIES/' +
+            'android-support-v8-renderscript_intermediates/classes.jar'
     ]
     subprocess.check_call(
         ['build/soong/soong_ui.bash', '--make-mode'] + targets, cwd=android_path(), env=env)
