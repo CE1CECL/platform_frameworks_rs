@@ -34,6 +34,24 @@
       "revId": "0ae943dc899d0f7f047cd838e731efbe34111f80",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "739b933e_1ec92571",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1605027
+      },
+      "writtenOn": "2020-06-24T23:54:17Z",
+      "side": 1,
+      "message": "If it\u0027s indeed important to support absolute-path OUT_DIR, we have a couple of options:\n1. Don\u0027t validate tool paths -- they can be any absolute path.\n2. Validate these tool paths are either relative or have an absolute path prefix of \"NinjaBuildDir\" (value of -n flag). I don\u0027t think this is currently exposed to outside blueprint packages, so it\u0027ll require another change to blueprint.\n3. Validate these tool paths are under $PWD if they are absolute.\n\nThoughts?",
+      "parentUuid": "f6000573_c77c165d",
+      "revId": "0ae943dc899d0f7f047cd838e731efbe34111f80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
