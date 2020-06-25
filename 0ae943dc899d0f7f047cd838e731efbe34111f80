@@ -52,6 +52,24 @@
       "revId": "0ae943dc899d0f7f047cd838e731efbe34111f80",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ef71724b_010eed39",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2020-06-25T03:52:19Z",
+      "side": 1,
+      "message": "The Path interfaces are intentionally designed to only support building up paths (where you start in OUT_DIR via PathForOutput), not coming up with one from a string (because within Soong you should be passing Paths around, not strings). But since you\u0027re already creating a new (unexported 👍) path function, you could just not call validateSafePath for that function.\n\nOr you could drop down to the blueprint...Build(..., blueprint.BuildParams) interfaces instead of the android...Build(..., android.BuildParams), as the blueprint version takes strings, but that\u0027s probably not worth it (and I only think you can get to it, I\u0027m not even sure).\n\nFor more background, in addition to absolute paths pointing into the current directory, we do support absolute paths pointing to anywhere on the machine (commonly a separate drive), along with relative paths that do escape the current directory (OUT_DIR\u003d../out)",
+      "parentUuid": "739b933e_1ec92571",
+      "revId": "0ae943dc899d0f7f047cd838e731efbe34111f80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
