@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1269072e_a72c5869",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-07-08T20:36:42Z",
+      "side": 1,
+      "message": "Note: this, by itself, doesn\u0027t make CTS pass, but allows us to try buildbots configurations.",
+      "revId": "f7c84f10f582b1ab7a73e15b9dc1527d018b109f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
