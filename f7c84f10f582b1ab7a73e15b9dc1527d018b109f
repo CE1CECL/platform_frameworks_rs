@@ -16,6 +16,23 @@
       "revId": "f7c84f10f582b1ab7a73e15b9dc1527d018b109f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8b5d0caf_264ff770",
+        "filename": "support.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-07-10T20:06:06Z",
+      "side": 1,
+      "message": "That\u0027s the problem here: libnativewindow is replaced with native_bridge stub in libRSDriver but I have no idea how to do that here.",
+      "revId": "f7c84f10f582b1ab7a73e15b9dc1527d018b109f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
