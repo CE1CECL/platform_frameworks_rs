@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "691ad9b1_2ebdd03e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2020-07-13T13:27:55Z",
+      "side": 1,
+      "message": "Verified with build_test go/forrest-run/L88800000633724346",
+      "revId": "8f3577b8bb64fa1059e35087539ae9c78202b9a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
