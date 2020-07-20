@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "02bb63d4_a33eccfe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1337669
+      },
+      "writtenOn": "2020-07-20T08:46:23Z",
+      "side": 1,
+      "message": "Hi Miao, please owner review this change. This is a c-p from internal to keep the code in-sync.",
+      "revId": "9991d2e6e943dc34e42f93df2e77f73a787cf4bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
