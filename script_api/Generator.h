@@ -31,7 +31,7 @@ bool generateDocumentation(const std::string& director);
 
 /* Generates the RSStubsWhiteList.cpp file.  Also generates script test files that are used
  * when testing slang and that can be used to manually verify the white list.
- * The implementation is in GenerateStubsWhiteList.cpp.
+ * The implementation is in GenerateRSFunctionsList.cpp.
  */
 bool generateStubsWhiteList(const std::string& slangTestDirectory, unsigned int maxApiLevel);
 
