@@ -22,6 +22,30 @@
       "revId": "4ed859f3439b067258132714c8156753196eb68e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a3675bc2_2041710a",
+        "filename": "tests/lldb/run_tests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2020-07-31T21:18:00Z",
+      "side": 1,
+      "message": "https://android-review.googlesource.com/c/platform/frameworks/rs/+/1382880 has the updates from my CL instead.",
+      "parentUuid": "3b23d5b0_a0b3f3d2",
+      "range": {
+        "startLine": 177,
+        "startChar": 38,
+        "endLine": 177,
+        "endChar": 47
+      },
+      "revId": "4ed859f3439b067258132714c8156753196eb68e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
