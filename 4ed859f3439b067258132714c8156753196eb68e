@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3b23d5b0_a0b3f3d2",
+        "filename": "tests/lldb/run_tests.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2020-07-31T17:16:02Z",
+      "side": 1,
+      "message": "seems that we will still need to fix these variable / field names. but that can be done in a separate CL.",
+      "range": {
+        "startLine": 177,
+        "startChar": 38,
+        "endLine": 177,
+        "endChar": 47
+      },
+      "revId": "4ed859f3439b067258132714c8156753196eb68e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
