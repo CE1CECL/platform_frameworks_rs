@@ -40,11 +40,9 @@ gensrcs {
     ],
 }
 
-cc_library_shared {
-    name: "libRSSupport",
-    defaults: ["rs_support_defaults"],
-    sdk_version: "9",
-
+// Make sources available for libnative_bridge_guest_libRSSupport.
+filegroup {
+    name: "libRSSupport_sources",
     srcs: [
         "rsAllocation.cpp",
         "rsApiAllocation.cpp",
@@ -103,6 +101,50 @@ cc_library_shared {
         "cpu_ref/rsCpuIntrinsicResize.cpp",
         "cpu_ref/rsCpuIntrinsicYuvToRGB.cpp",
     ],
+}
+
+filegroup {
+    name: "libRSSupport_sources_arm",
+    srcs: [
+        "cpu_ref/rsCpuIntrinsics_neon_3DLUT.S",
+        "cpu_ref/rsCpuIntrinsics_neon_Blend.S",
+        "cpu_ref/rsCpuIntrinsics_neon_Blur.S",
+        "cpu_ref/rsCpuIntrinsics_neon_ColorMatrix.S",
+        "cpu_ref/rsCpuIntrinsics_neon_Convolve.S",
+        "cpu_ref/rsCpuIntrinsics_neon_Resize.S",
+        "cpu_ref/rsCpuIntrinsics_neon_YuvToRGB.S",
+    ],
+}
+
+filegroup {
+    name: "libRSSupport_sources_arm64",
+    srcs: [
+        "cpu_ref/rsCpuIntrinsics_advsimd_3DLUT.S",
+        "cpu_ref/rsCpuIntrinsics_advsimd_Blend.S",
+        "cpu_ref/rsCpuIntrinsics_advsimd_Blur.S",
+        "cpu_ref/rsCpuIntrinsics_advsimd_ColorMatrix.S",
+        "cpu_ref/rsCpuIntrinsics_advsimd_Convolve.S",
+        "cpu_ref/rsCpuIntrinsics_advsimd_Resize.S",
+        "cpu_ref/rsCpuIntrinsics_advsimd_YuvToRGB.S",
+    ],
+}
+
+filegroup {
+    name: "libRSSupport_sources_x86",
+    srcs: ["cpu_ref/rsCpuIntrinsics_x86.cpp"],
+}
+
+filegroup {
+    name: "libRSSupport_sources_x86_64",
+    srcs: ["cpu_ref/rsCpuIntrinsics_x86.cpp"],
+}
+
+cc_library_shared {
+    name: "libRSSupport",
+    defaults: ["rs_support_defaults"],
+    sdk_version: "9",
+
+    srcs: [":libRSSupport_sources"],
 
     generated_sources: ["rs_generated_sources_support"],
     generated_headers: ["rs_generated_headers_support"],
@@ -114,16 +156,7 @@ cc_library_shared {
                 "-DARCH_ARM_USE_INTRINSICS",
             ],
             asflags: ["-mfpu=neon"],
-            srcs: [
-                "cpu_ref/rsCpuIntrinsics_neon_3DLUT.S",
-                "cpu_ref/rsCpuIntrinsics_neon_Blend.S",
-                "cpu_ref/rsCpuIntrinsics_neon_Blur.S",
-                "cpu_ref/rsCpuIntrinsics_neon_ColorMatrix.S",
-                "cpu_ref/rsCpuIntrinsics_neon_Convolve.S",
-                "cpu_ref/rsCpuIntrinsics_neon_Resize.S",
-                "cpu_ref/rsCpuIntrinsics_neon_YuvToRGB.S",
-            ],
-
+            srcs: [":libRSSupport_sources_arm"],
             neon: {
                 cflags: ["-DARCH_ARM_HAVE_NEON"]
             },
@@ -135,25 +168,17 @@ cc_library_shared {
                 "-DARCH_ARM64_USE_INTRINSICS",
                 "-DARCH_ARM64_HAVE_NEON",
             ],
-            srcs: [
-                "cpu_ref/rsCpuIntrinsics_advsimd_3DLUT.S",
-                "cpu_ref/rsCpuIntrinsics_advsimd_Blend.S",
-                "cpu_ref/rsCpuIntrinsics_advsimd_Blur.S",
-                "cpu_ref/rsCpuIntrinsics_advsimd_ColorMatrix.S",
-                "cpu_ref/rsCpuIntrinsics_advsimd_Convolve.S",
-                "cpu_ref/rsCpuIntrinsics_advsimd_Resize.S",
-                "cpu_ref/rsCpuIntrinsics_advsimd_YuvToRGB.S",
-            ],
+            srcs: [":libRSSupport_sources_arm64"],
         },
 
         x86: {
             cflags: ["-DARCH_X86_HAVE_SSSE3"],
-            srcs: ["cpu_ref/rsCpuIntrinsics_x86.cpp"],
+            srcs: [":libRSSupport_sources_x86"],
         },
 
         x86_64: {
             cflags: ["-DARCH_X86_HAVE_SSSE3"],
-            srcs: ["cpu_ref/rsCpuIntrinsics_x86.cpp"],
+            srcs: [":libRSSupport_sources_x86_64"],
         },
     },
 
