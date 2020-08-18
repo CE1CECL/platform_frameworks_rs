@@ -33,6 +33,24 @@
       "revId": "df1995418704b01fc5d6da42ff3edb63d2a5e038",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5bf0aa7_4be5f9da",
+        "filename": "support.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-08-18T10:53:34Z",
+      "side": 1,
+      "message": "cc_defaults wouldn\u0027t work if 2nd library would be in a different place.\\\n\nBut they reduce amount of changes and are more \"obviously correct\".",
+      "parentUuid": "f73368ea_468df787",
+      "revId": "df1995418704b01fc5d6da42ff3edb63d2a5e038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
