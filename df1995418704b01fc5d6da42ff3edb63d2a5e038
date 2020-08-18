@@ -16,6 +16,23 @@
       "revId": "df1995418704b01fc5d6da42ff3edb63d2a5e038",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f73368ea_468df787",
+        "filename": "support.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1074438
+      },
+      "writtenOn": "2020-08-18T05:17:38Z",
+      "side": 1,
+      "message": "why filegroup?\n\nlooks like you need most flags as well, so maybe cc_defaults? then you also don\u0027t need to split sources by arch",
+      "revId": "df1995418704b01fc5d6da42ff3edb63d2a5e038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
