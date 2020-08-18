@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3802ae0d_f64bc6d4",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-08-18T17:53:27Z",
+      "side": 1,
+      "message": "Can you add a comment here on why this copy is necessary?  Is it the combination of sdk_version: \"9\" and native_bridge_enabled that is causing problems?",
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f9d2e2d_dd2b2bab",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-08-18T17:53:27Z",
+      "side": 1,
+      "message": "Why is this necessary here but not in libRSSupport?",
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d707022_352b13d2",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-08-18T17:53:27Z",
+      "side": 1,
+      "message": "Why are these necessary here but not in libRSSupport?",
+      "range": {
+        "startLine": 207,
+        "startChar": 0,
+        "endLine": 210,
+        "endChar": 6
+      },
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2f6544ac_69fdc9e0",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-08-18T17:53:27Z",
+      "side": 1,
+      "message": "This is the default for cc_library modules",
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
