@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "ff56fe7c_70e38bfe",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 200,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-08-18T18:08:33Z",
+      "side": 1,
+      "message": "Not combination of \"sdk_version\" and \"native_bridge_enabled\" per se.\n\nBut the fact that I need to use libnative_bridge_guest_libnativewindow instead of libnativewindow - and that one doesn\u0027t have \"sdk_version\".\n\nAttempts to fix that cause massive breakage in many different places.\n\nAlso the fact that \"libnativewindow\" comes from \"target/platform\" means that without changes in soong \"libnativewindow\" wins since removal from \"target/native_bridge\" in soong is coded before addition from \"target/platform\".\n\nAnd even if I add kludge to soong - it still fails because of \"sdk_version\".\n\nI have tried to kludge-out that, too... and after lots of diffing around looks like the best way is to just have these two libraries separate with common cc_defaults...",
+      "parentUuid": "3802ae0d_f64bc6d4",
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "8f9d2e2d_dd2b2bab",
         "filename": "support.bp",
         "patchSetId": 3
@@ -33,6 +51,24 @@
       "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90be3edb_fb75c1cb",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-08-18T18:08:33Z",
+      "side": 1,
+      "message": "Sorry, copy-paste. It was necessary while that library was in a different package. Removed.",
+      "parentUuid": "8f9d2e2d_dd2b2bab",
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -59,6 +95,30 @@
     },
     {
       "key": {
+        "uuid": "6b0bdc4b_4df5fc34",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-08-18T18:08:33Z",
+      "side": 1,
+      "message": "libRSSupport receives the required headers from \"libnativewindow\".\n\nBut libnative_bridge_guest_libnativewindow doesn\u0027t provide full set of headers (maybe we should reexport headers from these stud libraries - but it wouldn\u0027t be easy to support in working order because libraries themselves wouldn\u0027t use them).",
+      "parentUuid": "6d707022_352b13d2",
+      "range": {
+        "startLine": 207,
+        "startChar": 0,
+        "endLine": 210,
+        "endChar": 6
+      },
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2f6544ac_69fdc9e0",
         "filename": "support.bp",
         "patchSetId": 3
@@ -73,6 +133,24 @@
       "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0dd04a0a_b8981c35",
+        "filename": "support.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-08-18T18:08:33Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "2f6544ac_69fdc9e0",
+      "revId": "47b80da16fda5bc34c4974fb6c53c4c641b0bbab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
