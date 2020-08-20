@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5630cfaa_7ef37fd9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1069991
+      },
+      "writtenOn": "2020-08-20T22:43:00Z",
+      "side": 1,
+      "message": "PTAL\n\nThis is enough to pass CTS tests finally (but you need next CL for the native_bridge_support project and may need per-device config to make /system/bin/bcc compatible with ARM).",
+      "revId": "f0890d07c622de995dbaf1baa8ce825b33334c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
