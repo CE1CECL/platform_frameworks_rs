@@ -84,6 +84,23 @@
       "revId": "f0890d07c622de995dbaf1baa8ce825b33334c0a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5994c881_6340dbae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1074438
+      },
+      "writtenOn": "2020-08-27T07:04:11Z",
+      "side": 1,
+      "message": "Please take a look, this is blocking CTS for native_bridge!\n\nThanks!\n",
+      "revId": "f0890d07c622de995dbaf1baa8ce825b33334c0a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
