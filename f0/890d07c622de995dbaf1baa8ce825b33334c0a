@@ -1,0 +1,11 @@
+Open-Source-Licensing+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Verified+1: Victor Khimenko <khim@google.com>
+Lint+1: Lint 🤖 <android-build-prod-ayeaye@system.gserviceaccount.com>
+Code-Review+1: Evgeny Eltsin <eaeltsin@google.com>
+Code-Review+2: Miao Wang <miaowang@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Victor Khimenko <khim@google.com>
+Submitted-at: Mon, 31 Aug 2020 21:05:13 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/frameworks/rs/+/1406068
+Project: platform/frameworks/rs
+Branch: refs/heads/master
