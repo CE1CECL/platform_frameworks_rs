@@ -87,8 +87,8 @@ cc_library_shared {
     },
 
     target: {
-        arm_on_x86: {
-            cflags: ["-DBUILD_ARM_FOR_X86"],
+        native_bridge: {
+            cflags: ["-DNATIVE_BRIDGE"],
         },
     },
 
