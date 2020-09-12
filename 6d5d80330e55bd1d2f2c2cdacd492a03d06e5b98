@@ -33,6 +33,24 @@
       "revId": "6d5d80330e55bd1d2f2c2cdacd492a03d06e5b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c056d330_ae519ba7",
+        "filename": "cpu_ref/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-09-12T17:07:16Z",
+      "side": 1,
+      "message": "-DANDROID is added everywhere (host and device, anything compiled as part of an Android tree) at https://cs.android.com/android/platform/superproject/+/master:build/soong/cc/config/global.go;l\u003d28;drc\u003d20cccd2e95df97fb6cb1f0f261f6b5c1daad8f02.  __ANDROID__ is defined by clang for device builds.  Adding -DNATIVE_BRIDGE to https://cs.android.com/android/platform/superproject/+/master:build/soong/cc/compiler.go;l\u003d342-359;drc\u003df2ede7a13792af1fbe932f9bcdd6a5a057c8f17f is fine with me.",
+      "parentUuid": "7d72dde4_88c61851",
+      "revId": "6d5d80330e55bd1d2f2c2cdacd492a03d06e5b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
