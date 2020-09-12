@@ -16,6 +16,23 @@
       "revId": "6d5d80330e55bd1d2f2c2cdacd492a03d06e5b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "7d72dde4_88c61851",
+        "filename": "cpu_ref/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1074438
+      },
+      "writtenOn": "2020-09-12T12:35:53Z",
+      "side": 1,
+      "message": "I wonder if this can _always_ be added to cflags when building for native_bridge...\n\nI\u0027m curious how, for example, -DANDROID occurs - maybe we can do the same for native_bridge.",
+      "revId": "6d5d80330e55bd1d2f2c2cdacd492a03d06e5b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
