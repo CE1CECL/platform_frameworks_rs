@@ -51,6 +51,24 @@
       "revId": "6d5d80330e55bd1d2f2c2cdacd492a03d06e5b98",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "45ea3dc0_4b4cebd2",
+        "filename": "cpu_ref/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 1074438
+      },
+      "writtenOn": "2020-09-14T10:34:25Z",
+      "side": 1,
+      "message": "Thanks Colin, this is exactly what I was asking about!\n\nVictor, what do you think?",
+      "parentUuid": "c056d330_ae519ba7",
+      "revId": "6d5d80330e55bd1d2f2c2cdacd492a03d06e5b98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
