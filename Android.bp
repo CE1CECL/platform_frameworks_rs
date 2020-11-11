@@ -18,6 +18,7 @@ cc_defaults {
 cc_library_shared {
     name: "libRSDriver",
     vendor_available: true,
+    product_available: true,
     native_bridge_supported: true,
     vndk: {
         enabled: true,
@@ -163,6 +164,7 @@ gensrcs {
 cc_library_shared {
     name: "libRS_internal",
     vendor_available: true,
+    product_available: true,
     native_bridge_supported: true,
     vndk: {
         enabled: true,
