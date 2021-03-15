@@ -16,6 +16,24 @@
       "message": "Where are these two properties (the deprecated one and the replacement) documented?",
       "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "adc125aa_61d73857",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-03-15T19:13:03Z",
+      "side": 1,
+      "message": "I don\u0027t know. Probably nowhere. Alistair, do you know if there is a scheme for ro.boot available?",
+      "parentUuid": "1f149151_c488797f",
+      "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
