@@ -68,6 +68,42 @@
       "message": "I have no familiarity with either of these two properties, but if ro.boot.qemu can be regarded as a drop-in replacement for ro.kernel.qemu, then I\u0027m happy to owner+2 this.\n",
       "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5964a13_2ff09686",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-03-15T19:21:26Z",
+      "side": 1,
+      "message": "Yes, this is a drop-in replacement. Thank you.",
+      "parentUuid": "91d1dfb5_0205e57c",
+      "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c175574_d4928621",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1278660
+      },
+      "writtenOn": "2021-03-15T19:21:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "adc125aa_61d73857",
+      "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
