@@ -51,6 +51,23 @@
       "message": "I don\u0027t think there\u0027s explicit documentation for either property, but ro.boot.* are implicitly created from androidboot.* on the kernel command line, and ro.kernel has no precedent (except on the Android emulator).",
       "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "91d1dfb5_0205e57c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-03-15T19:19:32Z",
+      "side": 1,
+      "message": "I have no familiarity with either of these two properties, but if ro.boot.qemu can be regarded as a drop-in replacement for ro.kernel.qemu, then I\u0027m happy to owner+2 this.\n",
+      "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
