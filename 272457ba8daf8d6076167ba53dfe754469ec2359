@@ -34,6 +34,23 @@
       "parentUuid": "1f149151_c488797f",
       "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6cc2767b_091aa7db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1293738
+      },
+      "writtenOn": "2021-03-15T19:16:11Z",
+      "side": 1,
+      "message": "I don\u0027t think there\u0027s explicit documentation for either property, but ro.boot.* are implicitly created from androidboot.* on the kernel command line, and ro.kernel has no precedent (except on the Android emulator).",
+      "revId": "272457ba8daf8d6076167ba53dfe754469ec2359",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
