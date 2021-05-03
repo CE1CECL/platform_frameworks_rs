@@ -33,6 +33,24 @@
       "message": "I think these are set by default",
       "revId": "701dad87d4ccc2e61760363e8f8e5c3fdb1e208c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c21e10e0_e67be1c6",
+        "filename": "tests/java_api/RsBLAS_Benchmark/libsgemm/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-05-03T17:04:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ab0525d_fa12489f",
+      "revId": "701dad87d4ccc2e61760363e8f8e5c3fdb1e208c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
