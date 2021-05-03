@@ -46,6 +46,30 @@
       },
       "revId": "f914dc527f4215fd7487beb07a7a7ff863bf7b82",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfd1333c_1c5c1e53",
+        "filename": "tests/java_api/RsBLAS_Benchmark/libsgemm/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-05-03T21:25:10Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "4e91acc0_93c971b8",
+      "range": {
+        "startLine": 28,
+        "startChar": 17,
+        "endLine": 28,
+        "endChar": 21
+      },
+      "revId": "f914dc527f4215fd7487beb07a7a7ff863bf7b82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
