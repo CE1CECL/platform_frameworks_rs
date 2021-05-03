@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc6b89f6_366fbce4",
+        "filename": "tests/java_api/RsBLAS_Benchmark/libsgemm/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2021-05-03T20:47:47Z",
+      "side": 0,
+      "message": "Are these flags standard? They are not in the bp file.",
+      "range": {
+        "startLine": 28,
+        "startChar": 17,
+        "endLine": 28,
+        "endChar": 21
+      },
+      "revId": "f914dc527f4215fd7487beb07a7a7ff863bf7b82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
