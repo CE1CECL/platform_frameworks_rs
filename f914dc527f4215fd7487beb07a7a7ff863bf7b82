@@ -22,6 +22,30 @@
       },
       "revId": "f914dc527f4215fd7487beb07a7a7ff863bf7b82",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e91acc0_93c971b8",
+        "filename": "tests/java_api/RsBLAS_Benchmark/libsgemm/Android.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-05-03T21:05:03Z",
+      "side": 0,
+      "message": "As commented previously, these flags are set by default. I also double checked the commands flags to verify this in the log of build (when without these two flags in the bp file).",
+      "parentUuid": "dc6b89f6_366fbce4",
+      "range": {
+        "startLine": 28,
+        "startChar": 17,
+        "endLine": 28,
+        "endChar": 21
+      },
+      "revId": "f914dc527f4215fd7487beb07a7a7ff863bf7b82",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
