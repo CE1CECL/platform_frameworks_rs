@@ -16,6 +16,24 @@
       "message": "Why #2?\n",
       "revId": "3fd3adaa89030d32703d79a7e57d887a2d222ac2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "963c11a8_d2dbad0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-05-05T21:47:56Z",
+      "side": 1,
+      "message": "Do you mean two java files?  I had used this command to generate them automatically, https://cs.android.com/android/platform/superproject/+/master:frameworks/compile/slang/README.rst\n\nMore discussion about this can be found here,\nhttps://buganizer.corp.google.com/issues/124261647",
+      "parentUuid": "a8810211_56d1fc50",
+      "revId": "3fd3adaa89030d32703d79a7e57d887a2d222ac2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
