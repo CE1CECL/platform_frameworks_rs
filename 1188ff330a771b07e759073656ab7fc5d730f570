@@ -16,6 +16,23 @@
       "message": "Please review when you have time, thanks!",
       "revId": "1188ff330a771b07e759073656ab7fc5d730f570",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a3dad35_779faf2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-05-12T18:08:22Z",
+      "side": 1,
+      "message": "+jeanluc to comment on the use of checked in generated files here.\n\nHow hard is it to do this with a genrule instead?",
+      "revId": "1188ff330a771b07e759073656ab7fc5d730f570",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
