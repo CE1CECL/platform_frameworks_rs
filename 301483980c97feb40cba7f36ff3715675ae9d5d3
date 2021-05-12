@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94055674_46262272",
+        "filename": "tests/lldb/java/BranchingFunCalls/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2021-05-12T19:17:59Z",
+      "side": 0,
+      "message": "I don\u0027t see these flags in the .bp file.",
+      "range": {
+        "startLine": 15,
+        "startChar": 35,
+        "endLine": 15,
+        "endChar": 48
+      },
+      "revId": "301483980c97feb40cba7f36ff3715675ae9d5d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

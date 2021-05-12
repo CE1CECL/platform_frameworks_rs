@@ -35,6 +35,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "efe654c6_0072bc28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2021-05-12T19:17:59Z",
+      "side": 1,
+      "message": "Why generate the Java file manually rather than having the build system do it?",
+      "revId": "1188ff330a771b07e759073656ab7fc5d730f570",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e8f14ee4_0d0bfb75",
