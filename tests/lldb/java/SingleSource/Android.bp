@@ -1,0 +1,18 @@
+package {
+    // See: http://go/android-license-faq
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_test {
+    name: "SingleSource",
+    srcs: [
+        "src/**/*.java",
+    ],
+    platform_apis: true,
+    // Used the following command to generate .java files from the .rscript files in src/rs/,
+    // and placed these files under src/.
+    // 'llvm-rs-cc -p src/ -I ~/aosp/external/clang/lib/Headers -I ~/aosp/frameworks/rs/script_api/include src/rs/*.rscript'
+    // (The generated bc32/ and bc64/ from the above command are removed.)
+    // More details about this command can be found below,
+    // https://cs.android.com/android/platform/superproject/+/master:frameworks/compile/slang/README.rst
+}
