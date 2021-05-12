@@ -1,0 +1,56 @@
+package {
+    // See: http://go/android-license-faq
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_test {
+    name: "Allocations",
+    srcs: [
+        "src/**/*.java",
+        ":Allocations-rscript-java",
+    ],
+    resource_zips: [
+        ":Allocations-rscript-res",
+    ],
+    platform_apis: true,
+}
+
+genrule {
+    name: "Allocations-rscript-java",
+    srcs: [
+        "src/**/*.rscript",
+        ":rs_script_api",
+        ":rs_clang_headers",
+    ],
+    tools: [
+        "llvm-rs-cc",
+        "soong_zip",
+    ],
+    out: ["Allocations.srcjar"],
+    cmd: "mkdir $(genDir)/include && " +
+        "cp $(locations :rs_script_api) $(locations :rs_clang_headers) $(genDir)/include && " +
+        "for f in $(locations src/**/*.rscript); do " +
+        "  $(location llvm-rs-cc) -g -O0 -Wno-unused -target-api 0 -o $(genDir)/res/raw -p $(genDir)/src -I $(genDir)/include $${f}; " +
+        "done && " +
+        "$(location soong_zip) -srcjar -o $(out) -C $(genDir)/src -D $(genDir)/src",
+}
+
+genrule {
+    name: "Allocations-rscript-res",
+    srcs: [
+        "src/**/*.rscript",
+        ":rs_script_api",
+        ":rs_clang_headers",
+    ],
+    tools: [
+        "llvm-rs-cc",
+        "soong_zip",
+    ],
+    out: ["Allocations.res.zip"],
+    cmd: "mkdir $(genDir)/include && " +
+        "cp $(locations :rs_script_api) $(locations :rs_clang_headers) $(genDir)/include && " +
+        "for f in $(locations src/**/*.rscript); do " +
+        "  $(location llvm-rs-cc) -g -O0 -Wno-unused -target-api 0 -o $(genDir)/res/raw -p $(genDir)/src -I $(genDir)/include $${f}; " +
+        "done && " +
+        "$(location soong_zip) -o $(out) -C $(genDir)/res -D $(genDir)/res",
+}
