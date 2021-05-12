@@ -1,0 +1,64 @@
+package {
+    // See: http://go/android-license-faq
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_test {
+    name: "JavaInfiniteLoop",
+    srcs: [
+        "src/**/*.java",
+        ":JavaInfiniteLoop-rscript-java",
+    ],
+    resource_zips: [
+        ":JavaInfiniteLoop-rscript-res",
+    ],
+    sdk_version: "current",
+
+    // Used the following command to generate .java and .bc files from the .rscript files,
+    // '$ for file in $(find . -name *.rscript); do
+    //  llvm-rs-cc -o res/raw -p src/
+    //  -I ~/aosp/external/clang/lib/Headers
+    //  -I ~/aosp/frameworks/rs/script_api/include $file; done'
+    // More details about this command can be found below,
+    // https://cs.android.com/android/platform/superproject/+/master:frameworks/compile/slang/README.rst
+}
+
+genrule {
+    name: "JavaInfiniteLoop-rscript-java",
+    srcs: [
+        "src/**/*.rscript",
+        ":rs_script_api",
+        ":rs_clang_headers",
+    ],
+    tools: [
+        "llvm-rs-cc",
+        "soong_zip",
+    ],
+    out: ["JavaInfiniteLoop.srcjar"],
+    cmd: "mkdir $(genDir)/include && " +
+        "cp $(locations :rs_script_api) $(locations :rs_clang_headers) $(genDir)/include && " +
+        "for f in $(locations src/**/*.rscript); do " +
+        "  $(location llvm-rs-cc) -o $(genDir)/res/raw -p $(genDir)/src -I $(genDir)/include $${f}; " +
+        "done && " +
+        "$(location soong_zip) -srcjar -o $(out) -C $(genDir)/src -D $(genDir)/src",
+}
+
+genrule {
+    name: "JavaInfiniteLoop-rscript-res",
+    srcs: [
+        "src/**/*.rscript",
+        ":rs_script_api",
+        ":rs_clang_headers",
+    ],
+    tools: [
+        "llvm-rs-cc",
+        "soong_zip",
+    ],
+    out: ["JavaInfiniteLoop.res.zip"],
+    cmd: "mkdir $(genDir)/include && " +
+        "cp $(locations :rs_script_api) $(locations :rs_clang_headers) $(genDir)/include && " +
+        "for f in $(locations src/**/*.rscript); do " +
+        "  $(location llvm-rs-cc) -o $(genDir)/res/raw -p $(genDir)/src -I $(genDir)/include $${f}; " +
+        "done && " +
+        "$(location soong_zip) -o $(out) -C $(genDir)/res -D $(genDir)/res",
+}
