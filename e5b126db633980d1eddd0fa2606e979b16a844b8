@@ -16,6 +16,24 @@
       "message": "Jean-Luc, is there anything else blocking your +2 at this point?  We were faced with the tradeoff of implementing renderscript support in soong (and then again in bazel), or checking in pre-generated .java files. Since renderscript is not getting active development anymore, I think checking in the generated files is probably good enough.  Would that work for you?\n",
       "revId": "e5b126db633980d1eddd0fa2606e979b16a844b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0bc83c5_15c06b0c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-05-19T00:03:03Z",
+      "side": 1,
+      "message": "I think its worth investigating whether we can use genrules first.  I almost have an example working for HelloCompute.",
+      "parentUuid": "ef19a1b4_42115950",
+      "revId": "e5b126db633980d1eddd0fa2606e979b16a844b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
