@@ -52,6 +52,23 @@
       "parentUuid": "e0bc83c5_15c06b0c",
       "revId": "e5b126db633980d1eddd0fa2606e979b16a844b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcc6f142_3d1ba427",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-05-19T00:46:06Z",
+      "side": 1,
+      "message": "I doubt they have or will change, but using the genrule gives an auditable result - we can be sure the resulting files are as accurate as the checked in command line.",
+      "revId": "e5b126db633980d1eddd0fa2606e979b16a844b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
