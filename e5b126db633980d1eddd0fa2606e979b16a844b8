@@ -34,6 +34,24 @@
       "parentUuid": "ef19a1b4_42115950",
       "revId": "e5b126db633980d1eddd0fa2606e979b16a844b8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fb29449_6b310ba7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-05-19T00:15:49Z",
+      "side": 1,
+      "message": "aosp/1711044 uses a genrule for RsHelloCompute.",
+      "parentUuid": "e0bc83c5_15c06b0c",
+      "revId": "e5b126db633980d1eddd0fa2606e979b16a844b8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
