@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d684a904_76002c42",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2021-06-03T04:54:42Z",
+      "side": 1,
+      "message": "Did you try building all of RenderScript to make sure this did not affect anything else?",
+      "revId": "f42746afcf6c04243ab33ca9511a559a65a8688a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
