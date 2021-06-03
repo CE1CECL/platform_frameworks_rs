@@ -16,6 +16,24 @@
       "message": "Did you try building all of RenderScript to make sure this did not affect anything else?",
       "revId": "f42746afcf6c04243ab33ca9511a559a65a8688a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "988d554d_d59c96a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-06-03T16:40:39Z",
+      "side": 1,
+      "message": "No, I have not tried building all of RenderScript in the codebase, but I am in the process of converting more mk files involving RenderScript. So far, there is no error observed. \nMy understanding to this module is that it just puts all the .rsh files together into a Soong module which can then be used by other modules without location restriction (Make does not need this), so it should not affect anything else.",
+      "parentUuid": "d684a904_76002c42",
+      "revId": "f42746afcf6c04243ab33ca9511a559a65a8688a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
