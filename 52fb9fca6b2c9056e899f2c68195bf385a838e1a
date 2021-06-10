@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a61e0ec9_64c68d8d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2021-06-10T20:57:51Z",
+      "side": 1,
+      "message": "I appreciate the effort of moving to Soong. It will be good once that\u0027s done.\n\nI\u0027m concerned about the amount of duplicated code. The .mk files are a lot more compact than the .bp file.\n\nCan we achieve the same simplicity?",
+      "revId": "52fb9fca6b2c9056e899f2c68195bf385a838e1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
