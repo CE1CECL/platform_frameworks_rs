@@ -34,6 +34,24 @@
       "parentUuid": "a61e0ec9_64c68d8d",
       "revId": "52fb9fca6b2c9056e899f2c68195bf385a838e1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69760cb7_734fcdd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2021-06-11T03:01:35Z",
+      "side": 1,
+      "message": "Jean-Luc, do you foresee adding a significant number more of RS files?\n\nIt\u0027s possible for us to add RS as a new fully supported file type (like java, cpp, aidl, etc), but given my understanding of the state of renderscript, which is to say that it\u0027s somewhere between not being actively developed and deprecated, I think this is way overkill.\n\nIf I\u0027m wrong, and you think we\u0027re going to be adding more, then I think the genrule approach is right. I was actually advocating for just checking in the generated code and a script to regenerate it.  The support burden for us to maintain a new file type is fairly high.",
+      "parentUuid": "1ac824d8_c0e8cae5",
+      "revId": "52fb9fca6b2c9056e899f2c68195bf385a838e1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
