@@ -16,6 +16,24 @@
       "message": "I appreciate the effort of moving to Soong. It will be good once that\u0027s done.\n\nI\u0027m concerned about the amount of duplicated code. The .mk files are a lot more compact than the .bp file.\n\nCan we achieve the same simplicity?",
       "revId": "52fb9fca6b2c9056e899f2c68195bf385a838e1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ac824d8_c0e8cae5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-06-11T02:36:50Z",
+      "side": 1,
+      "message": "Thanks!\nYou are right, but I am not sure whether the code can be simplified in .bp files (since no complicated logic is allowed in .bp files). I will check more in Soong about this.",
+      "parentUuid": "a61e0ec9_64c68d8d",
+      "revId": "52fb9fca6b2c9056e899f2c68195bf385a838e1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
