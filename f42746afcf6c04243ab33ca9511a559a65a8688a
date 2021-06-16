@@ -51,6 +51,23 @@
       "message": "Please review when you have time, thanks!",
       "revId": "f42746afcf6c04243ab33ca9511a559a65a8688a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97ca8a2f_906d0e35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038790
+      },
+      "writtenOn": "2021-06-16T20:18:50Z",
+      "side": 1,
+      "message": "Yuntao,\n\nAs discuss by email, can you run our RenderScript tests for your CLs, and once done, modify the bug description to do so?\n\nAlso, I\u0027d like dgross@ to be your primary reviewer.\n\nThanks,\n\nJean-Luc",
+      "revId": "f42746afcf6c04243ab33ca9511a559a65a8688a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
