@@ -68,6 +68,24 @@
       "message": "Yuntao,\n\nAs discuss by email, can you run our RenderScript tests for your CLs, and once done, modify the bug description to do so?\n\nAlso, I\u0027d like dgross@ to be your primary reviewer.\n\nThanks,\n\nJean-Luc",
       "revId": "f42746afcf6c04243ab33ca9511a559a65a8688a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "878a74d3_a2184d4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-06-16T20:34:06Z",
+      "side": 1,
+      "message": "Okay. I am working on the running tests by using the Forrest-ui, see https://g3doc.corp.google.com/company/teams/forrest/web_ui.md?cl\u003dhead\n\nOnce it is done (all test cases can pass), I will add this to the CL description.\n\nThanks,\nYuntao",
+      "parentUuid": "97ca8a2f_906d0e35",
+      "revId": "f42746afcf6c04243ab33ca9511a559a65a8688a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
