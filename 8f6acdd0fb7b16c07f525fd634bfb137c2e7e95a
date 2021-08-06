@@ -16,6 +16,149 @@
       "message": "Please review when you have time, thanks!",
       "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c2763f8_6342e5c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-08-06T23:29:01Z",
+      "side": 1,
+      "message": "There are some differences in behavior that merit further investigation, some additional tests that ought to be done, and a few open questions.",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92a0e848_2d6f7596",
+        "filename": "tests/java_api/Balls/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-08-06T23:29:01Z",
+      "side": 1,
+      "message": "go/verify-mk2bp-frameworks-rs-tests-java_api notes balls.bc difference",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c38963ad_2a6af5e7",
+        "filename": "tests/java_api/HealingBrush/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-08-06T23:29:01Z",
+      "side": 1,
+      "message": "As discussed offline, because LOCAL_RENDERSCRIPT_COMPATIBILITY was set in the .mk file, I suspect this will be incorrect (i.e., will not match .mk behavior) in the case of a 32-bit lunch target.",
+      "range": {
+        "startLine": 52,
+        "startChar": 73,
+        "endLine": 52,
+        "endChar": 87
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fef3b49_4542fbc7",
+        "filename": "tests/java_api/ImageProcessing2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-08-06T23:29:01Z",
+      "side": 1,
+      "message": "As discussed offline, because LOCAL_RENDERSCRIPT_COMPATIBILITY was set in the .mk file, I suspect this will be incorrect (i.e., will not match .mk behavior) in the case of a 32-bit lunch target.",
+      "range": {
+        "startLine": 52,
+        "startChar": 34,
+        "endLine": 52,
+        "endChar": 48
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db44fa70_3eef8418",
+        "filename": "tests/java_api/ImageProcessing_jb/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-08-06T23:29:01Z",
+      "side": 1,
+      "message": "go/verify-mk2bp-frameworks-rs-tests-java_api notes AndroidManifest.xml  difference",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "993a52e3_56f687e2",
+        "filename": "tests/java_api/Refocus/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-08-06T23:29:01Z",
+      "side": 1,
+      "message": "As discussed offline, even though LOCAL_RENDERSCRIPT_COMPATIBILITY was set in the .mk file, I suspect this will be correct (i.e., will match .mk behavior) in the case of a 32-bit lunch target, because LOCAL_RENDERSCRIPT_TARGET_API was set to 21 (\u003e 20) in the .mk file. Nonetheless, this should probably be confirmed by testing with a 32-bit lunch target.",
+      "range": {
+        "startLine": 55,
+        "startChar": 73,
+        "endLine": 55,
+        "endChar": 87
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c4b78a1_91714c13",
+        "filename": "tests/java_api/RsMinimalTest/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2021-08-06T23:29:01Z",
+      "side": 1,
+      "message": "Delete this comment: It doesn\u0027t make any sense when reading this file in isolation, because there\u0027s no context. This information is captured in the commit comment.\n\nWe could convert the code comment to a Gerrit comment on line 28, if we want to be thorough -- something like \"Need to increase the sdk_version to 30 (rather than 26, as it was in Make) or we will see the build error in b/189888137\"\n\nIncidentally, I discussed the change (from 26 to 30) with miaowang@, the original author of this test, who said the change should be ok.",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 44
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
