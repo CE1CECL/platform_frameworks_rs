@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "586b2f2f_135fb638",
+        "filename": "tests/java_api/CannyLive/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-07T19:59:42Z",
+      "side": 0,
+      "message": "This can be skipped.",
+      "parentUuid": "e188aa30_20e7f7a2",
+      "revId": "f2e78c2c951797d7ae01dc474acfc14fa69226f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c6cda167_4780b6bc",
         "filename": "tests/java_api/RsNbody/Android.mk",
         "patchSetId": 4
@@ -31,6 +49,24 @@
       "writtenOn": "2021-08-06T23:29:01Z",
       "side": 0,
       "message": "I don\u0027t see the equivalent of this in the .bp file. Is that OK?",
+      "revId": "f2e78c2c951797d7ae01dc474acfc14fa69226f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e959175_a57da9d7",
+        "filename": "tests/java_api/RsNbody/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-07T19:59:42Z",
+      "side": 0,
+      "message": "This line can be skipped.",
+      "parentUuid": "c6cda167_4780b6bc",
       "revId": "f2e78c2c951797d7ae01dc474acfc14fa69226f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

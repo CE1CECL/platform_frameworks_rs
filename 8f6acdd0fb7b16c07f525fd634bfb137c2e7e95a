@@ -54,6 +54,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "95432f08_3a4d5680",
+        "filename": "tests/java_api/Balls/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-07T19:59:42Z",
+      "side": 1,
+      "message": "The further investigation shows that the diff is from the name of the same struct https://docs.google.com/document/d/1ogcZwP6rmymlXxTJ1V0MGpnxG-jdbCNg46G-CJWNrjU/edit?resourcekey\u003d0-Zlz8taID3H2066z6Xz8FOg#bookmark\u003did.daocm9pnuzmo, or the built with bp file defined the same struct with a different name, and the following logic after the definition is the same as that built by Make. The test results also shows no effect for this name diff.",
+      "parentUuid": "92a0e848_2d6f7596",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c38963ad_2a6af5e7",
         "filename": "tests/java_api/HealingBrush/Android.bp",
         "patchSetId": 4
@@ -117,6 +135,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cf3501ce_f22c7026",
+        "filename": "tests/java_api/ImageProcessing_jb/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-07T19:59:42Z",
+      "side": 1,
+      "message": "These two path are equivalent, see https://docs.google.com/document/d/18SXJRkF47H-D5W2m2XA7CAkOnuJ4fZPtR5ppMkSrsaY/edit#bookmark\u003did.by9t2gk691v4",
+      "parentUuid": "db44fa70_3eef8418",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "993a52e3_56f687e2",
         "filename": "tests/java_api/Refocus/Android.bp",
         "patchSetId": 4
@@ -151,6 +187,30 @@
       "writtenOn": "2021-08-06T23:29:01Z",
       "side": 1,
       "message": "Delete this comment: It doesn\u0027t make any sense when reading this file in isolation, because there\u0027s no context. This information is captured in the commit comment.\n\nWe could convert the code comment to a Gerrit comment on line 28, if we want to be thorough -- something like \"Need to increase the sdk_version to 30 (rather than 26, as it was in Make) or we will see the build error in b/189888137\"\n\nIncidentally, I discussed the change (from 26 to 30) with miaowang@, the original author of this test, who said the change should be ok.",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 44
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cce71d75_bf4b9048",
+        "filename": "tests/java_api/RsMinimalTest/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-07T19:59:42Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "4c4b78a1_91714c13",
       "range": {
         "startLine": 26,
         "startChar": 0,
