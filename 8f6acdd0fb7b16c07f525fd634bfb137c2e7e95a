@@ -118,6 +118,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1a302b92_c9711158",
+        "filename": "tests/java_api/ImageProcessing2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-07T20:03:51Z",
+      "side": 1,
+      "message": "After reviewing the related logic about LOCAL_RENDERSCRIPT_COMPATIBILITY in Make, decide to un-convert the .mk files having this lien for now. There are 5 .mk files having this line in the codebase of AOSP, so will seek a way to handle these files in a separate CL.",
+      "parentUuid": "2fef3b49_4542fbc7",
+      "range": {
+        "startLine": 52,
+        "startChar": 34,
+        "endLine": 52,
+        "endChar": 48
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "db44fa70_3eef8418",
         "filename": "tests/java_api/ImageProcessing_jb/Android.bp",
         "patchSetId": 4
