@@ -32,4 +32,3 @@ LOCAL_SDK_VERSION := current
 LOCAL_JNI_SHARED_LIBRARIES := libhellocomputendk
 
 include $(BUILD_PACKAGE)
-include $(LOCAL_PATH)/libhellocomputendk/Android.mk
