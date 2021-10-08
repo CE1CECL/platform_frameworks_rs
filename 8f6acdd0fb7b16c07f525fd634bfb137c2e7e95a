@@ -72,6 +72,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8ae67c9d_6636ebac",
+        "filename": "tests/java_api/Balls/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-08T22:06:40Z",
+      "side": 1,
+      "message": "After discussing with the reviewer, decide to un-convert this MK file in this CL. Will hav a separate conversion CL for this file (in case there is some hidden bug associated with the diff in .bc files).",
+      "parentUuid": "95432f08_3a4d5680",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c38963ad_2a6af5e7",
         "filename": "tests/java_api/HealingBrush/Android.bp",
         "patchSetId": 4
