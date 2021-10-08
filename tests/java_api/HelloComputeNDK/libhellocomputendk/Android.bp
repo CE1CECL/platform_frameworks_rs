@@ -1,0 +1,35 @@
+//
+// This is the shared library included by the JNI test app.
+//
+
+package {
+    // See: http://go/android-license-faq
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+cc_test_library {
+   name: "libhellocomputendk",
+
+   srcs: [
+        "helloComputeNDK.cpp",
+        "mono.rscript",
+    ],
+
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+    ldflags: ["-Wl,-Bsymbolic"],
+    header_libs: ["jni_headers"],
+    shared_libs: [
+        "libdl",
+        "liblog",
+        "libjnigraphics",
+    ],
+    static_libs: ["libRScpp_static"],
+
+    sdk_version: "current",
+
+    stl: "c++_static",
+
+}
