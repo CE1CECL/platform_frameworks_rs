@@ -16,6 +16,46 @@
       "message": "Please review when you have time, thanks!",
       "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51cf716b_7d8360ed",
+        "filename": "tests/cpp_api/cppallocation/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-10-15T18:56:26Z",
+      "side": 1,
+      "message": "These could go in a defaults module to emulate the behavior of frameworks/rs/tests/cpp_api/common.mk",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 32
+      },
+      "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bdba69c5_907ebbf5",
+        "filename": "tests/cpp_api/cppallocation/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-10-15T18:56:26Z",
+      "side": 1,
+      "message": "export_* doesn\u0027t make sense for a binary, only for libraries.",
+      "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
