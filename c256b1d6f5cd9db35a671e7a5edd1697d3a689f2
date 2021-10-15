@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "62f950bb_33399b3e",
+        "filename": "tests/cpp_api/cppallocation/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-15T20:08:39Z",
+      "side": 1,
+      "message": "Okay, I will modify this part soon.",
+      "parentUuid": "51cf716b_7d8360ed",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 32
+      },
+      "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bdba69c5_907ebbf5",
         "filename": "tests/cpp_api/cppallocation/Android.bp",
         "patchSetId": 1
@@ -54,6 +78,24 @@
       "writtenOn": "2021-10-15T18:56:26Z",
       "side": 1,
       "message": "export_* doesn\u0027t make sense for a binary, only for libraries.",
+      "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be536e39_38c05e32",
+        "filename": "tests/cpp_api/cppallocation/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-15T20:08:39Z",
+      "side": 1,
+      "message": "I see. Will remove this line, thanks!",
+      "parentUuid": "bdba69c5_907ebbf5",
       "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
