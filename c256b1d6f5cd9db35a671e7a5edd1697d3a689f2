@@ -89,6 +89,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dde1d259_81f8da27",
+        "filename": "tests/cpp_api/cppallocation/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-20T17:07:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c5f792f5_d935f401",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 37,
+        "endChar": 32
+      },
+      "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bdba69c5_907ebbf5",
@@ -120,6 +144,24 @@
       "side": 1,
       "message": "I see. Will remove this line, thanks!",
       "parentUuid": "bdba69c5_907ebbf5",
+      "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "770dbc47_523aee36",
+        "filename": "tests/cpp_api/cppallocation/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-10-20T17:07:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be536e39_38c05e32",
       "revId": "c256b1d6f5cd9db35a671e7a5edd1697d3a689f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
