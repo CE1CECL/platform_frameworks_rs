@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "303726dd_b1c1ac1d",
+        "filename": "tests/java_api/CannyLive/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-10-27T20:27:13Z",
+      "side": 0,
+      "message": "This is ignored even in make now, we always use aapt2 in both make and soong.",
+      "parentUuid": "586b2f2f_135fb638",
+      "revId": "f2e78c2c951797d7ae01dc474acfc14fa69226f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6cda167_4780b6bc",
@@ -67,6 +85,24 @@
       "side": 0,
       "message": "This line can be skipped.",
       "parentUuid": "c6cda167_4780b6bc",
+      "revId": "f2e78c2c951797d7ae01dc474acfc14fa69226f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63e4adcc_a56d4376",
+        "filename": "tests/java_api/RsNbody/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-10-27T20:27:13Z",
+      "side": 0,
+      "message": "This is ignored even in make now, we always use aapt2 in both make and soong.",
+      "parentUuid": "4e959175_a57da9d7",
       "revId": "f2e78c2c951797d7ae01dc474acfc14fa69226f8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
