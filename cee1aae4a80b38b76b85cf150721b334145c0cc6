@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "186701b7_d673926d",
+        "filename": "tests/java_api/HelloComputeNDK/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2021-11-18T00:20:53Z",
+      "side": 0,
+      "message": "This line is safe to remove because .bp files are automatically discoverable in the Android tree, right?",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 51
+      },
+      "revId": "cee1aae4a80b38b76b85cf150721b334145c0cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96ce68a3_f1f75673",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2021-11-18T00:20:53Z",
+      "side": 0,
+      "message": "I\u0027m not as familiar with the .mk system. Does this correspond to \"cc_test_library\"?",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 26
+      },
+      "revId": "cee1aae4a80b38b76b85cf150721b334145c0cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
