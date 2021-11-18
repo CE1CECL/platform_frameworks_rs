@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fa53ed15_4228c1d5",
+        "filename": "tests/java_api/HelloComputeNDK/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-11-18T00:47:12Z",
+      "side": 0,
+      "message": "This file is converted to an Android.bp one, see below. So there is no such file in and after this CL.\nIf I understand correctly, Soong can find a module in .bp file based on the module name which is unique.",
+      "parentUuid": "186701b7_d673926d",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 51
+      },
+      "revId": "cee1aae4a80b38b76b85cf150721b334145c0cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "96ce68a3_f1f75673",
         "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.mk",
         "patchSetId": 6
@@ -37,6 +61,30 @@
       "writtenOn": "2021-11-18T00:20:53Z",
       "side": 0,
       "message": "I\u0027m not as familiar with the .mk system. Does this correspond to \"cc_test_library\"?",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 26
+      },
+      "revId": "cee1aae4a80b38b76b85cf150721b334145c0cc6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68015e36_54e6b4b6",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2021-11-18T00:47:12Z",
+      "side": 0,
+      "message": "This is not needed in Soong. It was used to specify module type in Make.",
+      "parentUuid": "96ce68a3_f1f75673",
       "range": {
         "startLine": 25,
         "startChar": 0,
