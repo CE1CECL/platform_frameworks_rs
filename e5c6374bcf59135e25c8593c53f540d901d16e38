@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "0dda1983_99e0ea86",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-01-29T00:01:05Z",
+      "side": 1,
+      "message": "I assume you mean treehugger presubmit. Are you sure treehugger presubmit runs this test? (I don\u0027t know how to determine that.) I noticed that while `atest` knows how to build this, it doesn\u0027t know how to run it.\n\nI was able to run this locally as follows:\n$ git diff\ndiff --git a/tests/java_api/HelloComputeNDK/AndroidManifest.xml b/tests/java_api/HelloComputeNDK/AndroidManifest.xml\nindex 4db45e7d..57b31aff 100644\n--- a/tests/java_api/HelloComputeNDK/AndroidManifest.xml\n+++ b/tests/java_api/HelloComputeNDK/AndroidManifest.xml\n@@ -20,7 +20,7 @@\n     \u003cuses-permission android:name\u003d\"android.permission.WRITE_EXTERNAL_STORAGE\" /\u003e\n     \u003cuses-sdk android:minSdkVersion\u003d\"14\" /\u003e\n     \u003capplication android:label\u003d\"HelloComputeNDK\"\u003e\n-        \u003cactivity android:name\u003d\"HelloComputeNDK\"\u003e\n+        \u003cactivity android:name\u003d\"HelloComputeNDK\" android:exported\u003d\"true\"\u003e\n             \u003cintent-filter\u003e\n                 \u003caction android:name\u003d\"android.intent.action.MAIN\" /\u003e\n                 \u003ccategory android:name\u003d\"android.intent.category.LAUNCHER\" /\u003e\n$ m HelloComputeNDK\n$ adb install $OUT/testcases/HelloComputeNDK/x86_64/HelloComputeNDK.apk\n$ $ adb shell am start -S -n com.example.android.rs.hellocomputendk/.HelloComputeNDK\n\nBut it produced no useful output on stdout or in the logcat, so I guess it\u0027s purely an interactive test. I am able to run it interactively on the device, producing an image -- the image doesn\u0027t look quite right (colored image with a fragment of a black-and-white image to its right), but looks the same before and after this CL.",
+      "range": {
+        "startLine": 12,
+        "startChar": 6,
+        "endLine": 12,
+        "endChar": 16
+      },
+      "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "51c9db13_1036d144",
