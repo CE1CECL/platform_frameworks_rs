@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8fde017_fdd833b8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-01T18:33:18Z",
+      "side": 1,
+      "message": "This looks like it\u0027s missing some punctuation?",
+      "range": {
+        "startLine": 12,
+        "startChar": 6,
+        "endLine": 12,
+        "endChar": 48
+      },
+      "revId": "45985cd095b592ff543efb481081b88e90d37a8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67adbbd9_55d27e5b",
+        "filename": "tests/java_api/HelloComputeNDK/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-01T18:33:18Z",
+      "side": 1,
+      "message": "I don\u0027t see the equivalent of this in the .mk?",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 34,
+        "endChar": 0
+      },
+      "revId": "45985cd095b592ff543efb481081b88e90d37a8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

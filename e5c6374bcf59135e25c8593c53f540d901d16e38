@@ -63,6 +63,52 @@
       "message": "Sorry for the delayed response. This change LGTM, but dgross@ mentioned that he wanted to review this CL as well, because he has reviewed other CLs like this in the past.",
       "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bac67cfb_0df9d858",
+        "filename": "tests/java_api/HelloComputeNDK/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-01T18:33:18Z",
+      "side": 1,
+      "message": "I assume this has no .bp counterpart because there are no C/C++ source files in this build?",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 12
+      },
+      "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43109bb1_d4dc0a0a",
+        "filename": "tests/java_api/HelloComputeNDK/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-01T18:33:18Z",
+      "side": 1,
+      "message": "I don\u0027t see anything equivalent to this in the .bp?",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 28
+      },
+      "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
