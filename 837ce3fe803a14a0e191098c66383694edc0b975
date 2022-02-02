@@ -22,6 +22,30 @@
       },
       "revId": "837ce3fe803a14a0e191098c66383694edc0b975",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0aa55515_f06c42be",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1076723
+      },
+      "writtenOn": "2022-02-02T21:23:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c9cf0fd7_3f4526d5",
+      "range": {
+        "startLine": 33,
+        "startChar": 4,
+        "endLine": 36,
+        "endChar": 6
+      },
+      "revId": "837ce3fe803a14a0e191098c66383694edc0b975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
