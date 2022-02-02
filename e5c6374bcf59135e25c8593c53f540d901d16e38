@@ -157,6 +157,53 @@
       },
       "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b7e403e_1184ac85",
+        "filename": "tests/java_api/HelloComputeNDK/Android.mk",
+        "patchSetId": 6
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-02T23:57:19Z",
+      "side": 1,
+      "message": "Don\u0027t know how I missed that. Sorry.",
+      "parentUuid": "b7feaa5f_f193c945",
+      "range": {
+        "startLine": 30,
+        "startChar": 0,
+        "endLine": 30,
+        "endChar": 28
+      },
+      "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f74a15e7_e39d433f",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-02T23:57:19Z",
+      "side": 1,
+      "message": "Why were these removed? They\u0027re present in the corresponding Android.mk.",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 6
+      },
+      "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
