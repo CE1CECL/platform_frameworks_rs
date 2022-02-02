@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9cf0fd7_3f4526d5",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2022-02-02T21:16:40Z",
+      "side": 1,
+      "message": "These two flags are defaults now. if you remove these two cflags, and then run the build again, you can still see these two cflags in the verbose.log.gz at out/.\n\nProbably consider to remove them automatically in the androidmk tool.",
+      "range": {
+        "startLine": 33,
+        "startChar": 4,
+        "endLine": 36,
+        "endChar": 6
+      },
+      "revId": "837ce3fe803a14a0e191098c66383694edc0b975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
