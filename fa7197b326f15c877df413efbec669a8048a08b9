@@ -46,6 +46,47 @@
       },
       "revId": "fa7197b326f15c877df413efbec669a8048a08b9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab6ad609_2b76712c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 9
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-03T23:09:33Z",
+      "side": 1,
+      "message": "Please update the commit message to indicate which logs are being referred to",
+      "parentUuid": "d443fae0_f8fe4260",
+      "range": {
+        "startLine": 12,
+        "startChar": 32,
+        "endLine": 12,
+        "endChar": 35
+      },
+      "revId": "fa7197b326f15c877df413efbec669a8048a08b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f80cae4_3fba0bd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-03T23:09:33Z",
+      "side": 1,
+      "message": "LGTM but please see unresolved comment thread before submitting",
+      "revId": "fa7197b326f15c877df413efbec669a8048a08b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
