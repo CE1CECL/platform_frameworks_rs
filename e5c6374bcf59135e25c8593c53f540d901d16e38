@@ -204,6 +204,30 @@
       },
       "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ebf3b4b_10ce480f",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2022-02-03T00:10:11Z",
+      "side": 1,
+      "message": "https://cs.android.com/android/platform/superproject/+/master:build/soong/cc/compiler.go;l\u003d590",
+      "parentUuid": "f74a15e7_e39d433f",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 6
+      },
+      "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
