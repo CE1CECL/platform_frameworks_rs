@@ -228,6 +228,30 @@
       },
       "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75c9e59e_a6e7bc26",
+        "filename": "tests/java_api/HelloComputeNDK/libhellocomputendk/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1076723
+      },
+      "writtenOn": "2022-02-03T14:54:12Z",
+      "side": 1,
+      "message": "These flags are the default now. I confirmed that they do not affect the commands.",
+      "parentUuid": "6ebf3b4b_10ce480f",
+      "range": {
+        "startLine": 33,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 6
+      },
+      "revId": "e5c6374bcf59135e25c8593c53f540d901d16e38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
