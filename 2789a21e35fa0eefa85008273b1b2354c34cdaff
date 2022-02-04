@@ -16,6 +16,24 @@
       "message": "Hi Colin, please let me know if you have any suggestions. Thanks! (I feel the conversion seems not clear, but did not find a better way for different lunch targets.)",
       "revId": "2789a21e35fa0eefa85008273b1b2354c34cdaff",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "081e0c5f_75518973",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2022-02-04T03:03:32Z",
+      "side": 1,
+      "message": "for different lunch targets, I mean whether it is for 32-bit or 64-bit. Please check b/217810857 for details.",
+      "parentUuid": "069fab28_1661015a",
+      "revId": "2789a21e35fa0eefa85008273b1b2354c34cdaff",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
