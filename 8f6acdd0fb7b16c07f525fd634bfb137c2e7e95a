@@ -88,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb5cae68_df8f4557",
+        "filename": "tests/java_api/Balls/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-07T23:36:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8ae67c9d_6636ebac",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c38963ad_2a6af5e7",
@@ -101,6 +119,30 @@
       "writtenOn": "2021-08-06T23:29:01Z",
       "side": 1,
       "message": "As discussed offline, because LOCAL_RENDERSCRIPT_COMPATIBILITY was set in the .mk file, I suspect this will be incorrect (i.e., will not match .mk behavior) in the case of a 32-bit lunch target.",
+      "range": {
+        "startLine": 52,
+        "startChar": 73,
+        "endLine": 52,
+        "endChar": 87
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b98bd908_91dd96ae",
+        "filename": "tests/java_api/HealingBrush/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-07T23:36:09Z",
+      "side": 1,
+      "message": "Looks like this change has been backed out and deferred to a future CL, just like ImageProcessing2?",
+      "parentUuid": "c38963ad_2a6af5e7",
       "range": {
         "startLine": 52,
         "startChar": 73,
@@ -158,6 +200,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f49b64df_f3d7ec0c",
+        "filename": "tests/java_api/ImageProcessing2/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-07T23:36:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1a302b92_c9711158",
+      "range": {
+        "startLine": 52,
+        "startChar": 34,
+        "endLine": 52,
+        "endChar": 48
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "db44fa70_3eef8418",
@@ -193,6 +259,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "408f551e_dd354b08",
+        "filename": "tests/java_api/ImageProcessing_jb/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-07T23:36:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cf3501ce_f22c7026",
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "993a52e3_56f687e2",
@@ -206,6 +290,30 @@
       "writtenOn": "2021-08-06T23:29:01Z",
       "side": 1,
       "message": "As discussed offline, even though LOCAL_RENDERSCRIPT_COMPATIBILITY was set in the .mk file, I suspect this will be correct (i.e., will match .mk behavior) in the case of a 32-bit lunch target, because LOCAL_RENDERSCRIPT_TARGET_API was set to 21 (\u003e 20) in the .mk file. Nonetheless, this should probably be confirmed by testing with a 32-bit lunch target.",
+      "range": {
+        "startLine": 55,
+        "startChar": 73,
+        "endLine": 55,
+        "endChar": 87
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b08f4d8a_97bec798",
+        "filename": "tests/java_api/Refocus/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-07T23:36:09Z",
+      "side": 1,
+      "message": "Looks like this change has been backed out and deferred to a future CL, just like ImageProcessing2?",
+      "parentUuid": "993a52e3_56f687e2",
       "range": {
         "startLine": 55,
         "startChar": 73,
@@ -253,6 +361,30 @@
       "side": 1,
       "message": "Removed.",
       "parentUuid": "4c4b78a1_91714c13",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 27,
+        "endChar": 44
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5239e0c2_0324824d",
+        "filename": "tests/java_api/RsMinimalTest/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2022-02-07T23:36:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "cce71d75_bf4b9048",
       "range": {
         "startLine": 26,
         "startChar": 0,
