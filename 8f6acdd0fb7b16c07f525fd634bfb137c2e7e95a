@@ -155,6 +155,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4221c0bc_f5a35bb4",
+        "filename": "tests/java_api/HealingBrush/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2022-02-07T23:47:08Z",
+      "side": 1,
+      "message": "Yes.",
+      "parentUuid": "b98bd908_91dd96ae",
+      "range": {
+        "startLine": 52,
+        "startChar": 73,
+        "endLine": 52,
+        "endChar": 87
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2fef3b49_4542fbc7",
         "filename": "tests/java_api/ImageProcessing2/Android.bp",
         "patchSetId": 4
@@ -314,6 +338,30 @@
       "side": 1,
       "message": "Looks like this change has been backed out and deferred to a future CL, just like ImageProcessing2?",
       "parentUuid": "993a52e3_56f687e2",
+      "range": {
+        "startLine": 55,
+        "startChar": 73,
+        "endLine": 55,
+        "endChar": 87
+      },
+      "revId": "8f6acdd0fb7b16c07f525fd634bfb137c2e7e95a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c0d6c29_c4fc753c",
+        "filename": "tests/java_api/Refocus/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1863140
+      },
+      "writtenOn": "2022-02-07T23:47:08Z",
+      "side": 1,
+      "message": "Yes.",
+      "parentUuid": "b08f4d8a_97bec798",
       "range": {
         "startLine": 55,
         "startChar": 73,
