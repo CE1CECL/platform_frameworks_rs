@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "07440144_7526921c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2022-02-17T20:50:43Z",
+      "side": 1,
+      "message": "There are two files in this change that don\u0027t have a license comment:\n* gui/com/android/rs/unittest/RSListActivity.java\n* find_versions.sh\n\nDo you know if we need to add the license comment to these files?",
+      "revId": "94ca94307d25cfa9ac6be9967474b0b6c8b91352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "40445cb7_3aee7625",
         "filename": "tests/java_api/RSUnitTests/Android.bp",
         "patchSetId": 1
