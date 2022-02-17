@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40445cb7_3aee7625",
+        "filename": "tests/java_api/RSUnitTests/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2022-02-17T20:44:14Z",
+      "side": 1,
+      "message": "nit: can we add the following line between 17 and 18 to be consistent with other files in the test/java_api/* directories?\n  // See: http://go/android-license-faq\n\nExample: http://cs/android/frameworks/rs/tests/java_api/RsNbody/Android.bp;l\u003d17-20;rcl\u003d580cf09599fa67d16c828baf38db38db3dfcdc00",
+      "revId": "94ca94307d25cfa9ac6be9967474b0b6c8b91352",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
