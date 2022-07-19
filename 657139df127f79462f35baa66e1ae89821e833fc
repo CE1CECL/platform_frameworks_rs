@@ -16,6 +16,23 @@
       "message": "I\u0027ll let Miao do the +2. I\u0027m not familiar with the syntax but looks good.\n\nThanks Xusong!",
       "revId": "657139df127f79462f35baa66e1ae89821e833fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6033cda_62500d03",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1125923
+      },
+      "writtenOn": "2022-07-19T22:52:02Z",
+      "side": 1,
+      "message": "Optionally, we can also add:\n```\n# Bug component: 43047\n```",
+      "revId": "657139df127f79462f35baa66e1ae89821e833fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
