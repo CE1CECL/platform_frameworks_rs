@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f600c7f6_584a8fe4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2022-10-14T16:17:59Z",
+      "side": 1,
+      "message": "I need a code owner approval on this change. We have to make `yield` calls explicit, as in Java 17 it is also a keyword. Thank you.",
+      "revId": "c1cd662a28d61ddcacdf1be0155fb8bc8c870918",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
