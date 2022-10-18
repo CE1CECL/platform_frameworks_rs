@@ -70,6 +70,30 @@
       },
       "revId": "0e456afa035c78dde80c864a57cbd61bb3dc1d02",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ffc9688_d7e202de",
+        "filename": "support/java/src/androidx/renderscript/Allocation.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2568,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-10-18T18:51:07Z",
+      "side": 0,
+      "message": "I can go back to patchset 1 and leave it to you guys to fix the potential bug / add tests, would that be better?",
+      "parentUuid": "9ef29dc1_b11e6a4b",
+      "range": {
+        "startLine": 2568,
+        "startChar": 55,
+        "endLine": 2568,
+        "endChar": 69
+      },
+      "revId": "0e456afa035c78dde80c864a57cbd61bb3dc1d02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
