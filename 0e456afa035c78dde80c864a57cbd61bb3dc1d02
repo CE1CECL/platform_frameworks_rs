@@ -118,6 +118,30 @@
       },
       "revId": "0e456afa035c78dde80c864a57cbd61bb3dc1d02",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "337cb55b_a3294bec",
+        "filename": "support/java/src/androidx/renderscript/Allocation.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2568,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2022-10-18T21:44:33Z",
+      "side": 0,
+      "message": "Fine with me to go back to PS1, and my +2 will still hold.",
+      "parentUuid": "269824da_c9ffa22a",
+      "range": {
+        "startLine": 2568,
+        "startChar": 55,
+        "endLine": 2568,
+        "endChar": 69
+      },
+      "revId": "0e456afa035c78dde80c864a57cbd61bb3dc1d02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
