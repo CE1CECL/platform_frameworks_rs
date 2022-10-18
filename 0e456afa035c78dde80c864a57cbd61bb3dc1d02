@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6af78a68_fa53b053",
+        "filename": "support/java/src/androidx/renderscript/Allocation.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 2568,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2022-10-18T16:51:42Z",
+      "side": 0,
+      "message": "I believe this should be USAGE_IO_OUTPUT",
+      "range": {
+        "startLine": 2568,
+        "startChar": 55,
+        "endLine": 2568,
+        "endChar": 69
+      },
+      "revId": "0e456afa035c78dde80c864a57cbd61bb3dc1d02",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
