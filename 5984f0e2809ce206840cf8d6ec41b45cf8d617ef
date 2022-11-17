@@ -50,6 +50,24 @@
       "message": "I came to that conclusion by the following:\n- Code searching for all of the modules being deleted, and none are referenced anywhere else\n- Most have not been built since 2018 (https://source.corp.google.com/piper///depot/google3/configs/wireless/android/busytown/ub/renderscript/renderscript.gcl;l\u003d116)\n- None are in any test configs, other than one which was also not run since 2018 (cl/489245860) and has now also been deleted.\n- The last time we tried to convert these files from Android.mk to Android.bp, Yuntao was given an old doc with instructions that didn\u0027t work.\n\nThat\u0027s pretty much the definition of dead code.\n\nThis is sitting here causing tech debt (blocking the mk to bp conversion), wasting disk space, and wasting time in build analysis for every engineer in the world who works on the Android platform.\n\nIf anyone ever does want to take action and get these building and running again, it\u0027s in the source tree history and can be brought back.  Unless that happens, they need to go.",
       "revId": "5984f0e2809ce206840cf8d6ec41b45cf8d617ef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac5e24d0_287327d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1057232
+      },
+      "writtenOn": "2022-11-17T21:20:13Z",
+      "side": 1,
+      "message": "Thanks for the detailed information. And I just looked into the bug and I think it\u0027s reasonable to remove these tests.",
+      "parentUuid": "0daba61b_6af19306",
+      "revId": "5984f0e2809ce206840cf8d6ec41b45cf8d617ef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
