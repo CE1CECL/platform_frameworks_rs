@@ -77,26 +77,26 @@ clcore_x86_files := \
 include frameworks/compile/slang/rs_version.mk
 
 # Build the base version of the library
-include $(CLEAR_VARS)
-
-LOCAL_MODULE := libclcore.bc
-LOCAL_LICENSE_KINDS := SPDX-license-identifier-Apache-2.0
-LOCAL_LICENSE_CONDITIONS := notice
-LOCAL_NOTICE_FILE := $(LOCAL_PATH)/NOTICE
-LOCAL_CFLAGS += $(clcore_cflags)
-LOCAL_SRC_FILES := $(clcore_base_files)
-LOCAL_SRC_FILES_32 := $(clcore_files_32)
-LOCAL_SRC_FILES_32 += arch/generic.c
-
-ifeq ($(TARGET_ARCH),$(filter $(TARGET_ARCH),arm64))
-LOCAL_SRC_FILES_64 := $(clcore_arm64_files)
-LOCAL_CFLAGS_64 += -DARCH_ARM64_HAVE_NEON
-else
-LOCAL_SRC_FILES_64 := $(clcore_files_64)
-LOCAL_SRC_FILES_64 += arch/generic.c
-endif
-
-include $(LOCAL_PATH)/build_bc_lib.mk
+#include $(CLEAR_VARS)
+#
+#LOCAL_MODULE := libclcore.bc
+#LOCAL_LICENSE_KINDS := SPDX-license-identifier-Apache-2.0
+#LOCAL_LICENSE_CONDITIONS := notice
+#LOCAL_NOTICE_FILE := $(LOCAL_PATH)/NOTICE
+#LOCAL_CFLAGS += $(clcore_cflags)
+#LOCAL_SRC_FILES := $(clcore_base_files)
+#LOCAL_SRC_FILES_32 := $(clcore_files_32)
+#LOCAL_SRC_FILES_32 += arch/generic.c
+#
+#ifeq ($(TARGET_ARCH),$(filter $(TARGET_ARCH),arm64))
+#LOCAL_SRC_FILES_64 := $(clcore_arm64_files)
+#LOCAL_CFLAGS_64 += -DARCH_ARM64_HAVE_NEON
+#else
+#LOCAL_SRC_FILES_64 := $(clcore_files_64)
+#LOCAL_SRC_FILES_64 += arch/generic.c
+#endif
+#
+#include $(LOCAL_PATH)/build_bc_lib.mk
 
 # Build a debug version of the library
 include $(CLEAR_VARS)
