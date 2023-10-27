@@ -16,6 +16,24 @@
       "message": "@ccross@android.com - This ends up producing libclore.so instead (which wasn\u0027t all that unexpected). I\u0027m not sure whether it\u0027s worth adding a special RS prebuilts rule to Soong or just keeping this in a sillier format with Android.mk. Let me know your thoughts.",
       "revId": "f7d37fcf9d087fcfd76199c41297b7c4c4218253",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5698c233_6b452774",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2023-10-27T23:05:48Z",
+      "side": 1,
+      "message": "Hm, that\u0027s a problem.  Wouldn\u0027t be hard to add a RS-specific rule, file a go/soong-bug and assign it to me.",
+      "parentUuid": "433faf37_58440564",
+      "revId": "f7d37fcf9d087fcfd76199c41297b7c4c4218253",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
