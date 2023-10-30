@@ -34,6 +34,24 @@
       "parentUuid": "433faf37_58440564",
       "revId": "f7d37fcf9d087fcfd76199c41297b7c4c4218253",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24fa1222_5d9278e7",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2023-10-30T22:19:59Z",
+      "side": 1,
+      "message": "Try aosp/2810857 with:\n```\nprebuilt_renderscript_bitcode {\n    name: \"libclcore\",\n    filename: \"libclcore.bc\",\n    arch: {\n        arm: {\n            src: \"driver/runtime/prebuilts/arm/lib/libclcore.bc\",\n        },\n        arm64: {\n            src: \"driver/runtime/prebuilts/arm/lib64/libclcore.bc\",\n        },\n        x86: {\n            src: \"driver/runtime/prebuilts/x86/lib/libclcore.bc\",\n        },\n        x86_64: {\n            src: \"driver/runtime/prebuilts/x86/lib64/libclcore.bc\",\n        },\n    },\n}\n```",
+      "parentUuid": "5698c233_6b452774",
+      "revId": "f7d37fcf9d087fcfd76199c41297b7c4c4218253",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
