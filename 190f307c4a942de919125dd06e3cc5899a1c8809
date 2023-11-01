@@ -16,6 +16,121 @@
       "message": "The artifacts from these builds are not guaranteed to stick around forever, I\u0027d suggest including the manifest.xml in the source tree which should be enough to recreate it later if necessary.",
       "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79e80963_2f85cf84",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-11-01T19:18:19Z",
+      "side": 1,
+      "message": "extract",
+      "range": {
+        "startLine": 15,
+        "startChar": 14,
+        "endLine": 15,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7084f559_49793c8d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-11-01T19:18:19Z",
+      "side": 1,
+      "message": "aosp_x86_64",
+      "range": {
+        "startLine": 17,
+        "startChar": 10,
+        "endLine": 17,
+        "endChar": 20
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c20e0e41_8c2b7ed1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-11-01T19:18:19Z",
+      "side": 1,
+      "message": "extract",
+      "range": {
+        "startLine": 18,
+        "startChar": 14,
+        "endLine": 18,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e231e914_cc26ed4b",
+        "filename": "driver/runtime/prebuilts/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-11-01T19:18:19Z",
+      "side": 1,
+      "message": "```suggestion\n  * Unzip and extract the libclcore* files from `system/lib` and `system/lib64`.\n```",
+      "range": {
+        "startLine": 24,
+        "startChar": 14,
+        "endLine": 24,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c6bd662_1afdd43a",
+        "filename": "driver/runtime/prebuilts/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-11-01T19:18:19Z",
+      "side": 1,
+      "message": "```suggestion\n  * Unzip and extract the libclcore* files from `system/lib` and `system/lib64`.\n```",
+      "range": {
+        "startLine": 27,
+        "startChar": 14,
+        "endLine": 27,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
