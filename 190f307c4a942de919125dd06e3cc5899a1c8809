@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6fa1ab4d_c98e0c0e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2023-11-01T19:06:27Z",
+      "side": 1,
+      "message": "The artifacts from these builds are not guaranteed to stick around forever, I\u0027d suggest including the manifest.xml in the source tree which should be enough to recreate it later if necessary.",
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
