@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a077bd63_e45e4a9b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2023-11-01T22:50:29Z",
+      "side": 1,
+      "message": "Added the manifest file to PS2.",
+      "parentUuid": "3f4f03b2_8aee933e",
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "79e80963_2f85cf84",
@@ -49,6 +67,30 @@
       "writtenOn": "2023-11-01T19:18:19Z",
       "side": 1,
       "message": "extract",
+      "range": {
+        "startLine": 15,
+        "startChar": 14,
+        "endLine": 15,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4749005_86c04bfa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2023-11-01T22:50:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "79e80963_2f85cf84",
       "range": {
         "startLine": 15,
         "startChar": 14,
@@ -82,6 +124,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebaa20e5_1240bc7e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2023-11-01T22:50:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7084f559_49793c8d",
+      "range": {
+        "startLine": 17,
+        "startChar": 10,
+        "endLine": 17,
+        "endChar": 20
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c20e0e41_8c2b7ed1",
@@ -95,6 +161,30 @@
       "writtenOn": "2023-11-01T19:18:19Z",
       "side": 1,
       "message": "extract",
+      "range": {
+        "startLine": 18,
+        "startChar": 14,
+        "endLine": 18,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9692dea5_42ae15e2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2023-11-01T22:50:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c20e0e41_8c2b7ed1",
       "range": {
         "startLine": 18,
         "startChar": 14,
@@ -128,6 +218,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25e22018_a941dbed",
+        "filename": "driver/runtime/prebuilts/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2023-11-01T22:50:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e231e914_cc26ed4b",
+      "range": {
+        "startLine": 24,
+        "startChar": 14,
+        "endLine": 24,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c6bd662_1afdd43a",
@@ -141,6 +255,30 @@
       "writtenOn": "2023-11-01T19:18:19Z",
       "side": 1,
       "message": "```suggestion\n  * Unzip and extract the libclcore* files from `system/lib` and `system/lib64`.\n```",
+      "range": {
+        "startLine": 27,
+        "startChar": 14,
+        "endLine": 27,
+        "endChar": 19
+      },
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27e32d8f_6158652d",
+        "filename": "driver/runtime/prebuilts/README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2023-11-01T22:50:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c6bd662_1afdd43a",
       "range": {
         "startLine": 27,
         "startChar": 14,
