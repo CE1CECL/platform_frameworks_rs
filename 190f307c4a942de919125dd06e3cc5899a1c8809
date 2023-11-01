@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3f4f03b2_8aee933e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2023-11-01T21:20:40Z",
+      "side": 1,
+      "message": "I don\u0027t think we export any ci.android.com official release builds, so I\u0027m not sure there\u0027s going to be a perfect solution. I can add these specific manifests though.",
+      "parentUuid": "6fa1ab4d_c98e0c0e",
+      "revId": "190f307c4a942de919125dd06e3cc5899a1c8809",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "79e80963_2f85cf84",
         "filename": "/COMMIT_MSG",
         "patchSetId": 1
