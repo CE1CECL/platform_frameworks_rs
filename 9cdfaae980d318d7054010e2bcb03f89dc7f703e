@@ -22,6 +22,30 @@
       },
       "revId": "9cdfaae980d318d7054010e2bcb03f89dc7f703e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bab217e1_b604363b",
+        "filename": "tests/java_api/Balls/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2023-11-16T23:16:26Z",
+      "side": 1,
+      "message": "Yeah. It\u0027s in the same folder as the rscript files and the -I adds the folder of the rscript files to the include path.",
+      "parentUuid": "86c06331_7ffa24d9",
+      "range": {
+        "startLine": 46,
+        "startChar": 8,
+        "endLine": 46,
+        "endChar": 23
+      },
+      "revId": "9cdfaae980d318d7054010e2bcb03f89dc7f703e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
