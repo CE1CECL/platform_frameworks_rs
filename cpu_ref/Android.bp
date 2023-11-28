@@ -94,7 +94,6 @@ cc_library_shared {
     },
 
     shared_libs: [
-        "libRS_internal",
         "libc++",
         "liblog",
         "libz",

@@ -58,7 +58,6 @@ cc_library_shared {
     ],
 
     shared_libs: [
-        "libRS_internal",
         "libRSCpuRef",
 
         "liblog",
@@ -239,6 +238,8 @@ cc_library_shared {
 
         "libbcinfo",
         "libmediandk",
+
+        "libRSDriver",
     ],
 
     static_libs: ["libarect"],
