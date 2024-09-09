@@ -102,12 +102,4 @@ cc_library_shared {
         "frameworks/compile/libbcc/include",
         "frameworks/rs",
     ],
-
-    cflags: [
-        "-Werror",
-        "-Wall",
-        "-Wextra",
-        "-Wno-unused-parameter",
-        "-Wno-unused-variable",
-    ],
 }
