@@ -17,6 +17,7 @@ cc_defaults {
         "-Wno-deprecated-declarations",
         "-Wno-unused-parameter",
         "-Wno-unused-variable",
+        "-Wcast-function-type-mismatch",
     ],
     arch: {
         riscv64: {
