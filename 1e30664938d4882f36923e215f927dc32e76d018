@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2185ac47_657a0c4f",
+        "filename": "cpp/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1978766
+      },
+      "writtenOn": "2024-09-23T03:24:51Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "6e718636_5ec6bfc1",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 32
+      },
+      "revId": "1e30664938d4882f36923e215f927dc32e76d018",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8137449a_6761ca3c",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5dcbcf02_1009fe04",
+        "filename": "toolkit/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1978766
+      },
+      "writtenOn": "2024-09-23T03:24:51Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "8137449a_6761ca3c",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 26
+      },
+      "revId": "1e30664938d4882f36923e215f927dc32e76d018",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5315955_c2611765",
@@ -60,6 +108,30 @@
       "writtenOn": "2024-09-22T17:54:42Z",
       "side": 0,
       "message": "I wonder if -Wno-unused-parameter may be needed here as well.",
+      "range": {
+        "startLine": 113,
+        "startChar": 0,
+        "endLine": 113,
+        "endChar": 32
+      },
+      "revId": "1e30664938d4882f36923e215f927dc32e76d018",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa806873_537a26ce",
+        "filename": "toolkit/Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 1978766
+      },
+      "writtenOn": "2024-09-23T03:24:51Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "b5315955_c2611765",
       "range": {
         "startLine": 113,
         "startChar": 0,
