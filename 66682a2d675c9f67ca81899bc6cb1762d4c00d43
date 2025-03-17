@@ -69,6 +69,24 @@
       "parentUuid": "cf2c8f9f_092e1ce5",
       "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b3ea2e0_d02f02fd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1978766
+      },
+      "writtenOn": "2025-03-17T19:16:13Z",
+      "side": 1,
+      "message": "\u003e Can you point me to them?\n\nhttps://source.corp.google.com/h/android/platform/superproject/main/+/main:build/soong/cc/config/global.go;l\u003d37?q\u003dcc%2Fconfig%2Fglobal.go\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main\n\n\u003e I suggest at least backing out the files that contain only formatting changes.\n\nthat\u0027s reasonable. will do that. i\u0027ll put a separate CL to fix formatting first and follow up in this CL.\n\n\u003e Just for clarity: This CL should not change any build behavior -- it\u0027s just removing redundant flag settings?\n\nyes",
+      "parentUuid": "7203a2f8_f78d744e",
+      "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
