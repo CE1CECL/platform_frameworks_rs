@@ -51,6 +51,24 @@
       "parentUuid": "46bc0799_b34586a9",
       "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7203a2f8_f78d744e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2025-03-17T19:10:08Z",
+      "side": 1,
+      "message": "\u003e `-Wall -Werror -Wextra -Wno-unused-variable` are already covered in the top level build rules so there is no need to keep it here.\n\nCan you point me to them?\n\n\u003e Yeah, i formatted the build files as i was editing this already. Are you particular about having this non-functional-change in a separate CL?\n\nI suggest at least backing out the files that contain _only_ formatting changes.\n\nJust for clarity: This CL should not change any build behavior -- it\u0027s just removing redundant flag settings?",
+      "parentUuid": "cf2c8f9f_092e1ce5",
+      "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
