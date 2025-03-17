@@ -33,6 +33,24 @@
       "message": "What determines which warnings we\u0027re changing? I see -Wall -Werror -Wextra -Wno-unused-variable removed (does this mean that as of this CL -Wextra is newly turned off but -Wunused-variable is newly turned on?) but -Wno-unused-parameter -Wthread_safety remaining.\n\nb/365623023 discusses removing -Wall -Werror not because they cause problems but because they\u0027re redundant.\n\nI also see BUILD formatting changes that seem unrelated, and hence which probably do not belong in this CL?",
       "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf2c8f9f_092e1ce5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1978766
+      },
+      "writtenOn": "2025-03-17T19:00:35Z",
+      "side": 1,
+      "message": "`-Wall -Werror -Wextra -Wno-unused-variable` are already covered in the top level build rules so there is no need to keep it here.\n\nYeah, i formatted the build files as i was editing this already. Are you particular about having this non-functional-change in a separate CL?",
+      "parentUuid": "46bc0799_b34586a9",
+      "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
