@@ -16,6 +16,23 @@
       "message": "Marking Presubmit-Ready +1 again, since it seems like flaky tests.",
       "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46bc0799_b34586a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2025-03-17T18:57:06Z",
+      "side": 1,
+      "message": "What determines which warnings we\u0027re changing? I see -Wall -Werror -Wextra -Wno-unused-variable removed (does this mean that as of this CL -Wextra is newly turned off but -Wunused-variable is newly turned on?) but -Wno-unused-parameter -Wthread_safety remaining.\n\nb/365623023 discusses removing -Wall -Werror not because they cause problems but because they\u0027re redundant.\n\nI also see BUILD formatting changes that seem unrelated, and hence which probably do not belong in this CL?",
+      "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
