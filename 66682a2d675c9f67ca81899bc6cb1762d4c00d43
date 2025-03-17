@@ -105,6 +105,24 @@
       "parentUuid": "9b3ea2e0_d02f02fd",
       "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4d52f0c1_dd4c5779",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2025-03-17T19:32:43Z",
+      "side": 1,
+      "message": "\u003e I suggest at least backing out the files that contain only formatting changes.\n\nRenderscript is effectively unmaintained.  It\u0027s fine to merge the formatting changes together with flag cleanup to reduce churn.\n\n\u003e I don\u0027t see -Werror. Am I missing something?\n\nWerror is on everywhere except vendor and device.",
+      "parentUuid": "4bf7c718_902a5587",
+      "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
