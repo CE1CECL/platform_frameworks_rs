@@ -123,6 +123,24 @@
       "parentUuid": "4bf7c718_902a5587",
       "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa5d7643_aa6d7573",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1063563
+      },
+      "writtenOn": "2025-03-17T19:35:55Z",
+      "side": 1,
+      "message": "\u003e \u003e I don\u0027t see -Werror. Am I missing something?\n\u003e \n\u003e Werror is on everywhere except vendor and device.\n\nWhere is that documented or implemented?",
+      "parentUuid": "4d52f0c1_dd4c5779",
+      "revId": "66682a2d675c9f67ca81899bc6cb1762d4c00d43",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
